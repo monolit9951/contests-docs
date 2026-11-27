@@ -1,5 +1,5 @@
 ---
-title: "Clipping platforms that pay in India: UPI, USDT and tax"
+title: "Indian clipping platforms: who pays by UPI or USDT, and the tax"
 description: "Indian clipping platforms and global boards, and what each pays a clipper in India: UPI or USDT, minimum payout, PAN, purpose code, 30% VDA tax."
 provenance: { snapshot_date: "2026-09-19", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_max_per_work_band_high]

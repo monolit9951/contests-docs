@@ -360,7 +360,7 @@
       "url": "https://contentrewards.com/",
       "review": "earnings-whop-review",
       "kind": "clipping and UGC campaign marketplace",
-      "operator": "Content Rewards Inc (Delaware, US); sign-in, KYC and withdrawals through Whop",
+      "operator": "Content Rewards Inc. (Delaware, US). Whop handles withdrawals and identity checks.",
       "bestFor": {
         "en": "US/EU clippers who want dozens of brand-funded campaigns",
         "ru": "нарезчики из США и Европы, которым нужны десятки оплаченных брендами кампаний",
@@ -369,66 +369,66 @@
         "es": "clippers de EE. UU. y la UE que quieren decenas de campañas financiadas por marcas"
       },
       "summary": {
-        "en": "A clipping and UGC campaign marketplace, now on its own site: brands fund CPM, per-post and retainer campaigns before launch, the budget is drawn down as clips are approved, and clippers are paid into a Content Rewards balance that is withdrawn through Whop. Registration and payouts are blocked in Russia, Belarus and six regions of Ukraine.",
-        "ru": "Площадка кампаний на нарезки и UGC, теперь на собственном сайте: бренды до запуска финансируют кампании с оплатой за просмотры, за пост и ретейнер, бюджет списывается по мере одобрения роликов, нарезчикам платят на баланс Content Rewards, а выводят его через Whop. Регистрация и выплаты закрыты для России, Беларуси и шести регионов Украины.",
-        "uk": "Маркетплейс кампаній із нарізками та UGC, тепер на власному сайті: бренди до запуску фінансують кампанії з оплатою за перегляди, за пост і ретейнер, бюджет списується в міру схвалення роликів, а нарізчикам платять на баланс Content Rewards, який виводять через Whop. Реєстрація та виплати закриті для Росії, Білорусі та шести регіонів України.",
-        "ar": "سوق لحملات قص المقاطع والمحتوى الذي يصنعه المستخدمون (UGC)، وهي الآن على موقعها الخاص: تموّل العلامات التجارية حملات CPM وحملات الدفع عن كل منشور وحملات الأجر الثابت (retainer) قبل إطلاقها، وتُستنزف الميزانية مع قبول المقاطع، ويُدفع لصنّاع المقاطع في رصيد Content Rewards الذي يُسحب عبر Whop. والتسجيل والدفع ممنوعان في روسيا وبيلاروسيا وست مناطق من أوكرانيا.",
-        "es": "Un mercado de campañas de clipping y UGC, ahora en su propio sitio: las marcas financian campañas por CPM, por publicación y de retainer antes del lanzamiento, el presupuesto se va descontando a medida que se aprueban los clips, y a los clippers se les paga en un saldo de Content Rewards que se retira a través de Whop. El registro y los pagos están bloqueados en Rusia, Bielorrusia y seis regiones de Ucrania."
+        "en": "Content Rewards Inc. runs the campaigns. Brands pay for verified views, individual posts or a series of posts. Some campaigns split a pool by view share. Whop handles verification for withdrawals.",
+        "ru": "Кампаниями управляет Content Rewards Inc. Бренд платит за проверенные просмотры, отдельный пост или серию публикаций. В некоторых кампаниях бюджет делят по доле просмотров. Личность при выводе проверяет Whop.",
+        "uk": "Кампаніями керує Content Rewards Inc. Бренд платить за перевірені перегляди, окремий допис або серію публікацій. У деяких кампаніях бюджет ділять за часткою переглядів. Особу під час виведення перевіряє Whop.",
+        "ar": "تدير شركة Content Rewards Inc. الحملات. تدفع العلامات التجارية مقابل المشاهدات المتحقّق منها أو منشور واحد أو سلسلة منشورات. توزّع بعض الحملات الميزانية حسب حصة المشاهدات. تتولى Whop التحقق من الهوية عند السحب.",
+        "es": "Content Rewards Inc. gestiona las campañas. Las marcas pagan por vistas verificadas, por publicación o por una serie de publicaciones. Algunas reparten un fondo según la cuota de vistas. Whop verifica la identidad al retirar el saldo."
       },
       "fields": {
         "rate": {
           "text": {
-            "en": "set per campaign and network; the first 50 cards under All campaigns on 2026-11-14 were 47 fixed-rate cards at $0.40–$6 per 1,000, most often $1 (17 cards), two cards priced by viewer country (up to $2) and one pool; card headlines are not every network rate",
-            "ru": "задаётся кампанией и площадкой; среди первых 50 карточек All campaigns 14.11.2026 было 47 с фиксированной ставкой $0.40–$6 за 1000, чаще $1 (17 карточек), две со ставкой по стране зрителя (до $2) и один пул; заголовок не отражает ставки всех площадок",
-            "uk": "задається кампанією та майданчиком; серед перших 50 карток All campaigns 14.11.2026 було 47 із фіксованою ставкою $0.40–$6 за 1000, найчастіше $1 (17 карток), дві з ціною за країною глядача (до $2) і один пул; заголовок не відображає ставки всіх майданчиків",
-            "ar": "تحدده الحملة والمنصة؛ أول 50 بطاقة في All campaigns يوم 2026-11-14 كانت 47 بطاقة بسعر ثابت $0.40–$6 لكل 1,000، والأكثر $1 (17 بطاقة)، وبطاقتين مسعَّرتين بحسب بلد المشاهد (حتى $2)، وPool واحدًا؛ السعر الظاهر لا يشمل كل المنصات",
-            "es": "la fija cada campaña y cada red; las primeras 50 fichas de All campaigns el 2026-11-14 eran 47 de tarifa fija, a US$0,40–US$6 por cada 1000 y con US$1 como valor más frecuente (17 fichas), dos con tarifa según el país del espectador (hasta US$2) y un Pool; el titular de una ficha no es la tarifa de todas las redes"
+            "en": "51 of 59 campaign cards on 18 Dec 2026 showed one rate, $0.25 to $4 per 1,000 views. 19 showed $1. Check the network and audience country in each offer.",
+            "ru": "18.12.2026 на 51 из 59 карточек стояла одна ставка от $0,25 до $4 за 1000 просмотров. На 19 карточках указано $1. Уточни ставку для своей соцсети и страны зрителя.",
+            "uk": "18.12.2026 на 51 із 59 карток була одна ставка від $0,25 до $4 за 1000 переглядів. На 19 картках указано $1. Перевір ставку для своєї соцмережі та країни глядача.",
+            "ar": "في 18 ديسمبر 2026 عرضت 51 من أصل 59 بطاقة سعرًا واحدًا يتراوح بين 0.25 و4 دولارات لكل 1,000 مشاهدة. عرضت 19 بطاقة دولارًا واحدًا. راجع السعر حسب المنصة وبلد المشاهد.",
+            "es": "El 18 de diciembre de 2026, 51 de 59 fichas mostraban una sola tarifa, de US$0,25 a US$4 por 1000 vistas. En 19 aparecía US$1. Comprueba la red y el país del espectador."
           },
-          "value": 0.4,
+          "value": 0.25,
           "source": {
-            "url": "https://contentrewards.com/discover",
-            "date": "2026-11-14"
+            "url": "https://contentrewards.com/c/discover",
+            "date": "2026-12-18"
           }
         },
         "threshold": {
           "text": {
-            "en": "no platform-wide threshold; the brand may set a minimum a clip must earn before it is paid",
-            "ru": "единого порога нет; бренд может задать минимум, который ролик должен заработать до выплаты",
-            "uk": "єдиного порогу немає; бренд може задати мінімум, який ролик має заробити до виплати",
-            "ar": "لا حد مشاهدات على مستوى المنصة؛ ويمكن للعلامة التجارية أن تحدد مبلغًا أدنى يجب أن يربحه المقطع قبل أن يُدفع",
-            "es": "sin umbral para toda la plataforma; la marca puede fijar un mínimo que un clip tiene que ganar antes de que se le pague"
+            "en": "The brand can set a minimum per CPM clip. Pool minimums apply across your approved posts.",
+            "ru": "При оплате за просмотры бренд может задать минимум на ролик. В общем фонде порог считают по всем одобренным роликам автора.",
+            "uk": "Бренд може встановити мінімум на ролик з оплатою за перегляди. У спільному фонді враховують усі схвалені ролики автора.",
+            "ar": "يمكن للعلامة التجارية تحديد حد أدنى لكل مقطع في حملات CPM. في حملات الصندوق المشترك يُحسب الحد على جميع منشوراتك المقبولة.",
+            "es": "La marca puede fijar un mínimo por video en campañas de CPM. En los fondos compartidos cuentan todas tus publicaciones aprobadas."
           },
           "source": {
             "url": "https://contentrewards.com/terms",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "cap": {
           "text": {
-            "en": "set per campaign and per network; its help centre calls $200 the usual cap; campaign pages checked on 2026-09-24 ran from $80 to $1,500 per clip",
-            "ru": "задаётся кампанией, отдельно для каждой площадки; справка называет $200 обычным потолком; на страницах кампаний, проверенных 24.09.2026, от $80 до $1,500 за ролик",
-            "uk": "задається кампанією, окремо для кожного майданчика; довідка називає $200 звичайною стелею; на сторінках кампаній, перевірених 24.09.2026, від $80 до $1,500 на ролик",
-            "ar": "تحدده الحملة لكل منصة على حدة؛ ومركز المساعدة لديها يصف $200 بأنه الحد الأقصى المعتاد؛ وصفحات الحملات التي فُحصت في 2026-09-24 تراوحت من $80 إلى $1,500 لكل مقطع",
-            "es": "lo fija cada campaña y cada red; su centro de ayuda dice que el tope habitual es de US$200; las páginas de campaña revisadas el 2026-09-24 iban de US$80 a US$1500 por clip"
+            "en": "The campaign sets the maximum per clip. Check each network.",
+            "ru": "Максимум за ролик указан в условиях кампании. Проверь свою соцсеть.",
+            "uk": "Максимум за ролик є в умовах кампанії. Перевір свою соцмережу.",
+            "ar": "تحدد الحملة سقف كل مقطع. راجع شروط المنصة التي تنشر عليها.",
+            "es": "La campaña fija el máximo por video. Comprueba el de tu red social."
           },
-          "value": 200,
+          "value": null,
           "source": {
-            "url": "https://help.contentrewards.com/en/articles/15319800-which-pricing-model-should-i-use",
-            "date": "2026-09-24"
+            "url": "https://contentrewards.com/terms",
+            "date": "2026-12-18"
           }
         },
         "fee": {
           "text": {
-            "en": "10% on every CPM and Pool payout; per-post/retainer 10% below $5,000 campaign budget, 0% at $5,000+; per its help centre, campaigns carried over from the earlier Whop-hosted version can still show 7%; Whop withdrawal fees are separate",
-            "ru": "10% с каждой выплаты CPM и Pool; за пост/ретейнер 10% при бюджете кампании ниже $5,000, 0% от $5,000; по справке площадки, у кампаний, перенесённых из прежней версии внутри Whop, могут остаться 7%; комиссия вывода Whop отдельно",
-            "uk": "10% з кожної виплати CPM і Pool; за пост/ретейнер 10% за бюджету кампанії нижче $5,000, 0% від $5,000; за довідкою платформи, кампанії, перенесені з попередньої версії, що працювала всередині Whop, можуть і далі показувати 7%; комісія виведення Whop окремо",
-            "ar": "10% من كل دفعة CPM وPool؛ في الدفع لكل منشور وretainer تكون 10% تحت ميزانية $5,000 و0% عند $5,000 فأكثر؛ وبحسب مركز المساعدة لديها، قد تظل الحملات المنقولة من النسخة السابقة المستضافة على Whop تعرض 7%؛ ورسوم سحب Whop منفصلة",
-            "es": "10% de cada pago de CPM y de Pool; en las campañas por publicación o de retainer, 10% con un presupuesto de campaña inferior a US$5000 y 0% a partir de US$5000; según su centro de ayuda, las campañas que vienen de la versión anterior, alojada en Whop, pueden seguir mostrando un 7%; las comisiones de retiro de Whop van aparte"
+            "en": "10% on CPM and Pool payouts. Per-post and retainer campaigns charge 10% below a $5,000 budget and 0% from $5,000. Whop fees are separate.",
+            "ru": "10% за просмотры и при разделе фонда. За пост или серию публикаций берут 10% при бюджете меньше $5000 и 0% от $5000. Сборы Whop отдельно.",
+            "uk": "10% за перегляди та під час розподілу фонду. За допис чи серію публікацій беруть 10% за бюджету до $5000 і 0% від $5000. Збори Whop окремо.",
+            "ar": "10% في حملات CPM والصندوق المشترك. في حملات الدفع لكل منشور والعقود الدورية تُخصم 10% إذا كانت الميزانية أقل من 5,000 دولار و0% من 5,000 دولار فأكثر. رسوم Whop منفصلة.",
+            "es": "10% en CPM y fondos compartidos. Por publicación o contrato periódico, 10% si el presupuesto es inferior a US$5000 y 0% a partir de US$5000. Las comisiones de Whop van aparte."
           },
           "value": 10,
           "source": {
             "url": "https://contentrewards.com/terms",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "minPayout": {
@@ -441,20 +441,20 @@
           },
           "source": {
             "url": "https://contentrewards.com/pricing/creators",
-            "date": "2026-10-29"
+            "date": "2026-12-18"
           }
         },
         "payoutMethods": {
           "text": {
-            "en": "via your Whop balance to a bank, mobile wallet or crypto in 200+ countries; Content Rewards' help centre also names PayPal, but Whop's docs tie PayPal payouts to PayPal purchases",
-            "ru": "через баланс Whop — в банк, мобильный кошелёк или крипту в 200+ странах; справка Content Rewards называет ещё и PayPal, но документация Whop привязывает выплаты на PayPal к покупкам через PayPal",
-            "uk": "через баланс Whop у банк, мобільний гаманець або крипту у 200+ країнах; довідка Content Rewards називає ще й PayPal, але документація Whop прив'язує виплати на PayPal до покупок через PayPal",
-            "ar": "عبر رصيدك في Whop إلى بنك أو محفظة هاتف محمول أو عملات مشفرة في أكثر من 200 دولة؛ ومركز المساعدة في Content Rewards يذكر PayPal أيضًا، لكن وثائق Whop تربط الدفعات عبر PayPal بالمشتريات التي دُفعت عبر PayPal",
-            "es": "desde tu saldo de Whop a un banco, una billetera móvil o en cripto en más de 200 países; el centro de ayuda de Content Rewards también menciona PayPal, pero la documentación de Whop vincula los pagos por PayPal a las compras hechas con PayPal"
+            "en": "Whop lists 170+ countries and territories. Bank, mobile wallet and crypto options vary by market. Whop ties PayPal payouts to PayPal purchases.",
+            "ru": "У Whop более 170 стран и территорий. Варианты вывода в банк, на мобильный или криптокошелёк зависят от страны. PayPal доступен для платежей, полученных через PayPal.",
+            "uk": "У Whop понад 170 країн і територій. Варіанти виведення в банк, на мобільний або криптогаманець залежать від країни. PayPal доступний для платежів, отриманих через PayPal.",
+            "ar": "تدعم Whop أكثر من 170 دولة وإقليمًا. تختلف خيارات الحساب البنكي ومحفظة الهاتف والعملات المشفرة حسب البلد. يقتصر السحب إلى PayPal على المشتريات المدفوعة عبر PayPal.",
+            "es": "Whop admite más de 170 países y territorios. Las opciones de banco, billetera móvil y criptomonedas dependen del país. Los retiros a PayPal requieren compras pagadas con PayPal."
           },
           "source": {
             "url": "https://docs.whop.com/manage-your-business/manage-payouts/payout-methods",
-            "date": "2026-10-29"
+            "date": "2026-12-18"
           }
         },
         "cis": {
@@ -467,7 +467,7 @@
           "state": "partial",
           "source": {
             "url": "https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries",
-            "date": "2026-10-12"
+            "date": "2026-12-18"
           }
         },
         "followers": {
@@ -481,21 +481,21 @@
           "state": "no",
           "source": {
             "url": "https://contentrewards.com/terms",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "escrow": {
           "text": {
-            "en": "funded through Whop before launch and drawn down as clips are approved; the brand can get the unspent part back, but not while clips are pending",
-            "ru": "бюджет вносится через Whop до запуска и списывается по мере одобрения роликов; неизрасходованную часть бренд может вернуть, но не пока есть ролики на проверке",
-            "uk": "бюджет вносять через Whop до запуску, і він списується в міру схвалення роликів; невитрачену частину бренд може повернути, але не поки ролики ще на розгляді",
-            "ar": "تُموَّل الميزانية عبر Whop قبل الإطلاق وتُستنزف مع قبول المقاطع؛ ويمكن للعلامة التجارية استرداد الجزء غير المُنفَق، لكن ليس ما دامت هناك مقاطع معلّقة",
-            "es": "se financia a través de Whop antes del lanzamiento y se va descontando a medida que se aprueban los clips; la marca puede recuperar la parte no gastada, pero no mientras haya clips pendientes"
+            "en": "The brand funds the campaign in advance. CPM draws on the budget as views accrue. Pool shares are allocated at closing.",
+            "ru": "Бренд вносит бюджет до запуска. При оплате за просмотры деньги резервируют по мере их учёта. Общий фонд делят при закрытии.",
+            "uk": "Бренд вносить бюджет до запуску. За оплати за перегляди кошти резервують у міру їх обліку. Спільний фонд ділять після завершення кампанії.",
+            "ar": "تموّل العلامة التجارية الحملة مسبقًا. في حملات CPM تُحجز الأموال مع احتساب المشاهدات. يوزّع الصندوق المشترك عند الإغلاق.",
+            "es": "La marca financia la campaña por adelantado. En CPM se reservan fondos al contar las vistas. Los fondos compartidos se reparten al cierre."
           },
           "state": "yes",
           "source": {
             "url": "https://contentrewards.com/brands-terms",
-            "date": "2026-09-24"
+            "date": "2026-12-18"
           }
         },
         "networks": {
@@ -507,111 +507,111 @@
           },
           "source": {
             "url": "https://help.contentrewards.com/en/articles/16746780-connect-your-social-accounts",
-            "date": "2026-10-29"
+            "date": "2026-12-18"
           }
         },
         "verification": {
           "text": {
-            "en": "on every submission: platform APIs and a 0–100 Bot Score produced with a third-party fraud-detection provider's help, then the brand's moderator decides; a person makes the final call",
-            "ru": "по каждой заявке: API площадок и оценка Bot Score 0–100, которую составляют с помощью стороннего антифрод-провайдера, затем решает модератор бренда; окончательное решение принимает человек",
-            "uk": "для кожної заявки: API майданчиків і оцінка Bot Score 0–100, яку обчислюють за допомогою зовнішнього провайдера виявлення шахрайства, потім вирішує модератор бренду; остаточне рішення ухвалює людина",
-            "es": "en cada envío: las API de las plataformas y un Bot Score de 0 a 100 calculado con ayuda de un proveedor externo contra el fraude; después decide el moderador de la marca, y la decisión final la toma una persona"
+            "en": "Content Rewards checks views and flags possible fraud. The brand reviews posts. A fraud flag can pause payment.",
+            "ru": "Content Rewards проверяет просмотры. Заявки рассматривает бренд. При подозрении на накрутку выплату могут приостановить.",
+            "uk": "Content Rewards перевіряє перегляди. Заявки розглядає бренд. За підозри в накрутці виплату можуть призупинити.",
+            "es": "Content Rewards verifica las vistas y la marca revisa las publicaciones. Una alerta de fraude puede suspender el pago."
           },
           "source": {
             "url": "https://contentrewards.com/terms",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "india": {
           "text": {
-            "en": "India is on Whop's list of 200+ payout countries; the payout options depend on the country"
+            "en": "Whop lists India. Confirm the methods available to your account."
           },
           "state": "yes",
           "source": {
             "url": "https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts",
-            "date": "2026-09-24"
+            "date": "2026-12-18"
           }
         },
         "pakistan": {
           "text": {
-            "en": "Pakistan is on Whop's list of 200+ payout countries; the payout options depend on the country"
+            "en": "Whop lists Pakistan. The methods available depend on your country."
           },
           "state": "yes",
           "source": {
             "url": "https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts",
-            "date": "2026-09-24"
+            "date": "2026-12-18"
           }
         },
         "bangladesh": {
           "text": {
-            "en": "Bangladesh and Nepal are both on Whop's list of 200+ payout countries"
+            "en": "Whop lists both Bangladesh and Nepal for payouts."
           },
           "state": "yes",
           "source": {
             "url": "https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts",
-            "date": "2026-09-24"
+            "date": "2026-12-18"
           }
         },
         "nigeria": {
           "text": {
-            "en": "not sanctioned, but Nigeria is missing from Whop's list of 200+ payout countries"
+            "en": "Whop lists Nigeria and Liberia for payouts. Confirm your method and check the campaign’s audience rules separately."
           },
-          "state": "partial",
+          "state": "yes",
           "source": {
             "url": "https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts",
-            "date": "2026-09-24"
+            "date": "2026-12-18"
           }
         },
         "kenya": {
           "text": {
-            "en": "Kenya and Ghana are both on Whop's list of 200+ payout countries"
+            "en": "Whop supports Kenya and Ghana. Crypto payouts are unavailable in both."
           },
           "state": "yes",
           "source": {
             "url": "https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts",
-            "date": "2026-09-24"
+            "date": "2026-12-18"
           }
         },
         "mena": {
           "text": {
-            "en": "Egypt, Morocco, Algeria, Saudi Arabia and UAE are payout countries; Iran, Iraq, Libya, Palestine, Sudan, Syria, Yemen, Somalia and Comoros are on Whop's sanctioned list; Lebanon is on neither list",
-            "ar": "مصر والمغرب والجزائر والسعودية والإمارات بين دول الدفع لديها؛ وإيران والعراق وليبيا وفلسطين والسودان وسوريا واليمن والصومال وجزر القمر على قائمة Whop للدول الخاضعة للعقوبات؛ ولبنان ليس على أي من القائمتين"
+            "en": "Whop lists Egypt, Lebanon, Morocco, Algeria, Saudi Arabia and the UAE. Crypto payouts are unavailable in Egypt. Whop excludes Iran, Iraq, Libya, Palestine, Sudan, Syria, Yemen, Somalia and Comoros.",
+            "ar": "تشمل قائمة Whop مصر ولبنان والمغرب والجزائر والسعودية والإمارات. السحب بالعملات المشفرة غير متاح في مصر. تستثني Whop إيران والعراق وليبيا وفلسطين والسودان وسوريا واليمن والصومال وجزر القمر."
           },
           "state": "partial",
           "source": {
-            "url": "https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries",
-            "date": "2026-11-14"
+            "url": "https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts",
+            "date": "2026-12-18"
           }
         },
         "indonesia": {
           "text": {
-            "en": "Indonesia is on Whop's list of 200+ payout countries; the payout options depend on the country"
+            "en": "Whop lists Indonesia. Payout methods vary by country."
           },
           "state": "yes",
           "source": {
             "url": "https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts",
-            "date": "2026-09-24"
+            "date": "2026-12-18"
           }
         },
         "philippines": {
           "text": {
-            "en": "the Philippines is on Whop's list of 200+ payout countries"
+            "en": "Whop lists the Philippines for payouts."
           },
           "state": "yes",
           "source": {
             "url": "https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts",
-            "date": "2026-09-24"
+            "date": "2026-12-18"
           }
         },
         "cpm": {
           "text": {
-            "en": "$0.40–$6; most often $1 (first 50 public board cards, 14 November 2026)",
-            "es": "US$0,40–US$6; lo más frecuente, US$1 (primeras 50 fichas del listado público, 14 de noviembre de 2026)"
+            "en": "$0.25–$4 on 51 cards showing one price. 19 showed $1.",
+            "es": "US$0,25–US$4 en 51 fichas con una sola tarifa. En 19 aparecía US$1."
           },
-          "value": 6,
+          "value": 4,
           "source": {
-            "url": "https://contentrewards.com/discover",
-            "date": "2026-11-14"
+            "url": "https://contentrewards.com/c/discover",
+            "date": "2026-12-18"
           }
         },
         "payoutSpeed": {
@@ -622,7 +622,7 @@
           "value": null,
           "source": {
             "url": "https://contentrewards.com/terms",
-            "date": "2026-10-12"
+            "date": "2026-12-18"
           }
         }
       },
@@ -656,28 +656,28 @@
       "cons": {
         "en": [
           "Does not register or pay clippers in Russia, Belarus or six regions of Ukraine",
-          "Sign-in, identity checks and withdrawals go through Whop: losing Whop access can block a withdrawal",
-          "Its terms take 10% of CPM campaign payouts, plus Whop's own withdrawal fee"
+          "Losing access to Whop can block withdrawals",
+          "The standard CPM fee is 10%. Whop may charge separately for withdrawal."
         ],
         "ru": [
           "Не регистрирует и не платит нарезчикам из России, Беларуси и шести регионов Украины",
-          "Вход, проверка личности и вывод идут через Whop: без доступа к Whop вывести деньги может не получиться",
-          "Условия берут 10% с выплат CPM-кампаний, плюс собственная комиссия Whop за вывод"
+          "Без доступа к Whop вывести деньги может не получиться",
+          "Стандартная комиссия за просмотры составляет 10%. Whop может отдельно взять комиссию за вывод."
         ],
         "uk": [
           "Не реєструє і не платить нарізчикам з Росії, Білорусі та шести регіонів України",
-          "Вхід, перевірка особи та виведення йдуть через Whop: без доступу до Whop вивести гроші може не вийти",
-          "За умовами з виплат CPM-кампаній беруть 10%, плюс власна комісія Whop за виведення"
+          "Без доступу до Whop вивести гроші може не вдатися",
+          "Стандартна комісія за перегляди становить 10%. Whop може окремо стягнути комісію за виведення."
         ],
         "ar": [
           "لا تسجّل صنّاع المقاطع في روسيا وبيلاروسيا وست مناطق من أوكرانيا ولا تدفع لهم",
-          "الدخول والتحقق من الهوية والسحب تمر كلها عبر Whop: فقدان الوصول إلى Whop قد يمنع السحب",
-          "شروطها تقتطع 10% من دفعات حملات CPM، ويُضاف إلى ذلك رسم السحب لدى Whop نفسها"
+          "قد يمنعك فقدان الوصول إلى Whop من سحب رصيدك",
+          "تبلغ عمولة CPM المعتادة 10%. قد تتقاضى Whop رسوم سحب إضافية."
         ],
         "es": [
           "No registra ni les paga a clippers de Rusia, Bielorrusia ni de seis regiones de Ucrania",
-          "El inicio de sesión, los controles de identidad y los retiros pasan por Whop: perder el acceso a Whop puede bloquear un retiro",
-          "Según sus condiciones, se queda con el 10% de los pagos de las campañas por CPM, más la propia comisión de retiro de Whop"
+          "Perder el acceso a Whop puede bloquear los retiros",
+          "La comisión habitual en CPM es del 10%. Whop puede cobrar otra por retirar el saldo."
         ]
       }
     },
@@ -696,25 +696,25 @@
         "es": "clippers de grandes creadores y estudios de EE. UU."
       },
       "summary": {
-        "en": "MrBeast's clipping marketplace: campaigns from large creators and studios at $1–$2.50 per 1,000 views on its public board, a minimum of 5,000 views per post on most campaigns, and, since 2 November 2026, cash-outs to a Whop wallet. Vyro lists 28 countries it does not pay, among them Russia, Belarus, Ukraine and Nigeria.",
-        "ru": "Площадка нарезок от MrBeast: кампании крупных авторов и студий по $1–$2.50 за 1000 просмотров на публичной доске, минимум 5000 просмотров на пост в большинстве кампаний, а со 2 ноября 2026 года вывод на кошелёк Whop. В списке Vyro 28 стран без выплат, среди них Россия, Беларусь, Украина и Нигерия.",
-        "uk": "Майданчик нарізок від MrBeast: кампанії великих авторів і студій по $1–$2.50 за 1000 переглядів на публічній дошці, мінімум 5000 переглядів на пост у більшості кампаній, а з 2 листопада 2026 року виведення на гаманець Whop. У списку Vyro 28 країн, куди він не платить, серед них Росія, Білорусь, Україна та Нігерія.",
-        "ar": "سوق قص المقاطع التابعة لـMrBeast: حملات من كبار صنّاع المحتوى والاستوديوهات بسعر $1–$2.50 لكل 1,000 مشاهدة على لوحتها العامة، وحد أدنى 5,000 مشاهدة لكل منشور في معظم الحملات، ومنذ 2 نوفمبر 2026 يذهب السحب إلى محفظة Whop. وتذكر Vyro 28 دولة لا تدفع إليها، منها روسيا وبيلاروسيا وأوكرانيا ونيجيريا.",
-        "es": "El mercado de clipping de MrBeast: campañas de grandes creadores y estudios a US$1–US$2,50 por cada 1000 vistas en su listado público, un mínimo de 5000 vistas por publicación en la mayoría de las campañas y, desde el 2 de noviembre de 2026, retiros a una billetera de Whop. Vyro enumera 28 países en los que no paga, entre ellos Rusia, Bielorrusia, Ucrania y Nigeria."
+        "en": "Vyro lists clipping campaigns from MrBeast and other creators. Six of the first 12 cards were locked on 18 December. The other six advertised $1 to $2.10 per 1,000 views. Check your eligibility for payouts through Whop.",
+        "ru": "На Vyro есть задания от MrBeast и других авторов. Из первых 12 карточек 18 декабря шесть уже не принимали ролики. На остальных ставка была от $1 до $2,10 за 1000 просмотров. Проверь доступность вывода через Whop.",
+        "uk": "На Vyro є завдання від MrBeast та інших авторів. 18 грудня шість із перших 12 карток уже не приймали ролики. На решті ставка була від $1 до $2,10 за 1000 переглядів. Перевір доступність виведення через Whop.",
+        "ar": "تعرض Vyro حملات من MrBeast وصنّاع محتوى آخرين. في 18 ديسمبر أُغلق استقبال المقاطع في ست من أول 12 حملة. عرضت البقية بين دولار و2.10 دولار لكل 1,000 مشاهدة. تحقق من أهليتك للسحب عبر Whop.",
+        "es": "Vyro ofrece campañas de MrBeast y otros creadores. El 18 de diciembre, seis de las primeras 12 fichas ya no aceptaban videos. Las demás ofrecían de US$1 a US$2,10 por 1000 vistas. Comprueba si puedes cobrar por Whop."
       },
       "fields": {
         "rate": {
           "text": {
-            "en": "$1.00–$2.50 per 1,000 views on the 12 cards of the public board on 2026-11-14 (cards print the rate per 1M views; six were locked for new posts); Vyro can change a rate during a campaign, and accounts added with a bio code earn 25% less",
-            "ru": "$1.00–$2.50 за 1000 просмотров на 12 карточках публичной доски 14.11.2026 (на карточках ставка за 1 млн; шесть были закрыты для новых постов); Vyro может менять ставку во время кампании, а аккаунты, добавленные через код в описании профиля, получают на 25% меньше",
-            "uk": "$1.00–$2.50 за 1000 переглядів на 12 картках публічної дошки 14.11.2026 (картки показують ставку за 1 млн переглядів; шість були закриті для нових постів); Vyro може змінити ставку під час кампанії, а акаунти, додані за кодом в описі профілю, заробляють на 25% менше",
-            "ar": "$1.00–$2.50 لكل 1,000 مشاهدة في بطاقات اللوحة العامة، وعددها 12، يوم 2026-11-14 (البطاقات تعرض السعر لكل مليون مشاهدة؛ وست منها كانت مغلقة أمام المنشورات الجديدة)؛ وقد تغيّر Vyro السعر أثناء الحملة، والحسابات المضافة برمز في نبذة الحساب (bio code) تربح أقل بنسبة 25%",
-            "es": "US$1,00–US$2,50 por cada 1000 vistas en las 12 fichas del listado público el 2026-11-14 (las fichas muestran la tarifa por cada millón de vistas; seis estaban bloqueadas para publicaciones nuevas); Vyro puede cambiar una tarifa durante la campaña, y las cuentas añadidas con un código en la biografía ganan un 25% menos"
+            "en": "$0.75 to $2.10 per 1,000 views on the first 12 cards on 18 Dec 2026. The six without a lock started at $1. Linking with a bio code cuts the rate by 25%.",
+            "ru": "От $0,75 до $2,10 за 1000 просмотров на первых 12 карточках 18.12.2026. На шести без замка ставка начиналась от $1. При подключении по коду в профиле платят на 25% меньше.",
+            "uk": "Від $0,75 до $2,10 за 1000 переглядів на перших 12 картках 18.12.2026. На шести без замка ставка починалася від $1. За підключення через код у профілі платять на 25% менше.",
+            "ar": "بين 0.75 و2.10 دولار لكل 1,000 مشاهدة في أول 12 بطاقة يوم 18 ديسمبر 2026. بدأت أسعار الحملات الست المفتوحة من دولار. ربط الحساب برمز في النبذة يخفض السعر بنسبة 25%.",
+            "es": "De US$0,75 a US$2,10 por 1000 vistas en las primeras 12 fichas del 18 de diciembre de 2026. Las seis sin candado partían de US$1. Vincular con un código en la biografía reduce la tarifa un 25%."
           },
-          "value": 1,
+          "value": 0.75,
           "source": {
             "url": "https://vyro.com/campaigns",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "threshold": {
@@ -728,21 +728,21 @@
           "value": 5000,
           "source": {
             "url": "https://vyro.com/help/earnings-and-payments/how-many-views-do-i-need-before-i-can-start-earning",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "cap": {
           "text": {
-            "en": "help centre: up to $1,000 per clip, with the maximum shown on each campaign; its Creator Terms of 28 October 2026 say view payouts have no per-clip cap and run until the campaign's views pool is spent",
-            "ru": "по справке до $1,000 на ролик, максимум указан в каждой кампании; по условиям для авторов (Creator Terms) от 28 октября 2026 года у выплат за просмотры нет предела на ролик, они идут, пока не кончится бюджет кампании на просмотры",
-            "uk": "довідка: до $1,000 на ролик, максимум показано в кожній кампанії; умови для авторів (Creator Terms) від 28 жовтня 2026 року кажуть, що у виплат за перегляди стелі на ролик немає і вони тривають, доки не вичерпано пул переглядів кампанії",
-            "ar": "مركز المساعدة: حتى $1,000 لكل مقطع، والحد الأقصى يظهر في كل حملة؛ وشروط صنّاع المحتوى (Creator Terms) المؤرخة 28 أكتوبر 2026 تقول إن دفعات المشاهدات لا حد أقصى لها لكل مقطع، وإنها تستمر حتى تنفد ميزانية المشاهدات في الحملة",
-            "es": "centro de ayuda: hasta US$1000 por clip, con el máximo indicado en cada campaña; sus condiciones para creadores del 28 de octubre de 2026 dicen que los pagos por vistas no tienen tope por clip y siguen hasta que se agota el fondo de vistas de la campaña"
+            "en": "Help center lists up to $1,000 per clip. The December terms allow view payouts until the pool runs out, with no per-clip cap.",
+            "ru": "В справке до $1000 за ролик. По декабрьским условиям выплаты за просмотры идут без потолка на ролик, пока есть бюджет.",
+            "uk": "У довідці до $1000 за ролик. За грудневими умовами виплати за перегляди йдуть без обмеження на ролик, доки є бюджет.",
+            "ar": "يذكر مركز المساعدة سقفًا قدره 1,000 دولار للمقطع. تسمح شروط ديسمبر بالدفع مقابل المشاهدات دون سقف للمقطع حتى نفاد الميزانية.",
+            "es": "La ayuda indica hasta US$1000 por video. Las condiciones de diciembre permiten cobrar por vistas sin tope por video hasta agotar el fondo."
           },
-          "value": 1000,
+          "value": null,
           "source": {
             "url": "https://vyro.com/help/earnings-and-payments/whats-the-most-i-can-earn-per-clip",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "fee": {
@@ -755,34 +755,34 @@
           },
           "source": {
             "url": "https://vyro.com/help/earnings-and-payments/payouts",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "minPayout": {
           "text": {
-            "en": "$10, once every 7 days, per its help centre and changelog; its Creator Terms of 28 October 2026 say $25",
-            "ru": "$10, раз в 7 дней, по справке и журналу изменений; условия для авторов (Creator Terms) от 28 октября 2026 года называют $25",
-            "uk": "$10, раз на 7 днів, за довідкою і журналом змін; умови для авторів (Creator Terms) від 28 жовтня 2026 року називають $25",
-            "ar": "$10، مرة كل 7 أيام، بحسب مركز المساعدة وسجل التحديثات لديها؛ وشروط صنّاع المحتوى (Creator Terms) المؤرخة 28 أكتوبر 2026 تقول $25",
-            "es": "US$10, una vez cada 7 días, según su centro de ayuda y su registro de cambios; sus condiciones para creadores del 28 de octubre de 2026 dicen US$25"
+            "en": "Once every 7 days. The help center says $10 and the terms dated 3 December 2026 say $25.",
+            "ru": "Раз в 7 дней. В справке минимум $10, в условиях от 3 декабря 2026 года $25.",
+            "uk": "Раз на 7 днів. У довідці мінімум $10, в умовах від 3 грудня 2026 року $25.",
+            "ar": "مرة كل 7 أيام. يذكر مركز المساعدة 10 دولارات، بينما تحدد شروط 3 ديسمبر 2026 الحد الأدنى بـ25 دولارًا.",
+            "es": "Una vez cada 7 días. La ayuda indica US$10 y las condiciones del 3 de diciembre de 2026 indican US$25."
           },
-          "value": 10,
+          "value": null,
           "source": {
             "url": "https://vyro.com/help/earnings-and-payments/payouts",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "payoutMethods": {
           "text": {
-            "en": "to a Whop wallet since 2 November 2026 (Whop replaced Stripe and PayPal), then from Whop to a bank account, PayPal, Venmo, mobile wallet or crypto, depending on country; earnings usually become available 7 to 10 days after the campaign ends; its About and Creators pages still say Stripe or PayPal",
-            "ru": "со 2 ноября 2026 года на кошелёк Whop (Whop заменил Stripe и PayPal), оттуда на банковский счёт, PayPal, Venmo, мобильный кошелёк или в крипту в зависимости от страны; деньги обычно становятся доступны через 7–10 дней после конца кампании; страница о компании и страница для авторов по-прежнему называют Stripe или PayPal",
-            "uk": "з 2 листопада 2026 року на гаманець Whop (Whop замінив Stripe і PayPal), а з Whop на банківський рахунок, PayPal, Venmo, мобільний гаманець або в крипту залежно від країни; гроші зазвичай доступні через 7–10 днів після кінця кампанії; сторінки про компанію та для авторів (About, Creators) досі пишуть про Stripe або PayPal",
-            "ar": "إلى محفظة Whop منذ 2 نوفمبر 2026 (حلّت Whop محل Stripe وPayPal)، ثم من Whop إلى حساب بنكي أو PayPal أو Venmo أو محفظة هاتف محمول أو عملات مشفرة، بحسب البلد؛ وتصبح الأرباح متاحة عادةً بعد 7–10 أيام من انتهاء الحملة؛ وصفحتا «من نحن» وCreators لديها ما زالتا تذكران Stripe أو PayPal",
-            "es": "a una billetera de Whop desde el 2 de noviembre de 2026 (Whop sustituyó a Stripe y a PayPal) y, desde Whop, a una cuenta bancaria, PayPal, Venmo, una billetera móvil o en cripto, según el país; las ganancias suelen estar disponibles entre 7 y 10 días después de que termine la campaña; sus páginas About y Creators aún dicen Stripe o PayPal"
+            "en": "To your Whop wallet. Check the payout methods, fees and transfer times offered in your country.",
+            "ru": "Сначала на кошелёк Whop. Способ вывода, комиссию и срок для твоей страны проверь в Whop.",
+            "uk": "Спочатку на гаманець Whop. Спосіб виведення, комісію та строк для твоєї країни перевір у Whop.",
+            "ar": "إلى محفظة Whop أولًا. تحقق من طرق السحب والرسوم والمدة المتاحة في بلدك.",
+            "es": "Primero a tu saldo de Whop. Consulta los métodos, las comisiones y los plazos disponibles en tu país."
           },
           "source": {
             "url": "https://vyro.com/help/earnings-and-payments/payouts",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "cis": {
@@ -796,7 +796,7 @@
           "state": "partial",
           "source": {
             "url": "https://vyro.com/help/earnings-and-payments/eligibility",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "followers": {
@@ -810,7 +810,7 @@
           "state": "no",
           "source": {
             "url": "https://vyro.com/about",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "escrow": {
@@ -824,29 +824,29 @@
           "state": "partial",
           "source": {
             "url": "https://vyro.com/creator-terms",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "networks": {
           "text": {
-            "en": "TikTok, Instagram, YouTube and X; Facebook isn't supported",
-            "ru": "TikTok, Instagram, YouTube и X; Facebook не поддерживается",
-            "uk": "TikTok, Instagram, YouTube і X; Facebook не підтримується"
+            "en": "TikTok, Instagram, YouTube and X. Connecting by bio code reduces the rate by 25%.",
+            "ru": "TikTok, Instagram, YouTube и X. Подключение через код в профиле снижает ставку на 25%.",
+            "uk": "TikTok, Instagram, YouTube та X. Підключення за кодом у профілі зменшує ставку на 25%."
           },
           "source": {
             "url": "https://vyro.com/help/clips-and-content/which-platforms-can-i-post-on",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "verification": {
           "text": {
-            "en": "automated fake-view detection plus human review; a final check when the campaign ends",
-            "ru": "автоматическое выявление накрутки плюс ручная проверка; финальная сверка по окончании кампании",
-            "uk": "автоматичне виявлення накрутки плюс ручна перевірка; фінальна звірка після завершення кампанії"
+            "en": "Vyro checks submissions against live posts. Suspected fake views can lead to rejection or loss of earnings.",
+            "ru": "Vyro сверяет заявку с публикацией. За накрутку могут отклонить ролик или отменить начисление.",
+            "uk": "Vyro звіряє заявку з публікацією. Через накрутку можуть відхилити ролик або скасувати нарахування."
           },
           "source": {
-            "url": "https://vyro.com/help/account-and-security/what-prevents-clippers-from-botting-their-views",
-            "date": "2026-09-24"
+            "url": "https://vyro.com/creator-terms",
+            "date": "2026-12-18"
           }
         },
         "india": {
@@ -856,7 +856,7 @@
           "state": "partial",
           "source": {
             "url": "https://vyro.com/help/earnings-and-payments/eligibility",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "pakistan": {
@@ -866,7 +866,7 @@
           "state": "partial",
           "source": {
             "url": "https://vyro.com/help/earnings-and-payments/eligibility",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "bangladesh": {
@@ -876,7 +876,7 @@
           "state": "partial",
           "source": {
             "url": "https://vyro.com/help/earnings-and-payments/eligibility",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "nigeria": {
@@ -886,7 +886,7 @@
           "state": "no",
           "source": {
             "url": "https://vyro.com/help/earnings-and-payments/eligibility",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "kenya": {
@@ -896,7 +896,7 @@
           "state": "partial",
           "source": {
             "url": "https://vyro.com/help/earnings-and-payments/eligibility",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "mena": {
@@ -907,7 +907,7 @@
           "state": "partial",
           "source": {
             "url": "https://vyro.com/help/earnings-and-payments/eligibility",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "indonesia": {
@@ -917,7 +917,7 @@
           "state": "partial",
           "source": {
             "url": "https://vyro.com/help/earnings-and-payments/eligibility",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "philippines": {
@@ -927,56 +927,56 @@
           "state": "partial",
           "source": {
             "url": "https://vyro.com/help/earnings-and-payments/eligibility",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "cpm": {
           "text": {
-            "en": "$1–$2.50",
-            "es": "US$1–US$2,50"
+            "en": "$0.75–$2.10 on 12 cards. Six unlocked, from $1.",
+            "es": "US$0,75–US$2,10 en 12 fichas. Seis sin candado, desde US$1."
           },
-          "value": 2.5,
+          "value": 2.1,
           "source": {
             "url": "https://vyro.com/campaigns",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "payoutSpeed": {
           "text": {
-            "en": "pending until the campaign ends, then usually available 7 to 10 days later; Vyro says it sends a cash-out to your Whop wallet right away, and Whop's payout usually arrives within a few business days; terms: no guaranteed timeline, and payouts may take at least 72 hours to process",
-            "es": "pendiente hasta que termina la campaña y luego, por lo general, disponible entre 7 y 10 días después; Vyro dice que envía el retiro a tu billetera de Whop de inmediato, y el pago de Whop suele llegar en unos días hábiles; condiciones: sin plazo garantizado, y los pagos pueden tardar al menos 72 horas en procesarse"
+            "en": "For clipping campaigns, funds usually become available 7 to 10 days after closing. Allow extra time for the withdrawal from Whop.",
+            "es": "En campañas de clipping, el saldo suele estar disponible de 7 a 10 días después del cierre. El retiro desde Whop lleva tiempo adicional."
           },
           "value": null,
           "source": {
             "url": "https://vyro.com/help/earnings-and-payments/when-will-i-receive-my-earnings",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         }
       },
       "pros": {
         "en": [
-          "No follower minimum, and terms are documented in a help center",
-          "Its help centre publishes the numbers: 5,000 views per post on most campaigns, a $10 cash-out minimum, up to $1,000 per clip",
+          "The brief shows which accounts qualify. Some campaigns require followers or a particular audience.",
+          "The brief shows the minimum views required per post.",
           "Cash-outs go to a Whop wallet, then to a bank account, PayPal, Venmo, mobile wallet or crypto, depending on your country"
         ],
         "ru": [
-          "Нет минимума подписчиков, условия описаны в справке",
-          "Справка публикует числа: 5000 просмотров на пост в большинстве кампаний, вывод от $10, до $1,000 на ролик",
+          "В условиях видно, какие аккаунты подходят. В отдельных кампаниях важны число подписчиков и состав аудитории.",
+          "В карточке указан минимум просмотров на ролик.",
           "Вывод на кошелёк Whop, а оттуда на банковский счёт, PayPal, Venmo, мобильный кошелёк или в крипту в зависимости от страны"
         ],
         "uk": [
-          "Немає мінімуму підписників, а умови описані в довідці",
-          "Довідка публікує числа: 5000 переглядів на пост у більшості кампаній, виведення від $10, до $1,000 на ролик",
+          "В умовах видно, які акаунти підходять. В окремих кампаніях важливі кількість підписників і склад аудиторії.",
+          "У картці вказано мінімум переглядів на ролик.",
           "Виведення йде на гаманець Whop, а звідти на банківський рахунок, PayPal, Venmo, мобільний гаманець або в крипту залежно від твоєї країни"
         ],
         "ar": [
-          "لا حد أدنى للمتابعين، والشروط موثَّقة في مركز مساعدة",
-          "مركز المساعدة ينشر الأرقام: 5,000 مشاهدة لكل منشور في معظم الحملات، وسحب من $10، وحتى $1,000 لكل مقطع",
+          "توضح شروط الحملة الحسابات المؤهلة. قد تتطلب بعض الحملات عددًا محددًا من المتابعين أو جمهورًا معينًا.",
+          "تبيّن الحملة الحد الأدنى للمشاهدات لكل منشور.",
           "السحب يذهب إلى محفظة Whop، ثم إلى حساب بنكي أو PayPal أو Venmo أو محفظة هاتف محمول أو عملات مشفرة، بحسب بلدك"
         ],
         "es": [
-          "Sin mínimo de seguidores, y las condiciones están documentadas en un centro de ayuda",
-          "Su centro de ayuda publica las cifras: 5000 vistas por publicación en la mayoría de las campañas, retiro mínimo de US$10 y hasta US$1000 por clip",
+          "La ficha indica qué cuentas cumplen los requisitos. Algunas campañas exigen seguidores o una audiencia concreta.",
+          "La ficha indica el mínimo de vistas por publicación.",
           "Los retiros van a una billetera de Whop y, de ahí, a una cuenta bancaria, PayPal, Venmo, una billetera móvil o en cripto, según tu país"
         ]
       },
@@ -984,27 +984,27 @@
         "en": [
           "Does not pay in 28 countries, among them Russia, Belarus, Ukraine and Nigeria",
           "On most campaigns a post earns nothing below 5,000 views",
-          "Payouts only after the campaign ends, then typically 7–10 days"
+          "The help center and creator agreement differ on the cash-out minimum and cap per clip."
         ],
         "ru": [
           "Не платит в 28 стран, среди них Россия, Беларусь, Украина и Нигерия",
           "В большинстве кампаний пост ниже 5000 просмотров ничего не зарабатывает",
-          "Выплаты только после конца кампании, затем обычно 7–10 дней"
+          "Справка и условия для авторов расходятся в минимуме вывода и максимуме за ролик."
         ],
         "uk": [
           "Не платить у 28 країн, серед них Росія, Білорусь, Україна та Нігерія",
           "У більшості кампаній пост нижче 5000 переглядів не заробляє нічого",
-          "Виплати лише після кінця кампанії, потім зазвичай 7–10 днів"
+          "Довідка й умови для авторів по-різному вказують мінімум виведення й максимум за ролик."
         ],
         "ar": [
           "لا تدفع في 28 دولة، منها روسيا وبيلاروسيا وأوكرانيا ونيجيريا",
           "في معظم الحملات لا يربح المنشور شيئًا دون 5,000 مشاهدة",
-          "الدفع بعد انتهاء الحملة فقط، ثم عادةً 7–10 أيام"
+          "يختلف مركز المساعدة وشروط صنّاع المحتوى حول الحد الأدنى للسحب وسقف المقطع."
         ],
         "es": [
           "No paga en 28 países, entre ellos Rusia, Bielorrusia, Ucrania y Nigeria",
           "En la mayoría de las campañas, una publicación no gana nada por debajo de las 5000 vistas",
-          "Solo paga cuando termina la campaña, y luego suelen pasar 7–10 días"
+          "La ayuda y las condiciones difieren sobre el retiro mínimo y el tope por video."
         ]
       }
     },
@@ -2228,20 +2228,20 @@
         "es": "clippers que hablan ruso o inglés y quieren USDT, USDC o TON desde US$5, con la tarifa, el tope y el presupuesto restante visibles antes de registrarse"
       },
       "summary": {
-        "en": "A marketplace of digital products with a rewards board for short video: the customer sets a rate per 1,000 views or view tiers, the reward balance is frozen on activation, and the public card prints the rate, the cap and what is left of the budget. Withdrawal is in USDT, USDC or TON, from $5 to $12 depending on the network, with a published 10% fee; the agreement also offers USD through Garna (Cyprus) to a verified Garna account. Under the agreement of 9 November 2026, residents and citizens of the EU, the UK and the US may only earn as creators, while its AML policy still says they are not served.",
-        "ru": "Маркетплейс цифровых продуктов с доской наград за короткие видео: заказчик задаёт ставку за 1000 просмотров или пороги, баланс награды замораживается при активации, а открытая карточка печатает ставку, потолок и остаток бюджета. Вывод в USDT, USDC или TON, от $5 до $12 в зависимости от сети, комиссия 10% опубликована; соглашение также предлагает вывод в USD через Garna (Кипр) на верифицированный аккаунт Garna. По соглашению от 9 ноября 2026 года резиденты и граждане ЕС, Великобритании и США могут только зарабатывать как авторы, хотя AML-политика по-прежнему пишет, что их не обслуживают.",
-        "uk": "Маркетплейс цифрових продуктів із дошкою винагород за короткі відео: замовник задає ставку за 1000 переглядів або пороги, баланс винагороди заморожується при активації, а відкрита картка друкує ставку, стелю та залишок бюджету. Виведення в USDT, USDC або TON, від $5 до $12 залежно від мережі, комісія 10% опублікована; угода також пропонує виведення в USD через Garna (Кіпр) на верифікований акаунт Garna. За угодою від 9 листопада 2026 року резиденти й громадяни ЄС, Британії та США можуть лише заробляти як автори, тоді як його політика AML досі каже, що їм послуги не надаються.",
-        "ar": "سوق للمنتجات الرقمية فيها لوحة مكافآت للفيديو القصير: العميل يحدد السعر لكل 1,000 مشاهدة أو شرائح مشاهدات، ورصيد المكافأة يُجمَّد عند التفعيل، والبطاقة العامة تطبع السعر والحد الأقصى وما تبقى من الميزانية. والسحب بعملة USDT أو USDC أو TON، من $5 إلى $12 بحسب الشبكة، بعمولة 10% معلنة؛ وتتيح الاتفاقية أيضًا السحب بالدولار عبر Garna (قبرص) إلى حساب Garna موثَّق. وبموجب اتفاقية 9 نوفمبر 2026 لا يحق للمقيمين في الاتحاد الأوروبي والمملكة المتحدة والولايات المتحدة ولا لمواطنيها إلا الربح بصفة صنّاع محتوى، بينما ما زالت سياستها لمكافحة غسل الأموال (AML) تقول إن الخدمة لا تُقدَّم لهم.",
-        "es": "Un mercado de productos digitales con un listado de recompensas para video corto: el cliente fija una tarifa por cada 1000 vistas o por tramos de vistas, el saldo de la recompensa se congela al activarla, y la ficha pública muestra la tarifa, el tope y lo que queda del presupuesto. El retiro es en USDT, USDC o TON, desde US$5 hasta US$12 según la red, con una comisión publicada del 10%; el acuerdo también ofrece USD a través de Garna (Chipre) a una cuenta de Garna verificada. Según el acuerdo del 9 de noviembre de 2026, los residentes y ciudadanos de la UE, el Reino Unido y EE. UU. solo pueden ganar como creadores, mientras que su política contra el lavado de dinero todavía dice que no los atiende."
+        "en": "The public card shows the rate or view tiers, maximum per video and remaining budget. The agreement dated 11 December 2026 lists a 10% withdrawal fee plus a network fee. Check the campaign deadline before publishing.",
+        "ru": "В открытой карточке видны ставка или ступени оплаты, максимум за ролик и остаток бюджета. По соглашению от 11 декабря 2026 года при выводе удерживают 10% и сетевой сбор. Перед публикацией проверь срок подачи ссылки.",
+        "uk": "У відкритій картці видно ставку або рівні виплат, максимум за ролик і залишок бюджету. За угодою від 11 грудня 2026 року під час виведення утримують 10% і мережевий збір. Перед публікацією перевір строк подання посилання.",
+        "ar": "تعرض البطاقة السعر أو شرائح المشاهدات والحد الأقصى لكل مقطع والميزانية المتبقية. تنص اتفاقية 11 ديسمبر 2026 على عمولة سحب 10% إضافة إلى رسوم الشبكة. تحقق من مهلة إرسال الرابط قبل النشر.",
+        "es": "La ficha pública muestra la tarifa o los tramos de vistas, el máximo por video y el presupuesto restante. El acuerdo del 11 de diciembre de 2026 indica una comisión de retiro del 10% más la tarifa de red. Comprueba el plazo de entrega antes de publicar."
       },
       "fields": {
         "rate": {
           "text": {
-            "en": "30 rewards open to claim on 2026-11-14 (52 cards on the board, 22 finished); 28 pay $0.05–$8 per 1,000 views ($8 is a long YouTube review of the platform; clip cards $0.10–$2.50); two pay by view tiers: Domer $20 at 100K, $45 at 500K, $90 at 1M; Gift Investor $10 at 10K rising to $200 at 2M",
-            "ru": "30 наград можно взять на 14.11.2026 (на доске 52 карточки, 22 завершены); 28 платят $0.05–$8 за 1000 просмотров ($8 за длинный YouTube-обзор площадки; нарезки $0.10–$2.50); две платят по ступеням просмотров: Домер $20 за 100 тыс., $45 за 500 тыс., $90 за 1 млн; Gift Investor $10 за 10 тыс. с ростом до $200 за 2 млн",
-            "uk": "14.11.2026 можна було взяти 30 винагород (на дошці 52 картки, 22 завершені); 28 платять $0.05–$8 за 1000 переглядів ($8 за довгий YouTube-огляд самого майданчика; картки нарізок $0.10–$2.50); дві ступінчасті: Домер $20 за 100 тис., $45 за 500 тис., $90 за 1 млн; Gift Investor від $10 за 10 тис. до $200 за 2 млн",
-            "ar": "30 مكافأة مفتوحة يمكن أخذ مهمتها في 2026-11-14 (على اللوحة 52 بطاقة، 22 منها منتهية)؛ 28 منها تدفع $0.05–$8 لكل 1,000 مشاهدة ($8 لمراجعة مطوّلة للمنصة نفسها على YouTube؛ وبطاقات المقاطع $0.10–$2.50)؛ واثنتان تدفعان بشرائح مشاهدات: Domer يدفع $20 عند 100 ألف و$45 عند 500 ألف و$90 عند مليون؛ وGift Investor يبدأ من $10 عند 10 آلاف ويصل إلى $200 عند مليونين",
-            "es": "30 recompensas que se podían tomar el 2026-11-14 (52 fichas en el listado, 22 terminadas); 28 pagan US$0,05–US$8 por cada 1000 vistas (US$8 es una reseña larga de la plataforma en YouTube; las fichas de clips, US$0,10–US$2,50); dos pagan por tramos de vistas: Domer, US$20 a las 100.000, US$45 a las 500.000 y US$90 al millón; Gift Investor, desde US$10 a las 10.000 hasta US$200 a los 2 millones"
+            "en": "On 14 Nov 2026, 30 of 52 rewards were open. Two paid by view tier and 28 listed $0.05 to $8 per 1,000 views. Clips ranged from $0.10 to $2.50. The $8 offer required a long YouTube review.",
+            "ru": "Срез на 14.11.2026. Из 52 наград были открыты 30. У двух действовали ступени оплаты, у 28 ставка была от $0,05 до $8 за 1000 просмотров. За нарезки предлагали от $0,10 до $2,50, а $8 за длинный обзор на YouTube.",
+            "uk": "Станом на 14.11.2026 відкритими були 30 із 52 винагород. Дві мали рівні виплат, а 28 пропонували від $0,05 до $8 за 1000 переглядів. За нарізки давали від $0,10 до $2,50, а $8 за довгий огляд на YouTube.",
+            "ar": "في 14 نوفمبر 2026 كانت 30 من أصل 52 مكافأة متاحة. اعتمدت اثنتان شرائح المشاهدات وعرضت 28 بين 0.05 و8 دولارات لكل 1,000 مشاهدة. تراوحت أسعار المقاطع بين 0.10 و2.50 دولار. خُصصت 8 دولارات لمراجعة طويلة على YouTube.",
+            "es": "El 14 de noviembre de 2026 había 30 recompensas abiertas de 52. Dos pagaban por tramos y 28 ofrecían de US$0,05 a US$8 por 1000 vistas. Los clips iban de US$0,10 a US$2,50. La tarifa de US$8 exigía una reseña larga en YouTube."
           },
           "value": 0.05,
           "source": {
@@ -2251,11 +2251,11 @@
         },
         "threshold": {
           "text": {
-            "en": "no platform-wide floor; each card prints its minimum payout with the views it needs, such as \"$1 (10K views)\"; $0.10–$20 across claimable cards on 2026-11-14; cards paid by view tiers pay nothing below their first tier (\"≥ 10K views $10\")",
-            "ru": "общего порога нет; каждая карточка печатает минимальную выплату и нужное для неё число просмотров, например «$1 (10K views)»; у открытых карточек 14.11.2026 это $0.10–$20; карточки с оплатой по ступеням просмотров ничего не платят ниже первой ступени («≥ 10K views $10»)",
-            "uk": "загального порога немає; кожна картка друкує мінімальну виплату разом із переглядами, потрібними для неї, наприклад «$1 (10K views)»; $0.10–$20 у картках, які можна було взяти 14.11.2026; картки з порогами переглядів нічого не платять нижче першого порога («≥ 10K views $10»)",
-            "ar": "لا حد على مستوى المنصة؛ وكل بطاقة تطبع الحد الأدنى للدفعة مع المشاهدات اللازمة له، مثل «$1 (10K views)»؛ وهو $0.10–$20 في البطاقات المفتوحة يوم 2026-11-14؛ والبطاقات التي تدفع بشرائح مشاهدات لا تدفع شيئًا تحت شريحتها الأولى («≥ 10K views $10»)",
-            "es": "sin mínimo para toda la plataforma; cada ficha muestra su pago mínimo con las vistas que requiere, por ejemplo «US$1 (10K views)»; US$0,10–US$20 en las fichas que se podían tomar el 2026-11-14; las fichas que pagan por tramos de vistas no pagan nada por debajo del primer tramo («≥ 10K views US$10»)"
+            "en": "Minimum payout per video ranged from $0.10 to $20 on 14 Nov 2026. A tiered offer paid nothing below the first tier.",
+            "ru": "На 14.11.2026 минимальные выплаты за ролик составляли от $0,10 до $20. При оплате по ступеням ниже первого порога платили $0.",
+            "uk": "На 14.11.2026 мінімальні виплати за ролик становили від $0,10 до $20. За рівневої оплати нижче першого порога платили $0.",
+            "ar": "في 14 نوفمبر 2026 تراوح الحد الأدنى للمقطع بين 0.10 و20 دولارًا. لم تُدفع مكافأة إذا لم يصل المقطع إلى الشريحة الأولى.",
+            "es": "El 14 de noviembre de 2026 el mínimo por video iba de US$0,10 a US$20. Las ofertas por tramos no pagaban por debajo del primer umbral."
           },
           "source": {
             "url": "https://www.primeoracles.com/rewards",
@@ -2264,11 +2264,11 @@
         },
         "cap": {
           "text": {
-            "en": "maximum payout per video set by each reward; $20–$300 across the 30 claimable rewards on 2026-11-14; one payout per video",
-            "ru": "максимум на видео задаёт награда; $20–$300 у 30 открытых наград 14.11.2026; за одно видео платят один раз",
-            "uk": "максимум на відео задає кожна винагорода; $20–$300 у 30 винагородах, які можна було взяти 14.11.2026; одне відео — одна виплата",
-            "ar": "تحدد كل مكافأة الحد الأقصى للدفعة عن الفيديو؛ وهو $20–$300 في المكافآت الـ30 المفتوحة يوم 2026-11-14؛ دفعة واحدة لكل فيديو",
-            "es": "pago máximo por video que fija cada recompensa; US$20–US$300 en las 30 recompensas que se podían tomar el 2026-11-14; un solo pago por video"
+            "en": "The 30 open rewards on 14 Nov 2026 had caps of $20 to $300 per video.",
+            "ru": "На 14.11.2026 максимум за ролик у 30 открытых наград составлял от $20 до $300.",
+            "uk": "На 14.11.2026 максимум за ролик у 30 відкритих винагород становив від $20 до $300.",
+            "ar": "في 14 نوفمبر 2026 تراوح سقف المقطع في المكافآت الثلاثين المتاحة بين 20 و300 دولار.",
+            "es": "El 14 de noviembre de 2026 los topes de las 30 ofertas abiertas iban de US$20 a US$300 por video."
           },
           "source": {
             "url": "https://www.primeoracles.com/rewards",
@@ -2277,15 +2277,15 @@
         },
         "fee": {
           "text": {
-            "en": "10% of the withdrawal, taken from what you earned; the customer pays a 15% commission on the reward budget under the agreement of 9 November 2026; network fees are deducted from the withdrawal",
-            "ru": "10% от суммы вывода, удерживаются с заработанного; заказчик по соглашению от 9 ноября 2026 года платит 15% комиссии с бюджета награды; сетевая комиссия вычитается из суммы вывода",
-            "uk": "10% від суми виведення, утримуються із заробленого; за угодою від 9 листопада 2026 року замовник платить комісію 15% з бюджету винагороди; мережеву комісію вираховують із суми виведення",
-            "ar": "10% من مبلغ السحب، تُخصم مما ربحته؛ والعميل يدفع عمولة 15% من ميزانية المكافأة بموجب اتفاقية 9 نوفمبر 2026؛ ورسوم الشبكة تُخصم من مبلغ السحب",
-            "es": "10% del retiro, descontado de lo que ganaste; el cliente paga una comisión del 15% sobre el presupuesto de la recompensa, según el acuerdo del 9 de noviembre de 2026; las comisiones de red se descuentan del retiro"
+            "en": "Creators pay 10% on withdrawal plus a network fee. The customer pays a separate commission, normally 15% of the reward budget.",
+            "ru": "При выводе с автора удерживают 10% и сетевой сбор. Заказчик отдельно платит комиссию, обычно 15% от бюджета награды.",
+            "uk": "Під час виведення з автора утримують 10% і мережевий збір. Замовник окремо сплачує комісію, зазвичай 15% бюджету винагороди.",
+            "ar": "يدفع صانع المحتوى عند السحب 10% ورسوم الشبكة. يدفع العميل عمولة منفصلة تبلغ عادةً 15% من ميزانية المكافأة.",
+            "es": "El creador paga el 10% al retirar más la tarifa de red. El cliente paga otra comisión, normalmente el 15% del presupuesto."
           },
           "source": {
             "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "minPayout": {
@@ -2299,7 +2299,7 @@
           "value": 5,
           "source": {
             "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "payoutMethods": {
@@ -2312,21 +2312,21 @@
           },
           "source": {
             "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "cis": {
           "text": {
-            "en": "the tax clause names Russia, Belarus, Kazakhstan, Uzbekistan, Kyrgyzstan, Armenia, Azerbaijan, Moldova, Tajikistan and Turkmenistan, not Ukraine; its AML policy applies enhanced checks to Russian and Belarusian residents; under the agreement of 9 November 2026 EU, UK and US residents and nationals may take part only as creators, while the AML policy of 1 June 2026 still lists them among those it does not serve; residents of crypto-restricting jurisdictions and sanctions-listed persons are barred",
-            "ru": "налоговый пункт называет Россию, Беларусь, Казахстан, Узбекистан, Кыргызстан, Армению, Азербайджан, Молдову, Таджикистан и Туркменистан, но не Украину; AML-политика применяет усиленные проверки к резидентам России и Беларуси; по соглашению от 9 ноября 2026 года резиденты и граждане ЕС, Великобритании и США могут участвовать только как авторы, а AML-политика от 1 июня 2026 года по-прежнему называет их среди тех, кого площадка не обслуживает; резидентам юрисдикций, ограничивающих криптосервисы, и лицам из санкционных списков нельзя",
-            "uk": "податковий пункт називає Росію, Білорусь, Казахстан, Узбекистан, Киргизстан, Вірменію, Азербайджан, Молдову, Таджикистан і Туркменістан, але не Україну; його політика AML застосовує посилені перевірки до резидентів Росії та Білорусі; за угодою від 9 листопада 2026 року резиденти й громадяни ЄС, Британії та США можуть брати участь лише як автори, тоді як політика AML від 1 червня 2026 року досі називає їх серед тих, кому послуги не надаються; резидентам юрисдикцій, що обмежують криптовалюти, та особам із санкційних списків не можна",
-            "ar": "البند الضريبي يذكر روسيا وبيلاروسيا وكازاخستان وأوزبكستان وقيرغيزستان وأرمينيا وأذربيجان ومولدوفا وطاجيكستان وتركمانستان، ولا يذكر أوكرانيا؛ وسياستها لمكافحة غسل الأموال (AML) تطبّق تحققًا مشددًا على المقيمين في روسيا وبيلاروسيا؛ وبموجب اتفاقية 9 نوفمبر 2026 لا يشارك المقيمون في الاتحاد الأوروبي والمملكة المتحدة والولايات المتحدة ومواطنوها إلا بصفة صنّاع محتوى، بينما ما زالت سياسة مكافحة غسل الأموال المؤرخة 1 يونيو 2026 تذكرهم بين من لا تُقدَّم لهم الخدمة؛ ويُمنع المقيمون في الولايات القضائية التي تقيّد العملات المشفرة والأشخاص المدرجون على قوائم العقوبات",
-            "es": "la cláusula fiscal nombra Rusia, Bielorrusia, Kazajistán, Uzbekistán, Kirguistán, Armenia, Azerbaiyán, Moldavia, Tayikistán y Turkmenistán, no Ucrania; su política contra el lavado de dinero aplica controles reforzados a los residentes de Rusia y Bielorrusia; según el acuerdo del 9 de noviembre de 2026, los residentes y nacionales de la UE, el Reino Unido y EE. UU. solo pueden participar como creadores, mientras que la política contra el lavado de dinero del 1 de junio de 2026 todavía los incluye entre quienes no atiende; excluye a los residentes de jurisdicciones que restringen las criptomonedas y a las personas incluidas en listas de sanciones"
+            "en": "Section 11.1 gives examples of tax status in CIS countries. It does not confirm withdrawals there. Check eligibility under §19.1 and §4.1 of the AML policy.",
+            "ru": "Пункт 11.1 приводит примеры налогового статуса в странах СНГ. Он не подтверждает доступ к выводу. Уточни ограничения по п. 19.1 соглашения и п. 4.1 политики AML.",
+            "uk": "Пункт 11.1 наводить приклади податкового статусу в країнах СНД. Він не підтверджує доступність виведення. Звір п. 19.1 угоди й п. 4.1 політики AML.",
+            "ar": "تعرض المادة 11.1 أمثلة للوضع الضريبي في دول رابطة الدول المستقلة دون تأكيد إتاحة السحب. راجع المادة 19.1 من الاتفاقية والمادة 4.1 من سياسة مكافحة غسل الأموال.",
+            "es": "El apartado 11.1 da ejemplos fiscales de países de la CEI sin confirmar retiros allí. Consulta el apartado 19.1 del acuerdo y el 4.1 de la política contra el lavado de dinero."
           },
           "state": "partial",
           "source": {
-            "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-11-14"
+            "url": "https://www.primeoracles.com/aml-policy",
+            "date": "2026-12-18"
           }
         },
         "followers": {
@@ -2340,130 +2340,130 @@
           "state": "no",
           "source": {
             "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-09-24"
+            "date": "2026-12-18"
           }
         },
         "escrow": {
           "text": {
-            "en": "the reward balance must cover the maximum payout and is frozen on activation; 15% of it is reserved for the platform's commission; on continuously tracked UGC and clip rewards, earnings accrued beyond the reward pool are not secured by it",
-            "ru": "баланс награды должен покрывать максимальную выплату и замораживается при активации; 15% из него зарезервированы под комиссию площадки; у наград UGC и «Клип» с непрерывным отслеживанием начисленное сверх пула вознаграждений этим балансом не обеспечено",
-            "uk": "баланс винагороди має покривати максимальну виплату і заморожується при активації; 15% із нього зарезервовано під комісію платформи; у винагородах UGC і нарізок із безперервним обліком переглядів заробіток, нарахований понад пул винагороди, цим балансом не забезпечений",
-            "ar": "رصيد المكافأة يجب أن يغطي الحد الأقصى للدفعة، ويُجمَّد عند التفعيل؛ و15% منه محجوزة لعمولة المنصة؛ وفي مكافآت UGC والمقاطع ذات التتبع المستمر، الأرباح المحتسبة فوق حصة المكافآت لا يغطيها هذا الرصيد",
-            "es": "el saldo de la recompensa tiene que cubrir el pago máximo y se congela al activarla; el 15% queda reservado para la comisión de la plataforma; en las recompensas de UGC y de clips con seguimiento continuo, las ganancias acumuladas por encima del fondo de la recompensa no están cubiertas por ese saldo"
+            "en": "The platform freezes the budget on activation. For tracked posts, earnings above the available pool remain unsecured. Confirming views ends the chance to cover that excess.",
+            "ru": "Бюджет замораживают при активации. При отслеживании просмотров сумма сверх бюджета не обеспечена. После отправки подтверждения её не доплатят.",
+            "uk": "Бюджет заморожують під час активації. За відстеження переглядів сума понад бюджет не забезпечена. Після подання підтвердження її не доплатять.",
+            "ar": "تُجمَّد الميزانية عند التفعيل. في الحملات المتتبَّعة لا يُضمن المبلغ الزائد عن الميزانية، وبعد تقديم الإثبات يسقط حق المطالبة به.",
+            "es": "El presupuesto se congela al activar la campaña. En campañas con seguimiento, el exceso sobre el fondo queda sin cubrir. Al enviar las pruebas se pierde ese excedente."
           },
           "state": "yes",
           "source": {
             "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "networks": {
           "text": {
-            "en": "TikTok, YouTube Shorts, Instagram Reels",
-            "ru": "TikTok, YouTube Shorts, Instagram Reels",
-            "uk": "TikTok, YouTube Shorts, Instagram Reels"
+            "en": "Domer listed TikTok, YouTube and Instagram on 18 Dec 2026. Check each campaign.",
+            "ru": "18.12.2026 в задании Домера были указаны TikTok, YouTube и Instagram. Сверь площадки в своей карточке.",
+            "uk": "18.12.2026 у завданні Домера було вказано TikTok, YouTube та Instagram. Звір платформи у своїй картці."
           },
           "source": {
-            "url": "https://www.primeoracles.com/rewards",
-            "date": "2026-09-02"
+            "url": "https://www.primeoracles.com/rewards/51d294d0-5602-4eb8-973a-6c75317b0c15",
+            "date": "2026-12-18"
           }
         },
         "verification": {
           "text": {
-            "en": "UGC and clip rewards with continuous tracking: submit the link within 60 minutes of publishing, views are tracked for 7 days, then you send a screen recording and a screenshot of the platform's analytics; other rewards: the link with analytics screenshots; the customer approves by hand",
-            "ru": "награды UGC и «Клип» с непрерывным отслеживанием: ссылку подают в течение 60 минут после публикации, просмотры отслеживаются 7 дней, затем автор присылает запись экрана и скриншот аналитики соцсети; остальные награды: ссылка со скриншотами аналитики; заказчик одобряет вручную",
-            "uk": "винагороди UGC і нарізок із безперервним обліком: посилання треба подати протягом 60 хвилин після публікації, перегляди відстежують 7 днів, потім надсилаєш запис екрана і скриншот аналітики соцмережі; решта винагород: посилання зі скриншотами аналітики; замовник схвалює вручну"
+            "en": "Continuous tracking requires the link within 60 minutes, or the same UTC day if only the date is available. Tracking lasts up to 7 days. Submit a screen recording and analytics screenshot. Early proof ends tracking.",
+            "ru": "При непрерывном отслеживании ссылку подают в течение 60 минут. Если известна только дата, то до конца суток по UTC. Просмотры считают до 7 дней. Нужны запись экрана и скриншот статистики. Ранняя подача подтверждения останавливает подсчёт.",
+            "uk": "За безперервного відстеження посилання подають протягом 60 хвилин. Якщо відома лише дата, то до кінця доби за UTC. Перегляди рахують до 7 днів. Потрібні запис екрана та знімок статистики. Дострокове підтвердження припиняє підрахунок."
           },
           "source": {
             "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "india": {
           "text": {
-            "en": "not named; the agreement of 9 November 2026 admits EU, UK and US residents and nationals as creators only and serves no jurisdiction that restricts crypto services; sanctions-listed persons are barred"
+            "en": "The agreement does not confirm local payouts. Check eligibility before posting."
           },
           "state": "unknown",
           "source": {
             "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "pakistan": {
           "text": {
-            "en": "not named; the agreement of 9 November 2026 admits EU, UK and US residents and nationals as creators only and serves no jurisdiction that restricts crypto services; sanctions-listed persons are barred"
+            "en": "The agreement does not confirm local payouts. Check eligibility before posting."
           },
           "state": "unknown",
           "source": {
             "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "bangladesh": {
           "text": {
-            "en": "not named; the agreement of 9 November 2026 admits EU, UK and US residents and nationals as creators only and serves no jurisdiction that restricts crypto services; sanctions-listed persons are barred"
+            "en": "The agreement does not confirm local payouts. Check eligibility before posting."
           },
           "state": "unknown",
           "source": {
             "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "nigeria": {
           "text": {
-            "en": "not named; the agreement of 9 November 2026 admits EU, UK and US residents and nationals as creators only and serves no jurisdiction that restricts crypto services; sanctions-listed persons are barred"
+            "en": "The agreement does not confirm local payouts. Check eligibility before posting."
           },
           "state": "unknown",
           "source": {
             "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "kenya": {
           "text": {
-            "en": "not named; the agreement of 9 November 2026 admits EU, UK and US residents and nationals as creators only and serves no jurisdiction that restricts crypto services; sanctions-listed persons are barred"
+            "en": "The agreement does not confirm local payouts. Check eligibility before posting."
           },
           "state": "unknown",
           "source": {
             "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "mena": {
           "text": {
-            "en": "not named; the agreement of 9 November 2026 admits EU, UK and US residents and nationals as creators only and serves no jurisdiction that restricts crypto services; sanctions-listed persons are barred",
-            "ar": "غير مذكورة؛ واتفاقية 9 نوفمبر 2026 تقبل المقيمين في الاتحاد الأوروبي والمملكة المتحدة والولايات المتحدة ومواطنيها بصفة صنّاع محتوى فقط، ولا تُقدَّم الخدمة في أي ولاية قضائية تقيّد خدمات العملات المشفرة؛ ويُمنع الأشخاص المدرجون على قوائم العقوبات"
+            "en": "The agreement does not confirm local payouts. Check eligibility before posting.",
+            "ar": "لا تؤكد الاتفاقية إتاحة السحب محليًا. تحقق من أهليتك قبل النشر."
           },
           "state": "unknown",
           "source": {
             "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "indonesia": {
           "text": {
-            "en": "not named; the agreement of 9 November 2026 admits EU, UK and US residents and nationals as creators only and serves no jurisdiction that restricts crypto services; sanctions-listed persons are barred"
+            "en": "The agreement does not confirm local payouts. Check eligibility before posting."
           },
           "state": "unknown",
           "source": {
             "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "philippines": {
           "text": {
-            "en": "not named; the agreement of 9 November 2026 admits EU, UK and US residents and nationals as creators only and serves no jurisdiction that restricts crypto services; sanctions-listed persons are barred"
+            "en": "The agreement does not confirm local payouts. Check eligibility before posting."
           },
           "state": "unknown",
           "source": {
             "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         },
         "cpm": {
           "text": {
-            "en": "$0.05–$8 across the 28 claimable CPM rewards; the $8 card requires a long YouTube review",
-            "es": "US$0,05–US$8 en las 28 recompensas por CPM que se podían tomar; la ficha de US$8 exige una reseña larga en YouTube"
+            "en": "$0.05–$8 on 28 offers on 14 Nov 2026. Clips ran from $0.10 to $2.50.",
+            "es": "De US$0,05 a US$8 en 28 ofertas del 14 de noviembre de 2026. Los clips iban de US$0,10 a US$2,50."
           },
           "value": 8,
           "source": {
@@ -2473,12 +2473,12 @@
         },
         "payoutSpeed": {
           "text": {
-            "en": "credited when the customer approves the submission (48 hours recommended; after 7 days the platform may decide); continuously tracked rewards first track views for 7 days; withdrawal called automatic, no time published",
-            "es": "se acredita cuando el cliente aprueba el envío (se recomiendan 48 horas; a los 7 días puede decidir la plataforma); las recompensas con seguimiento continuo primero cuentan las vistas durante 7 días; el retiro se describe como automático, sin plazo publicado"
+            "en": "Review within 48 hours is recommended. After 7 days the platform may decide. For tracked posts the review clock starts with proof. No guaranteed withdrawal time.",
+            "es": "Se recomienda revisar en 48 horas. Tras 7 días la plataforma puede decidir. En campañas con seguimiento la revisión empieza al enviar las pruebas. Sin plazo garantizado de retiro."
           },
           "source": {
             "url": "https://www.primeoracles.com/terms-agreement",
-            "date": "2026-11-14"
+            "date": "2026-12-18"
           }
         }
       },
@@ -2486,54 +2486,54 @@
         "en": [
           "Reward balance frozen before the campaign starts",
           "USDT, USDC or TON on five chains; the agreement puts the floor at $5 to $12 by network",
-          "Ten CIS states named in the agreement's tax clause, with enhanced AML checks for Russian and Belarusian residents"
+          "The public card shows the remaining campaign budget"
         ],
         "ru": [
           "Баланс награды заморожен до старта",
           "USDT, USDC или TON в пяти сетях; по соглашению минимум от $5 до $12 в зависимости от сети",
-          "Десять стран СНГ прямо названы в налоговом пункте соглашения, с усиленными AML-проверками для резидентов России и Беларуси"
+          "В открытой карточке виден остаток бюджета"
         ],
         "uk": [
           "Баланс винагороди заморожений до старту",
           "USDT, USDC або TON у п'яти мережах; за угодою мінімум від $5 до $12 залежно від мережі",
-          "Десять країн СНД названо в податковому пункті угоди, з посиленими перевірками AML для резидентів Росії та Білорусі"
+          "У відкритій картці видно залишок бюджету"
         ],
         "ar": [
           "رصيد المكافأة مجمَّد قبل أن تبدأ الحملة",
           "USDT أو USDC أو TON على خمس شبكات؛ والاتفاقية تضع الحد الأدنى بين $5 و$12 بحسب الشبكة",
-          "عشر دول من رابطة الدول المستقلة مذكورة بالاسم في البند الضريبي من الاتفاقية، مع تحقق مشدد لمكافحة غسل الأموال (AML) على المقيمين في روسيا وبيلاروسيا"
+          "تعرض البطاقة العامة الميزانية المتبقية"
         ],
         "es": [
           "El saldo de la recompensa se congela antes de que empiece la campaña",
           "USDT, USDC o TON en cinco redes; el acuerdo fija el mínimo entre US$5 y US$12 según la red",
-          "La cláusula fiscal del acuerdo nombra diez países de la CEI, con controles reforzados contra el lavado de dinero para residentes de Rusia y Bielorrusia"
+          "La ficha pública muestra el presupuesto restante"
         ]
       },
       "cons": {
         "en": [
-          "One payout per video: views gathered after it add nothing",
-          "EU, UK and US residents and citizens may only earn as creators under the 9 November 2026 agreement, while the AML policy still lists them as not served and geo-blocked",
-          "Customer approves each payout by hand, up to 7 days"
+          "For tracked posts, early proof ends view counting",
+          "For EU, UK and US residents and citizens, the 11 December 2026 agreement allows creator access only. The 10 December AML policy excludes them. Check with support.",
+          "After 7 days without a decision, the platform may intervene. Approval is not automatic."
         ],
         "ru": [
-          "Одно видео — одна выплата: просмотры после неё ничего не добавляют",
-          "Резиденты и граждане ЕС, Великобритании и США по соглашению от 9 ноября 2026 года могут только зарабатывать как авторы, а AML-политика по-прежнему пишет, что их не обслуживают и геоблокируют",
-          "Заказчик одобряет каждую выплату вручную, до 7 дней"
+          "При отслеживании просмотров досрочное подтверждение останавливает подсчёт",
+          "Для резидентов и граждан ЕС, Великобритании и США соглашение от 11.12.2026 разрешает участие только как авторам. Политика AML от 10.12.2026 исключает обслуживание. Уточни у поддержки.",
+          "Через 7 дней без решения заказчика площадка вправе вмешаться. Автоматического одобрения нет."
         ],
         "uk": [
-          "Одне відео — одна виплата: перегляди після неї нічого не додають",
-          "За угодою від 9 листопада 2026 року резиденти й громадяни ЄС, Британії та США можуть лише заробляти як автори, а політика AML досі називає їх серед тих, кому послуги не надаються і доступ геоблоковано",
-          "Замовник схвалює кожну виплату вручну, до 7 днів"
+          "За відстеження переглядів дострокове підтвердження припиняє підрахунок",
+          "Для резидентів і громадян ЄС, Великої Британії та США угода від 11.12.2026 дозволяє участь лише як авторам. Політика AML від 10.12.2026 виключає обслуговування. Уточни в підтримки.",
+          "Через 7 днів без рішення замовника платформа може втрутитися. Автоматичного схвалення немає."
         ],
         "ar": [
-          "دفعة واحدة لكل فيديو: المشاهدات التي تأتي بعدها لا تضيف شيئًا",
-          "المقيمون في الاتحاد الأوروبي والمملكة المتحدة والولايات المتحدة ومواطنوها لا يربحون إلا بصفة صنّاع محتوى بموجب اتفاقية 9 نوفمبر 2026، بينما ما زالت سياسة مكافحة غسل الأموال (AML) تذكرهم بين من لا تُقدَّم لهم الخدمة ومن يُحجبون جغرافيًا",
-          "العميل يوافق على كل دفعة يدويًا، حتى 7 أيام"
+          "في الحملات المتتبَّعة يتوقف عدّ المشاهدات عند تقديم الإثبات مبكرًا",
+          "تسمح اتفاقية 11 ديسمبر 2026 للمقيمين في الاتحاد الأوروبي والمملكة المتحدة والولايات المتحدة ومواطنيها بالمشاركة كصنّاع محتوى فقط. تستبعدهم سياسة مكافحة غسل الأموال المؤرخة في 10 ديسمبر. استفسر من الدعم.",
+          "بعد 7 أيام دون قرار من العميل يمكن للمنصة التدخل. لا توجد موافقة تلقائية."
         ],
         "es": [
-          "Un solo pago por video: las vistas que lleguen después no suman nada",
-          "Los residentes y ciudadanos de la UE, el Reino Unido y EE. UU. solo pueden ganar como creadores según el acuerdo del 9 de noviembre de 2026, mientras que la política contra el lavado de dinero todavía dice que no los atiende y que los bloquea por ubicación",
-          "El cliente aprueba cada pago a mano, en un plazo de hasta 7 días"
+          "En campañas con seguimiento, enviar las pruebas antes de tiempo detiene el recuento",
+          "El acuerdo del 11 de diciembre de 2026 solo permite participar como creadores a residentes y ciudadanos de la UE, el Reino Unido y EE. UU. La política del 10 de diciembre contra el lavado de dinero los excluye. Consulta a soporte.",
+          "Tras 7 días sin decisión del cliente la plataforma puede intervenir. No hay aprobación automática."
         ]
       }
     },

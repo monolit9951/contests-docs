@@ -1,20 +1,20 @@
 ---
 title: "Clipping platforms that pay in Nigeria, Kenya and Ghana (2026)"
-description: "Get paid for clipping in Nigeria, Kenya or Ghana: which platforms pay there and how the money lands, from M-PESA and MoMo to PayPal via Paga and USDT."
+description: "Does Whop pay in Nigeria? Compare Whop, Vyro and local clipping platforms for Nigeria, Kenya and Ghana, including audience restrictions and payout methods."
 provenance: { snapshot_date: "2026-09-19", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_max_per_work_band_high]
 seo: true
 landing: true
 sources: visible
 hero:
-  updated: "2026-09-25"
+  updated: "2026-12-18"
   kicker: "Payout access · Nigeria, Kenya, Ghana · 2026"
-  lede: "PayPal's own payout list settles the question before any rate card does: Kenya is on it, Nigeria and Ghana are not. So a platform whose single rail is PayPal can pay a clipper in Nairobi and cannot pay one in Lagos or Accra, whatever its landing page claims about country counts. Below: what each rail reaches, what each platform states about these three countries, and what the CBN, the CBK and the Bank of Ghana have published about a stablecoin payout."
+  lede: "Whop lists Nigeria, Kenya and Ghana for payouts. Vyro still excludes Nigeria, even though it pays through Whop. Check both the platform and the campaign before you post. A creator may be eligible while views from their country earn nothing."
   secondary: "Country table"
   takeaways:
     - "<b>PayPal splits the three countries in two.</b> PayPal's payout-eligibility table lists Kenya with the full send, receive and withdraw feature set; Nigeria and Ghana are absent from it altogether."
     - "<b>Nigeria got a personal PayPal route in 2026, through Paga.</b> Paga advertises receiving international payments into the wallet and withdrawing in naira. That is a person receiving money, not a platform sending a payout."
-    - "<b>Kenya is the one country here with a direct card-free bridge.</b> Safaricom runs a PayPal-to-M-PESA transfer with Thunes, in US dollars, for Kenyan M-PESA users on Android."
+    - "<b>Kenya and Ghana.</b> Whop lists both countries for payouts but excludes crypto payouts in both markets."
     - "<b>DareBay pays the same way in all three.</b> No country list to check: the balance leaves as USDT on the TON network, on a request from 10 USDT with a 10% fee taken inside it."
 compare:
   ids: [clipping-net, cliptocash, darebay, vues, vyro, whop]
@@ -31,9 +31,21 @@ cta:
   lede: "DareBay has no country list to check yourself against and no PayPal dependency to trip over: the balance leaves as USDT on the TON network, on a request from 10 USDT with a 10% fee taken inside it. Take a task off the board, post the clip on your own account, and the platform counts the views."
 ---
 
-## Nigeria, Kenya and Ghana: three eligibility checks
+## Does Whop pay in Nigeria, Kenya and Ghana?
 
-Vyro's exclusions have reversed here: on 14 November 2026 its list of 28 countries it does not pay named Nigeria, while Ghana, which the earlier list carried, and Kenya were not on it.<!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-11-14 --> Absence permits further investigation, not a guarantee that your receiving account passes provider checks: Vyro's cash-outs go to a Whop wallet, Whop checks your identity and requires a bank account in the country you select, and a brand can mark a campaign "Not available in your region".<!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-11-14 --><!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-11-14 --><!-- source: https://vyro.com/help/campaigns/why-am-i-not-seeing-any-campaigns 2026-11-14 --> Wondeed has dropped its Indian-residency clause but publishes no country list, so its PayPal and USDC/USDT payouts are not confirmation that an African recipient is accepted.<!-- source: https://www.wondeed.com/policies/terms-of-service 2026-11-14 --><!-- source: https://www.wondeed.com/docs/payouts 2026-11-14 -->
+**Yes, all three appear on Whop’s payout list** as of December 18, 2026. The methods available vary by country. Whop specifically excludes crypto payouts in Kenya and Ghana. Check which method your verified account offers. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-18 -->
+
+| Your country | Whop payout list | Vyro’s own rules |
+|---|---|---|
+| Nigeria | Listed | Excluded |
+| Kenya | Listed, no crypto payouts | Outside the exclusion list |
+| Ghana | Listed, no crypto payouts | Outside the exclusion list |
+
+Whop processes payouts for other platforms. Each still decides which creators can join. [Vyro’s country restrictions](/en/earnings/vyro-review) rule out Nigeria. Creators elsewhere should check the campaign and complete the provider’s verification before relying on a payout. <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-18 -->
+
+### Can Nigerian views earn zero on a paid campaign?
+
+Yes. The [Spyro campaign on Content Rewards](/en/earnings/whop-content-rewards-review) offered up to $2 per 1,000 TikTok and YouTube views when we checked on December 18. Its rate table marked views from Nigeria as unpaid. A clip watched entirely in Lagos would earn nothing on those networks under that brief, even for an eligible creator based in Nairobi. Another brief can set different rates. <!-- source: https://contentrewards.com/c/campaigns/c984f91a-b831-4be3-a2f6-fb50def82e1c 2026-12-18 -->
 
 Vues now offers bank or USDC through Stripe depending on country. A local wallet or mobile-money balance does not prove support for that route. Confirm your verified recipient, currency and method; for Clipping.net inspect the method chosen by the particular campaign too.<!-- source: https://vues.app/ios 2026-11-14 --><!-- source: https://clipping.net/docs/clippers/payments 2026-10-12 -->
 
@@ -55,7 +67,7 @@ The distinction matters. A person in Lagos receiving money into a linked Paga wa
 
 Inside the country the last leg is not the problem: the CBN's payments page says electronic transactions facilitated by platforms like NIBSS Instant Payment have become increasingly popular, with web transfer the most-used channel at 51.91 per cent of e-payment transactions as of 30 June 2024 <!-- source: https://www.cbn.gov.ng/PaymentsSystem/modes.html 2026-09-18 -->. The problem is crossing the border.
 
-Nigeria does not appear on Whop's sanctioned-country page, so registration is not blocked <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-11-14 -->, yet Nigeria is also absent from the list of 200-plus countries Whop says it pays out to, while Kenya, Ghana and Niger are on it <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-11-14 -->. Whop's public pages do not reconcile the two, so ask its support first. Vyro, which has sent its cash-outs to a Whop wallet since 2 November 2026 <!-- source: https://vyro.com/changelog/more-ways-to-get-paid-with-whop 2026-11-14 -->, gives a plain answer for its own board: Nigeria is one of the 28 countries it does not pay <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-11-14 -->.
+For a bank withdrawal through Whop, open payout settings and check the account details required for Nigeria. For a DareBay task, start with the [supported countries and reward methods](/en/help/darebay-supported-countries). Converting a wallet balance to naira is a separate step.
 
 ## Kenya: M-PESA is the shortest route from a clipping payout
 
@@ -63,11 +75,11 @@ Safaricom states that M-PESA Global lets registered customers send and receive m
 
 There is also a named bridge from the rail most platforms use. Safaricom describes a PayPal-to-M-PESA service provided by Thunes with Safaricom and PayPal, moving funds between a customer's own PayPal and M-PESA accounts, with specific conditions: top-ups and withdrawals in US dollars only, the M-PESA account managed in shillings only, and the service offered only to users in Kenya with registered M-PESA accounts, PayPal accounts and Android devices <!-- source: https://www.safaricom.co.ke/main-mpesa/m-pesa-services/m-pesa-global/paypal 2026-09-18 -->.
 
-So a Kenyan clipper has the widest menu of the three. Whop lists Kenya among its payout countries <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-11-14 -->; Vyro, which now sends cash-outs to a Whop wallet rather than through PayPal or Stripe <!-- source: https://vyro.com/changelog/more-ways-to-get-paid-with-whop 2026-11-14 -->, leaves Kenya off the list of countries it does not pay <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-11-14 -->; and a stablecoin payout works here too. If you already use M-PESA daily, a PayPal-paying campaign is convenient here — and not one border west.
+So a Kenyan clipper has the widest menu of the three. Whop lists Kenya among its payout countries <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-18 -->; Vyro, which now sends cash-outs to a Whop wallet rather than through PayPal or Stripe <!-- source: https://vyro.com/changelog/more-ways-to-get-paid-with-whop 2026-11-14 -->, leaves Kenya off the list of countries it does not pay <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-18 -->; and a stablecoin payout works here too. If you already use M-PESA daily, a PayPal-paying campaign is convenient here — and not one border west.
 
 ## Ghana: MoMo takes money from abroad, a PayPal payout stops at the border
 
-MTN Ghana describes Mobile Money as a service that lets you "send and receive money, pay bills, receive money from abroad as well as access Loans and savings" <!-- source: https://mtn.com.gh/momo/ 2026-09-18 -->, and Ghana appears on MTN's list of countries where you can receive international funds into a MoMo wallet <!-- source: https://momo.mtn.com/receiving-countries/ 2026-09-18 -->. The wallet is ready; the question is which platform reaches it. A board that pays only by PayPal does not: Ghana is absent from PayPal's payout table alongside Nigeria <!-- source: https://developer.paypal.com/payouts/supported-features 2026-09-18 -->. Vyro's list no longer names Ghana: it stood on the earlier unsupported-countries list and is not among the 28 countries Vyro lists today <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-11-14 -->. That is not a promise of a payout: what is left to check is Whop's identity verification, with a bank account in the country you select, and each campaign's region limit <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-11-14 --> <!-- source: https://vyro.com/help/campaigns/why-am-i-not-seeing-any-campaigns 2026-11-14 -->. Whop carries Ghana in its payout countries <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-11-14 -->.
+MTN Ghana describes Mobile Money as a service that lets you "send and receive money, pay bills, receive money from abroad as well as access Loans and savings" <!-- source: https://mtn.com.gh/momo/ 2026-09-18 -->, and Ghana appears on MTN's list of countries where you can receive international funds into a MoMo wallet <!-- source: https://momo.mtn.com/receiving-countries/ 2026-09-18 -->. The wallet is ready; the question is which platform reaches it. A board that pays only by PayPal does not: Ghana is absent from PayPal's payout table alongside Nigeria <!-- source: https://developer.paypal.com/payouts/supported-features 2026-09-18 -->. Vyro's list no longer names Ghana: it stood on the earlier unsupported-countries list and is not among the 28 countries Vyro lists today <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-18 -->. That is not a promise of a payout: what is left to check is Whop's identity verification, with a bank account in the country you select, and each campaign's region limit <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-18 --> <!-- source: https://vyro.com/help/campaigns/why-am-i-not-seeing-any-campaigns 2026-11-14 -->. Whop carries Ghana in its payout countries <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-18 -->.
 
 ## The boards built for Lagos and Abuja, and what Nairobi has
 
@@ -110,8 +122,8 @@ The second rail, Telegram Stars, is not a way to get money out. Telegram's terms
 
 So pick by what you can actually receive:
 
-- **You are in Kenya and PayPal-to-M-PESA already works for you.** Take a board that pays by PayPal, and the Safaricom bridge turns dollars into shillings without a stablecoin step; Whop lists Kenya among its payout countries<!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-11-14 -->, but its docs tie PayPal payouts to PayPal purchases<!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-11-14 -->.
-- **You want money in a local bank account, not a wallet.** Whop names bank accounts and mobile wallets among its rails in over 200 countries <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-11-14 -->.
+- **You are in Kenya and PayPal-to-M-PESA already works for you.** Take a board that pays by PayPal, and the Safaricom bridge turns dollars into shillings without a stablecoin step; Whop lists Kenya among its payout countries<!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-18 -->, but its docs tie PayPal payouts to PayPal purchases<!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-11-14 -->.
+- **You prefer a local bank account.** Check the methods in your Whop payout settings before choosing a campaign. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-18 -->
 - **You are in Nigeria or Ghana with no bank-facing option.** Look for a payout to your own wallet with no PayPal step. Clipping.net pays by PayPal or by USDC and USDT on Ethereum only, with the method fixed by the campaign <!-- source: https://clipping.net/docs/clippers/payments 2026-09-18 -->; Vues publishes no country list and makes payouts subject to provider screening <!-- source: https://vues.app/terms 2026-11-14 -->. Neither names Nigeria or Ghana, so ask before you clip. Reach.cat, the USDT board this page named first here, is no longer an option: its site says the platform permanently closed on 1 November 2026, and the notice does not say what happens to unpaid balances <!-- source: https://reach.cat/ 2026-11-14 -->.
 - **You want a platform built for the region.** The naira boards sit in the table above; ClipToCash, still a waitlist, now names South Africa as a fourth country beside Nigeria, Ghana and Kenya <!-- source: https://cliptocash.io/ 2026-09-19 -->. Mind the namesake — cliptocash.com is a different, live platform under French law, paying through Stripe or Whop every Monday <!-- source: https://cliptocash.com/legal/terms 2026-09-19 -->.
 
@@ -121,7 +133,7 @@ For the wider field, see [the best clipping platforms](/en/earnings/best-clippin
 
 ### Does Whop pay Nigerians?
 
-Whop's own pages do not settle it. Nigeria is not on Whop's sanctioned-country list, so an account is not blocked <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-11-14 -->, but Nigeria is also missing from the list of 200-plus countries Whop says it pays out to, while Kenya, Ghana and Niger are on it <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-11-14 -->. Treat it as unresolved and ask Whop support first.
+Whop lists Nigeria as a payout destination. Your account still needs to pass verification and the platform offering the job must accept Nigerian creators. Vyro excludes Nigeria. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-18 --> <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-18 -->
 
 ### Can I receive money on PayPal in Nigeria now?
 

@@ -1,73 +1,67 @@
 ---
-title: "DareBay supported countries and payout routes"
-description: "DareBay keeps no country list: creators join worldwide under its Terms. How a payout leaves in USDT on TON or Telegram Stars, with guides for 20+ countries."
-provenance: { snapshot_date: "2026-11-14", source: "darebay-prod" }
+title: "DareBay supported countries, task eligibility and payouts"
+description: "Can you use DareBay in your country? Check who can get paid, when a task requires viewers in a specific country and how to withdraw your earnings."
+provenance: { snapshot_date: "2026-12-18", source: "darebay-prod" }
 numbers_used: []
 seo: true
 ---
 
-# DareBay supported countries and payout routes
+# DareBay supported countries and payouts
 
-DareBay keeps no list of supported countries and no list of excluded ones. Creators join from anywhere under the same [Terms](/en/legal/terms), take the same tasks and are paid on the same rail: USDT on the TON network, or Telegram Stars. What differs from one country to the next is the last step, turning a payout into local money, and the local rules around it. This page states the DareBay side once and points to the guide written for your country.
+**DareBay has no list of approved countries for creators.** The [Terms of Use](/en/legal/terms) set the rules for opening an account and receiving money. The [task catalogue](/en/tasks) can vary by region. A country named in a task may describe the audience the organizer wants to reach.
 
-## Who can take a task
+## Can I join and get paid where I live?
 
-The Terms set the conditions, and none of them is a country:
+You can open an account at **13**. To receive a prize or withdraw money, you must have reached **the age of majority in your country**. Anyone on a UK, EU or UN sanctions list is ineligible to use DareBay.
 
-- an account can be opened from the age of **13**;
-- receiving prizes or withdrawing money requires **the age of majority in your country**;
-- a person named on the UK, EU or UN restricted lists cannot use the platform.
+Before you start work, check that local rules allow you to take part and receive the reward. A payment service may have its own country and identity requirements. If you need the money in a local bank account, check how you would get it there before you post a clip.
 
-Nothing else stands between you and a task: no follower count, no portfolio and no application. The rate per 1,000 counted views, the view threshold and the cap per clip are printed on the task card before you take it.
+## Does a US audience mean I have to live in the US?
 
-Your side of the rule is local law. Taking part and receiving a payout have to be permitted where you live, and declaring the income is yours to do. DareBay being available to you and a crypto payout being allowed in your country are two separate questions; the country guides below quote each regulator on the second one.
+**“US viewers” describes where people watch the video.** A requirement for the creator to live in the US would need to say so separately.
 
-## How a payout leaves DareBay, wherever you are
+Suppose you live in Lagos and post in English. If a task ties the full rate to a share of views from the US, look at the viewer countries in your video analytics. The language of the video alone tells you nothing about that share. If the measured share falls short, the task may pay a lower rate.
 
-1. **Earnings reach your balance.** When a wallet-backed task ends, the platform counts the views and credits each clip's earnings to your balance.
-2. **You file one request.** A withdrawal request starts at **10 USDT**. The fee is 10% (default) of the requested amount, taken inside the request, and the form shows the amount to receive before you confirm.
-3. **The team checks it and sends it.** The balance leaves as **USDT to your own wallet on the TON network**, or you receive the payout in **Telegram Stars**, which stay inside Telegram.
+Here is how to check a real task before you record anything.
 
-The steps are the same in Lagos, Karachi, Jakarta and Warsaw; the full walkthrough is on the [withdrawals page](/en/help/darebay-withdrawals), and the fee arithmetic is on the [commission page](/en/help/what-commission). A task can also name a card, a bank transfer or a Telegram gift as its reward method; the organizer then delivers that reward under the task's own terms, separately from a balance withdrawal.
+1. Open a task in the [catalogue](/en/tasks) and check whether it still accepts submissions.
+2. Read the requirements for the account, language and platform. The [English-language Reels task](https://darebay.com/en/tasks/narezki-pod-angloyazychnyy-offer), for example, asks you to connect the posting account and put your task link in the first comment. It specifies no country of residence for the creator.
+3. For a task that pays per view, check which views count, when earnings start and whether there is a cap per video. Look for an audience requirement in the payment rules. Then follow the [submission steps](/en/help/submit-your-work).
 
-## From USDT to local money
+## How do I receive the money?
 
-Converting USDT into rupees, naira, pesos or tenge happens outside DareBay, at an exchange or payment service you choose. Which services operate legally, what they ask from you and how the income is taxed depend on your country, so each guide below is built on what the local regulator and the local payment services publish themselves, with the date each page was read. The guides compare every platform that pays in that country, so they also cover rails DareBay does not use, such as PayPal, Payoneer, UPI or mobile money.
+**If earnings go to your DareBay balance**, open the withdrawal form. The [Terms](/en/legal/terms) describe USDT to an external wallet on TON and Telegram Stars. Check the options in your form. For USDT, the receiving wallet must support the network you select. Stars are for use in Telegram.
+
+The minimum request is **10 USDT**. The default fee is **10%** of the amount you request. DareBay deducts it from that amount. Your account may have a different rate, so check the fee and the amount you will receive before confirming. The team reviews requests manually. See [how to withdraw](/en/help/darebay-withdrawals) and [how fees work](/en/help/what-commission).
+
+**If the task says “Organizer pays”**, the organizer sends the reward directly. Check the method and payment status on the task page. The [prizes and payouts guide](/en/help/prizes-and-payouts) explains how this works.
 
 ## Country guides
 
-| Where you live | What the guide covers | Guide |
-|---|---|---|
-| India | UPI boards next to dollar boards, PAN and purpose codes, how crypto income is taxed | [India](/en/earnings/clipping-platforms-that-pay-in-india) |
-| Pakistan | Payoneer into JazzCash and local banks, the freelancer dollar account, the virtual-assets framework | [Pakistan](/en/earnings/clipping-platforms-that-pay-in-pakistan) |
-| Nigeria, Kenya, Ghana | Paga, M-PESA and MoMo, and what the three central banks have published | [Nigeria, Kenya and Ghana](/en/earnings/clipping-platforms-that-pay-in-nigeria-and-kenya) |
-| Egypt, Morocco, Algeria, Iraq, Saudi Arabia, UAE | InstaPay and Vodafone Cash, PayPal eligibility, each regulator's position on crypto | [Egypt and Arab countries](/en/earnings/clipping-platforms-that-pay-in-egypt-and-arab-countries) |
-| Indonesia, Philippines | DANA, GoPay, GCash and Maya, Bank Indonesia, OJK and BSP rules | [Indonesia and the Philippines](/en/earnings/clipping-platforms-that-pay-in-indonesia-and-the-philippines) |
-| Bangladesh, Nepal | bKash through Payoneer, and the wording of both central banks | [Bangladesh and Nepal](/en/earnings/clipping-platforms-that-pay-in-bangladesh-and-nepal) |
-| Russia, Belarus, Ukraine, Kazakhstan and the CIS | which boards name these countries and how the money arrives | [Russia and CIS](/en/earnings/clipping-platforms-that-pay-in-russia-and-cis) |
-| Mexico | pesos or USDT, in Spanish | [México](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-mexico) |
-| Venezuela | boards that pay there, in Spanish | [Venezuela](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-venezuela) |
+These guides compare services available in different markets. A payment method listed for another platform, such as UPI or mobile money, does not automatically appear in your DareBay withdrawal form.
 
-No guide for your country yet? The rule above still applies to you, and [platforms that pay without PayPal or Stripe](/en/earnings/clipping-platforms-that-pay-without-paypal-or-stripe) compares the boards by payout rail instead of by country.
+| Where you live | What to check |
+|---|---|
+| [India](/en/earnings/clipping-platforms-that-pay-in-india) | UPI, dollar payouts and tax records |
+| [Pakistan](/en/earnings/clipping-platforms-that-pay-in-pakistan) | Payoneer, JazzCash and local banks |
+| [Nigeria, Kenya and Ghana](/en/earnings/clipping-platforms-that-pay-in-nigeria-and-kenya) | Paga, M-PESA, MoMo and local rules |
+| [Egypt, Morocco, Algeria, Iraq, Saudi Arabia and the UAE](/en/earnings/clipping-platforms-that-pay-in-egypt-and-arab-countries) | InstaPay, Vodafone Cash and country restrictions |
+| [Indonesia and the Philippines](/en/earnings/clipping-platforms-that-pay-in-indonesia-and-the-philippines) | DANA, GoPay, GCash and Maya |
+| [Bangladesh and Nepal](/en/earnings/clipping-platforms-that-pay-in-bangladesh-and-nepal) | Payoneer, bKash and central bank guidance |
+| [Russia, Belarus, Ukraine, Kazakhstan and the wider region](/en/earnings/clipping-platforms-that-pay-in-russia-and-cis) | Which platforms name your country and how they pay |
+| [Mexico](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-mexico) | Pesos and USDT, in Spanish |
+| [Venezuela](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-venezuela) | Payout options, in Spanish |
 
 ## Frequently asked questions
 
-### Is DareBay available in a country that is not in the table?
+### What if my country is missing from the table?
 
-Yes. The table lists the countries we have written a local guide for; it is not a list of supported countries, because DareBay keeps none. The conditions are the ones in the Terms: age, and not being on the UK, EU or UN restricted lists.
+It means we have no separate guide for it. Check the [Terms](/en/legal/terms), the requirements on the task and the payout options you can use locally. You can also [compare platforms by payment method](/en/earnings/clipping-platforms-that-pay-without-paypal-or-stripe).
 
-### Does the withdrawal fee or the minimum change with my country?
+### Can I withdraw to a local bank, a card or a mobile money account?
 
-No. A request starts at 10 USDT and carries the 10% (default) fee everywhere. An account can have another applicable rate, so the form always shows the exact fee and the amount to receive before you confirm.
+DareBay does not offer a direct balance withdrawal to those accounts. Converting USDT to local currency happens outside DareBay. Check whether a local service can accept the transfer and pay you in your currency.
 
-### Can a DareBay payout arrive on a card, in a bank account or on mobile money?
+### Why does a friend in another country see a different task list?
 
-A balance withdrawal is sent as USDT on TON or received in Telegram Stars. A particular task can name a card or a bank transfer as its reward method; the organizer then pays that reward directly, under the task's own terms. Moving USDT into a bank account or a mobile wallet is the step you do with a local service.
-
-### Which languages does DareBay speak?
-
-The interface is in English, Russian, Ukrainian, Polish and Spanish, and the guides are also published in Arabic. A task is written in the language its organizer chose.
-
-### Who decides whether I may receive a crypto payout where I live?
-
-Your country's law does, and checking it is your responsibility. DareBay does not sort accounts by country, but it also cannot make a transfer lawful where the local rules say otherwise. Read the regulator quotes in your country guide before your first withdrawal.
+DareBay can filter the catalogue by region. A task may also have stopped accepting submissions. Check the current status and requirements on the task itself before making a video.

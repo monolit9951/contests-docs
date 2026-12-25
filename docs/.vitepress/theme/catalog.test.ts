@@ -80,6 +80,7 @@ describe('catalog search and topics', () => {
     'tools-ai-clipping': 'ai',
     'tools-voiceover': 'ai',
     'tools-ai-video': 'ai',
+    'tools-texting-video': 'ai',
     'tools-best-ai': 'ai',
     'tools-scheduling': 'accounts',
     'tools-multi-account': 'accounts',

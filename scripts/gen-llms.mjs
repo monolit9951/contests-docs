@@ -13,6 +13,7 @@ const DOCS = join(dirname(fileURLToPath(import.meta.url)), '..', 'docs')
 const { PAGES, LOCALES, ORIGIN, pagePath, sourceFile, localesOf } = await import(
   join(DOCS, '.vitepress', 'registry.ts')
 )
+const { tasksUrlForLocale } = await import(join(DOCS, '.vitepress', 'links.ts'))
 
 /** Public address of the semantic manifest (`scripts/gen-public-content-manifest.mjs`). */
 export const PAGES_MANIFEST_PUBLIC_PATH = '/.well-known/darebay-content-pages.json'
@@ -54,6 +55,7 @@ export const COPY = {
     machineSources: 'Машиночитаемые источники',
     factsJson: { title: 'Факты о DareBay в JSON', note: 'все поля карточки фактов, у каждого источник и дата чтения' },
     pagesJson: { title: 'Реестр страниц в JSON', note: 'идентификаторы, языки и адреса всех материалов сайта' },
+    openTasks: { title: 'Открытые задания DareBay', note: 'ставка, порог, потолок, срок и фонд каждого задания; страница обновляется раз в час' },
     factCardNote: 'те же факты таблицей, у каждого значения источник и дата',
     hubs: { about: 'О проекте', earnings: 'Заработок', brands: 'Брендам', help: 'Помощь', farm: 'Контент-завод', tools: 'Инструменты', legal: 'Юридические документы' },
   },
@@ -64,6 +66,7 @@ export const COPY = {
     machineSources: 'Машиночитні джерела',
     factsJson: { title: 'Факти про DareBay у JSON', note: 'усі поля картки фактів, у кожного джерело і дата читання' },
     pagesJson: { title: 'Реєстр сторінок у JSON', note: 'ідентифікатори, мови та адреси всіх матеріалів сайту' },
+    openTasks: { title: 'Відкриті завдання DareBay', note: 'ставка, поріг, стеля, термін і фонд кожного завдання; сторінка оновлюється щогодини' },
     factCardNote: 'ті самі факти таблицею, у кожного значення джерело і дата',
     hubs: { about: 'Про проєкт', earnings: 'Заробіток', brands: 'Брендам', help: 'Допомога', farm: 'Контент-завод', tools: 'Інструменти', legal: 'Юридичні документи' },
   },
@@ -74,6 +77,7 @@ export const COPY = {
     machineSources: 'Machine-readable sources',
     factsJson: { title: 'DareBay facts as JSON', note: 'every field of the fact card, each with its source and reading date' },
     pagesJson: { title: 'Page registry as JSON', note: 'ids, languages and addresses of every guide on the site' },
+    openTasks: { title: 'Open DareBay tasks', note: 'each task\'s rate, view threshold, cap, end date and budget; the page is refreshed hourly' },
     factCardNote: 'the same facts as a table, each value with its source and date',
     hubs: { about: 'About', earnings: 'Earnings', brands: 'For brands', help: 'Help', farm: 'Content farm', tools: 'Tools', legal: 'Legal' },
   },
@@ -84,6 +88,7 @@ export const COPY = {
     machineSources: 'مصادر بصيغة تقرؤها الآلة',
     factsJson: { title: 'حقائق DareBay بصيغة JSON', note: 'كل بنود بطاقة الحقائق، ولكل بند مصدره وتاريخ قراءته' },
     pagesJson: { title: 'سجل الصفحات بصيغة JSON', note: 'معرّفات كل مقالات الموقع ولغاتها وروابطها' },
+    openTasks: { title: 'مهام DareBay المفتوحة', note: 'سعر كل مهمة وحد المشاهدات والسقف وتاريخ الانتهاء والميزانية؛ تُحدَّث الصفحة كل ساعة' },
     factCardNote: 'الحقائق نفسها في جدول، ولكل قيمة مصدرها وتاريخها',
     hubs: { about: 'عن المشروع', earnings: 'الربح', brands: 'للعلامات التجارية', help: 'المساعدة', farm: 'مزرعة المحتوى', tools: 'الأدوات', legal: 'الوثائق القانونية' },
   },
@@ -94,8 +99,20 @@ export const COPY = {
     machineSources: 'Fuentes legibles por máquina',
     factsJson: { title: 'Datos de DareBay en JSON', note: 'todos los campos de la ficha de datos, cada uno con su fuente y fecha de lectura' },
     pagesJson: { title: 'Registro de páginas en JSON', note: 'identificadores, idiomas y direcciones de todas las guías del sitio' },
+    openTasks: { title: 'Tareas abiertas de DareBay', note: 'tarifa, mínimo de vistas, tope, fecha límite y presupuesto de cada tarea; la página se actualiza cada hora' },
     factCardNote: 'los mismos datos en una tabla, cada valor con su fuente y su fecha',
     hubs: { about: 'Sobre DareBay', earnings: 'Ganar dinero', brands: 'Para marcas', help: 'Ayuda', farm: 'Granja de contenido', tools: 'Herramientas', legal: 'Documentos legales' },
+  },
+  id: {
+    label: 'Bahasa Indonesia',
+    summary: 'Panduan tugas konten, cara ikut, views yang diverifikasi, dan pembayaran di DareBay.',
+    keyFacts: 'Fakta utama',
+    machineSources: 'Sumber yang bisa dibaca mesin',
+    factsJson: { title: 'Fakta DareBay dalam JSON', note: 'semua isian kartu fakta, masing-masing dengan sumber dan tanggal bacanya' },
+    pagesJson: { title: 'Daftar halaman dalam JSON', note: 'pengenal, bahasa, dan alamat semua panduan di situs' },
+    openTasks: { title: 'Tugas DareBay yang sedang dibuka', note: 'tarif, minimal views, batas, tenggat, dan budget tiap tugas; halamannya diperbarui setiap jam' },
+    factCardNote: 'fakta yang sama dalam tabel, tiap nilai dengan sumber dan tanggalnya',
+    hubs: { about: 'Tentang DareBay', earnings: 'Penghasilan', brands: 'Untuk brand', help: 'Bantuan', farm: 'Content farm', tools: 'Alat', legal: 'Dokumen legal' },
   },
 }
 const HUB_ORDER = ['about', 'earnings', 'brands', 'help', 'farm', 'tools', 'legal']
@@ -137,6 +154,8 @@ const factLines = (copy, locale, facts) => {
   }
 
   lines.push('', `### ${copy.machineSources}`, '')
+  // The offers themselves live in the application: a dated guide can only describe them.
+  lines.push(`- [${copy.openTasks.title}](${tasksUrlForLocale(locale)}): ${copy.openTasks.note}`)
   lines.push(`- [${copy.factsJson.title}](${ORIGIN}${FACTS_PUBLIC_PATH}): ${copy.factsJson.note}`)
   lines.push(`- [${copy.pagesJson.title}](${ORIGIN}${PAGES_MANIFEST_PUBLIC_PATH}): ${copy.pagesJson.note}`)
   // A tree may open before its fact card is translated (no locale is mandatory): it then names the

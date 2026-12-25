@@ -1,94 +1,126 @@
 ---
-title: "¿Qué es el clipping y qué hace un clipper o clipero?"
-description: "Un clipero convierte un momento de un stream o pódcast en un video corto. Sigue un ejemplo desde el primer corte hasta el pago por clip o por vistas."
-provenance: { snapshot_date: "2026-12-18", source: "darebay-prod" }
+title: "¿Qué es el clipping y cómo se gana dinero haciendo clips?"
+description: "El clipping es recortar streams y pódcasts en clips cortos y cobrar por vistas o por clip. Qué hace un clipero, quién paga, cuánto y cómo empezar sin seguidores."
+provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
 numbers_used: []
 seo: true
 landing: true
 sources: visible
 hero:
-  kicker: "Guía · 2026"
-  lede: "Hacer clipping es elegir un momento de un video largo y convertirlo en un clip que se entienda por sí solo. Imagina un pódcast de una hora. El invitado cuenta cómo perdió su primer cliente. Tú buscas la pregunta, recortas la anécdota y la editas para que se entienda en 30 segundos. Ese es el trabajo de un clipper o clipero."
-  secondary: "Ver el ejemplo de edición"
-  secondaryHref: "#ejemplo"
+  kicker: "Guía · diciembre de 2026"
+  lede: "El clipping en redes sociales es sacar clips cortos de streams, pódcasts y videos largos y publicarlos en TikTok, Reels o Shorts. Una marca, un streamer o un creador te paga por las vistas o por cada clip aprobado. Quien lo hace es un clipper; en Perú y Bolivia le dicen clipero."
+  secondary: "Ver cuánto se gana"
+  secondaryHref: "#cuanto-se-gana"
   takeaways:
-    - "<b>El clipero elige qué contar.</b> Decide dónde empezar, qué cortar y qué contexto hace falta para entender el final."
-    - "<b>El cliente puede pedirte el archivo o la publicación.</b> Pregunta quién va a subir el video y en qué cuenta."
-    - "<b>El pago depende del acuerdo.</b> Puedes cobrar una cantidad fija por cada entrega aprobada o una tarifa por las vistas que acepte la campaña."
+    - "<b>Pagan por el clip, no por tu cuenta.</b> En una tarea pagada por vistas cuentan las vistas del video, así que puedes empezar sin seguidores."
+    - "<b>La cuenta es pública:</b> vistas ÷ 1000 × tarifa, desde el mínimo de vistas y hasta el tope que fija cada campaña."
+    - "<b>Las redes no pagan por copiar.</b> TikTok y YouTube dejan fuera el contenido ajeno sin aporte propio. El dinero del clipping sale de marcas y streamers."
+    - "<b>Nunca pagues por cobrar.</b> Una campaña seria es gratis y muestra la tarifa antes de que edites."
 cta:
   title: "Busca una tarea para tu primer clip"
-  lede: "Abre el catálogo de DareBay y revisa qué material puedes usar, dónde debes publicar y cómo se calcula el pago."
+  lede: "Abre el catálogo de DareBay: cada tarea muestra su tarifa, el mínimo de vistas, el tope por video y la fecha límite antes de que empieces."
 ---
 
-## ¿Qué hacen los cliperos de un streamer?
+## Qué es el clipping en redes sociales
 
-Un clipero revisa una transmisión, elige una jugada, una reacción o una historia y la convierte en un video corto. Si el encargo incluye publicarlo, lo sube a la cuenta acordada y entrega el enlace. Si el creador prefiere publicarlo en su propio canal, puede pedir solo el archivo editado.
+Hacer clipping es encontrar un buen momento en un video largo, recortarlo para que se entienda por sí solo y publicarlo en vertical. El creador gana alcance y tú cobras por el resultado. Es trabajo por encargo: nadie te contrata ni te paga las horas.
 
-En el mundo de los videos cortos, *clipper* y *clipero* nombran a la misma persona. En Perú, por ejemplo, el diario *La República* usó «cliperos» para describir a quienes editan y difunden fragmentos de los directos de Sacha Uzumaki. El streamer contó que les pagaba al llegar a ciertas metas de vistas. Cada creador puede acordar otras condiciones. <!-- source: https://larepublica.pe/streamers/2025/09/10/streamer-sacha-revela-las-jugosas-ganancias-de-sus-cliperos-8-sueldos-minimos-no-es-broma-evat-769400 2026-12-18 -->
+La misma palabra nombra otras cosas. Si buscabas alguna de estas, esta guía no es la tuya:
 
-## Cómo recortar una historia en 30 segundos {#ejemplo}
+- **Clipping de prensa:** recopilar noticias y menciones de una empresa.
+- **Clipping en audio:** la distorsión que aparece cuando la señal pasa del nivel máximo.
+- **Clipping mask o máscara de recorte:** en diseño, la forma que oculta lo que queda fuera de su contorno.
+- **Clipping en la Fórmula 1:** el momento en que un monoplaza de 2026 se queda sin energía eléctrica y sigue solo con el motor de combustión<!-- source: https://www.motorsportmagazine.com/articles/single-seaters/f1/explained-active-aero-overtake-mode-and-the-new-f1-2026-terminology/ 2026-10-29 -->.
 
-Volvamos al pódcast. Supongamos que el creador te autorizó a editarlo y quiere un video vertical. El invitado tarda varios minutos en contar que aceptó demasiados encargos, se retrasó y perdió a su primer cliente. Así podrías armar el clip.
+## Qué hace un clipper o clipero
 
-| Momento del clip | Qué conservar | Por qué |
+*Clipper* y *clipero* nombran a la misma persona. En Perú, el diario *La República* llamó «cliperos» a quienes editan y difunden los directos del streamer Sacha Uzumaki<!-- source: https://larepublica.pe/streamers/2025/09/10/streamer-sacha-revela-las-jugosas-ganancias-de-sus-cliperos-8-sueldos-minimos-no-es-broma-evat-769400 2026-12-18 -->. El trabajo de cada clip tiene cinco pasos:
+
+1. Leer las condiciones: tema, red, duración y lo que no se puede mostrar.
+2. Ver el material y elegir el momento que engancha desde el primer segundo.
+3. Cortar, encuadrar en vertical y poner subtítulos.
+4. Publicar en la cuenta acordada.
+5. Enviar el enlace para que cuenten las vistas.
+
+La mayor parte del tiempo se va en mirar, no en editar.
+
+## Un clip por dentro: 30 segundos de un pódcast {#ejemplo}
+
+Imagina un pódcast de una hora. El invitado cuenta que aceptó demasiados encargos, se retrasó y perdió a su primer cliente. Así quedaría el clip:
+
+| Momento | Qué conservar | Por qué |
 |---|---|---|
-| 0 a 4 segundos | La pregunta «¿Cómo perdiste a tu primer cliente?» | Quien llega al video sabe qué va a descubrir. |
-| 4 a 20 segundos | El invitado cuenta que prometió entregar tres trabajos el mismo día. | Se entiende qué decisión causó el retraso. |
-| 20 a 30 segundos | El cliente cancela y el invitado explica qué cambió desde entonces. | El relato tiene un desenlace. |
+| 0 a 4 segundos | La pregunta «¿Cómo perdiste a tu primer cliente?» | Quien llega sabe qué va a descubrir |
+| 4 a 20 segundos | Prometió entregar tres trabajos el mismo día | Se entiende el error |
+| 20 a 30 segundos | El cliente cancela y él explica qué cambió | La historia tiene final |
 
-Al editar, quita el saludo y las repeticiones. Conserva cualquier aclaración que cambie el sentido de la respuesta. Si el invitado dice «pensé que había perdido al cliente, pero al final se quedó», cortar antes de «pero» cambia la historia por completo.
+Quita el saludo y las repeticiones, pero conserva cualquier aclaración que cambie el sentido. Si el invitado dice «pensé que había perdido al cliente, pero al final se quedó», cortar antes de «pero» convierte el clip en una mentira.
 
-Ajusta el encuadre para que se vea a quien habla y revisa los subtítulos en el teléfono. Muéstrale el clip a alguien que no haya visto el pódcast. Si puede explicar qué pasó y por qué, ya tienes una prueba de que el recorte se entiende.
+## Quién paga por hacer clips: tres formas de cobrar
 
-## ¿Quién paga por hacer clips?
+1. **Por vistas, en una campaña.** Una marca o un streamer pone un presupuesto y una tarifa por cada 1000 vistas. Tu clip cobra si pasa el mínimo y hasta el tope. Así funcionan DareBay y la mayoría de las [plataformas de clipping](/es/ganar-dinero/mejores-plataformas-de-clipping).
+2. **Un monto fijo.** El cliente paga por clip aprobado, por mes o al llegar a una meta. Sacha contó que deposita a un clipero S/30 cuando un video llega a 80.000 vistas y S/100 cuando llega al millón<!-- source: https://larepublica.pe/streamers/2025/09/10/streamer-sacha-revela-las-jugosas-ganancias-de-sus-cliperos-8-sueldos-minimos-no-es-broma-evat-769400 2026-12-18 -->. Es un trato privado: pide las condiciones por escrito.
+3. **Tu propio canal, con el programa de la red.** Aquí los clips ajenos casi nunca sirven. El Creator Rewards Program de TikTok excluye el contenido copiado o con un aporte mínimo y, de los países de habla hispana, solo funciona en México<!-- source: https://www.tiktok.com/creator-academy/en/article/creator-rewards-program 2026-10-29 -->. YouTube tampoco monetiza contenido reutilizado sin cambios importantes, aunque tengas permiso<!-- source: https://support.google.com/youtube/answer/1311392?hl=es-419 2026-12-18 -->.
 
-Una marca, un streamer o el equipo de un pódcast puede contratar la edición o financiar una campaña para que distintos autores publiquen sus clips. Antes de empezar, pide que quede por escrito cuál de estos trabajos te encargan.
+## ¿Cuánto se gana haciendo clips? {#cuanto-se-gana}
 
-- **Editar y entregar un archivo.** Acuerda cuánto te pagarán por la versión aprobada, qué formato piden, cuántas correcciones incluye el precio y cuándo cobrarás.
-- **Editar y publicar por una cantidad fija.** Comprueba qué cuenta usarás, cuánto tiempo debe seguir visible el video y qué hace falta para que aprueben la publicación.
-- **Publicar y cobrar por vistas.** Busca la tarifa por cada 1000 vistas válidas, el mínimo para empezar a cobrar, el límite por clip y la fecha en que dejan de contar las vistas. <!-- source: https://darebay.com/es/ganar-dinero/como-funciona-el-pago-por-vistas 2026-12-18 -->
+La fórmula del pago por vistas es siempre la misma: **vistas ÷ 1000 × tarifa**. Veámosla con una tarea abierta en DareBay el 25 de diciembre de 2026: paga US$0,70 por cada 1000 vistas en TikTok, desde 3000 vistas y hasta US$500 por video<!-- source: https://darebay.com/es/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->.
 
-El programa de monetización de la red social tiene sus propias reglas. Por ejemplo, YouTube puede excluir de la monetización un canal que reutiliza material sin aportar cambios significativos, incluso si el autor original dio permiso. Comprueba por separado qué te ofrece el cliente y qué admite la red. <!-- source: https://support.google.com/youtube/answer/1311392?hl=es-419 2026-12-18 -->
+| Vistas del video | Lo que gana |
+|---|---|
+| 2000 | US$0: no llega al mínimo |
+| 10.000 | US$7 |
+| 100.000 | US$70 |
+| 500.000 | US$350 |
+| 800.000 | US$500: el tope de la tarea |
 
-## ¿Cuánto ganaría el clip del pódcast?
+El mínimo no se descuenta: al pasarlo cuentan todas las vistas, desde la primera. Esa tarea también pide el video en inglés y que al menos el 35% de las vistas venga de Estados Unidos, Reino Unido o Canadá, así que revisa el público antes de fijarte en la tarifa.
 
-Imagina que puedes elegir entre **US$10 por la edición aprobada** o **US$2 por cada 1000 vistas válidas**. Para este ejemplo, la campaña exige un mínimo de 3000 vistas por video y paga hasta US$20 por clip. Suponemos que el video está aprobado, que hay presupuesto suficiente y que al llegar al mínimo cuentan todas las vistas desde la primera.
+Los ingresos suben y bajan. Un clip consigue 3000 vistas y el siguiente, en la misma cuenta, 200.000. Por eso conviene mirar el resultado de un mes entero; la cuenta con varios clips está en [cuánto se gana haciendo clips](/es/ganar-dinero/cuanto-se-gana-haciendo-clips).
 
-| Vistas válidas | Precio fijo | Pago por vistas |
-|---|---|---|
-| 2000 | US$10 | US$0 porque no llegó al mínimo |
-| 5000 | US$10 | US$10 |
-| 8000 | US$10 | US$16 |
-| 15 000 | US$10 | US$20 por el límite del ejemplo |
+## ¿El clipping es confiable o es una estafa?
 
-A las 5000 vistas ganas lo mismo con ambos acuerdos. Si para cobrar por vistas también tienes que publicar, responder a correcciones y seguir el resultado, incluye ese tiempo al comparar las ofertas.
+El trabajo es real: hay marcas y streamers que pagan por que su contenido circule. Lo que falla es a veces el sitio. Desconfía si te piden dinero para entrar o para liberar tus ganancias, o si te prometen pagos por mirar videos. Antes de editar, busca estos cinco datos:
 
-Las cifras son hipotéticas y se muestran antes de comisiones. En una campaña real revisa [qué vistas cuentan para el pago](/es/ganar-dinero/como-funciona-el-pago-por-vistas) y [cómo estimar los ingresos de varios clips](/es/ganar-dinero/cuanto-se-gana-haciendo-clips).
+- la tarifa y el mínimo de vistas;
+- el tope por video;
+- quién guarda el presupuesto: la plataforma o el propio organizador;
+- la comisión y el monto mínimo para retirar;
+- una forma de cobro que funcione en tu país. Las hay para [Venezuela](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-venezuela) y para [México](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-mexico).
 
-## Cómo empezar en el clipping con una tarea de DareBay
+En DareBay participar es gratis. La plataforma no descuenta nada del pago de la tarea y cobra una comisión al retirar, del 10% por defecto; las cifras están en [DareBay en cifras](/es/sobre-darebay/darebay-en-cifras).
 
-Este ejemplo sigue una tarea con el botón **Enviar enlace**. Si la ficha dice **Conectar cuentas**, sigue las instrucciones para vincular tu perfil antes de publicar.
+## Cómo empezar en el clipping sin seguidores
 
-1. **Abre el [catálogo de tareas](/es/tasks).** Busca una tarea que acepte envíos en la red que usas. Comprueba la fecha límite, el idioma y los requisitos de tu cuenta.
-2. **Confirma el permiso para usar el material.** Si la tarea incluye una grabación, revisa qué fragmentos puedes publicar y en qué redes. Si falta esa información, consúltala antes de editar.
-3. **Prepara y publica el clip.** Revisa la duración, el formato y las menciones que pide la ficha. Abre el video en un navegador sin iniciar sesión para comprobar que se ve.
-4. **Regresa a la misma tarea.** Pulsa **Enviar enlace**, pega la dirección pública de ese video y completa el formulario. Comprueba que el envío aparece en tu lista. Una etiqueta en la descripción por sí sola no confirma que la tarea lo haya recibido. <!-- source: https://darebay.com/es/ayuda/inicio-rapido 2026-12-18 -->
-5. **Revisa el resultado.** Comprueba si aprobaron la publicación y cuántas vistas se aceptaron. En las tareas con fondo en DareBay, consulta el saldo y [cómo solicitar un retiro](/es/ayuda/retirar-dinero). Si la ficha indica pago directo, el organizador se encarga de pagarte. <!-- source: https://darebay.com/es/sobre-darebay/darebay-en-cifras 2026-12-18 -->
+1. **Abre el [catálogo de tareas](/es/tasks)** y elige una que acepte envíos en la red que usas.
+2. **Lee la ficha completa.** Fíjate en el idioma, la fecha límite, el país del público y qué material puedes usar.
+3. **Haz un solo clip.** El primero sirve para recorrer todo el camino. Cualquier editor gratuito alcanza.
+4. **Publícalo en una cuenta pública** y ábrelo en un navegador sin iniciar sesión para comprobar que se ve.
+5. **Vuelve a la tarea y pega el enlace.** Sin ese paso el video no participa, aunque lleve el hashtag correcto<!-- source: https://darebay.com/es/ayuda/inicio-rapido 2026-12-18 -->.
+6. **Mira cuántas vistas te aceptaron** y repite con lo que funcionó.
+
+Una cuenta nueva suele arrancar con cientos de vistas. Calcula varios clips antes de juzgar el resultado.
 
 ## Preguntas frecuentes
 
-### ¿Cómo puedo practicar si todavía no tengo un cliente?
+### ¿Qué significa clipero?
 
-Graba una conversación con alguien que acepte participar o usa un video propio. Haz dos versiones del mismo momento. Empieza una con la pregunta y la otra con la parte más sorprendente de la respuesta. Compara cuál se entiende mejor sin explicaciones previas.
+Es la forma que se usa en Perú, Bolivia y otros países para decir clipper: la persona que recorta videos largos en clips cortos y los publica o los entrega editados. Otros términos del oficio, como CPM, umbral o tope, están en el [glosario de clipping](/es/ganar-dinero/glosario-de-clipping).
 
-### ¿Puedo hacer clipping sin seguidores?
+### ¿Se puede vivir del clipping?
 
-Para empezar a editar puedes usar tus propias grabaciones. En DareBay puedes elegir tareas sin un mínimo de seguidores. Antes de publicar, revisa si la campaña pide una cuenta de un tema concreto o una audiencia de cierto país. <!-- source: https://darebay.com/es/tasks 2026-12-18 -->
+No en el primer mes. Lo que ganas sale de una serie de clips y depende de cuántas campañas haya abiertas para tu tema y tu público. Empieza junto a tu ocupación principal y decide cuando conozcas tu promedio mensual.
+
+### ¿Cuesta algo empezar?
+
+En una tarea pagada por vistas, no: registrarte, tomar la tarea y enviar el clip es gratis. Si el video no despega, pierdes el tiempo que le dedicaste. En los mercados de freelancers puede haber costos: Upwork cobra las propuestas con Connects, a US$0,15 cada uno<!-- source: https://support.upwork.com/hc/en-us/articles/211062898-Understanding-and-using-Connects 2026-09-20 -->.
 
 ### ¿Qué le pregunto a un streamer que busca cliperos?
 
-Puedes enviarle este mensaje y adaptar la red y el formato al encargo.
+Puedes enviarle este mensaje:
 
 > Hola, me interesa editar clips de tus directos. ¿Qué grabaciones puedo usar? ¿Te entrego el archivo o lo publico en mi cuenta? ¿Cómo apruebas los clips, cuánto pagas por cada uno y cuándo haces el pago?
 
-Si te responde con una tarifa por vistas, busca en el [glosario de clipping](/es/ganar-dinero/glosario-de-clipping) qué significan CPM, umbral y tope. Antes de aceptar compara las condiciones con las de otras [plataformas de clipping](/es/ganar-dinero/mejores-plataformas-de-clipping).
+### ¿Cuándo llega el dinero?
+
+Depende del acuerdo. En una tarea con fondo en DareBay, tus ganancias pasan al saldo cuando la tarea termina, o antes si la ficha muestra «Cobrar ahora». El retiro empieza en 10 USDT y una persona revisa cada solicitud: aquí está [cómo retirar dinero](/es/ayuda/retirar-dinero). Qué vistas cuentan y por qué algunas se descartan se explica en [cómo funciona el pago por vistas](/es/ganar-dinero/como-funciona-el-pago-por-vistas).

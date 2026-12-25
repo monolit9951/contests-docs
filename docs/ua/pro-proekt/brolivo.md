@@ -1,15 +1,15 @@
 ---
 title: "Brolivo: фліртуй сміливіше"
-description: "Твій напарник у флірті: скрин або текст, одна відповідь, більше сміливості й наступний крок до зустрічі. Відкрий тестову вебверсію Brolivo для дорослих 18+."
+description: "Твій напарник у флірті: скрин або текст, одна відповідь, більше сміливості й наступний крок до зустрічі. Застосунок Brolivo для iPhone та Android, 18+."
 publisher: brolivo
-provenance: { snapshot_date: 2026-10-12 }
+provenance: { snapshot_date: 2026-12-25 }
 ---
 
 # Brolivo: фліртуй сміливіше
 
 Іскра в листуванні є, а влучна репліка ніяк не знаходиться? Brolivo допомагає підхопити флірт, відповісти на жарт або прямо запросити на зустріч. Додай скрин чи текст і отримай одну відповідь, яку можна підлаштувати під себе.
 
-**[Відкрити тестову вебверсію Brolivo](https://brolivo.com/uk).** Вона працює в браузері. Мобільні застосунки ще не опубліковані в App Store і Google Play; посилання додамо після публікації.
+Завантаж застосунок: **[Brolivo для iPhone](https://apps.apple.com/us/app/brolivo-vibe-check-replies/id6820898250)** або **[Brolivo для Android](https://play.google.com/store/apps/details?id=com.darebay.brolivo)**. Він вийшов 8 грудня 2026 року. Як усе працює, показано на [сайті Brolivo](https://brolivo.com/uk). <!-- source: https://apps.apple.com/us/app/brolivo-vibe-check-replies/id6820898250 2026-12-25 --> <!-- source: https://play.google.com/store/apps/details?id=com.darebay.brolivo 2026-12-25 -->
 
 ## Скрин → відповідь → твій хід {#how-it-works}
 

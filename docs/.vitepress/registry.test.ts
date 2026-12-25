@@ -744,7 +744,7 @@ describe('registry: reading an application address back (appSectionOf)', () => {
 describe('registry: declaring a tree is validated before anything is derived', () => {
     // Spanish joined the known languages on 2026-10-29, appended so that no published order moves.
     it('knows Arabic without the live manifest declaring it', () => {
-        expect(KNOWN_LOCALES).toEqual(['ru', 'uk', 'en', 'ar', 'es'])
+        expect(KNOWN_LOCALES).toEqual(['ru', 'uk', 'en', 'ar', 'es', 'id'])
         expect(textDirectionOf('ar')).toBe('rtl')
         expect(localeOfSourcePath('ar/earnings/x.md')).toBe('ar')
         expect(localeOfSourcePath('arabic/x.md')).toBe('ru')

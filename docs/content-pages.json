@@ -21,6 +21,10 @@
     "es": {
       "prefix": "/es",
       "vitepressKey": "es"
+    },
+    "id": {
+      "prefix": "/id",
+      "vitepressKey": "id"
     }
   },
   "hubs": {
@@ -29,49 +33,56 @@
       "uk": "zarobitok",
       "en": "earnings",
       "ar": "earnings",
-      "es": "ganar-dinero"
+      "es": "ganar-dinero",
+      "id": "penghasilan"
     },
     "brands": {
       "ru": "brendam",
       "uk": "brendam",
       "en": "for-brands",
       "ar": "for-brands",
-      "es": "para-marcas"
+      "es": "para-marcas",
+      "id": "untuk-brand"
     },
     "help": {
       "ru": "pomoshch",
       "uk": "dopomoha",
       "en": "help",
       "ar": "help",
-      "es": "ayuda"
+      "es": "ayuda",
+      "id": "bantuan"
     },
     "farm": {
       "ru": "kontent-zavod",
       "uk": "kontent-zavod",
       "en": "content-farm",
       "ar": "content-farm",
-      "es": "granja-de-contenido"
+      "es": "granja-de-contenido",
+      "id": "content-farm"
     },
     "tools": {
       "ru": "instrumenty",
       "uk": "instrumenty",
       "en": "tools",
       "ar": "tools",
-      "es": "herramientas"
+      "es": "herramientas",
+      "id": "alat"
     },
     "about": {
       "ru": "o-proekte",
       "uk": "pro-proekt",
       "en": "about",
       "ar": "about",
-      "es": "sobre-darebay"
+      "es": "sobre-darebay",
+      "id": "tentang"
     },
     "legal": {
       "ru": "legal",
       "uk": "legal",
       "en": "legal",
       "ar": "legal",
-      "es": "legal"
+      "es": "legal",
+      "id": "legal"
     }
   },
   "pages": [
@@ -83,7 +94,8 @@
         "uk": "",
         "en": "",
         "ar": "",
-        "es": ""
+        "es": "",
+        "id": ""
       },
       "retired": [
         "/docs/ru/zarabotok/",
@@ -97,7 +109,8 @@
         "ru": "rabota-narezchikom",
         "uk": "robota-narizalnykom",
         "en": "clipping-as-a-job",
-        "es": "que-es-el-clipping"
+        "es": "que-es-el-clipping",
+        "id": "cara-jadi-clipper"
       },
       "retired": [
         "/docs/ru/zarabotok/rabota-narezchikom",
@@ -655,7 +668,8 @@
         "en": "best-clipping-platforms",
         "uk": "naikrashchi-platformy-dlia-zarobitku-na-narizkakh",
         "ar": "best-clipping-platforms",
-        "es": "mejores-plataformas-de-clipping"
+        "es": "mejores-plataformas-de-clipping",
+        "id": "platform-clipping-luar-negeri"
       }
     },
     {
@@ -1233,6 +1247,14 @@
       "hub": "tools",
       "slugs": {
         "ru": "neyroseti-dlya-sozdaniya-video"
+      }
+    },
+    {
+      "id": "tools-texting-video",
+      "hub": "tools",
+      "slugs": {
+        "ru": "video-s-perepiskoy",
+        "en": "text-message-video-maker"
       }
     },
     {

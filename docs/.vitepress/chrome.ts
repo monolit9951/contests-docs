@@ -200,4 +200,31 @@ export const CHROME_COPY: Record<Locale, ChromeCopy> = {
     languageLabel: 'Idioma',
     cta: { communityLabel: 'Únete a nuestro Discord' },
   },
+  // Indonesian, addressed with «kamu». Clippers there keep the English words of the trade (clip,
+  // clipper, campaign, views), and so do these labels. The product buttons open the English
+  // interface (`appLocaleOf` in the registry), and the CTA copy says so.
+  id: {
+    navCta: 'Buka situs →',
+    notFound: {
+      code: '404',
+      title: 'Halaman tidak ditemukan',
+      quote: 'Tautan ini tidak mengarah ke mana pun: halamannya berganti nama atau memang tidak pernah ada.',
+      linkLabel: 'ke halaman utama panduan',
+      linkText: 'Kembali ke panduan',
+    },
+    darkModeSwitchLabel: 'Tampilan',
+    lightModeSwitchTitle: 'Ganti ke tema terang',
+    darkModeSwitchTitle: 'Ganti ke tema gelap',
+    sidebarMenuLabel: 'Menu',
+    returnToTopLabel: 'Kembali ke atas',
+    langMenuLabel: 'Ganti bahasa',
+    skipToContentLabel: 'Langsung ke isi',
+    outlineLabel: 'Di halaman ini',
+    previousPage: 'Halaman sebelumnya',
+    nextPage: 'Halaman berikutnya',
+    community: { platform: 'discord', ariaLabel: 'Server Discord DareBay', footerLabel: 'Discord' },
+    navLabel: 'Bagian',
+    languageLabel: 'Bahasa',
+    cta: { communityLabel: 'Gabung Discord kami' },
+  },
 }

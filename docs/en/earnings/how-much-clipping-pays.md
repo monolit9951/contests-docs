@@ -1,64 +1,140 @@
 ---
-title: "How much clipping pays: the rate per 1000 views on DareBay"
-description: "How much clipping pays depends on eligible views, task rate, threshold and cap. Worked clip and monthly examples include withdrawals and working time."
-provenance: { snapshot_date: "2026-08-23", source: "darebay-prod" }
-numbers_used: []
+title: "How much do clippers make? Numbers from 209,000 paid clips"
+description: "We added up 747 live clipping campaigns. An approved clip brought $5.65 on average. See pay by views and topic, and how to work out your own month."
+provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
+numbers_used: [ppv_default_min_views_threshold]
 seo: true
 landing: true
+sources: visible
 hero:
-  kicker: "Guide · 2026"
-  lede: "Read the rate, threshold and any cap on the actual task card. The examples below calculate clip earnings, received money and a monthly estimate from approved work rather than total channel reach."
+  updated: "2026-12-25"
+  kicker: "Clipping pay · counted December 25, 2026"
+  lede: "Most guides multiply views by a rate and promise hundreds of dollars. We looked at what campaigns really paid. On December 25, 2026, 747 live campaigns on Content Rewards had paid for 209,272 approved clips. The average clip brought $5.65."
   takeaways:
-    - "<b>Use the actual task rate.</b> Example rates are assumptions, not currently available offers."
-    - "<b>Check threshold and cap separately.</b> Below the threshold a clip earns nothing; the cap limits one submission."
-    - "<b>Gross differs from received.</b> Check the fee and available balance before withdrawing."
-    - "<b>Measure all working time.</b> Finding, publishing and checking work also take hours."
+    - "<b>One approved clip: $5.65 on average.</b> In half of the campaigns it was $6.39 or less."
+    - "<b>1,000 views: $0.73 in reality.</b> Campaign pages usually print $1 to $1.50."
+    - "<b>10,000 views on TikTok: about $11 after the fee.</b> At 1,000 views, 59% of campaigns pay nothing."
+    - "<b>Very few people earn a lot.</b> In the public records we found, a small group takes most of the money."
 cta:
   title: "Do the maths first, then take the task"
-  lede: "The rate, the threshold and any cap sit on every DareBay task card before you submit, so you can work out the payout from the formula before you start. Pick the task that fits your reach."
+  lede: "The rate, the threshold and any cap sit on every DareBay task card before you submit, so you can work out the payout before you start. Pick the task that fits your reach."
 ---
 
-## Calculate one clip from its task card
+## What one clip really pays
 
-For a qualifying submission, use `eligible views / 1000 × task rate`, then apply the per-submission cap if the task has one. Below the view threshold the clip does not qualify. Once it qualifies, the threshold is not subtracted from its views. Channel-wide reach is not the paid count of this submission.
+Content Rewards is the largest clipping board, and it shows live totals on every campaign. We added up all 747 campaigns that pay per 1,000 views. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
 
-These are **hypothetical** inputs, not a live rate range: $2 per 1000 eligible views, a 1000-view threshold and a $100 cap.
+| What we counted | Result |
+|---|---|
+| Approved clips | 209,272 |
+| Money spent on them | $1.18 million |
+| Average for one approved clip | $5.65 |
+| Average views of an approved clip | 7,711 |
+| Paid per 1,000 views, all campaigns together | $0.73 |
 
-| Eligible views | Gross result |
-|---|---:|
-| 800 | $0: below the threshold |
-| 5000 | $10 |
-| 20,000 | $40 |
-| 100,000 | $100: the uncapped formula gives $200 |
+These amounts are before the platform's 10% fee. <!-- source: https://contentrewards.com/terms 2026-12-25 -->
 
-The cap is reached at `cap / rate × 1000`: here, 50,000 eligible views. Extra views on that submission no longer increase its payment. A second qualifying clip has its own calculation and cap.
+Why is $0.73 so far from the printed rate? Clips under the minimum earn nothing, views above the cap don't count, and budgets run out while clips are still getting views.
 
-## Estimate a month using approved work
+## How much does a TikTok clip make at different views
 
-Suppose you edit 20 clips, and 12 qualify and are approved with 10,000 paid views each at the example $2 rate. Each earns $20 if its cap is at least $20. Gross earnings are **12 × $20 = $240**, rather than 20 clips times an assumed payout.
+We took 661 live TikTok campaigns and ran the same clip through each one, with its own rate, minimum and cap. The amounts are after the 10% fee. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
 
-If all $240 is available and withdrawn at a 10% fee, the received amount is **$216**. DareBay's public fee is 10% by default; use the amount shown on your actual withdrawal form. This example retains the help-source snapshot rather than claiming a new audit of every account's rate.<!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
+| Views on one clip | Middle campaign | Half of campaigns pay between |
+|---|---|---|
+| 1,000 | $0 | $0 and $1.12 |
+| 10,000 | $11.25 | $9 and $18 |
+| 100,000 | $90 | $90 and $135 |
+| 1,000,000 | $135 | $90 and $270 |
 
-If editing took 20 hours and finding briefs, posting and checking results took another five, the effective return is **$216 / 25 = $8.64 per hour**. Editing-only arithmetic would give $10.80 and hide five working hours. If only six clips qualify, the same inputs give $120 gross and $108 received: approval rate matters as much as CPM.
+Going from 100,000 to a million views adds only $45 in the middle campaign, because of the cap. Ten clips with 100,000 views each beat one viral clip by a wide margin.
 
-## Record the inputs before accepting a brief
+## Which topics pay more per clip
 
-Save the actual rate, eligible network and audience, threshold, cap, deadline and remaining budget. Track submitted, approved and payable clips separately. Keep gross earnings, available balance and received funds in separate columns; an estimate is not yet a paid withdrawal.
+Brands choose the topic label themselves, and a campaign can have several. We kept topics with at least 12 campaigns and 1,000 approved clips.
 
-A high rate with a threshold your clips rarely reach can produce less than a lower-rate task you consistently qualify for. Fixed payment for approved editing and a shared Pool reward need different calculations; the CPM formula does not describe either.
+| Topic | Campaigns | Average views per clip | Average pay per clip |
+|---|---|---|---|
+| Streamers | 16 | 15,778 | $19.11 |
+| Education | 12 | 37,555 | $16.71 |
+| Finance | 45 | 10,738 | $16.54 |
+| Personal brands | 48 | 13,597 | $12.30 |
+| Entertainment | 134 | 9,057 | $6.66 |
+| Apps | 24 | 7,414 | $6.62 |
+| Music | 134 | 18,055 | $6.17 |
+| Technology | 88 | 6,079 | $4.88 |
+| Sports | 16 | 3,607 | $4.27 |
+| Gaming | 66 | 2,840 | $2.43 |
+
+<!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
+
+Music clips get a lot of views but earn little from them: 1,000 views paid $0.34 there, $1.21 for streamers and $1.54 in finance. Rates by topic are in [clipping rates by niche](/en/earnings/clipping-rates-by-niche).
+
+## How much do clippers make in a month
+
+It depends on how many clips get approved and pass the minimum. Take the averages above and count back:
+
+| Approved clips a month | At the average clip, $5.65 | After the 10% fee |
+|---|---|---|
+| 10 | $56.50 | $50.85 |
+| 30 | $169.50 | $152.55 |
+| 100 | $565 | $508.50 |
+
+So $500 a month takes roughly 100 approved clips, or fewer clips that get far more than 7,700 views. To earn $1,000, use the plan in [how to make $1,000 a month clipping](/en/earnings/make-1000-a-month-clipping).
+
+Count your hours too. If 100 clips take you 50 hours, $508.50 is about $10 an hour.
+
+## What people have really earned
+
+Three public records show how uneven clipping income is.
+
+- **Content Rewards.** In the middle campaign, each creator had earned $23.63 so far. In the best tenth of campaigns it was about $132 or more. We used campaigns with at least 10 creators. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
+- **VibeVO,** a Russian-language platform, paid 941 creators in 2026. Half earned $12.54 or less over the year, and 44 earned more than $1,000. <!-- source: https://vibevo.io/ru/blog/narezka-strimov-i-podkastov/zarabotok-klipperov-vibevo-2026/ 2026-12-25 -->
+- **Mellstroy,** a Russian-speaking streamer, publishes a table of payouts. From June to December 2026 it lists $4.4 million paid to 2,606 wallets. Half of them got $378 or less, and the top tenth took 64% of the money. We checked 61 of these payments against the public Tron ledger, and all matched. <!-- source: https://t.me/mellstroytiktok/375 2026-12-25 -->
+
+## How to work out your own pay
+
+For one clip: divide the views by 1,000, multiply by the rate, then stop at the cap. If the clip is below the minimum, the answer is zero.
+
+<LCalc />
+
+Before you take a task, write down four things from its page:
+
+1. **The minimum views.** Look at your last ten clips. How many passed it?
+2. **The cap.** Divide it by the rate and multiply by 1,000. Views above that number don't pay.
+3. **The money left.** A great rate with $200 left won't last the day.
+4. **Whose views count.** Some campaigns pay only for viewers in the US, the UK or Canada.
+
+On DareBay the rate, the minimum and any cap are on the task page. The minimum is 1,000 views unless the task sets another one. You don't need followers or an application, and a new account is fine. The 10% fee is taken only when you withdraw. For example, the current [Brolivo task](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.70 per 1,000 views after 3,000 views, up to $500 per video. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
 
 ## Common questions
 
-### Is there one normal rate for clipping?
+### How much do clippers make per 1,000 views?
 
-A few campaign cards do not establish a universal market rate. Your current offer is the rate on the task you can actually take. The example $2 is not a promise that such a task is available.
+Campaigns usually offer $1 to $1.50. After minimums, caps and spent budgets, 1,000 views really paid $0.73 on Content Rewards. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
 
-### Do followers set the payment?
+### How much do clippers make per 1 million views?
 
-The view-reward calculation uses the qualifying submission's counted views and task rate. A campaign can still set account or audience eligibility in its brief.
+About $135 after the fee on the middle TikTok campaign, because most caps are $100 to $300 per clip. Campaigns with a $500 or $1,000 cap pay more, so look for them if your clips go viral. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
 
-### Can one viral clip predict a salary?
+### Can you make a living from clipping?
 
-One exceptional result does not establish repeatable monthly volume. Use your approved clips, typical eligible views, actual caps and all hours worked; record months with no usable campaigns too.
+A few people do, but the records above say it's rare. Treat it as a side income first. Test ten clips, count what you received, and decide after that.
 
-See [how pay per view works](/en/earnings/how-pay-per-view-works), the [earnings calculator](/en/earnings/clipping-earnings-calculator) and [rates by niche](/en/earnings/clipping-rates-by-niche).
+### Do followers change the pay?
+
+Usually not. You're paid for the views of the clip. Some campaigns still ask for a minimum number of followers or a certain audience.
+
+### Why did I earn less than the campaign page says?
+
+The three usual reasons: the clip stopped at the cap, part of the views came before you sent the link, or the budget was almost gone and the site split what was left.
+
+## How we counted
+
+We loaded the full public list on Content Rewards on December 25, 2026 at 18:57 UTC and counted each campaign once. We divided the money spent by approved clips, views and creators. Totals grow every day, and 181 of the 747 campaigns hadn't spent anything yet. The totals include every kind of clip, also videos people filmed themselves. We didn't submit clips for this guide. DareBay publishes it and is a clipping platform too.
+
+## Where to next
+
+- [Best clipping platforms compared](/en/earnings/best-clipping-platforms)
+- [How pay per view works for clippers](/en/earnings/how-pay-per-view-works)
+- [Your first $100 from clipping](/en/earnings/first-100-dollars-clipping)

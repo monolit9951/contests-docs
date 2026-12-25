@@ -45,7 +45,7 @@ import contentManifest from '../content-pages.json' with { type: 'json' }
 //     locale is self-canonical and its own x-default, exactly as the six ru-only
 //     pages already are.
 
-export type Locale = 'ru' | 'uk' | 'en' | 'ar' | 'es'
+export type Locale = 'ru' | 'uk' | 'en' | 'ar' | 'es' | 'id'
 export type HubId = 'earnings' | 'brands' | 'help' | 'farm' | 'tools' | 'about' | 'legal'
 export type TextDirection = 'ltr' | 'rtl'
 
@@ -75,7 +75,7 @@ export interface LocaleAxis {
 //
 // `app` is the application locale behind the product links of a docs locale.
 // The application speaks Russian, Ukrainian, English and Spanish (and Polish,
-// which has no docs tree), not Arabic: an Arabic reader who presses "open the
+// which has no docs tree), not Arabic or Indonesian: their reader who presses "open the
 // tasks" is sent to the English interface, a Spanish one to the Spanish
 // interface under `/es`, and that decision lives here, once, rather than in the
 // text of every page (`appPathFor`, `appLinkTarget`).
@@ -102,6 +102,11 @@ const LOCALE_SHAPES: Readonly<Record<Locale, LocaleShape>> = {
     // `/es/tasks`, never the English catalogue. Slugs are ASCII Spanish words,
     // accents dropped, for the reason given above for Arabic.
     es: { prefix: '/es', vitepressKey: 'es', dir: 'ltr', app: 'es' },
+    // Indonesian (2026-12-25): searches for clipping platforms abroad that pay in
+    // dollars («clipper luar negeri», «platform clipping luar negeri») already found
+    // the English pages at positions 6-9. The application has no Indonesian
+    // interface, so product links open the English one, as for Arabic.
+    id: { prefix: '/id', vitepressKey: 'id', dir: 'ltr', app: 'en' },
 }
 
 /**
@@ -113,7 +118,7 @@ const LOCALE_SHAPES: Readonly<Record<Locale, LocaleShape>> = {
  * keyed by this list, and `locales.test.ts` fails when one of them misses a
  * language here.
  */
-export const KNOWN_LOCALES: readonly Locale[] = ['ru', 'uk', 'en', 'ar', 'es']
+export const KNOWN_LOCALES: readonly Locale[] = ['ru', 'uk', 'en', 'ar', 'es', 'id']
 
 /**
  * The trees the manifest can never drop: they have pages, host routes and
@@ -143,7 +148,7 @@ export const appLocaleOf = (language: Locale): Locale => LOCALE_SHAPES[language]
 
 /**
  * The language of a page, read off its docs-relative source path: `ua/…` is
- * Ukrainian, `ar/…` Arabic, `es/…` Spanish, anything outside a locale directory the root locale.
+ * Ukrainian, `ar/…` Arabic, `es/…` Spanish, `id/…` Indonesian, anything outside a locale directory the root locale.
  * It is how a Markdown rule that only has a file name knows the language of the
  * page it is rendering. Directories are matched whole, so `uanews/x.md` is not
  * Ukrainian.

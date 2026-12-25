@@ -106,7 +106,7 @@ For clippers who run a few real, on-topic accounts and post a different version 
 
 ### Faceless clips with an AI voice
 
-For clips with no face on camera, where AI makes the footage and the voice and you finish them in VN.
+For clips with no face on camera, where AI makes the footage and the voice and you finish them in VN. If you want a story without any footage at all, make a [texting story](/en/tools/text-message-video-maker): a chat that appears line by line over a moving background.
 
 | Job | Tool | Price as of September 29, 2026 | Where it runs |
 |---|---|---|---|

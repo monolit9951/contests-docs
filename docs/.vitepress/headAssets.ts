@@ -26,6 +26,7 @@ export const FONT_PRELOADS: Record<Locale, readonly string[]> = {
   en: ['manrope-400-latin.woff2', 'unbounded-var-latin.woff2'],
   ar: ['manrope-400-latin.woff2'],
   es: ['manrope-400-latin.woff2', 'unbounded-var-latin.woff2'],
+  id: ['manrope-400-latin.woff2', 'unbounded-var-latin.woff2'],
 }
 
 export const fontPreloadHrefs = (language: Locale): string[] =>

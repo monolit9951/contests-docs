@@ -10,6 +10,7 @@ import { COPY, FACT_CARD_PAGE_ID, KEY_FACT_IDS, PAGES_MANIFEST_PUBLIC_PATH, rend
 // block, would be published with nothing else in the repository noticing.
 
 const { CONTENT_ROOT_FILES, LOCALES, ORIGIN, PAGES, localesOf, pagePath } = await import('../docs/.vitepress/registry.ts')
+const { tasksUrlForLocale } = await import('../docs/.vitepress/links.ts')
 
 const llms = renderLlms()
 const facts = new Map(buildFacts(readInputs()).facts.map((fact) => [fact.id, fact]))
@@ -34,11 +35,11 @@ const blockOf = (section, heading) => {
 
 /**
  * "1,000" and "1000" are the same number; "$1.00" is 1. Arabic is written with Latin digits.
- * Spanish swaps the two marks (gen-facts-json.mjs, as the application's `es-ES`): "10.000" is ten
+ * Spanish and Indonesian swap the two marks (gen-facts-json.mjs, `es-ES` and `id-ID`): "10.000" is ten
  * thousand and "$1,00" is 1, so its line is read in its own style.
  */
 const numbersIn = (text, locale) =>
-  locale === 'es'
+  locale === 'es' || locale === 'id'
     ? [...text.matchAll(/\d[\d.]*(?:,\d+)?/g)].map((match) => Number(match[0].replaceAll('.', '').replace(',', '.')))
     : [...text.matchAll(/\d[\d,]*(?:\.\d+)?/g)].map((match) => Number(match[0].replaceAll(',', '')))
 
@@ -93,22 +94,23 @@ describe('llms.txt machine-readable sources', () => {
     expect(CONTENT_ROOT_FILES).toContain(PAGES_MANIFEST_PUBLIC_PATH)
   })
 
-  it.each(declared)('%s: the fact JSON, the page registry and the fact card of that tree', (locale) => {
+  it.each(declared)('%s: the open tasks, the fact JSON, the page registry and the fact card of that tree', (locale) => {
     const copy = COPY[locale]
     const card = PAGES.find((page) => page.id === FACT_CARD_PAGE_ID)
     expect(card, FACT_CARD_PAGE_ID).toBeDefined()
     const expected = [
+      `- [${copy.openTasks.title}](${tasksUrlForLocale(locale)}): ${copy.openTasks.note}`,
       `- [${copy.factsJson.title}](${ORIGIN}${FACTS_PUBLIC_PATH}): ${copy.factsJson.note}`,
       `- [${copy.pagesJson.title}](${ORIGIN}${PAGES_MANIFEST_PUBLIC_PATH}): ${copy.pagesJson.note}`,
     ]
     const block = blockOf(sectionOf(locale), copy.machineSources)
-    expect(block.slice(0, 2)).toEqual(expected)
+    expect(block.slice(0, 3)).toEqual(expected)
     if (localesOf(card).includes(locale)) {
-      expect(block).toHaveLength(3)
-      expect(block[2].startsWith('- [')).toBe(true)
-      expect(block[2].endsWith(`](${ORIGIN}${pagePath(card, locale)}): ${copy.factCardNote}`)).toBe(true)
+      expect(block).toHaveLength(4)
+      expect(block[3].startsWith('- [')).toBe(true)
+      expect(block[3].endsWith(`](${ORIGIN}${pagePath(card, locale)}): ${copy.factCardNote}`)).toBe(true)
     } else {
-      expect(block).toHaveLength(2)
+      expect(block).toHaveLength(3)
     }
   })
 })

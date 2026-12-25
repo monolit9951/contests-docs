@@ -1,8 +1,8 @@
 ---
 title: "DareBay Products — our apps and the team behind them"
-description: "DareBay Products: our apps and the team behind them. Open the test web version of Brolivo, your wingman for bolder flirting, and explore the product."
+description: "DareBay Products: our apps and the team behind them. Get Brolivo, your wingman for bolder flirting, for iPhone or Android."
 publisher: products
-provenance: { snapshot_date: 2026-10-12 }
+provenance: { snapshot_date: 2026-12-25 }
 ---
 
 # DareBay Products
@@ -13,7 +13,7 @@ DareBay Products is the home for apps we build under the DareBay name. Each prod
 
 We are starting with [Brolivo](/en/about/brolivo): a wingman for bolder flirting between adults. A chat screenshot or text becomes one reply you can make bolder, put in your own voice and copy. Find the words to tease back, show your interest or ask them out.
 
-[Brolivo’s test web version](https://brolivo.com/) is available in your browser. Its product page includes examples and explains the features. Mobile apps are not yet published in the App Store or Google Play.
+Brolivo is out for [iPhone](https://apps.apple.com/us/app/brolivo-vibe-check-replies/id6820898250) and [Android](https://play.google.com/store/apps/details?id=com.darebay.brolivo). Its [product page](/en/about/brolivo) has examples and explains the features. <!-- source: https://apps.apple.com/us/app/brolivo-vibe-check-replies/id6820898250 2026-12-25 --> <!-- source: https://play.google.com/store/apps/details?id=com.darebay.brolivo 2026-12-25 -->
 
 ## One team, distinct products
 

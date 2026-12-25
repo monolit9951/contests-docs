@@ -144,6 +144,17 @@ body:has(.lp) { min-width: 0; }
 .lp-content ol:not(.lp-bleed *) { list-style: decimal; }
 .lp-content a:not(.lp-btn):not(.lp-bleed *) { color: var(--lp-accent); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--lp-accent) 40%, transparent); text-underline-offset: 3px; }
 .lp-content blockquote:not(.lp-bleed *) { border-inline-start: 3px solid var(--lp-accent); margin-top: 8px; margin-bottom: 20px; padding-block: 6px; padding-inline: 18px 0; color: var(--lp-muted); }
+/* Screenshots in a guide: `<div class="lp-bleed lp-shots">` around `<figure>`s. The step or the
+   part of the story is named in the caption, so a small picture on a phone still says what it shows. */
+.lp-content .lp-shots { width: min(100% - 40px, var(--lp-prose)); margin: 8px auto 24px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.lp-content .lp-shots.lp-shots--two { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 560px; }
+.lp-shots figure { margin: 0; }
+.lp-shots img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--lp-line); }
+.lp-shots figcaption { margin-top: 8px; font-size: 13px; line-height: 1.45; color: var(--lp-muted); }
+@media (max-width: 640px) {
+  .lp-content .lp-shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 /* Markdown tables. The scroll box is the WRAPPER (`installTableWrapRule`), never the table
    itself: `display: block` on <table> plus `display: table` on thead/tbody gives each section its
    own table box and its own column widths, and the header labels drift out from under the cells

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T13:16:12.036Z",
+  "generatedAt": "2026-12-25T18:55:14.208Z",
   "url": "https://darebay.com/data/darebay-facts.json",
   "operator": "Ruslan",
   "sources": {
@@ -15,7 +15,7 @@
     "liveCatalogue": {
       "file": "data/contests-snapshot.json",
       "endpoint": "https://darebay.com/api/contests",
-      "fetchedAt": "2026-12-18T13:16:12.036Z"
+      "fetchedAt": "2026-12-25T18:55:14.208Z"
     }
   },
   "facts": [
@@ -33,14 +33,16 @@
         "uk": "Ставка за 1000 переглядів",
         "en": "Rate per 1,000 views",
         "ar": "السعر لكل 1,000 مشاهدة",
-        "es": "Tarifa por cada 1000 vistas"
+        "es": "Tarifa por cada 1000 vistas",
+        "id": "Tarif per 1.000 views"
       },
       "text": {
         "ru": "ставку задаёт задание; $1.00–$10.00 за 1000 просмотров — опубликованный ориентир продукта на указанную дату, не текущий оффер",
         "uk": "ставку задає завдання; $1.00–$10.00 за 1000 переглядів — опублікований орієнтир продукту на зазначену дату, не поточна пропозиція",
         "en": "set by the task; $1.00–$10.00 per 1,000 views is the dated product target, not a live offer",
         "ar": "تحدده المهمة؛ $1.00–$10.00 لكل 1,000 مشاهدة هدف المنتج في التاريخ المذكور، وليس عرضًا متاحًا الآن",
-        "es": "la fija la tarea; US$1,00–US$10,00 por cada 1000 vistas es el objetivo del producto en la fecha indicada, no una oferta vigente"
+        "es": "la fija la tarea; US$1,00–US$10,00 por cada 1000 vistas es el objetivo del producto en la fecha indicada, no una oferta vigente",
+        "id": "ditentukan oleh tugas; $1,00–$10,00 per 1.000 views adalah target produk pada tanggal yang tertulis, bukan tawaran yang sedang berlaku"
       },
       "source": "product-intent.json#rate-band",
       "asOf": "2026-09-20",
@@ -57,14 +59,16 @@
         "uk": "Стеля на один ролик",
         "en": "Cap per clip",
         "ar": "الحد الأقصى لكل مقطع",
-        "es": "Tope por clip"
+        "es": "Tope por clip",
+        "id": "Batas per clip"
       },
       "text": {
         "ru": "задаётся заданием; $500 — верхняя граница исторического среза, не универсальный потолок",
         "uk": "задається завданням; $500 — верхня межа історичного зрізу, не універсальна стеля",
         "en": "set by the task; $500 is the historical band's upper edge, not a universal cap",
         "ar": "تحدده المهمة؛ $500 الحد الأعلى للنطاق التاريخي، وليس سقفًا موحّدًا",
-        "es": "lo fija la tarea; US$500 es el límite superior de la franja histórica, no un tope universal"
+        "es": "lo fija la tarea; US$500 es el límite superior de la franja histórica, no un tope universal",
+        "id": "ditentukan oleh tugas; $500 adalah batas atas kisaran historis, bukan batas untuk semua tugas"
       },
       "source": "product-truth.json#ppv.stable.bands.maxPerWork.high",
       "asOf": "2026-08-23",
@@ -79,14 +83,16 @@
         "uk": "Поріг переглядів",
         "en": "View threshold",
         "ar": "حد المشاهدات",
-        "es": "Umbral de vistas"
+        "es": "Umbral de vistas",
+        "id": "Minimal views"
       },
       "text": {
         "ru": "задаёт задание (по умолчанию 1000 просмотров)",
         "uk": "задає завдання (за замовчуванням 1000 переглядів)",
         "en": "set per task (system default 1,000 views)",
         "ar": "تحدده المهمة (الافتراضي في النظام 1,000 مشاهدة)",
-        "es": "lo fija cada tarea (valor predeterminado del sistema: 1000 vistas)"
+        "es": "lo fija cada tarea (valor predeterminado del sistema: 1000 vistas)",
+        "id": "ditentukan tiap tugas (bawaan sistem: 1.000 views)"
       },
       "source": "product-truth.json#ppv.stable.defaultMinimumViews.value",
       "asOf": "2026-08-23",
@@ -101,14 +107,16 @@
         "uk": "Комісія за створення конкурсу",
         "en": "Contest creation fee",
         "ar": "عمولة إنشاء المسابقة",
-        "es": "Comisión por crear un concurso"
+        "es": "Comisión por crear un concurso",
+        "id": "Komisi membuat kontes"
       },
       "text": {
         "ru": "0%",
         "uk": "0%",
         "en": "0%",
         "ar": "0%",
-        "es": "0%"
+        "es": "0%",
+        "id": "0%"
       },
       "source": "product-truth.json#contest.creationCommissionPercent",
       "asOf": "2026-08-23"
@@ -122,14 +130,16 @@
         "uk": "Комісія за поповнення бюджету конкурсу",
         "en": "Contest budget top-up fee",
         "ar": "عمولة شحن ميزانية المسابقة",
-        "es": "Comisión por recargar el presupuesto de un concurso"
+        "es": "Comisión por recargar el presupuesto de un concurso",
+        "id": "Komisi isi ulang budget kontes"
       },
       "text": {
         "ru": "0%",
         "uk": "0%",
         "en": "0%",
         "ar": "0%",
-        "es": "0%"
+        "es": "0%",
+        "id": "0%"
       },
       "source": "product-truth.json#contest.topUpCommissionPercent",
       "asOf": "2026-08-23"
@@ -143,14 +153,16 @@
         "uk": "Комісія з покупки в магазині",
         "en": "Store purchase fee",
         "ar": "عمولة الشراء من المتجر",
-        "es": "Comisión por compra en la tienda"
+        "es": "Comisión por compra en la tienda",
+        "id": "Komisi pembelian di toko"
       },
       "text": {
         "ru": "8%",
         "uk": "8%",
         "en": "8%",
         "ar": "8%",
-        "es": "8%"
+        "es": "8%",
+        "id": "8%"
       },
       "source": "product-truth.json#store.commissionPercent",
       "asOf": "2026-08-23"
@@ -164,14 +176,16 @@
         "uk": "Комісія за виведення балансу",
         "en": "Balance withdrawal fee",
         "ar": "عمولة سحب الرصيد",
-        "es": "Comisión por retiro del saldo"
+        "es": "Comisión por retiro del saldo",
+        "id": "Potongan penarikan saldo"
       },
       "text": {
         "ru": "10% по умолчанию от суммы заявки, заявка от 10 USDT",
         "uk": "10% за замовчуванням від суми заявки, заявка від 10 USDT",
         "en": "10% by default of the requested amount, request from 10 USDT",
         "ar": "10% افتراضيًا من المبلغ المطلوب، والطلب من 10 USDT",
-        "es": "10% por defecto sobre el monto solicitado, solicitud desde 10 USDT"
+        "es": "10% por defecto sobre el monto solicitado, solicitud desde 10 USDT",
+        "id": "10% secara bawaan dari jumlah yang diminta, permintaan mulai 10 USDT"
       },
       "source": "product-truth.json#withdrawal.defaultCommissionPercent",
       "asOf": "2026-08-23",
@@ -186,14 +200,16 @@
         "uk": "Мінімальна заявка на виведення",
         "en": "Minimum withdrawal request",
         "ar": "الحد الأدنى لطلب السحب",
-        "es": "Solicitud mínima de retiro"
+        "es": "Solicitud mínima de retiro",
+        "id": "Minimal permintaan penarikan"
       },
       "text": {
         "ru": "10 USDT",
         "uk": "10 USDT",
         "en": "10 USDT",
         "ar": "10 USDT",
-        "es": "10 USDT"
+        "es": "10 USDT",
+        "id": "10 USDT"
       },
       "source": "product-truth.json#withdrawal.minimumGrossAmount",
       "asOf": "2026-08-23",
@@ -210,14 +226,16 @@
         "uk": "Способи виплати",
         "en": "Payout rails",
         "ar": "طرق الدفع",
-        "es": "Métodos de pago"
+        "es": "Métodos de pago",
+        "id": "Cara pembayaran"
       },
       "text": {
         "ru": "USDT в сети TON, звёзды Telegram",
         "uk": "USDT у мережі TON, зірки Telegram",
         "en": "USDT on TON, Telegram Stars",
         "ar": "USDT على شبكة TON، ونجوم Telegram",
-        "es": "USDT en la red TON, Estrellas de Telegram"
+        "es": "USDT en la red TON, Estrellas de Telegram",
+        "id": "USDT di jaringan TON, Telegram Stars"
       },
       "source": "product-truth.json#withdrawal.wizardMethods",
       "asOf": "2026-08-23",
@@ -235,14 +253,16 @@
         "uk": "Майданчики",
         "en": "Platforms",
         "ar": "المنصات",
-        "es": "Plataformas"
+        "es": "Plataformas",
+        "id": "Platform"
       },
       "text": {
         "ru": "TikTok, YouTube, Instagram и другие сайты, названные в задании",
         "uk": "TikTok, YouTube, Instagram та інші сайти, названі в завданні",
         "en": "TikTok, YouTube, Instagram and other sites named in the task",
         "ar": "TikTok وYouTube وInstagram ومواقع أخرى تحددها المهمة",
-        "es": "TikTok, YouTube, Instagram y otros sitios que indique la tarea"
+        "es": "TikTok, YouTube, Instagram y otros sitios que indique la tarea",
+        "id": "TikTok, YouTube, Instagram, dan situs lain yang disebutkan di tugas"
       },
       "source": "gen-facts-json.mjs#WORDING.platforms",
       "asOf": "2026-09-17",
@@ -256,14 +276,16 @@
         "uk": "Географія виплат",
         "en": "Geography of payouts",
         "ar": "جغرافيا الدفع",
-        "es": "Geografía de los pagos"
+        "es": "Geografía de los pagos",
+        "id": "Negara penerima bayaran"
       },
       "text": {
         "ru": "списка стран нет; не допускаются только люди из санкционных списков",
         "uk": "списку країн немає; не допускаються лише люди із санкційних списків",
         "en": "no country list; only people on sanctions lists are barred",
         "ar": "لا توجد قائمة دول؛ يُستثنى فقط الأشخاص المدرجون في قوائم العقوبات",
-        "es": "sin lista de países; solo se excluye a las personas que figuran en listas de sanciones"
+        "es": "sin lista de países; solo se excluye a las personas que figuran en listas de sanciones",
+        "id": "tidak ada daftar negara; hanya orang yang ada di daftar sanksi yang tidak bisa ikut"
       },
       "source": "gen-facts-json.mjs#WORDING.geography",
       "asOf": "2026-09-17",

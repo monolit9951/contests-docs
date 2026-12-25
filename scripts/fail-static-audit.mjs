@@ -41,7 +41,7 @@ for (const path of [ARTICLE, UA_ARTICLE]) {
 }
 const blockedPaths = ALL
   ? [...registeredPaths]
-  : [...new Set([ARTICLE, UA_ARTICLE, article('en'), article('ar'), article('es'), hub('ru')].filter(Boolean))]
+  : [...new Set([ARTICLE, UA_ARTICLE, article('en'), article('ar'), article('es'), article('id'), hub('ru')].filter(Boolean))]
 
 // Before any page script, on every document: let analytics run (it drops a webdriver browser),
 // record its events and each document load in localStorage (a reload must not lose them), and

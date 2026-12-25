@@ -68,6 +68,7 @@ const WORDING = {
     en: 'USDT on TON, Telegram Stars',
     ar: 'USDT على شبكة TON، ونجوم Telegram',
     es: 'USDT en la red TON, Estrellas de Telegram',
+    id: 'USDT di jaringan TON, Telegram Stars',
   },
   platforms: {
     ids: ['TIKTOK', 'YOUTUBE', 'INSTAGRAM'],
@@ -76,6 +77,7 @@ const WORDING = {
     en: 'TikTok, YouTube, Instagram and other sites named in the task',
     ar: 'TikTok وYouTube وInstagram ومواقع أخرى تحددها المهمة',
     es: 'TikTok, YouTube, Instagram y otros sitios que indique la tarea',
+    id: 'TikTok, YouTube, Instagram, dan situs lain yang disebutkan di tugas',
   },
   geography: {
     value: 'no-country-list',
@@ -84,6 +86,7 @@ const WORDING = {
     en: 'no country list; only people on sanctions lists are barred',
     ar: 'لا توجد قائمة دول؛ يُستثنى فقط الأشخاص المدرجون في قوائم العقوبات',
     es: 'sin lista de países; solo se excluye a las personas que figuran en listas de sanciones',
+    id: 'tidak ada daftar negara; hanya orang yang ada di daftar sanksi yang tidak bisa ikut',
   },
   operator: 'Ruslan',
 }
@@ -95,7 +98,7 @@ const WORDING = {
  * an import: this generator runs under plain `node`, without TypeScript stripping. The test suite
  * fails when the two lists part.
  */
-export const FACT_LOCALES = Object.freeze(['ru', 'uk', 'en', 'ar', 'es'])
+export const FACT_LOCALES = Object.freeze(['ru', 'uk', 'en', 'ar', 'es', 'id'])
 
 /** Column headers of the rendered fact table, per locale. Labels, never values. */
 export const TABLE_HEADERS = {
@@ -104,6 +107,7 @@ export const TABLE_HEADERS = {
   en: ['Field', 'Value', 'Source', 'As of'],
   ar: ['البند', 'القيمة', 'المصدر', 'بتاريخ'],
   es: ['Dato', 'Valor', 'Fuente', 'Fecha'],
+  id: ['Fakta', 'Nilai', 'Sumber', 'Tanggal'],
 }
 
 /** Row labels. The fact NAMES a reader sees; the values next to them are computed. */
@@ -114,6 +118,7 @@ const LABELS = {
     en: 'Rate per 1,000 views',
     ar: 'السعر لكل 1,000 مشاهدة',
     es: 'Tarifa por cada 1000 vistas',
+    id: 'Tarif per 1.000 views',
   },
   'cap-per-clip': {
     ru: 'Потолок на один ролик',
@@ -121,6 +126,7 @@ const LABELS = {
     en: 'Cap per clip',
     ar: 'الحد الأقصى لكل مقطع',
     es: 'Tope por clip',
+    id: 'Batas per clip',
   },
   'view-threshold': {
     ru: 'Порог просмотров',
@@ -128,6 +134,7 @@ const LABELS = {
     en: 'View threshold',
     ar: 'حد المشاهدات',
     es: 'Umbral de vistas',
+    id: 'Minimal views',
   },
   'contest-creation-fee': {
     ru: 'Комиссия за создание конкурса',
@@ -135,6 +142,7 @@ const LABELS = {
     en: 'Contest creation fee',
     ar: 'عمولة إنشاء المسابقة',
     es: 'Comisión por crear un concurso',
+    id: 'Komisi membuat kontes',
   },
   'budget-top-up-fee': {
     ru: 'Комиссия за пополнение бюджета конкурса',
@@ -142,6 +150,7 @@ const LABELS = {
     en: 'Contest budget top-up fee',
     ar: 'عمولة شحن ميزانية المسابقة',
     es: 'Comisión por recargar el presupuesto de un concurso',
+    id: 'Komisi isi ulang budget kontes',
   },
   'store-fee': {
     ru: 'Комиссия с покупки в магазине',
@@ -149,6 +158,7 @@ const LABELS = {
     en: 'Store purchase fee',
     ar: 'عمولة الشراء من المتجر',
     es: 'Comisión por compra en la tienda',
+    id: 'Komisi pembelian di toko',
   },
   'withdrawal-fee': {
     ru: 'Комиссия за вывод баланса',
@@ -156,6 +166,7 @@ const LABELS = {
     en: 'Balance withdrawal fee',
     ar: 'عمولة سحب الرصيد',
     es: 'Comisión por retiro del saldo',
+    id: 'Potongan penarikan saldo',
   },
   'withdrawal-minimum': {
     ru: 'Минимальная заявка на вывод',
@@ -163,6 +174,7 @@ const LABELS = {
     en: 'Minimum withdrawal request',
     ar: 'الحد الأدنى لطلب السحب',
     es: 'Solicitud mínima de retiro',
+    id: 'Minimal permintaan penarikan',
   },
   'payout-rails': {
     ru: 'Способы выплаты',
@@ -170,6 +182,7 @@ const LABELS = {
     en: 'Payout rails',
     ar: 'طرق الدفع',
     es: 'Métodos de pago',
+    id: 'Cara pembayaran',
   },
   platforms: {
     ru: 'Площадки',
@@ -177,6 +190,7 @@ const LABELS = {
     en: 'Platforms',
     ar: 'المنصات',
     es: 'Plataformas',
+    id: 'Platform',
   },
   geography: {
     ru: 'География выплат',
@@ -184,6 +198,7 @@ const LABELS = {
     en: 'Geography of payouts',
     ar: 'جغرافيا الدفع',
     es: 'Geografía de los pagos',
+    id: 'Negara penerima bayaran',
   },
 }
 
@@ -199,7 +214,7 @@ export { LABELS }
 // Spanish tree do, and names the currency: a bare `$` reads as the local peso in Mexico, Argentina,
 // Colombia or Chile. Every other tree keeps the bare `$` and the point.
 const dollar = (locale) => (locale === 'es' ? 'US$' : '$')
-const decimals = (text, locale) => (locale === 'es' ? text.replace('.', ',') : text)
+const decimals = (text, locale) => (locale === 'es' || locale === 'id' ? text.replace('.', ',') : text)
 const money = (value, locale) => `${dollar(locale)}${Number.isInteger(value) ? value : decimals(value.toFixed(2), locale)}`
 /** A rate is always printed with cents: "$1.00–$2.00" reads as money, "$1–$2" as a guess. */
 const rate = (value, locale) => `${dollar(locale)}${decimals(value.toFixed(2), locale)}`
@@ -209,7 +224,7 @@ const rate = (value, locale) => `${dollar(locale)}${decimals(value.toFixed(2), l
 // ranges next to it. Spanish follows its own norm, the application's `es-ES`: four digits bare
 // ("1000 vistas"), a point from five ("10.000 vistas").
 const group = (value, locale) =>
-  locale === 'en' || locale === 'ar' ? value.toLocaleString('en-US') : locale === 'es' ? value.toLocaleString('es-ES') : String(value)
+  locale === 'en' || locale === 'ar' ? value.toLocaleString('en-US') : locale === 'es' ? value.toLocaleString('es-ES') : locale === 'id' ? value.toLocaleString('id-ID') : String(value)
 const views = (value, locale) =>
   ({
     ru: `${group(value, 'ru')} просмотров`,
@@ -217,12 +232,13 @@ const views = (value, locale) =>
     en: `${group(value, 'en')} views`,
     ar: `${group(value, 'ar')} مشاهدة`,
     es: `${group(value, 'es')} vistas`,
+    id: `${group(value, 'id')} views`,
   })[locale]
 
 const dateOf = (isoTimestamp) => isoTimestamp.slice(0, 10)
 const DAY_MS = 86_400_000
 
-const percentText = (value) => ({ ru: `${value}%`, uk: `${value}%`, en: `${value}%`, ar: `${value}%`, es: `${value}%` })
+const percentText = (value) => ({ ru: `${value}%`, uk: `${value}%`, en: `${value}%`, ar: `${value}%`, es: `${value}%`, id: `${value}%` })
 
 // ---------------------------------------------------------------------------
 // Inputs.
@@ -318,6 +334,7 @@ export function buildFacts({ truth, intent, snapshot, now }) {
           en: `set by the task; ${range} per 1,000 views is the dated product target, not a live offer`,
           ar: `تحدده المهمة؛ ${range} لكل 1,000 مشاهدة هدف المنتج في التاريخ المذكور، وليس عرضًا متاحًا الآن`,
           es: `la fija la tarea; ${range} por cada 1000 vistas es el objetivo del producto en la fecha indicada, no una oferta vigente`,
+          id: `ditentukan oleh tugas; ${range} per 1.000 views adalah target produk pada tanggal yang tertulis, bukan tawaran yang sedang berlaku`,
         }
         const reviewedText = {
           ru: `ставку задаёт задание; ${range} за 1000 просмотров — исторический проверенный диапазон на указанную дату, не текущий оффер`,
@@ -325,6 +342,7 @@ export function buildFacts({ truth, intent, snapshot, now }) {
           en: `set by the task; ${range} per 1,000 views is the dated reviewed band, not a live offer`,
           ar: `تحدده المهمة؛ ${range} لكل 1,000 مشاهدة نطاق تمت مراجعته في التاريخ المذكور، وليس عرضًا متاحًا الآن`,
           es: `la fija la tarea; ${range} por cada 1000 vistas es la franja revisada en la fecha indicada, no una oferta vigente`,
+          id: `ditentukan oleh tugas; ${range} per 1.000 views adalah kisaran yang ditinjau pada tanggal yang tertulis, bukan tawaran yang sedang berlaku`,
         }
         return (cpmTargeted ? targetText : reviewedText)[locale]
       }),
@@ -345,6 +363,7 @@ export function buildFacts({ truth, intent, snapshot, now }) {
         en: `set by the task; ${money(capBand.high, locale)} is the historical band's upper edge, not a universal cap`,
         ar: `تحدده المهمة؛ ${money(capBand.high, locale)} الحد الأعلى للنطاق التاريخي، وليس سقفًا موحّدًا`,
         es: `lo fija la tarea; ${money(capBand.high, locale)} es el límite superior de la franja histórica, no un tope universal`,
+        id: `ditentukan oleh tugas; ${money(capBand.high, locale)} adalah batas atas kisaran historis, bukan batas untuk semua tugas`,
       }[locale])),
       source: 'product-truth.json#ppv.stable.bands.maxPerWork.high',
       asOf: truthAsOf,
@@ -363,6 +382,7 @@ export function buildFacts({ truth, intent, snapshot, now }) {
         en: `set per task (system default ${views(threshold.value, 'en')})`,
         ar: `تحدده المهمة (الافتراضي في النظام ${views(threshold.value, 'ar')})`,
         es: `lo fija cada tarea (valor predeterminado del sistema: ${views(threshold.value, 'es')})`,
+        id: `ditentukan tiap tugas (bawaan sistem: ${views(threshold.value, 'id')})`,
       }[locale])),
       source: 'product-truth.json#ppv.stable.defaultMinimumViews.value',
       asOf: truthAsOf,
@@ -411,6 +431,7 @@ export function buildFacts({ truth, intent, snapshot, now }) {
               en: `no fee, request from ${minimum}`,
               ar: `دون عمولة، والطلب من ${minimum}`,
               es: `sin comisión, solicitud desde ${minimum}`,
+              id: `tanpa potongan, permintaan mulai ${minimum}`,
             }[locale]
           : {
               ru: `${fee.percent}% по умолчанию от суммы заявки, заявка от ${minimum}`,
@@ -418,6 +439,7 @@ export function buildFacts({ truth, intent, snapshot, now }) {
               en: `${fee.percent}% by default of the requested amount, request from ${minimum}`,
               ar: `${fee.percent}% افتراضيًا من المبلغ المطلوب، والطلب من ${minimum}`,
               es: `${fee.percent}% por defecto sobre el monto solicitado, solicitud desde ${minimum}`,
+              id: `${fee.percent}% secara bawaan dari jumlah yang diminta, permintaan mulai ${minimum}`,
             }[locale]
       }),
       source: fee.intentId ? `product-intent.json#${fee.intentId}` : 'product-truth.json#withdrawal.defaultCommissionPercent',
@@ -514,10 +536,10 @@ const cell = (value) => String(value).replaceAll('|', '\\|')
 // (`fact.source`). A file path and a JSON pointer mean nothing to a reader, so the table
 // names the kind of source instead and leaves the exact pointer to the JSON copy.
 export const SOURCE_LABELS = {
-  'product-truth.json': { ru: 'правила платформы', uk: 'правила платформи', en: 'platform rules', ar: 'قواعد المنصة', es: 'reglas de la plataforma' },
-  'product-intent.json': { ru: 'решение по продукту', uk: 'рішення щодо продукту', en: 'product decision', ar: 'قرار المنتج', es: 'decisión de producto' },
-  'gen-facts-json.mjs': { ru: 'условия заданий', uk: 'умови завдань', en: 'task terms', ar: 'شروط المهام', es: 'condiciones de las tareas' },
-  'contests-snapshot.json': { ru: 'живой каталог', uk: 'живий каталог', en: 'live catalogue', ar: 'قائمة المهام الحالية', es: 'catálogo actual' },
+  'product-truth.json': { ru: 'правила платформы', uk: 'правила платформи', en: 'platform rules', ar: 'قواعد المنصة', es: 'reglas de la plataforma', id: 'aturan platform' },
+  'product-intent.json': { ru: 'решение по продукту', uk: 'рішення щодо продукту', en: 'product decision', ar: 'قرار المنتج', es: 'decisión de producto', id: 'keputusan produk' },
+  'gen-facts-json.mjs': { ru: 'условия заданий', uk: 'умови завдань', en: 'task terms', ar: 'شروط المهام', es: 'condiciones de las tareas', id: 'syarat tugas' },
+  'contests-snapshot.json': { ru: 'живой каталог', uk: 'живий каталог', en: 'live catalogue', ar: 'قائمة المهام الحالية', es: 'catálogo actual', id: 'katalog saat ini' },
 }
 
 export function sourceLabel(source, locale) {

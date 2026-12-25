@@ -94,7 +94,7 @@ export const HEADING_ECHO_LIMIT = 3
 // пересказа, эха и капа волны, хотя в CAP_TOTAL считаются всё равно.
 const FLEET_HUBS = new Set(['earnings', 'brands', 'help', 'farm', 'tools', 'about'])
 const escapeRegExp = (text) => text.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&')
-/** Каталог локали внутри docs/: '' у корневой, `ua/`, `en/`, `ar/`, `es/` у остальных — как в `sourceFile`. */
+/** Каталог локали внутри docs/: '' у корневой, `ua/`, `en/`, `ar/`, `es/`, `id/` у остальных — как в `sourceFile`. */
 const localeDir = (axis) => (axis.vitepressKey === 'root' ? '' : `${axis.vitepressKey}/`)
 
 /** Гейтируемые каталоги: хабы флота в каждом ОБЪЯВЛЕННОМ дереве манифеста. Выводятся из реестра,

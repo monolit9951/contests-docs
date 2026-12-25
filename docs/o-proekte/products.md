@@ -1,8 +1,8 @@
 ---
 title: "DareBay Products — наши приложения и команда"
-description: "DareBay Products: наши приложения и команда. Откройте тестовую веб-версию Brolivo, напарника для смелого флирта, и узнайте о продукте."
+description: "DareBay Products: наши приложения и команда. Brolivo, напарник для смелого флирта, вышел для iPhone и Android."
 publisher: products
-provenance: { snapshot_date: 2026-10-12 }
+provenance: { snapshot_date: 2026-12-25 }
 ---
 
 # DareBay Products
@@ -13,7 +13,7 @@ DareBay Products — место для приложений, которые мы
 
 Начинаем с [Brolivo](/o-proekte/brolivo): напарника для смелого флирта между взрослыми. Скрин переписки или текст превращается в один ответ, который можно сделать смелее, подстроить под себя и скопировать. Подхватить шутку, показать симпатию или позвать на встречу становится проще.
 
-[Тестовая веб-версия Brolivo](https://brolivo.com/ru) уже доступна в браузере. На странице продукта есть примеры и описание возможностей. Мобильные приложения ещё не опубликованы в App Store и Google Play.
+Brolivo вышел для [iPhone](https://apps.apple.com/us/app/brolivo-vibe-check-replies/id6820898250) и [Android](https://play.google.com/store/apps/details?id=com.darebay.brolivo). На [странице продукта](/o-proekte/brolivo) есть примеры и описание возможностей. <!-- source: https://apps.apple.com/us/app/brolivo-vibe-check-replies/id6820898250 2026-12-25 --> <!-- source: https://play.google.com/store/apps/details?id=com.darebay.brolivo 2026-12-25 -->
 
 ## Одна команда, разные продукты
 

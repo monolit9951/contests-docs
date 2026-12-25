@@ -1,7 +1,7 @@
 ---
 title: "DareBay supported countries, task eligibility and payouts"
 description: "Can you use DareBay in your country? Check who can get paid, when a task requires viewers in a specific country and how to withdraw your earnings."
-provenance: { snapshot_date: "2026-12-18", source: "darebay-prod" }
+provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
 numbers_used: []
 seo: true
 ---
@@ -20,13 +20,15 @@ Before you start work, check that local rules allow you to take part and receive
 
 **“US viewers” describes where people watch the video.** A requirement for the creator to live in the US would need to say so separately.
 
-Suppose you live in Lagos and post in English. If a task ties the full rate to a share of views from the US, look at the viewer countries in your video analytics. The language of the video alone tells you nothing about that share. If the measured share falls short, the task may pay a lower rate.
+Take a real case. The [Brolivo texting-video task](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok), open until January 31, 2027, pays $0.70 per 1,000 views for TikTok videos in English and asks that at least 35% of the views come from the US, the UK or Canada. It sets no country of residence for the creator, so you can live in Lagos, Dhaka or Almaty and take it.
+
+What decides is the list of viewer countries in your own video analytics. An English voice or caption alone tells you nothing about that share. Check it on your last few videos before you start, and keep the screen: the organizer may ask for a screenshot.
 
 Here is how to check a real task before you record anything.
 
 1. Open a task in the [catalogue](/en/tasks) and check whether it still accepts submissions.
-2. Read the requirements for the account, language and platform. The [English-language Reels task](https://darebay.com/en/tasks/narezki-pod-angloyazychnyy-offer), for example, asks you to connect the posting account and put your task link in the first comment. It specifies no country of residence for the creator.
-3. For a task that pays per view, check which views count, when earnings start and whether there is a cap per video. Look for an audience requirement in the payment rules. Then follow the [submission steps](/en/help/submit-your-work).
+2. Read the requirements for the account, language and platform. The Brolivo task, for example, takes TikTok videos only and wants the caption to start with @brolivo_app.
+3. For a task that pays per view, check which views count, when earnings start and whether there is a cap per video. In the same task a video starts earning at 3,000 views, is then paid from the first view, and can earn up to $500. Then follow the [submission steps](/en/help/submit-your-work).
 
 ## How do I receive the money?
 

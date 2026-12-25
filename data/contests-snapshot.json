@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-18T13:16:12.036Z",
+  "fetchedAt": "2026-12-25T18:55:14.208Z",
   "source": {
     "endpoint": "https://darebay.com/api/contests",
     "params": {
@@ -12,19 +12,19 @@
     "openFilter": "status === 'ACTIVE' && acceptingWorks !== false"
   },
   "counts": {
-    "returned": 9,
-    "listed": 9,
+    "returned": 10,
+    "listed": 10,
     "open": 1,
     "openWithPayPerView": 1,
     "openUncapped": 0,
     "pagesFetched": 1
   },
   "ppv": {
-    "rateMin": 2,
-    "rateMax": 2,
+    "rateMin": 0.7,
+    "rateMax": 0.7,
     "capMax": 500,
     "viewThresholds": [
-      1
+      3000
     ]
   },
   "platforms": []

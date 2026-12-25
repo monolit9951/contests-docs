@@ -1,15 +1,17 @@
 ---
 title: "Brolivo: flirt bolder"
-description: "Your flirting wingman: turn a screenshot or text into one reply, make it bolder and find your next move. Open Brolivo’s test web version for adults 18+."
+description: "Your flirting wingman: turn a screenshot or text into one reply, make it bolder and find your next move. Get Brolivo for iPhone or Android. Adults only, 18+."
 publisher: brolivo
-provenance: { snapshot_date: 2026-10-12 }
+provenance: { snapshot_date: 2026-12-25 }
 ---
 
 # Brolivo: flirt bolder
 
 There is a spark in the conversation, but the right line is not coming to you. Brolivo helps you flirt back, handle a tease or ask them out. Add a screenshot or text and get one reply you can make your own.
 
-**[Open Brolivo’s test web version](https://brolivo.com/).** It works in your browser. Mobile apps are not yet published in the App Store or Google Play; links will appear here after publication.
+Get the app: **[Brolivo for iPhone](https://apps.apple.com/us/app/brolivo-vibe-check-replies/id6820898250)** or **[Brolivo for Android](https://play.google.com/store/apps/details?id=com.darebay.brolivo)**. It came out on December 8, 2026. The [Brolivo site](https://brolivo.com/) shows how it works. <!-- source: https://apps.apple.com/us/app/brolivo-vibe-check-replies/id6820898250 2026-12-25 --> <!-- source: https://play.google.com/store/apps/details?id=com.darebay.brolivo 2026-12-25 -->
+
+Making TikTok videos about Brolivo? Start with the [guide to texting-story videos](/en/tools/text-message-video-maker).
 
 ## Screenshot → reply → your next move {#how-it-works}
 

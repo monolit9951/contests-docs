@@ -1,14 +1,14 @@
 ---
 title: "Clipping platforms that pay in Russia, Ukraine and CIS (2026)"
 description: "Can a clipper in Russia, Ukraine or Kazakhstan get paid? DareBay pays across CIS, Klipni in Russia, Prime Oracles in ten CIS states; Vyro and Whop bar Russia."
-provenance: { snapshot_date: "2026-08-23", source: "darebay-prod" }
+provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_min_views_threshold_live, ppv_max_per_work_typical, ppv_max_per_work_band_high]
 seo: true
 landing: true
 sources: visible
 hero:
   kicker: "Payouts by country · 2026"
-  updated: "2026-09-25"
+  updated: "2026-12-25"
   lede: "Three platforms will pay into Russia and the CIS, two keep exclusion lists, and two never say either way. Long before the rate matters, that is the question: can the money reach you at all. Whop's sanctioned list shuts out Russia and Belarus, Vyro's list of countries it does not pay adds the whole of Ukraine, so here is what each platform's own pages state, country by country."
   secondary: "Country table"
   takeaways:
@@ -23,7 +23,7 @@ compare:
   ranked: false
   title: "Payout access and rails, platform by platform"
 method:
-  - "Country statements come from each platform's own sanctioned-country page, unsupported-country page, terms or FAQ, read on the date shown; 'not published' means the platform lists no countries anywhere on its public pages. Vyro, Whop, Prime Oracles and Vues were read again on 14 November 2026; Klipbait's site was paused that day, so its figures are those of 18 September 2026. On 14 November 2026 Klipni was read again too, Reach.cat's site carried a closure notice and every page of Clipping.io's site returned a \"Page not found\" error; Reach.cat and Clipping.io have left the table."
+  - "Country statements come from each platform's own sanctioned-country page, unsupported-country page, terms or FAQ, read on the date shown; 'not published' means the platform lists no countries anywhere on its public pages. Vyro, Whop, Prime Oracles and Vues were read again on 14 November 2026; Klipbait was read on 25 December 2026, after its site came back. On 14 November 2026 Klipni was read again too, Reach.cat's site carried a closure notice and every page of Clipping.io's site returned a \"Page not found\" error; Reach.cat and Clipping.io have left the table."
   - "Payout rails and minimums come from the same pages. DareBay's figures come from its own public pages."
 cta:
   title: "Your country is not on any list here"
@@ -40,9 +40,9 @@ The remaining September platform and payment snapshots below retain their dates.
 
 ## Country by country, in the platforms' own words
 
-| Country | Whop Content Rewards | Vyro | DareBay | Prime Oracles | Klipni | Klipbait, as read on 18 September 2026 | Clipping.net, Vues |
+| Country | Whop Content Rewards | Vyro | DareBay | Prime Oracles | Klipni | Klipbait | Clipping.net, Vues |
 |---|---|---|---|---|---|---|---|
-| Russia | excluded (sanctioned list) | excluded (unsupported list) | paid | paid | paid, self-employed status required | named in its site description, no terms published <!-- source: https://www.klipbait.com/ru 2026-09-18 -->; its Telegram channel says Russian cards are not supported <!-- source: https://t.me/s/klipbait 2026-11-14 -->; its site was paused on 14 November 2026 <!-- source: https://klipbait.com/ 2026-11-14 --> | no country list published |
+| Russia | excluded (sanctioned list) | excluded (unsupported list) | paid | paid | paid, self-employed status required | named, no terms published <!-- source: https://www.klipbait.com/ru 2026-12-25 -->; Russian cards are not supported <!-- source: https://t.me/s/klipbait 2026-12-25 --> | no country list published |
 | Belarus | excluded | excluded | paid | paid | no | named | no country list published |
 | Ukraine | on the payout list; six regions excluded (sanctioned list) | excluded | paid | not mentioned | no | named | no country list published |
 | Kazakhstan | on the payout list | not listed either way | paid | paid | no | named | no country list published |
@@ -50,7 +50,7 @@ The remaining September platform and payment snapshots below retain their dates.
 
 Whop's sanctioned-country page says creators in listed countries "can't register a Whop account, sell access passes, or receive payouts"<!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-11-14 -->. The list carries Russia and Belarus in full and, of Ukraine, "the following jurisdictions only": Crimea, Sevastopol, Donetsk, Luhansk, Zaporizhzhia and Kherson<!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-11-14 -->. Whop's payout setup page names Ukraine, Kazakhstan, Uzbekistan, Armenia, Georgia and Moldova among the 200+ countries it pays out to<!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-11-14 -->. The page lists Zaporizhzhia and Kherson by name without saying whether that means each whole region, so a clipper there should ask Whop's support first. Vyro's eligibility page lists 28 countries it "doesn't currently support payouts to": Russia, Belarus and Ukraine, the last with no regional qualifier, are on it, while Uzbekistan, Armenia, Georgia and Moldova, named on its earlier list, are not, and neither are Kazakhstan, Kyrgyzstan or Azerbaijan<!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-11-14 -->. Being off that list is not a payout: since 2 November 2026 Vyro has sent cash-outs to a Whop wallet<!-- source: https://vyro.com/changelog/more-ways-to-get-paid-with-whop 2026-11-14 -->, and before you can join a campaign Whop verifies your identity and requires a bank account in the country you select<!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-11-14 -->; a brand can also close a campaign to a region, which Vyro marks "Not available in your region"<!-- source: https://vyro.com/help/campaigns/why-am-i-not-seeing-any-campaigns 2026-11-14 -->. Prime Oracles' agreement, in its edition of 9 November 2026, lists tax statuses for Russia, Belarus, Kazakhstan, Uzbekistan, Kyrgyzstan, Armenia, Azerbaijan, Moldova, Tajikistan, Turkmenistan and other CIS states, and lets residents and nationals of the EU, the UK and the US take part as creators only <!-- source: https://www.primeoracles.com/terms-agreement 2026-11-14 -->; its AML policy of 1 June 2026 still says it does not serve them, so the two documents contradict each other <!-- source: https://www.primeoracles.com/aml-policy 2026-11-14 -->. Klipni's creator terms require Russian self-employed or sole-trader status for payouts. DareBay has no country list: only people on sanctions lists are barred<!-- source: https://darebay.com/en/legal/terms 2026-09-24 -->, so all of these countries are included, and its community is largest in the region.
 
-Klipbait's site was paused when this page was re-read: on 14 November 2026 every address on klipbait.com answered HTTP 402 with its host's "Deployment Paused" page, so none of its figures could be re-read and those on this page are as read on 18 September 2026 <!-- source: https://klipbait.com/ 2026-11-14 -->. On 18 September this Russian- and Ukrainian-language front end for Western campaigns described itself in Russian as "access to Western campaigns for creators from Russia, Belarus, Ukraine and Kazakhstan" with payouts in USDT <!-- source: https://www.klipbait.com/ru 2026-09-18 -->, and its blog added that where the creator lives does not matter, only where the audience does <!-- source: https://www.klipbait.com/ru/blog/whop-klipping-iz-rossii 2026-09-18 -->.
+Klipbait is a Russian- and Ukrainian-language front end for Western campaigns. Its site was down in November and works again: on 25 December 2026 it listed four campaigns at $1.70 to $2.00 per 1,000 views, with minimums of 400 to 2,000 views<!-- source: https://www.klipbait.com/ru 2026-12-25 -->. It still has no terms and doesn't name its operator. Our [Klipbait review](/zarabotok/klipbait-obzor) is in Russian.
 
 <LCompare />
 
@@ -62,7 +62,7 @@ Klipbait's site was paused when this page was re-read: on 14 November 2026 every
 
 **Klipni** pays in rubles to a bank card, but only through Russian self-employed (НПД) or sole-trader status registered in the app, with a 5% fee and no minimum. In practice that makes it Russia-only even though it does not publish a country list.
 
-**Klipbait**, when read on 18 September 2026, paid in USDT or to a card; for USDT you picked the network yourself, its blog calling TRC-20 the default for amounts this size, and a withdrawal could be requested once the balance reached $20.00 <!-- source: https://www.klipbait.com/ru/blog/kak-vyvesti-dengi-za-klipping-iz-rossii 2026-09-18 -->. Its Telegram channel, whose last post is dated 26 September 2026, names the same two methods and adds that Russian cards are not supported <!-- source: https://t.me/s/klipbait 2026-11-14 -->, which left a clipper in Russia with USDT. It promised no date: the money waited until the brand behind each campaign settled, usually a few days and sometimes longer by its Russian FAQ <!-- source: https://www.klipbait.com/ru 2026-09-18 -->, and only views from tier-1 countries such as the US, the UK, Germany, France, Canada and Australia were paid <!-- source: https://www.klipbait.com/ru/blog/whop-klipping-iz-rossii 2026-09-18 -->. It published no terms of service, no privacy policy and no operator name: its sitemap listed landing pages and a blog only <!-- source: https://www.klipbait.com/sitemap.xml 2026-09-18 -->, and support was a Telegram chat. With the site paused on 14 November 2026, none of this is a live offer.
+**Klipbait** pays in USDT or to a card, but not to a Russian one<!-- source: https://t.me/s/klipbait 2026-12-25 -->. You can ask for a payout from $20<!-- source: https://www.klipbait.com/ru/blog/kak-vyvesti-dengi-za-klipping-iz-rossii 2026-12-25 -->. It promises no date: the money waits until the brand settles the campaign. In September its blog said that only views from countries such as the US, the UK, Germany, France, Canada and Australia are paid<!-- source: https://www.klipbait.com/ru/blog/whop-klipping-iz-rossii 2026-09-18 -->. We found no creator who says they were paid.
 
 **Clipping.net** pays by PayPal or USDC/USDT on Ethereum and requires legal residence "in the territories where we operate"<!-- source: https://clipping.net/policies/clipper-terms-and-conditions 2026-09-24 -->, without naming them. **Vues** currently advertises bank or USDC through Stripe depending on country; the other methods its terms let a brand enable need confirmation for the actual campaign.<!-- source: https://vues.app/ios 2026-11-14 --><!-- source: https://vues.app/terms 2026-11-14 --> Treat both as "ask first".
 

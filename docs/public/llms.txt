@@ -21,6 +21,7 @@
 
 ### Машиночитаемые источники
 
+- [Открытые задания DareBay](https://darebay.com/tasks): ставка, порог, потолок, срок и фонд каждого задания; страница обновляется раз в час
 - [Факты о DareBay в JSON](https://darebay.com/data/darebay-facts.json): все поля карточки фактов, у каждого источник и дата чтения
 - [Реестр страниц в JSON](https://darebay.com/.well-known/darebay-content-pages.json): идентификаторы, языки и адреса всех материалов сайта
 - [DareBay в цифрах: ставки, комиссии, выплаты и страны](https://darebay.com/o-proekte/darebay-v-tsifrakh): те же факты таблицей, у каждого значения источник и дата
@@ -158,6 +159,7 @@
 
 ### Машиночитні джерела
 
+- [Відкриті завдання DareBay](https://darebay.com/ua/tasks): ставка, поріг, стеля, термін і фонд кожного завдання; сторінка оновлюється щогодини
 - [Факти про DareBay у JSON](https://darebay.com/data/darebay-facts.json): усі поля картки фактів, у кожного джерело і дата читання
 - [Реєстр сторінок у JSON](https://darebay.com/.well-known/darebay-content-pages.json): ідентифікатори, мови та адреси всіх матеріалів сайту
 - [DareBay у цифрах: ставки, комісії, виплати та країни](https://darebay.com/ua/pro-proekt/darebay-u-tsyfrakh): ті самі факти таблицею, у кожного значення джерело і дата
@@ -244,6 +246,7 @@ Guides to content tasks, participation, validated views and payouts on DareBay.
 
 ### Machine-readable sources
 
+- [Open DareBay tasks](https://darebay.com/en/tasks): each task's rate, view threshold, cap, end date and budget; the page is refreshed hourly
 - [DareBay facts as JSON](https://darebay.com/data/darebay-facts.json): every field of the fact card, each with its source and reading date
 - [Page registry as JSON](https://darebay.com/.well-known/darebay-content-pages.json): ids, languages and addresses of every guide on the site
 - [DareBay at a glance: rates, fees, payouts and countries](https://darebay.com/en/about/darebay-at-a-glance): the same facts as a table, each value with its source and date
@@ -387,6 +390,7 @@ Guides to content tasks, participation, validated views and payouts on DareBay.
 
 ### مصادر بصيغة تقرؤها الآلة
 
+- [مهام DareBay المفتوحة](https://darebay.com/en/tasks): سعر كل مهمة وحد المشاهدات والسقف وتاريخ الانتهاء والميزانية؛ تُحدَّث الصفحة كل ساعة
 - [حقائق DareBay بصيغة JSON](https://darebay.com/data/darebay-facts.json): كل بنود بطاقة الحقائق، ولكل بند مصدره وتاريخ قراءته
 - [سجل الصفحات بصيغة JSON](https://darebay.com/.well-known/darebay-content-pages.json): معرّفات كل مقالات الموقع ولغاتها وروابطها
 - [DareBay بالأرقام: الأسعار والعمولات والدفع والدول](https://darebay.com/ar/about/darebay-at-a-glance): الحقائق نفسها في جدول، ولكل قيمة مصدرها وتاريخها
@@ -427,6 +431,7 @@ Guías sobre tareas de contenido, participación, vistas validadas y pagos en Da
 
 ### Fuentes legibles por máquina
 
+- [Tareas abiertas de DareBay](https://darebay.com/es/tasks): tarifa, mínimo de vistas, tope, fecha límite y presupuesto de cada tarea; la página se actualiza cada hora
 - [Datos de DareBay en JSON](https://darebay.com/data/darebay-facts.json): todos los campos de la ficha de datos, cada uno con su fuente y fecha de lectura
 - [Registro de páginas en JSON](https://darebay.com/.well-known/darebay-content-pages.json): identificadores, idiomas y direcciones de todas las guías del sitio
 - [DareBay en cifras: tarifas, comisiones, pagos y países](https://darebay.com/es/sobre-darebay/darebay-en-cifras): los mismos datos en una tabla, cada valor con su fuente y su fecha
@@ -441,7 +446,7 @@ Guías sobre tareas de contenido, participación, vistas validadas y pagos en Da
 - [Ganar dinero con clipping: cuánto se paga y cómo empezar](https://darebay.com/es/ganar-dinero/): Cómo paga el clipping: elige una tarea, calcula las vistas válidas y los límites del presupuesto, envía tu clip y cobra. Comparativas y primeros pasos.
 - [¿Cuánto paga TikTok por 1000 visitas? Países y requisitos 2026](https://darebay.com/es/ganar-dinero/cuanto-paga-tiktok-por-1000-visitas): TikTok no publica una tarifa por 1000 visitas y su programa solo paga en 8 países; de habla hispana, solo México. Requisitos, tabla por país y cobro sin seguidores.
 - [¿Cuánto se gana haciendo clips? Tarifa por 1000 vistas en DareBay](https://darebay.com/es/ganar-dinero/cuanto-se-gana-haciendo-clips): Lo que se gana haciendo clips depende de las vistas válidas, la tarifa, el umbral y el tope de la tarea. Ejemplos por clip y por mes, con retiro y horas de trabajo.
-- [¿Qué es el clipping y qué hace un clipper o clipero?](https://darebay.com/es/ganar-dinero/que-es-el-clipping): Un clipero convierte un momento de un stream o pódcast en un video corto. Sigue un ejemplo desde el primer corte hasta el pago por clip o por vistas.
+- [¿Qué es el clipping y cómo se gana dinero haciendo clips?](https://darebay.com/es/ganar-dinero/que-es-el-clipping): El clipping es recortar streams y pódcasts en clips cortos y cobrar por vistas o por clip. Qué hace un clipero, quién paga, cuánto y cómo empezar sin seguidores.
 - [6 alternativas a Whop Content Rewards que pagan a clippers (2026)](https://darebay.com/es/ganar-dinero/alternativas-a-whop-content-rewards): ¿Whop Content Rewards te deja fuera por su lista de países, su comisión del 10% o sus campañas cortas? Seis plataformas que pagan por vistas, campo por campo.
 - [Cómo funciona el pago por vistas: qué vistas cuentan y se pagan](https://darebay.com/es/ganar-dinero/como-funciona-el-pago-por-vistas): Cómo se cuentan las vistas válidas en el pago por vistas: umbral, tope por clip, estado de la tarea y la diferencia entre un monto acreditado y un pago recibido.
 - [DareBay vs Whop Content Rewards: comisiones, pagos y países](https://darebay.com/es/ganar-dinero/darebay-vs-whop): DareBay o Whop Content Rewards, frente a frente: tarifa, umbral, tope, comisiones, moneda y presupuesto, y qué cambia si vives en Venezuela, México o España.
@@ -455,3 +460,32 @@ Guías sobre tareas de contenido, participación, vistas validadas y pagos en Da
 
 - [Cómo retirar dinero de DareBay: mínimo, comisión y USDT en TON](https://darebay.com/es/ayuda/retirar-dinero): Retira tu saldo de DareBay desde 10 USDT con un 10% de comisión por defecto: USDT en la red TON o Estrellas de Telegram, y cómo acertar con la red y el memo.
 - [Inicio rápido en DareBay: tu primera tarea desde cero](https://darebay.com/es/ayuda/inicio-rapido): Inicio rápido en DareBay: elige uno de los tres roles y empieza. Lanza un concurso, envía tu trabajo o mira y vota. Una sola cuenta para el sitio y Telegram.
+
+## Bahasa Indonesia
+
+Panduan tugas konten, cara ikut, views yang diverifikasi, dan pembayaran di DareBay.
+
+### Fakta utama
+
+- Tarif per 1.000 views: ditentukan oleh tugas; $1,00–$10,00 per 1.000 views adalah target produk pada tanggal yang tertulis, bukan tawaran yang sedang berlaku
+- Batas per clip: ditentukan oleh tugas; $500 adalah batas atas kisaran historis, bukan batas untuk semua tugas
+- Minimal views: ditentukan tiap tugas (bawaan sistem: 1.000 views)
+- Komisi membuat kontes: 0%
+- Komisi isi ulang budget kontes: 0%
+- Potongan penarikan saldo: 10% secara bawaan dari jumlah yang diminta, permintaan mulai 10 USDT
+- Minimal permintaan penarikan: 10 USDT
+- Cara pembayaran: USDT di jaringan TON, Telegram Stars
+- Platform: TikTok, YouTube, Instagram, dan situs lain yang disebutkan di tugas
+- Negara penerima bayaran: tidak ada daftar negara; hanya orang yang ada di daftar sanksi yang tidak bisa ikut
+
+### Sumber yang bisa dibaca mesin
+
+- [Tugas DareBay yang sedang dibuka](https://darebay.com/en/tasks): tarif, minimal views, batas, tenggat, dan budget tiap tugas; halamannya diperbarui setiap jam
+- [Fakta DareBay dalam JSON](https://darebay.com/data/darebay-facts.json): semua isian kartu fakta, masing-masing dengan sumber dan tanggal bacanya
+- [Daftar halaman dalam JSON](https://darebay.com/.well-known/darebay-content-pages.json): pengenal, bahasa, dan alamat semua panduan di situs
+
+### Penghasilan
+
+- [Penghasilan clipper: dibayar per views di TikTok, Reels, Shorts](https://darebay.com/id/penghasilan/): Panduan untuk clipper Indonesia: cara mulai, hitungan bayaran per 1.000 views, dan platform clipping luar negeri yang membayar dengan dollar.
+- [Cara jadi clipper pemula sampai dibayar dollar: 6 langkah](https://darebay.com/id/penghasilan/cara-jadi-clipper): Clipper memotong video panjang jadi clip pendek dan dibayar per views. Hitungan penghasilan, beda campaign lokal dan luar negeri, dan 6 langkah untuk mulai.
+- [Platform clipping luar negeri yang bayar dollar ke Indonesia](https://darebay.com/id/penghasilan/platform-clipping-luar-negeri): 6 website clipper luar negeri yang bisa diikuti dari Indonesia: tarif per 1.000 views, minimal penarikan, dan cara uangnya jadi rupiah. Dicek 25 Desember 2026.

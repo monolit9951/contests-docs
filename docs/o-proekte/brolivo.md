@@ -1,15 +1,17 @@
 ---
 title: "Brolivo: флиртуй смелее"
-description: "Твой напарник во флирте: скрин или текст, один ответ, больше смелости и следующий шаг к встрече. Открой тестовую веб-версию Brolivo для взрослых 18+."
+description: "Твой напарник во флирте: скрин или текст, один ответ, больше смелости и следующий шаг к встрече. Приложение Brolivo для iPhone и Android, 18+."
 publisher: brolivo
-provenance: { snapshot_date: 2026-10-12 }
+provenance: { snapshot_date: 2026-12-25 }
 ---
 
 # Brolivo: флиртуй смелее
 
 Искра в переписке есть, а подходящая реплика никак не приходит? Brolivo помогает подхватить флирт, ответить на подкол или прямо позвать на встречу. Добавь скрин или текст и получи один ответ, который можно подстроить под себя.
 
-**[Открыть тестовую веб-версию Brolivo](https://brolivo.com/ru).** Она работает в браузере. Мобильные приложения ещё не опубликованы в App Store и Google Play; ссылки добавим после публикации.
+Скачай приложение: **[Brolivo для iPhone](https://apps.apple.com/us/app/brolivo-vibe-check-replies/id6820898250)** или **[Brolivo для Android](https://play.google.com/store/apps/details?id=com.darebay.brolivo)**. Оно вышло 8 декабря 2026 года, в российском App Store его нет. Как всё работает, показано на [сайте Brolivo](https://brolivo.com/ru). <!-- source: https://apps.apple.com/us/app/brolivo-vibe-check-replies/id6820898250 2026-12-25 --> <!-- source: https://play.google.com/store/apps/details?id=com.darebay.brolivo 2026-12-25 -->
+
+Хочешь снимать ролики о Brolivo для TikTok? Начни с гайда [как сделать видео с перепиской](/instrumenty/video-s-perepiskoy).
 
 ## Скрин → ответ → твой ход {#how-it-works}
 

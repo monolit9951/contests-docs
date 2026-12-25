@@ -149,8 +149,13 @@ describe('dollar amounts in the calculators', () => {
     expect(formatDollars(500, 'es', false)).toBe('US$500,00')
   })
 
+  it('keep the bare $ with Indonesian digits on an Indonesian page', () => {
+    expect(formatDollars(12500.5, 'id')).toBe('$12.500,50')
+    expect(formatDollars(500, 'id', false)).toBe('$500,00')
+  })
+
   it('keep the bare $ and English digits in every other tree', () => {
-    for (const language of KNOWN_LOCALES.filter((known) => known !== 'es')) {
+    for (const language of KNOWN_LOCALES.filter((known) => known !== 'es' && known !== 'id')) {
       expect(formatDollars(1234.5, language), language).toBe('$1,234.50')
       expect(formatDollars(1234.5, language, false), language).toBe('$1234.50')
     }
@@ -193,13 +198,15 @@ describe('the Organization node publishes its documented support contact', () =>
 
 describe('product links of a tree lead into the application tree it is sent to', () => {
   // Spanish has an application tree of its own (2026-10-29): its buttons open `/es`, not English.
-  it('sends Arabic readers to the English application, every other tree to its own', () => {
+  // Indonesian (2026-12-25) has docs only, like Arabic.
+  it('sends Arabic and Indonesian readers to the English application, every other tree to its own', () => {
     const expected: Record<Locale, string> = {
       ru: 'https://darebay.com',
       uk: 'https://darebay.com/ua',
       en: 'https://darebay.com/en',
       ar: 'https://darebay.com/en',
       es: 'https://darebay.com/es',
+      id: 'https://darebay.com/en',
     }
     for (const language of KNOWN_LOCALES) {
       expect(productUrlForLocale(language)).toBe(language === 'ru' ? 'https://darebay.com/' : expected[language])

@@ -73,7 +73,7 @@ export const isCtaKey = (value: unknown): value is CtaKey => typeof value === 's
 /** The creators' chat of the Russian-speaking community, «DareBay · Нарезчики». */
 export const TELEGRAM_CHAT = 'https://t.me/darebaycreatorschat'
 /** The community platform of each language, as `CHROME_COPY[locale].community.platform` declares it. */
-export const COMMUNITY_PLATFORM: Record<Locale, CommunityPlatform> = { ru: 'telegram', uk: 'telegram', en: 'discord', ar: 'discord', es: 'discord' }
+export const COMMUNITY_PLATFORM: Record<Locale, CommunityPlatform> = { ru: 'telegram', uk: 'telegram', en: 'discord', ar: 'discord', es: 'discord', id: 'discord' }
 /** The room the `community` key opens, per platform: the Telegram chat or the Discord server. */
 export const COMMUNITY_ROOM: Record<CommunityPlatform, string> = { telegram: TELEGRAM_CHAT, discord: DISCORD }
 /** The query that opens the application's registration dialog over the page it names. */

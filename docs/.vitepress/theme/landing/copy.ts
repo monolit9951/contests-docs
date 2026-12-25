@@ -192,6 +192,30 @@ const columns = {
     indonesia: 'Paga en Indonesia',
     philippines: 'Paga en Filipinas',
   },
+  // Figures in Indonesian style (1.000 and 0,70), as local clipping boards print them.
+  id: {
+    cpm: '$ per 1.000 views',
+    rate: 'Tarif per 1.000 views',
+    threshold: 'Minimal views',
+    cap: 'Batas per clip',
+    fee: 'Potongan dari bayaran',
+    minPayout: 'Minimal penarikan',
+    payoutMethods: 'Cara pembayaran',
+    payoutSpeed: 'Kecepatan pembayaran',
+    cis: 'Membayar ke Rusia / CIS',
+    followers: 'Syarat followers',
+    escrow: 'Budget dikunci di awal',
+    networks: 'Platform yang dihitung',
+    verification: 'Verifikasi views',
+    india: 'Membayar ke India',
+    pakistan: 'Membayar ke Pakistan',
+    bangladesh: 'Membayar ke Bangladesh',
+    nigeria: 'Membayar ke Nigeria',
+    kenya: 'Membayar ke Kenya',
+    mena: 'Membayar ke Mesir / negara Arab',
+    indonesia: 'Membayar ke Indonesia',
+    philippines: 'Membayar ke Filipina',
+  },
 }
 
 export const LANDING_COPY: Record<Locale, LandingCopy> = {
@@ -495,6 +519,68 @@ export const LANDING_COPY: Record<Locale, LandingCopy> = {
     setupItems: 'Qué incluye',
     setupPrepare: 'Qué preparar',
   },
+  // Indonesian, addressed with «kamu», with the English trade words clippers there use themselves:
+  // clip, clipper, campaign, views. Task is tugas, rate tarif, view threshold minimal views, cap
+  // batas per clip, withdrawal penarikan, wallet balance saldo. The product buttons open the English
+  // interface (`appLocaleOf` in the registry), and both CTA ledes say so.
+  id: {
+    updated: 'Diperbarui',
+    snapshotDate: 'Tanggal sumber',
+    byline: 'Oleh',
+    snapshotNote: 'Angka platform lain diambil dari halaman publik mereka sendiri pada tanggal yang tertulis.',
+    keyTakeaways: 'Intinya',
+    compareTitle: 'Perbandingan berdampingan',
+    compareNote: 'Klik kolom untuk mengurutkan. Angka dalam kurung membuka halaman sumbernya, dengan nomor yang sama untuk platform itu di «Cara perbandingan ini dibuat».',
+    platform: 'Platform',
+    us: 'DareBay',
+    bestFor: 'Cocok untuk',
+    pros: 'Kelebihan',
+    cons: 'Yang perlu diperhatikan',
+    sources: 'Sumber',
+    review: 'Ulasan {name} →',
+    notPublished: 'tidak dipublikasikan',
+    methodTitle: 'Cara perbandingan ini dibuat',
+    calcTitle: 'Contoh hitungan satu clip di DareBay',
+    calcViews: 'Views yang dihitung dari satu clip',
+    calcRate: 'Tarif per 1.000 views',
+    calcScenario: 'Asumsi contoh: tarif, minimal views, dan batasnya ada di bawah. Bandingkan dengan syarat tugas yang kamu pilih.',
+    calcSimpleScenario: 'Hitungan kotor sebagai contoh, memakai tarif dan batas yang tertulis. Baca kartu tugasnya: views yang sah, minimal views, persetujuan, dan potongan penarikan mengubah jumlah yang kamu terima.',
+    calcCap: 'Batas per clip',
+    calcOut: 'Hasil contoh sebelum potongan penarikan',
+    calcNote: 'Rumus: tarif × views ÷ 1.000, tidak pernah melebihi batas. Tiap tugas menetapkan tarifnya dan, kalau ada, batasnya.',
+    ctaTitle: 'Ambil tugas dan dibayar per views',
+    ctaLede: 'Tanpa syarat followers dan tanpa seleksi. Pada tugas yang didanai di platform, budget dikunci sebelum kamu mulai dan views dihitung secara independen. Situsnya berbahasa Inggris.',
+    ctaPrimary: 'Lihat semua tugas →',
+    bizCtaTitle: 'Kreator membuat clip, kamu membayar per views',
+    bizCtaLede: 'Kamu menentukan tarif, minimal views, dan batas per clip sebelum peluncuran, dan budget hanya terpakai untuk views dari clip yang lolos minimal. Ada pertanyaan sebelum mulai? Tulis ke pendiri lewat Telegram (dalam bahasa Inggris).',
+    bizCtaPrimary: 'Diskusikan peluncuran →',
+    bizCtaSecondary: 'Tulis ke pendiri',
+    columns: columns.id,
+    cis: { yes: 'ya', no: 'tidak', partial: 'sebagian', unknown: 'tidak disebutkan' },
+    footerHome: 'darebay.com',
+    related: 'Lainnya di bagian ini',
+    hubAll: 'Semua halaman',
+    calcProTitle: 'Kalkulator penghasilan clipper',
+    calcClipsPerWeek: 'Clip per minggu',
+    calcPerClip: 'Per clip',
+    calcPerWeek: 'Per minggu',
+    calcPerMonth: 'Per bulan, empat minggu',
+    calcNet: 'Bersih setelah potongan penarikan {fee}%',
+    calcThresholdNote: 'Di bawah {threshold} views, clip tidak menghasilkan apa pun; setelah lewat, semua views dihitung sejak yang pertama.',
+    calcCapped: 'sudah mencapai batas',
+    calcMinPayout: 'Penarikan minimal {min} USDT',
+    budgetTitle: 'Kalkulator budget campaign',
+    budgetBudget: 'Budget, USDT',
+    budgetViews: 'Views berbayar yang didapat dari budget ini',
+    budgetClips: 'Jumlah clip di batas maksimal untuk menghabiskan semuanya',
+    budgetCpm: 'Biaya per 1.000 views',
+    budgetNote: 'Komisi kontes 0%: seluruh budget untuk kreator. Peluncuran gratis; pada kontes yang didanai di platform, budget dikunci sebelum mulai.',
+    glossaryTitle: 'Istilah',
+    actions: { signup: 'Mulai di DareBay →', teams: 'Untuk tim →', traffic: 'Untuk mitra trafik →', store: 'Toko DareBay →', community: 'Gabung Discord kami' },
+    more: 'Selengkapnya →',
+    setupItems: 'Yang termasuk',
+    setupPrepare: 'Yang perlu disiapkan',
+  },
 }
 
 /**
@@ -512,6 +598,7 @@ export const NUMBER_LOCALE: Record<Locale, string> = {
   en: 'en-US',
   ar: 'ar-u-nu-latn',
   es: 'es-ES',
+  id: 'id-ID',
 }
 
 /**
@@ -519,11 +606,12 @@ export const NUMBER_LOCALE: Record<Locale, string> = {
  * English digits it always had — grouped (`$1,000.00`) or, for the one-clip calculator, plain
  * (`$1000.00`) — except Spanish: a bare `$` reads as the local peso in Mexico, Argentina, Colombia
  * or Chile, so a Spanish page writes `US$` and its own number style (`US$1000,00`, `US$10.000,00`),
- * as its prose and the comparison data do (coordinator rule, 2026-10-29).
+ * as its prose and the comparison data do (coordinator rule, 2026-10-29). Indonesian keeps the bare
+ * `$` its clippers write and takes its own number style (`$1.000,00`).
  */
 export const formatDollars = (amount: number, locale: Locale, grouped = true): string =>
-  locale === 'es'
-    ? `US$${amount.toLocaleString(NUMBER_LOCALE.es, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`
+  locale === 'es' || locale === 'id'
+    ? `${locale === 'es' ? 'US$' : '$'}${amount.toLocaleString(NUMBER_LOCALE[locale], { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`
     : `$${grouped ? amount.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : amount.toFixed(2)}`
 
 /**

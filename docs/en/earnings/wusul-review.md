@@ -1,22 +1,22 @@
 ---
 title: "Is Wusul legit? Instapay, closed campaigns, draft terms"
-description: "Wusul lists three campaigns and all three are closed. Who runs it, the 1,000-view floor, Instapay in EGP, and five legal pages marked as drafts."
+description: "Wusul's board showed 0 campaigns on 25 December 2026. Who runs it, the 1,000-view minimum, Instapay in EGP, and legal pages still marked as drafts."
 provenance: { snapshot_date: "2026-09-19", source: "darebay-prod" }
 numbers_used: []
 seo: true
 landing: true
 sources: visible
 hero:
-  updated: "2026-10-12"
-  kicker: "Platform review · 2026"
-  lede: "Wusul writes down most of what a clipper needs — a rate per 1,000 verified views, a 1,000-view floor, three payout rails and payment within 30 days of a campaign closing — in clipper terms that, like its four other legal pages, carry the line \"Template — pending legal review\" and a contact address the page itself calls a placeholder. Its campaign board says \"3 campaigns available\" above three cards marked Closed. The board and main terms were rechecked on 12 October 2026; the remaining September observations are dated below: what is published, what is not, and the checks you can run before the first clip."
+  updated: "2026-12-25"
+  kicker: "Platform review · Wusul"
+  lede: "Wusul is a clipping site for Egypt and other Arab countries. On 25 December 2026 its board showed 0 campaigns, so there was nothing to earn on. It names a company in Estonia and promises payouts through Instapay, PayPal or USDT, but its clipper terms are still marked as a template that no lawyer has reviewed. We opened no account and tested no payout. The board, the clipper terms and the about page were read again on 25 December; older observations carry their own dates."
   secondary: "See the board"
   secondaryHref: "#the-board-on-19-september-2026"
   takeaways:
     - "<b>Estonia on the terms, blanks everywhere else.</b> Camaran Group OÜ under Estonian law and Estonian courts, with no registration number, address, founding year or named person anywhere on the site."
     - "<b>Five legal pages are marked as drafts and none carries a date.</b> Terms, clipper terms, privacy, cookie policy and acceptable use all give legal@wusul.example, which those same pages label a placeholder."
     - "<b>Who holds the money is not published.</b> The word escrow appears nowhere, no payment provider is listed, and the terms never say whether the brand or Camaran Group OÜ owes you a payout."
-    - "<b>No campaign was open on 19 September 2026.</b> Three cards at $150, $125 and $90 per 100,000 views all read Closed with 0 days left and 79%, 68% and 18% of budget unspent; the leaderboard is empty."
+    - "<b>There is nothing to join.</b> In September and October the board held three cards, all closed. On 25 December 2026 it showed none."
 method:
   - "Everything here about Wusul was read on 19 September 2026 from its own public pages: the home page, the campaign board, the clipper and brand pages, the leaderboard, the contact page, all five legal pages, the comparison pages and the blog, in the English and Arabic locales. Each page was fetched as raw HTML and read with the scripts stripped out, so every quotation is text the page displays."
   - "Wusul serves the whole application's interface strings inside every public page, including screens that live behind /dashboard, a path its robots.txt disallows. None of those strings is quoted here, even where they contradict the marketing; where a published equivalent exists, the published one is used instead."
@@ -25,11 +25,11 @@ cta:
   title: "Task rate and cap printed before you start"
   lede: "DareBay tasks pay a rate set by each task per 1,000 eligible views, and the per-task cap, when used; there is no country list, no follower minimum and no application. Nothing is taken out of a task payout, and the only fee is 10% (default) of what you withdraw: request a withdrawal from 10 USDT and the platform does the rest. A balance leaves as USDT on the TON network, or you receive the payout in Telegram Stars; where the law closes crypto, as in Egypt, Algeria and Iraq, check the local rules before cashing out USDT."
 ---
-## Campaigns rechecked 12 October: a rate is not an open offer
+## Campaigns on 25 December 2026: none
 
-The [public board](https://www.wusulclips.com/en/campaigns) still shows three cards, all marked **Closed** with zero days left: Rasid App $150 per 100,000 views, Noor Beverages $125 and Khatwa Footwear $90. They convert to $1.50, $1.25 and $0.90 per 1,000 respectively, but none is an open campaign in this public snapshot. The headline saying three available campaigns and a remaining-budget percentage do not override the Closed status. <!-- source: https://www.wusulclips.com/en/campaigns 2026-10-12 -->
+The [public board](https://www.wusulclips.com/en/campaigns) says "0 campaigns available". <!-- source: https://www.wusulclips.com/en/campaigns 2026-12-25 --> In October it still showed three cards, all marked **Closed**: Rasid App at $150 per 100,000 views, Noor Beverages at $125 and Khatwa Footwear at $90. That's $1.50, $1.25 and $0.90 per 1,000. <!-- source: https://www.wusulclips.com/en/campaigns 2026-10-12 -->
 
-Its [clipper terms](https://www.wusulclips.com/en/clipper-terms) still carry the legal-template warning and placeholder contact. They describe a 1,000-view minimum and manual review, but a draft rule plus a closed card cannot establish a current earning opportunity. Ask for the active campaign URL and confirmation of payout method and deadline before making content for a Wusul brief. <!-- source: https://www.wusulclips.com/en/clipper-terms 2026-10-12 -->
+Its [clipper terms](https://www.wusulclips.com/en/clipper-terms) are still marked as a template that no lawyer has reviewed. <!-- source: https://www.wusulclips.com/en/clipper-terms 2026-12-25 --> Before you make anything for Wusul, ask for the address of an open campaign, the payout method and the payment date in writing. Boards that had open campaigns the same day are in the [guide to Egypt and Arab countries](/en/earnings/clipping-platforms-that-pay-in-egypt-and-arab-countries).
 
 For a hypothetical future offer at $1.50 CPM, 20,000 eligible views would be $30 before fees. That calculation becomes relevant only after the campaign is open, your format qualifies and the payout path is confirmed; it is not money available from the closed Rasid card.
 
@@ -100,7 +100,7 @@ That is what its pages say: Instapay is one of three payout methods and the one 
 
 ### Are there any live Wusul campaigns right now?
 
-Not on 19 September 2026. The board announced "3 campaigns available" and every card read Closed with 0 days left. The clipper page agreed: "No live campaigns right now".
+No. On 25 December 2026 the board said "0 campaigns available". <!-- source: https://www.wusulclips.com/en/campaigns 2026-12-25 --> In September it held three cards, and every one read Closed.
 
 ### Who runs Wusul?
 

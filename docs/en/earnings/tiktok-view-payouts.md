@@ -107,7 +107,7 @@ You can do both on one account, but with different videos. TikTok doesn't pay re
 
 ## Common questions
 
-### Does TikTok pay $1 per 1,000 views?
+### Is $1 for 1,000 TikTok views realistic?
 
 Sometimes. $1 is the top of the range that guides repeat, and it applies to qualified views only. If 60% of your views qualify, $1 per 1,000 becomes $0.60 for every 1,000 views you see.
 

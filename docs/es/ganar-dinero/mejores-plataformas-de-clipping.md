@@ -19,7 +19,7 @@ hero:
 compare:
   title: "19 plataformas lado a lado"
   ids: [clipping-net, clipster, cliptocash-com, darebay, findclout, prime-oracles, promote-fun, ssemble-clip-rewards, vues, vyro, whop, wondeed, cut-pro, clipconnect-india, clipgrow, clippo, konten-com, ternak-klip, klipni]
-  columns: [cpm, threshold, cap, fee, minPayout, payoutMethods, payoutSpeed, followers, escrow]
+  columns: [cpm, threshold, cap, fee, minPayout, payoutMethods, payoutSpeed]
   highlight: none
   ranked: false
 method:

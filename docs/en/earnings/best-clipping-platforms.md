@@ -19,7 +19,7 @@ hero:
 compare:
   title: "23 platforms side by side"
   ids: [clip-farm, clipping-net, clipster, cliptocash-com, darebay, elev8or, findclout, prime-oracles, promote-fun, ssemble-clip-rewards, try-shoot, vues, vyro, whop, wondeed, cut-pro, clipconnect-india, clipgrow, musubi, clippo, konten-com, ternak-klip, klipni]
-  columns: [cpm, threshold, cap, fee, minPayout, payoutMethods, payoutSpeed, followers, escrow]
+  columns: [cpm, threshold, cap, fee, minPayout, payoutMethods, payoutSpeed]
   highlight: none
   ranked: false
 method:

@@ -1043,7 +1043,7 @@
         "rate": {
           "text": {
             "en": "set per campaign; its FAQ says rates are often $20–$75+ per 100K views ($0.20–$0.75+ per 1,000), and its campaign pages show up to $600 per 100K ($6 per 1,000) with bounties",
-            "ru": "ставку задаёт кампания; FAQ пишет, что ставки часто $20–$75+ за 100 тыс. просмотров ($0.20–$0.75+ за 1000), а страницы кампаний показывают до $600 за 100 тыс. ($6 за 1000) с баунти",
+            "ru": "Часто $0.20–$0.75+ за 1000 просмотров, с баунти до $6.",
             "uk": "ставку задає кампанія; його FAQ пише, що ставки часто $20–$75+ за 100 тис. переглядів ($0.20–$0.75+ за 1000), а сторінки кампаній показують до $600 за 100 тис. ($6 за 1000) з баунті",
             "ar": "تحدده الحملة؛ وتقول صفحة الأسئلة الشائعة لديها إن الأسعار تكون غالبًا $20–$75+ لكل 100,000 مشاهدة ($0.20–$0.75+ لكل 1,000)، وصفحات حملاتها تعرض حتى $600 لكل 100,000 ($6 لكل 1,000) مع المكافآت (bounties)",
             "es": "la fija cada campaña; sus preguntas frecuentes dicen que las tarifas suelen ser de US$20–US$75+ por cada 100.000 vistas (US$0,20–US$0,75+ por cada 1000), y sus páginas de campaña muestran hasta US$600 por cada 100.000 (US$6 por cada 1000) con bonificaciones"
@@ -1056,8 +1056,8 @@
         },
         "threshold": {
           "text": {
-            "en": "1,000 views per post; its terms say campaigns typically require 25,000 in total; its campaign pages list minimums of 10,000–1,000,000 views, most often 100,000",
-            "ru": "1000 просмотров на пост; условия пишут, что кампании обычно требуют 25 000 в сумме; страницы кампаний указывают минимумы 10 000–1 000 000 просмотров, чаще всего 100 000",
+            "en": "1,000 views per post. Campaign pages ask for 10,000 to 1,000,000 views in total, most often 100,000.",
+            "ru": "1000 просмотров на ролик. На страницах кампаний просят от 10 000 до 1 000 000 в сумме, чаще всего 100 000.",
             "uk": "1000 переглядів на пост; умови кажуть, що кампанії зазвичай вимагають 25 000 у сумі; сторінки кампаній вказують мінімуми 10 000–1 000 000 переглядів, найчастіше 100 000",
             "ar": "1,000 مشاهدة لكل منشور؛ وتقول شروطها إن الحملات تشترط عادةً 25,000 في المجموع؛ وصفحات حملاتها تذكر حدودًا دنيا تتراوح بين 10,000 و1,000,000 مشاهدة، أكثرها شيوعًا 100,000",
             "es": "1000 vistas por publicación; sus condiciones dicen que las campañas suelen exigir 25.000 en total; sus páginas de campaña indican mínimos de 10.000 a 1.000.000 de vistas, con 100.000 como valor más frecuente"
@@ -1070,8 +1070,8 @@
         },
         "cap": {
           "text": {
-            "en": "not published as a rule; bounties carry their own caps, and its terms say the final amount can be capped by a view ceiling after review",
-            "ru": "общего правила не публикует; у баунти свои потолки, а по условиям итоговую сумму после проверки может ограничить потолок просмотров",
+            "en": "No general rule is published. Bounties have their own caps.",
+            "ru": "Общего правила нет. У баунти свои потолки.",
             "uk": "загального правила не публікує; у баунті свої стелі, а умови кажуть, що після перевірки підсумкову суму може обмежити стеля переглядів",
             "ar": "لا قاعدة عامة معلنة؛ وللمكافآت (bounties) حدودها القصوى الخاصة، وتقول شروطها إن المبلغ النهائي قد يُقيَّد بحد أقصى للمشاهدات بعد المراجعة",
             "es": "no se publica como regla; las bonificaciones tienen sus propios topes, y sus condiciones dicen que el monto final puede quedar limitado por un techo de vistas tras la revisión"
@@ -1083,8 +1083,8 @@
         },
         "fee": {
           "text": {
-            "en": "its FAQ says you keep your earnings minus any team commission you opt into (a team captain takes 5–10%); the terms add that payment processor fees may apply, while its payout card calls PayPal \"no fees\"",
-            "ru": "FAQ пишет, что заработок остаётся тебе за вычетом комиссии команды, если ты в неё вступишь (капитан берёт 5–10%); по условиям возможны комиссии платёжного провайдера, а на карточке выплат у PayPal написано «no fees»",
+            "en": "None stated. A team captain can take 5–10% if you join a team, and a payment processor may charge a fee.",
+            "ru": "Не указана. Если вступить в команду, капитан берёт 5–10%. Платёжный сервис может взять свою комиссию.",
             "uk": "його FAQ пише, що заробіток лишається тобі за вирахуванням комісії команди, якщо ти до неї приєднаєшся (капітан бере 5–10%); за умовами можливі комісії платіжного провайдера, а картка виплат називає PayPal «no fees»",
             "ar": "تقول صفحة الأسئلة الشائعة لديها إنك تحتفظ بأرباحك ناقصةً أي عمولة فريق تختار الانضمام إليه (قائد الفريق يأخذ 5–10%)؛ وتضيف شروطها أن رسوم مزوّد الدفع قد تُطبَّق، بينما تصف بطاقة طريقة الدفع لديها PayPal بأنه «بلا رسوم» (no fees)",
             "es": "sus preguntas frecuentes dicen que te quedas con tus ganancias menos la comisión del equipo al que decidas unirte (el capitán se queda con un 5–10%); las condiciones añaden que pueden aplicarse comisiones del procesador de pagos, mientras que su ficha de pagos dice que PayPal no tiene comisiones"
@@ -1096,8 +1096,8 @@
         },
         "minPayout": {
           "text": {
-            "en": "no amount published; paid in one batch when the sponsor closes a payout cycle, with no withdraw button",
-            "ru": "сумма не опубликована; платят одним пакетом, когда спонсор закрывает цикл выплат, кнопки вывода нет",
+            "en": "No amount is published. You are paid when the sponsor closes a payout cycle.",
+            "ru": "Сумма не опубликована. Платят, когда спонсор закрывает цикл выплат.",
             "uk": "суму не опубліковано; платять однією виплатою, коли спонсор закриває цикл виплат; кнопки виведення немає",
             "ar": "المبلغ غير معلن؛ ويُدفع دفعةً واحدة حين يُغلق الراعي دورة الدفع، ولا يوجد زر للسحب",
             "es": "no publica un monto; se paga en un solo lote cuando el patrocinador cierra un ciclo de pagos, sin botón de retiro"
@@ -1109,8 +1109,8 @@
         },
         "payoutMethods": {
           "text": {
-            "en": "one method set by each campaign, paid at cycle close after review; the terms name PayPal, USDT, USDC, BTC, ETH, Cash App and Zelle, but its payments guide lets you add only PayPal and USDC or USDT on Ethereum",
-            "ru": "один способ, который задаёт каждая кампания, выплата по закрытию цикла после проверки; условия называют PayPal, USDT, USDC, BTC, ETH, Cash App и Zelle, но инструкция по выплатам позволяет добавить только PayPal и USDC или USDT в сети Ethereum",
+            "en": "PayPal, or USDC/USDT on Ethereum. Each campaign sets which one it pays.",
+            "ru": "PayPal или USDC/USDT в сети Ethereum. Способ задаёт кампания.",
             "uk": "один спосіб задає кожна кампанія, виплата по закриттю циклу після перевірки; умови називають PayPal, USDT, USDC, BTC, ETH, Cash App і Zelle, але інструкція з виплат дає додати лише PayPal і USDC або USDT у мережі Ethereum",
             "ar": "طريقة واحدة تحددها كل حملة، والدفع عند إغلاق الدورة بعد المراجعة؛ وشروطها تذكر PayPal وUSDT وUSDC وBTC وETH وCash App وZelle، لكن دليل الدفعات لديها لا يتيح لك أن تضيف سوى PayPal، وUSDC أو USDT على شبكة Ethereum",
             "es": "un método que fija cada campaña, pagado al cierre del ciclo tras la revisión; las condiciones nombran PayPal, USDT, USDC, BTC, ETH, Cash App y Zelle, pero su guía de pagos solo deja añadir PayPal y USDC o USDT en Ethereum"

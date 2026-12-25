@@ -89,7 +89,7 @@
   },
   "en/about/clipping-scams-red-flags.md": {
     "published": "2026-09-04T20:08:45Z",
-    "modified": "2026-10-12T16:54:02Z"
+    "modified": "2026-12-25T21:20:41Z"
   },
   "en/about/darebay-at-a-glance.md": {
     "published": "2026-09-03T10:36:52Z",
@@ -165,7 +165,7 @@
   },
   "en/earnings/best-clipping-platforms.md": {
     "published": "2026-09-03T10:36:52Z",
-    "modified": "2026-12-25T20:29:20Z"
+    "modified": "2026-12-25T21:11:59Z"
   },
   "en/earnings/clipgrow-review.md": {
     "published": "2026-09-20T18:30:43Z",
@@ -173,7 +173,7 @@
   },
   "en/earnings/clipping-as-a-job.md": {
     "published": "2026-08-03T17:55:09Z",
-    "modified": "2026-10-12T17:29:22Z"
+    "modified": "2026-12-25T21:25:22Z"
   },
   "en/earnings/clipping-earnings-calculator.md": {
     "published": "2026-09-04T20:08:45Z",
@@ -201,7 +201,7 @@
   },
   "en/earnings/clipping-platforms-that-pay-in-egypt-and-arab-countries.md": {
     "published": "2026-09-18T18:43:37Z",
-    "modified": "2026-11-17T15:23:01Z"
+    "modified": "2026-12-25T21:18:30Z"
   },
   "en/earnings/clipping-platforms-that-pay-in-india.md": {
     "published": "2026-09-18T18:43:37Z",
@@ -253,7 +253,7 @@
   },
   "en/earnings/how-much-clipping-pays.md": {
     "published": "2026-08-03T17:55:09Z",
-    "modified": "2026-12-25T20:51:05Z"
+    "modified": "2026-12-25T21:11:59Z"
   },
   "en/earnings/how-pay-per-view-works.md": {
     "published": "2026-08-03T14:31:02Z",
@@ -263,6 +263,10 @@
     "published": "2026-09-03T11:05:07Z",
     "modified": "2026-11-17T15:23:01Z"
   },
+  "en/earnings/how-to-clip-streams-for-tiktok.md": {
+    "published": "2026-12-25T21:25:22Z",
+    "modified": "2026-12-25T21:25:22Z"
+  },
   "en/earnings/indclipping-review.md": {
     "published": "2026-11-17T13:57:43Z",
     "modified": "2026-12-25T20:51:05Z"
@@ -270,6 +274,10 @@
   "en/earnings/index.md": {
     "published": "2026-08-03T14:23:10Z",
     "modified": "2026-10-12T16:54:02Z"
+  },
+  "en/earnings/is-clipping-legal.md": {
+    "published": "2026-12-25T21:20:41Z",
+    "modified": "2026-12-25T21:25:22Z"
   },
   "en/earnings/is-wondeed-legit.md": {
     "published": "2026-09-20T18:30:43Z",
@@ -289,7 +297,7 @@
   },
   "en/earnings/streamer-clip-rates.md": {
     "published": "2026-08-03T17:55:09Z",
-    "modified": "2026-12-25T20:27:39Z"
+    "modified": "2026-12-25T21:25:22Z"
   },
   "en/earnings/taxes-for-clippers.md": {
     "published": "2026-09-04T21:40:22Z",
@@ -297,7 +305,7 @@
   },
   "en/earnings/tiktok-view-payouts.md": {
     "published": "2026-08-03T17:55:09Z",
-    "modified": "2026-10-12T17:29:22Z"
+    "modified": "2026-12-25T21:18:30Z"
   },
   "en/earnings/vues-review.md": {
     "published": "2026-09-20T18:30:43Z",
@@ -321,11 +329,11 @@
   },
   "en/earnings/why-clips-get-rejected.md": {
     "published": "2026-09-04T20:08:45Z",
-    "modified": "2026-10-12T16:54:02Z"
+    "modified": "2026-12-25T21:20:41Z"
   },
   "en/earnings/wusul-review.md": {
     "published": "2026-09-20T18:30:43Z",
-    "modified": "2026-11-17T15:23:01Z"
+    "modified": "2026-12-25T21:18:30Z"
   },
   "en/for-brands/clipping-brief-template.md": {
     "published": "2026-09-04T21:40:22Z",
@@ -477,11 +485,11 @@
   },
   "en/tools/opus-clip-alternatives.md": {
     "published": "2026-09-30T20:49:58Z",
-    "modified": "2026-10-12T16:54:02Z"
+    "modified": "2026-12-25T21:25:22Z"
   },
   "en/tools/text-message-video-maker.md": {
     "published": "2026-12-25T20:10:01Z",
-    "modified": "2026-12-25T20:12:40Z"
+    "modified": "2026-12-25T21:11:59Z"
   },
   "es/ayuda/inicio-rapido.md": {
     "published": "2026-10-29T15:54:16Z",
@@ -501,11 +509,11 @@
   },
   "es/ganar-dinero/cuanto-paga-tiktok-por-1000-visitas.md": {
     "published": "2026-10-29T19:26:14Z",
-    "modified": "2026-12-25T20:51:05Z"
+    "modified": "2026-12-25T21:11:59Z"
   },
   "es/ganar-dinero/cuanto-se-gana-haciendo-clips.md": {
     "published": "2026-10-29T15:54:16Z",
-    "modified": "2026-12-25T20:51:05Z"
+    "modified": "2026-12-25T21:11:59Z"
   },
   "es/ganar-dinero/darebay-vs-whop.md": {
     "published": "2026-10-29T19:26:14Z",
@@ -537,7 +545,7 @@
   },
   "es/ganar-dinero/whop-content-rewards.md": {
     "published": "2026-10-29T19:26:14Z",
-    "modified": "2026-11-17T15:23:01Z"
+    "modified": "2026-12-25T21:18:30Z"
   },
   "es/sobre-darebay/darebay-en-cifras.md": {
     "published": "2026-10-29T15:54:16Z",
@@ -893,11 +901,11 @@
   },
   "ua/zarobitok/robota-narizalnykom.md": {
     "published": "2026-08-03T17:55:09Z",
-    "modified": "2026-11-17T15:23:01Z"
+    "modified": "2026-12-25T21:15:36Z"
   },
   "ua/zarobitok/skilky-mozhna-zarobyty-na-narizkakh.md": {
     "published": "2026-08-03T17:55:09Z",
-    "modified": "2026-12-25T20:21:45Z"
+    "modified": "2026-12-25T21:11:59Z"
   },
   "ua/zarobitok/skilky-platiat-za-narizky-strymeriv.md": {
     "published": "2026-08-03T17:55:09Z",
@@ -909,7 +917,7 @@
   },
   "ua/zarobitok/skilky-platiat-za-perehliady-v-tiktok.md": {
     "published": "2026-08-03T17:55:09Z",
-    "modified": "2026-10-22T11:04:50Z"
+    "modified": "2026-12-25T21:11:59Z"
   },
   "ua/zarobitok/yak-obraty-platformu-dlia-narizok.md": {
     "published": "2026-09-03T11:05:07Z",
@@ -1017,11 +1025,11 @@
   },
   "zarabotok/rabota-narezchikom.md": {
     "published": "2026-07-10T18:20:54Z",
-    "modified": "2026-11-17T15:23:01Z"
+    "modified": "2026-12-25T21:14:56Z"
   },
   "zarabotok/skolko-mozhno-zarabotat-na-narezkah.md": {
     "published": "2026-07-10T12:03:37+02:00",
-    "modified": "2026-12-25T20:51:05Z"
+    "modified": "2026-12-25T21:11:59Z"
   },
   "zarabotok/skolko-platyat-za-narezki-po-nisham.md": {
     "published": "2026-09-04T20:08:45Z",
@@ -1033,7 +1041,7 @@
   },
   "zarabotok/skolko-platyat-za-prosmotry-v-tiktok.md": {
     "published": "2026-07-10T11:09:21+02:00",
-    "modified": "2026-12-25T20:51:05Z"
+    "modified": "2026-12-25T21:11:59Z"
   },
   "zarabotok/slovar-klippinga.md": {
     "published": "2026-09-04T20:08:45Z",

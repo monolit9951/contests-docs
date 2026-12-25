@@ -90,7 +90,7 @@ One way around the question is to make the video yourself. [Texting stories](/en
 
 YouTube doesn't pay for reused videos, and that applies even with the creator's permission. <!-- source: https://support.google.com/youtube/answer/1311392?hl=en 2026-12-25 --> TikTok's program wants original videos and excludes paid promotions: see [how much TikTok pays](/en/earnings/tiktok-view-payouts).
 
-So clippers earn from brands and creators who pay per view. How to start is in [how to become a clipper](/en/earnings/clipping-as-a-job), and the boards are in the [comparison of clipping platforms](/en/earnings/best-clipping-platforms).
+So clippers earn from brands and creators who pay per view. How to start is in [how to become a clipper](/en/earnings/clipping-as-a-job), the editing steps are in [how to clip streams for TikTok](/en/earnings/how-to-clip-streams-for-tiktok), and the boards are in the [comparison of clipping platforms](/en/earnings/best-clipping-platforms).
 
 <LMethod />
 

@@ -67,7 +67,7 @@ Is your country the problem? Start from the page about [India](/en/earnings/clip
 2. **Choose one campaign.** Look at four numbers: the rate, the minimum views, the cap per clip and the budget left. Skip a campaign if your usual video doesn't reach the minimum.
 3. **Use only allowed footage.** Take the files or the channel named in the brief. If the brief names no source, ask before you cut someone's video.
 4. **Make the first 3 seconds count.** Start with the question, the mistake or the result. Cut the greeting. Keep every word that changes the meaning.
-5. **Edit and post.** Any free editor works, and we compared [the ones without a watermark](/en/tools/capcut-alternatives). A paid clip needs an ad label: on TikTok it's called Disclose commercial content. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service 2026-12-25 -->
+5. **Edit and post.** The buttons are in [how to clip streams for TikTok](/en/earnings/how-to-clip-streams-for-tiktok). Any free editor works, and we compared [the ones without a watermark](/en/tools/capcut-alternatives). A paid clip needs an ad label: on TikTok it's called Disclose commercial content. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service 2026-12-25 -->
 6. **Send the link right away.** Content Rewards wants it within 30 minutes of posting. <!-- source: https://contentrewards.com/terms 2026-12-25 --> Then leave the video up and don't edit it.
 
 ## What a first month can bring

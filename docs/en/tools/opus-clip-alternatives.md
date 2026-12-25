@@ -82,6 +82,8 @@ OpusClip opens from anywhere, but its official country list includes India and t
 
 Whichever tool cuts, plan a finishing pass for the captions, the first second and the frame; free editors for it are compared in [CapCut alternatives](/en/tools/capcut-alternatives). For what goes on top of the cut, [AI tools for voice, avatars and b-roll](/en/tools/best-ai-tools-for-reels) are picked by job. If one clip goes to several accounts, give each account its own version rather than the same file.
 
+Cutting by hand costs nothing: the clip buttons of Twitch and Kick, the layout and an example are in [how to clip streams for TikTok](/en/earnings/how-to-clip-streams-for-tiktok).
+
 ## The tool cuts, DareBay pays per view
 
 An AI clipper saves editing hours but pays nothing for views; [clipping platforms that pay per view](/en/earnings/best-clipping-platforms) do. DareBay tasks pay per counted view on TikTok, Reels, Shorts and Facebook Reels: at the rate, view threshold and per-clip limit stated on each task card. The platform counts the views: real views count, and inflated views aren't paid.

@@ -1,5 +1,5 @@
 ---
-title: "¿Cuánto paga TikTok por 1000 visitas? Países y requisitos 2026"
+title: "¿Cuánto paga TikTok por 1000 visitas? Países y requisitos"
 description: "TikTok no publica una tarifa por 1000 visitas y su programa solo paga en 8 países; de habla hispana, solo México. Requisitos, tabla por país y cobro sin seguidores."
 provenance: { snapshot_date: "2026-08-23", source: "darebay-prod" }
 numbers_used: []

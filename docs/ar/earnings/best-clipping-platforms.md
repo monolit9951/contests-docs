@@ -1,5 +1,5 @@
 ---
-title: "أفضل منصات قص المقاطع في 2026: أين يُدفع لك مقابل المشاهدات"
+title: "أفضل منصات قص المقاطع: أين يُدفع لك مقابل المشاهدات"
 description: "مقارنة ست منصات لقص المقاطع: السعر لكل 1,000 مشاهدة وحد المشاهدات والحد الأقصى والعمولات والحد الأدنى للسحب والدول، بأرقام كل منصة من صفحاتها بتاريخها."
 provenance: { snapshot_date: "2026-08-23", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_min_views_threshold_live, ppv_max_per_work_typical, ppv_max_per_work_band_high]

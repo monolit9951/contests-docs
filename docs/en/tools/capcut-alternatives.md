@@ -1,5 +1,5 @@
 ---
-title: "CapCut alternatives in 2026: free editors with no watermark"
+title: "CapCut alternatives: free editors with no watermark"
 description: "Free CapCut alternatives with no watermark in 2026: VN, Edits and Adobe Premiere on phones, Clipchamp on PC, plus CapCut Pro prices by country."
 provenance: { snapshot_date: "2026-10-12", source: "darebay-prod" }
 competitor_sources:

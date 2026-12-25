@@ -1,5 +1,5 @@
 ---
-title: "Платформы для нарезчиков, которые платят в Россию и СНГ (2026)"
+title: "Платформы для нарезчиков, которые платят в Россию и СНГ"
 description: "Кто платит нарезчикам из России и СНГ в 2026: DareBay, Klipni и Prime Oracles. Vyro закрыт для РФ, Беларуси и Украины, Whop для РФ и Беларуси."
 provenance: { snapshot_date: "2026-08-23", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_min_views_threshold_live, ppv_max_per_work_typical, ppv_max_per_work_band_high]

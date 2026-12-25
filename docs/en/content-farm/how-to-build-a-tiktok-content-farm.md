@@ -1,5 +1,5 @@
 ---
-title: "How to build a TikTok content farm in 2026, step by step"
+title: "How to build a TikTok content farm, step by step"
 description: "How to build a TikTok content farm: pick a niche, source clips, warm up accounts, give each its own version, post on schedule and get paid per view."
 provenance: { snapshot_date: "2026-10-12", source: "darebay-prod" }
 seo: true

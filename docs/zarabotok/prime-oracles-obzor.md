@@ -1,5 +1,5 @@
 ---
-title: "Prime Oracles (Прайм Ораклс): отзывы 2026, выплаты и комиссия"
+title: "Prime Oracles (Прайм Ораклс): отзывы, выплаты и комиссия"
 description: "Платит ли Prime Oracles за нарезки? Сравнили задания Домера и Димы Масленникова, сроки подачи, проверку просмотров и комиссию при выводе денег."
 provenance: { snapshot_date: "2026-09-19", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_min_views_threshold_live, ppv_max_per_work_typical, ppv_max_per_work_band_high, commission_crypto, commission_fiat]

@@ -1,5 +1,5 @@
 ---
-title: "Clipping vs paid ads: what a thousand views cost in 2026"
+title: "Clipping vs paid ads: what a thousand views cost"
 description: "Clipping versus paid ads: compare counted views and ad impressions, dated CPM benchmarks, creative costs and cost per customer action."
 provenance: { snapshot_date: "2026-10-12", source: "darebay-prod" }
 numbers_used: [commission_crypto, commission_fiat]

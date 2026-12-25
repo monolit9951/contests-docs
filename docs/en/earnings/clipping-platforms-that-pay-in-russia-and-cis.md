@@ -1,5 +1,5 @@
 ---
-title: "Clipping platforms that pay in Russia, Ukraine and CIS (2026)"
+title: "Clipping platforms that pay in Russia, Ukraine and CIS"
 description: "Can a clipper in Russia, Ukraine or Kazakhstan get paid? DareBay pays across CIS, Klipni in Russia, Prime Oracles in ten CIS states; Vyro and Whop bar Russia."
 provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_min_views_threshold_live, ppv_max_per_work_typical, ppv_max_per_work_band_high]

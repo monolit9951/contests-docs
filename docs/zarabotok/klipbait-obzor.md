@@ -1,5 +1,5 @@
 ---
-title: "Klipbait (Клипбейт): обзор и отзывы 2026, платит или нет"
+title: "Klipbait (Клипбейт): обзор и отзывы, платит или нет"
 description: "Сайт Klipbait снова работает: четыре кампании по $1.70–$2.00 за 1000 просмотров, вывод от $20 в USDT. Условий, владельца и отзывов о выплатах нет."
 provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_max_per_work_band_high, commission_crypto, commission_fiat]

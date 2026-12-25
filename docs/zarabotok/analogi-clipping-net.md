@@ -1,5 +1,5 @@
 ---
-title: "Аналоги Clipping.net: пять площадок для нарезчиков в 2026"
+title: "Аналоги Clipping.net: пять площадок для нарезчиков"
 description: "Пять аналогов Clipping.net (DareBay, Klipni, Vues, Vyro, Whop) по четырём осям: порог и потолок, бюджет, страны и выплаты, подписчики."
 provenance: { snapshot_date: "2026-09-20", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_min_views_threshold_live, ppv_default_min_views_threshold, ppv_max_per_work_typical, ppv_max_per_work_band_high, commission_crypto, commission_fiat]

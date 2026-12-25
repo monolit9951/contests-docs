@@ -1,5 +1,5 @@
 ---
-title: "Whop Content Rewards: обзор 2026, комиссия, платит ли в Россию"
+title: "Whop Content Rewards: обзор, комиссия, платит ли в Россию"
 description: "Как платит Whop Content Rewards: комиссия 10%, расчёт около 10 дней, вывод через Whop. Россия и Беларусь закрыты: ниже площадки, которые платят туда."
 provenance: { snapshot_date: "2026-09-20", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_min_views_threshold_live, ppv_max_per_work_typical, commission_crypto, commission_fiat]

@@ -1,5 +1,5 @@
 ---
-title: Найкращі платформи для заробітку на нарізках у 2026 році
+title: Найкращі платформи для заробітку на нарізках
 description: "Сім майданчиків для нарізчиків в одній таблиці: ставка за 1000, поріг, стеля, комісії, мінімум виведення і чи платять в Україну. Цифри з їхніх сторінок."
 provenance: { snapshot_date: "2026-08-23", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_min_views_threshold_live, ppv_max_per_work_typical, ppv_max_per_work_band_high]

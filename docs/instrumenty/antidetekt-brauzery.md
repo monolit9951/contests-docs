@@ -1,5 +1,5 @@
 ---
-title: "Антидетект-браузеры и облачные телефоны: что это и цены 2026"
+title: "Антидетект-браузеры и облачные телефоны: что это и цены"
 description: "Что такое антидетект-браузер и облачный телефон, кто ими пользуется, цены AdsPower, Dolphin{anty}, GoLogin, Octo и GeeLark и чего они не решают."
 provenance: { snapshot_date: "2026-10-12", source: "darebay-prod" }
 competitor_sources:

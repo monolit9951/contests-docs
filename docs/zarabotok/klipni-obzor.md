@@ -1,5 +1,5 @@
 ---
-title: "Клипни (klipni.com): обзор и отзывы 2026, платят ли и сколько"
+title: "Клипни (klipni.com): обзор и отзывы, платят ли и сколько"
 description: "Отзывы о Клипни (Klipni) на 25 декабря 2026: оценки в App Store и RuStore, жалоба на выплату, комиссия 5% и кому платят. Чем Клипни отличается от Kliply."
 provenance: { snapshot_date: "2026-09-21", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_default_min_views_threshold, ppv_max_per_work_band_high, commission_crypto, commission_fiat]

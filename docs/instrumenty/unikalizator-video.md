@@ -1,5 +1,5 @@
 ---
-title: "Уникализатор видео: что работает в 2026, замер DareBay"
+title: "Уникализатор видео: что работает, замер DareBay"
 description: "Уникализация видео для TikTok и Reels по замеру DareBay: цвет, шум, скорость и метаданные ролик не меняют, а новая раскладка кадра и новый голос меняют."
 provenance: { snapshot_date: "2026-10-12", source: "darebay-prod" }
 competitor_sources:

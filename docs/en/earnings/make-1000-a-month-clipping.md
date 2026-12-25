@@ -1,103 +1,95 @@
 ---
-title: 'How to make $1,000 a month clipping: the arithmetic'
-description: 'Work backwards from a $1,000 clipping target: gross versus net, payable clips, attempt rate and the hours required.'
-provenance: { snapshot_date: "2026-08-23", source: "darebay-prod" }
-numbers_used:
-- ppv_cpm_band_low
-- ppv_cpm_band_high
-- ppv_cpm_median
-- ppv_min_views_threshold_live
-- ppv_max_per_work_typical
+title: "How to make $1,000 a month clipping: how many clips it takes"
+description: "$1,000 a month takes about 197 average clips, 89 clips with 10,000 views or 12 with 100,000. Counted on live campaigns, plus a weekly plan."
+provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
+numbers_used: [ppv_default_min_views_threshold]
 seo: true
 landing: true
+sources: visible
 hero:
-  kicker: Guide · 2026
-  lede: 'Work backwards from a $1,000 clipping target: gross versus net, payable clips, attempt rate and the hours required. Start with the income you need to receive, then work backwards through fees, acceptance and hours.'
+  updated: "2026-12-25"
+  kicker: "Clipping income · counted December 25, 2026"
+  lede: "Can you make $1,000 a month clipping? Some people do, but few. We used the results of 747 live campaigns to count how many clips it takes, and what has to change if your clips get 5,000 views instead of 100,000."
   takeaways:
-  - Stress-test the monthly target before scaling.
-  - 'Work backwards from a $1,000 clipping target: gross versus net, payable clips, attempt rate and the hours required.'
+    - "<b>With average clips you need about 197 a month.</b> An approved clip brings $5.65 before the 10% fee."
+    - "<b>With 10,000 views per clip you need 89.</b> With 100,000 views you need 12."
+    - "<b>Views come first, volume second.</b> Doubling your clips while they stay under the minimum still pays nothing."
+    - "<b>It's rare.</b> On one platform with open results, 44 of 941 paid creators made over $1,000 in the whole year."
 cta:
-  title: Lay your own thousand out over a month
-  lede: Pick two or three DareBay tasks on your topic, run your real average reach through the arithmetic above, and see how many clips a month it actually asks for. Keep a spare task going, so a fund that runs dry costs you a batch and not the month.
+  title: "Pick a task for your first batch"
+  lede: "Every DareBay task shows the rate, the minimum views, the cap and the deadline before you start. Joining is free and you don't need followers."
 ---
 
-## The arithmetic of a thousand
+## How many clips make $1,000
 
-The task card sets the actual rate per 1,000 views. Published ranges and the arithmetic examples below do not establish which paid campaigns are available to you; use the current card's threshold, cap, eligible site and payment mode.
+All amounts are what's left after a 10% platform fee.
 
-The cap per clip sets the lower bound on count: with the $100 cap used in the example, fewer than ten clips cannot make a thousand at any reach, while a task capped at $500 needs as few as two. Three hypothetical layouts at $1 and a $100 cap:
+| Your clips | One clip brings | Clips for $1,000 |
+|---|---|---|
+| An average approved clip on Content Rewards | $5.09 | 197 |
+| 10,000 views on TikTok | $11.25 | 89 |
+| Finance clips, average | $14.89 | 68 |
+| Streamer clips, average | $17.20 | 59 |
+| 100,000 views on TikTok | $90 | 12 |
 
-| Layout | Clips a month | Views per clip | Per clip | Clips a week |
-|---|---:|---:|---:|---:|
-| Ten at the cap | 10 | 100,000 | $100.00, capped | 2–3 |
-| Twenty-five mid-size | 25 | 40,000 | $40.00 | 6–7 |
-| Fifty steady | 50 | 20,000 | $20.00 | 12–13 |
+<!-- source: https://contentrewards.com/c/discover 2026-12-25 --> <!-- source: https://contentrewards.com/terms 2026-12-25 -->
 
-Middle row: 40,000 / 1,000 × $1.00 = **$40.00** per clip, and 25 clips make $1,000.00. Bottom row: 20,000 / 1,000 × $1.00 = **$20.00**, fifty of them. Ten capped clips in a row is a rarity, not a plan. At $10 each clip needs a tenth of the views, but the cap is reached at 10,000, so the top row does not change.
+These are approved clips. If a third of your clips get rejected or stay under the minimum, make one and a half times as many. How we got the averages is in [how much clippers make](/en/earnings/how-much-clipping-pays).
 
-The only deduction comes at withdrawal: 10% of the amount you request (a request starts at 10 USDT), taken inside the request, so a thousand on the balance pays out 900 USDT, and a round thousand in the wallet takes about 1,112 USDT on the balance. Recalculate any layout for your own rate and threshold in the [clipping earnings calculator](/en/earnings/clipping-earnings-calculator), which shows both figures.
+## Which path fits you
 
-## Why the per-clip cap pushes you toward volume
+**Your clips get under 2,000 views.** Don't chase $1,000 yet. At 1,000 views, 59% of campaigns pay nothing. Work on the first two seconds and the topic until most clips pass 2,000. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
 
-The cap sits on one submission inside one task. A clip with a million views at $1 would be worth $1,000.00 by the formula, but a task with a $100 cap pays $100: that is how the buyer protects the budget from one viral hit. Income therefore grows with the number of accepted submissions, in four legitimate ways.
+**Your clips get 5,000 to 20,000 views.** This is where volume helps. Plan three clips a day, and keep two or three campaigns open, because half of them close within a week. <!-- source: https://clipperhub.co/en/data.html 2026-12-25 -->
 
-- **Several submissions in one task.** Unless the terms limit submissions per author, every new clip comes with its own link, counter, threshold and cap. Copies of one clip are a duplicate that moderation removes.
-- **Different clips on different accounts and sites.** The task names the site, TikTok, Reels or Shorts; different clips from different connected accounts are different submissions, while the same clip on two accounts is a duplicate.
-- **Ready-made setups with uniqueization.** An offer task can hand out finished videos with built-in uniqueization, so every clipper gets their own copy, and can add a fixed fee per accepted clip and a share of sales.
-- **Several tasks in parallel.** The cap is counted inside a task, so three tasks on your topic are three independent funds.
+**Some clips pass 100,000.** Now the cap matters most. The same viral clip pays $100 in one campaign and $500 in another. Before posting, compare the cap, then the rate.
 
-Running those accounts as one system, from niche to payout, is covered in [how to build a TikTok content farm](/en/content-farm/how-to-build-a-tiktok-content-farm); once there are more accounts than one person can run, [how to start a clipping agency](/en/content-farm/how-to-start-a-clipping-agency) covers roles, splits and margins.
+## Four ways to earn more from the same work
 
-Caps, fees and payout countries across platforms: [the best clipping platforms](/en/earnings/best-clipping-platforms).
+1. **Pick a topic that pays.** An average streamer or finance clip brings $16 to $19. An average gaming clip brings $2.43. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
+2. **Post the clip on two networks when the brief allows it.** Many campaigns pay for TikTok and Instagram separately. Each post has to pass the minimum alone. <!-- source: https://vyro.com/help/clips-and-content/can-i-post-the-same-clip-on-multiple-accounts 2026-12-25 -->
+3. **Take a task with a high cap.** The current [Brolivo task on DareBay](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.70 per 1,000 views, but up to $500 per video. A video with 400,000 views brings $252 after the fee. The payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
+4. **Make videos that don't need footage.** A [texting story](/en/tools/text-message-video-maker) takes a script and a few taps, so it's easier to make every day.
 
-## A weekly system
+Don't upload the same file from several accounts to one campaign. Moderators reject copies, and some platforms ban the account.
 
-The 25-clip layout is six or seven submissions a week, and at that pace the schedule wins, not editing speed.
+## A week that can work
 
-| Day | What you do |
+| Day | What to do |
 |---|---|
-| Monday | Two or three tasks, cards reread, source footage gathered |
-| Tuesday, Wednesday | Editing batch: the week's clips in two days on one template |
-| Thursday to Sunday | Posting, one or two clips a day, link sent as soon as each goes live |
-| Every day | Cabinet check: statuses, last sync, "Claim now", where a task shows it, on clips whose counter has stopped |
-| Sunday | Bookkeeping: task, link, date, views, status, accrual per submission |
+| Monday | Pick two or three campaigns. Check the money left, the minimum and the cap |
+| Tuesday and Wednesday | Edit the whole week in one go, with one template |
+| Thursday to Sunday | Post two or three clips a day and send each link right away |
+| Sunday evening | Write down views, status and money for every clip |
 
-Bookkeeping is the only way to see your real average reach by topic and task. After a month it shows which tasks produce clips above the threshold and which eat time. The first month, week by week, is on [your first $100 from clipping](/en/earnings/first-100-dollars-clipping).
+After a month your own table will tell you more than any guide. Drop the campaigns where clips stay under the minimum, and repeat the format that passed it.
 
-## What breaks the plan
+## Is it worth your time?
 
-- **Rejections.** In the 25-clip layout every rejected clip is $40 out of the plan. Almost all are avoided by reading the card before posting: site, hashtag, dates, your own footage, an open profile. The checklist is in [why clips get rejected](/en/earnings/why-clips-get-rejected).
-- **An exhausted fund.** The "Pool exhausted" status means posting is still allowed but there is nothing left to pay with. That is why a layout has two or three tasks, and the next batch goes where the fund is open.
-- **A paused task.** A task is paused or closes entries before you finish the batch. Submissions already sent are counted on their own counters; the rest of the batch moves to another task on the same topic.
+Divide the money you received by all your hours, including the search for campaigns and posting. If 89 clips take 60 hours, $1,000 is about $17 an hour. If you need 197 clips and 130 hours, it's under $8.
 
-## How clipping compares with other ways to earn
-
-The YouTube and TikTok partner programmes pay out of advertising revenue: the rate depends on the viewer's country and topic, and you learn it after the payout; you also have to get in first, since the programmes set entry requirements on audience. A pay-per-view task is the reverse: rate, threshold and any cap are printed before the start, no followers are required, the clip is counted by the site's counter. Details in [what TikTok pays for views](/en/earnings/tiktok-view-payouts).
-
-The flip side: a partner programme has no cap on one video and does not end with a fund, while a task can cap each clip and is limited by the buyer's budget. Both can live on one profile; reading the rate and the cap on a card is explained in [how much clipping pays](/en/earnings/how-much-clipping-pays).
-
-## Stress-test the monthly target before scaling
-
-Start with the income you need to receive, then work backwards through fees, acceptance and hours. An illustrative $1,000 net target with a 10% withdrawal fee needs about $1,111.12 gross. If the observed payout averages $20 per payable clip, plan for at least 56 payable clips; at a 70% payable share, that means roughly 80 attempts. These assumptions describe a worksheet, not a typical creator's result.
-
-Now put the work into your calendar. At 45 minutes per attempt, 80 attempts require 60 editing hours before source selection, posting, checking statuses or handling revisions. Deduct software and other direct costs to measure effective hourly income. A larger number of accounts does not remove this workload.
-
-Use the weakest part of your own completed batches to set the limit: task availability, permitted footage, accepted output, audience reach or payment timing. Keep cash needed for ordinary expenses separate from amounts awaiting review. Increase the weekly batch only after the prior one shows that the bottleneck is manageable; copying the best month's reach into every future month makes the target fragile.
+Results that platforms and streamers publish show how rare $1,000 is. In the middle Content Rewards campaign, each creator had earned $23.63 so far. VibeVO paid 941 creators in 2026, and 44 of them made over $1,000 in the whole year. <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> <!-- source: https://vibevo.io/ru/blog/narezka-strimov-i-podkastov/zarabotok-klipperov-vibevo-2026/ 2026-12-25 -->
 
 ## Common questions
 
-### How many clips a week does $1,000 take at a $1 rate?
+### How many views do you need for $1,000 a month?
 
-It depends on average reach: at 40,000 views per clip it is 25 clips a month, six or seven a week; at 20,000 it is fifty. With a $100 cap on the card, fewer than ten clips cannot make a thousand at any reach; a task capped at $500 needs as few as two. All figures are hypothetical.
+About 1.4 million counted views at the real average of $0.73 per 1,000, before fees. In a campaign that pays $1.50 and has a high cap, about 740,000 after the 10% fee. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
 
-### Can I take one task from several accounts?
+### Can a beginner make $1,000 in the first month?
 
-Yes, if they are different clips and every account is connected to the task and meets its terms. The same file on a second account is a repeat: platforms cut its reach, the task's moderation can take the copy down, and a run of copies looks like dodging the cap. Versions of one original handed out by an offer task are different clips, one per account.
+Don't plan on it. A new account often gets a few hundred views per clip, which is under most minimums. Use the first month to get clips past 2,000 views. The first steps are in [your first $100 from clipping](/en/earnings/first-100-dollars-clipping).
 
-### What happens to the plan when a task's fund is exhausted?
+### Is it better to run several accounts?
 
-Submissions accepted before that are paid on their own counters; new ones in that task no longer earn, though posting is still allowed. The time it ran out is on the card, and the next batch moves to another task on the same topic that still has budget.
+Only after one account gets steady views. Each account needs its own clips, its own login and time to grow. The rules are in [running a TikTok content farm](/en/content-farm/how-to-build-a-tiktok-content-farm).
 
-### Clipping tasks or a site's partner programme: which is steadier?
+### What if the campaign runs out of money?
 
-What is known in advance. In a task the rate, threshold and any cap are printed before the start but the fund is finite; in a programme there is no limit per video, but you learn the rate after the payout and pass the entry requirements first.
+Move on to the next one the same day. Views that come after the money is gone may never be paid, so keep a second campaign ready.
+
+## Where to next
+
+- [Best clipping platforms compared](/en/earnings/best-clipping-platforms)
+- [Why clips get rejected](/en/earnings/why-clips-get-rejected)
+- [Clipping earnings calculator](/en/earnings/clipping-earnings-calculator)

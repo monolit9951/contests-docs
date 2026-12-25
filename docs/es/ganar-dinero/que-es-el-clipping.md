@@ -12,10 +12,10 @@ hero:
   secondary: "Ver cuánto se gana"
   secondaryHref: "#cuanto-se-gana"
   takeaways:
-    - "<b>Pagan por el clip, no por tu cuenta.</b> En una tarea pagada por vistas cuentan las vistas del video, así que puedes empezar sin seguidores."
-    - "<b>La cuenta es pública:</b> vistas ÷ 1000 × tarifa, desde el mínimo de vistas y hasta el tope que fija cada campaña."
+    - "<b>Pagan por el clip, no por tus seguidores.</b> En una tarea pagada por vistas cuentan las vistas del video, así que puedes empezar sin seguidores."
+    - "<b>La fórmula es simple:</b> vistas ÷ 1000 × tarifa, desde el mínimo de vistas y hasta el tope de cada campaña. A US$0,70, 100.000 vistas son US$70 antes de la comisión de retiro."
     - "<b>Las redes no pagan por copiar.</b> TikTok y YouTube dejan fuera el contenido ajeno sin aporte propio. El dinero del clipping sale de marcas y streamers."
-    - "<b>Nunca pagues por cobrar.</b> Una campaña seria es gratis y muestra la tarifa antes de que edites."
+    - "<b>Nunca pagues para poder cobrar.</b> Participar en una campaña seria es gratis, y la tarifa se ve antes de editar."
 cta:
   title: "Busca una tarea para tu primer clip"
   lede: "Abre el catálogo de DareBay: cada tarea muestra su tarifa, el mínimo de vistas, el tope por video y la fecha límite antes de que empieces."
@@ -23,7 +23,7 @@ cta:
 
 ## Qué es el clipping en redes sociales
 
-Hacer clipping es encontrar un buen momento en un video largo, recortarlo para que se entienda por sí solo y publicarlo en vertical. El creador gana alcance y tú cobras por el resultado. Es trabajo por encargo: nadie te contrata ni te paga las horas.
+Hacer clipping es encontrar un buen momento en un video largo, recortarlo para que se entienda por sí solo y publicarlo en vertical. El creador gana alcance y tú cobras por el resultado. Se cobra por resultado: casi nunca hay contrato ni pago por hora.
 
 La misma palabra nombra otras cosas. Si buscabas alguna de estas, esta guía no es la tuya:
 
@@ -34,7 +34,7 @@ La misma palabra nombra otras cosas. Si buscabas alguna de estas, esta guía no 
 
 ## Qué hace un clipper o clipero
 
-*Clipper* y *clipero* nombran a la misma persona. En Perú, el diario *La República* llamó «cliperos» a quienes editan y difunden los directos del streamer Sacha Uzumaki<!-- source: https://larepublica.pe/streamers/2025/09/10/streamer-sacha-revela-las-jugosas-ganancias-de-sus-cliperos-8-sueldos-minimos-no-es-broma-evat-769400 2026-12-18 -->. El trabajo de cada clip tiene cinco pasos:
+*Clipper* y *clipero* nombran a la misma persona. En Perú, el diario *La República* llamó «cliperos» a quienes recortan y publican momentos de las transmisiones del streamer Sacha Uzumaki<!-- source: https://larepublica.pe/streamers/2025/09/10/streamer-sacha-revela-las-jugosas-ganancias-de-sus-cliperos-8-sueldos-minimos-no-es-broma-evat-769400 2026-12-18 -->. El trabajo de cada clip tiene cinco pasos:
 
 1. Leer las condiciones: tema, red, duración y lo que no se puede mostrar.
 2. Ver el material y elegir el momento que engancha desde el primer segundo.
@@ -58,7 +58,7 @@ Quita el saludo y las repeticiones, pero conserva cualquier aclaración que camb
 
 ## Quién paga por hacer clips: tres formas de cobrar
 
-1. **Por vistas, en una campaña.** Una marca o un streamer pone un presupuesto y una tarifa por cada 1000 vistas. Tu clip cobra si pasa el mínimo y hasta el tope. Así funcionan DareBay y la mayoría de las [plataformas de clipping](/es/ganar-dinero/mejores-plataformas-de-clipping).
+1. **Por vistas, en una campaña.** Una marca o un streamer pone un presupuesto y una tarifa por cada 1000 vistas. Tu clip empieza a ganar cuando pasa el mínimo y deja de ganar al llegar al tope. Así funcionan DareBay y la mayoría de las [plataformas de clipping](/es/ganar-dinero/mejores-plataformas-de-clipping).
 2. **Un monto fijo.** El cliente paga por clip aprobado, por mes o al llegar a una meta. Sacha contó que deposita a un clipero S/30 cuando un video llega a 80.000 vistas y S/100 cuando llega al millón<!-- source: https://larepublica.pe/streamers/2025/09/10/streamer-sacha-revela-las-jugosas-ganancias-de-sus-cliperos-8-sueldos-minimos-no-es-broma-evat-769400 2026-12-18 -->. Es un trato privado: pide las condiciones por escrito.
 3. **Tu propio canal, con el programa de la red.** Aquí los clips ajenos casi nunca sirven. El Creator Rewards Program de TikTok excluye el contenido copiado o con un aporte mínimo y, de los países de habla hispana, solo funciona en México<!-- source: https://www.tiktok.com/creator-academy/en/article/creator-rewards-program 2026-10-29 -->. YouTube tampoco monetiza contenido reutilizado sin cambios importantes, aunque tengas permiso<!-- source: https://support.google.com/youtube/answer/1311392?hl=es-419 2026-12-18 -->.
 
@@ -66,7 +66,7 @@ Quita el saludo y las repeticiones, pero conserva cualquier aclaración que camb
 
 La fórmula del pago por vistas es siempre la misma: **vistas ÷ 1000 × tarifa**. Veámosla con una tarea abierta en DareBay el 25 de diciembre de 2026: paga US$0,70 por cada 1000 vistas en TikTok, desde 3000 vistas y hasta US$500 por video<!-- source: https://darebay.com/es/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->.
 
-| Vistas del video | Lo que gana |
+| Vistas del video | Lo que gana, antes de la comisión de retiro |
 |---|---|
 | 2000 | US$0: no llega al mínimo |
 | 10.000 | US$7 |
@@ -74,13 +74,15 @@ La fórmula del pago por vistas es siempre la misma: **vistas ÷ 1000 × tarifa*
 | 500.000 | US$350 |
 | 800.000 | US$500: el tope de la tarea |
 
-El mínimo no se descuenta: al pasarlo cuentan todas las vistas, desde la primera. Esa tarea también pide el video en inglés y que al menos el 35% de las vistas venga de Estados Unidos, Reino Unido o Canadá, así que revisa el público antes de fijarte en la tarifa.
+Con la comisión estándar del 10%, de US$70 te llegan US$63. El mínimo no se descuenta: al pasarlo cuentan todas las vistas, desde la primera.
 
-Los ingresos suben y bajan. Un clip consigue 3000 vistas y el siguiente, en la misma cuenta, 200.000. Por eso conviene mirar el resultado de un mes entero; la cuenta con varios clips está en [cuánto se gana haciendo clips](/es/ganar-dinero/cuanto-se-gana-haciendo-clips).
+Esa tarea también pide el video en inglés y que al menos el 35% de las vistas venga de Estados Unidos, Reino Unido o Canadá, y avisa que puede reducir el pago si tus videos traen pocas descargas y suscripciones. Revisa de dónde es tu público antes de fijarte en la tarifa.
+
+Los ingresos suben y bajan. Un clip consigue 3000 vistas y el siguiente, en la misma cuenta, 200.000. Por eso conviene mirar el resultado de un mes entero. El cálculo con varios clips y lo que la gente ganó de verdad está en [cuánto se gana haciendo clips](/es/ganar-dinero/cuanto-se-gana-haciendo-clips).
 
 ## ¿El clipping es confiable o es una estafa?
 
-El trabajo es real: hay marcas y streamers que pagan por que su contenido circule. Lo que falla es a veces el sitio. Desconfía si te piden dinero para entrar o para liberar tus ganancias, o si te prometen pagos por mirar videos. Antes de editar, busca estos cinco datos:
+El trabajo es real: hay marcas y streamers que pagan por que su contenido circule. Lo que a veces falla es el sitio. Desconfía si te piden dinero para entrar o para liberar tus ganancias, o si te prometen pagos por mirar videos. Antes de editar, busca estos cinco datos:
 
 - la tarifa y el mínimo de vistas;
 - el tope por video;
@@ -88,18 +90,18 @@ El trabajo es real: hay marcas y streamers que pagan por que su contenido circul
 - la comisión y el monto mínimo para retirar;
 - una forma de cobro que funcione en tu país. Las hay para [Venezuela](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-venezuela) y para [México](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-mexico).
 
-En DareBay participar es gratis. La plataforma no descuenta nada del pago de la tarea y cobra una comisión al retirar, del 10% por defecto; las cifras están en [DareBay en cifras](/es/sobre-darebay/darebay-en-cifras).
+En DareBay participar es gratis. La plataforma no descuenta nada del pago de la tarea y cobra una comisión al retirar: la estándar es del 10%. El detalle está en [DareBay en cifras](/es/sobre-darebay/darebay-en-cifras). Para retirar tienes que ser mayor de edad en tu país.
 
 ## Cómo empezar en el clipping sin seguidores
 
 1. **Abre el [catálogo de tareas](/es/tasks)** y elige una que acepte envíos en la red que usas.
 2. **Lee la ficha completa.** Fíjate en el idioma, la fecha límite, el país del público y qué material puedes usar.
 3. **Haz un solo clip.** El primero sirve para recorrer todo el camino. Cualquier editor gratuito alcanza.
-4. **Publícalo en una cuenta pública** y ábrelo en un navegador sin iniciar sesión para comprobar que se ve.
+4. **Publícalo en una cuenta pública.** Si promociona una marca, activa la opción de contenido comercial: TikTok la exige<!-- source: https://www.tiktok.com/legal/page/global/bc-policy/en 2026-12-25 -->. Después ábrelo en un navegador sin iniciar sesión para comprobar que se ve.
 5. **Vuelve a la tarea y pega el enlace.** Sin ese paso el video no participa, aunque lleve el hashtag correcto<!-- source: https://darebay.com/es/ayuda/inicio-rapido 2026-12-18 -->.
 6. **Mira cuántas vistas te aceptaron** y repite con lo que funcionó.
 
-Una cuenta nueva suele arrancar con cientos de vistas. Calcula varios clips antes de juzgar el resultado.
+Una cuenta nueva suele arrancar con cientos de vistas, por debajo del mínimo de 3000 del ejemplo, así que los primeros clips pueden no cobrar nada. Publica varios antes de juzgar el resultado.
 
 ## Preguntas frecuentes
 
@@ -109,7 +111,7 @@ Es la forma que se usa en Perú, Bolivia y otros países para decir clipper: la 
 
 ### ¿Se puede vivir del clipping?
 
-No en el primer mes. Lo que ganas sale de una serie de clips y depende de cuántas campañas haya abiertas para tu tema y tu público. Empieza junto a tu ocupación principal y decide cuando conozcas tu promedio mensual.
+No cuentes con eso. Lo que ganas sale de una serie de clips y depende de cuántas campañas haya abiertas para tu tema y tu público, y hay meses con muy poco o nada. Empieza en paralelo a tu trabajo o tus estudios y decide cuando conozcas tu promedio mensual.
 
 ### ¿Cuesta algo empezar?
 
@@ -119,8 +121,8 @@ En una tarea pagada por vistas, no: registrarte, tomar la tarea y enviar el clip
 
 Puedes enviarle este mensaje:
 
-> Hola, me interesa editar clips de tus directos. ¿Qué grabaciones puedo usar? ¿Te entrego el archivo o lo publico en mi cuenta? ¿Cómo apruebas los clips, cuánto pagas por cada uno y cuándo haces el pago?
+> Hola, me interesa editar clips de tus streams. ¿Qué grabaciones puedo usar? ¿Te entrego el archivo o lo publico en mi cuenta? ¿Cómo apruebas los clips, cuánto pagas por cada uno y cuándo haces el pago?
 
 ### ¿Cuándo llega el dinero?
 
-Depende del acuerdo. En una tarea con fondo en DareBay, tus ganancias pasan al saldo cuando la tarea termina, o antes si la ficha muestra «Cobrar ahora». El retiro empieza en 10 USDT y una persona revisa cada solicitud: aquí está [cómo retirar dinero](/es/ayuda/retirar-dinero). Qué vistas cuentan y por qué algunas se descartan se explica en [cómo funciona el pago por vistas](/es/ganar-dinero/como-funciona-el-pago-por-vistas).
+Depende del acuerdo. En una tarea con fondo en DareBay, tus ganancias pasan al saldo cuando la tarea termina, o antes si la ficha muestra «Cobrar ahora». El retiro mínimo es de 10 USDT y una persona revisa cada solicitud: aquí está [cómo retirar dinero](/es/ayuda/retirar-dinero). Qué vistas cuentan y por qué algunas se descartan se explica en [cómo funciona el pago por vistas](/es/ganar-dinero/como-funciona-el-pago-por-vistas).

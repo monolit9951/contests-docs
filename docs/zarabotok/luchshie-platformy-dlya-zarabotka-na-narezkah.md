@@ -39,7 +39,7 @@ cta:
 | Украина | [DareBay](/earn/clips) | Vyro Украину не обслуживает, Whop закрыт для шести регионов |
 | Казахстан и другие страны СНГ | Whop Content Rewards, DareBay | Больше всего заданий на Whop, но нужны ролики на английском |
 | Хочешь резать стримеров | [Программы стримеров](/zarabotok/kto-iz-strimerov-platit-za-narezki) | Почти все платят только со 100 тысяч просмотров |
-| Умеешь делать ролики на английском | [Задание Brolivo на DareBay](https://darebay.com/tasks/brolivo-texting-videos-tiktok) | $0.70 за 1000 просмотров, до $500 за ролик |
+| Умеешь делать ролики на английском | [Задание Brolivo на DareBay](https://darebay.com/tasks/brolivo-texting-videos-tiktok) | $0.70 за 1000 просмотров, до $500 за ролик. Если ролики приводят мало скачиваний, выплату могут уменьшить |
 | Готов ставить чужой баннер | Revosty, [Kliply](/zarabotok/kliply-obzor) | В основном реклама VPN по 4–12 ₽ за 1000 |
 
 <!-- source: https://klipni.com/legal/terms 2026-12-25 --> <!-- source: https://apps.apple.com/ru/app/id6805494317 2026-12-25 --> <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> <!-- source: https://docs.vibevo.io/docs/creator/withdraw 2026-12-25 --> <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> <!-- source: https://app.revosty.com/campaigns 2026-12-25 --> <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->

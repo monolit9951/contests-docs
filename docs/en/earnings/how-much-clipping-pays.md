@@ -105,7 +105,7 @@ Before you take a task, write down four things from its page:
 3. **The money left.** A great rate with $200 left won't last the day.
 4. **Whose views count.** Some campaigns pay only for viewers in the US, the UK or Canada.
 
-On DareBay the rate, the minimum and any cap are on the task page. The minimum is 1,000 views unless the task sets another one. You don't need followers or an application, and a new account is fine. The 10% fee is taken only when you withdraw. For example, the current [Brolivo task](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.70 per 1,000 views after 3,000 views, up to $500 per video. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
+On DareBay the rate, the minimum and any cap are on the task page. The minimum is 1,000 views unless the task sets another one. You don't need followers or an application, and a new account is fine. The 10% fee is taken only when you withdraw. For example, the current [Brolivo task](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.70 per 1,000 views after 3,000 views, up to $500 per video. It can pay less if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
 
 ## Common questions
 

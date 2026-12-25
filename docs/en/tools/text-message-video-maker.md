@@ -146,7 +146,7 @@ Apps and brands pay per 1,000 views instead, and followers don't matter. Compare
 
 <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> <!-- source: https://contentrewards.com/articles/what-is-content-rewards 2026-12-25 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
 
-The [Brolivo task](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) runs until January 31, 2027. The video has to be in English and on TikTok, the Brolivo reply should show up in the first half, and the caption starts with @brolivo_app. At least 35% of views must come from the US, the UK or Canada. Payment starts at 3,000 views and covers all of them. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
+The [Brolivo task](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) runs until January 31, 2027. The video has to be in English and on TikTok, the Brolivo reply should show up in the first half, and the caption starts with @brolivo_app. At least 35% of views must come from the US, the UK or Canada. Payment starts at 3,000 views and covers all of them. The task page also says the payout can be cut if your videos bring few downloads and subscriptions. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
 
 More campaigns are in our [comparison of clipping platforms](/en/earnings/best-clipping-platforms).
 

@@ -208,7 +208,7 @@ export const CHROME_COPY: Record<Locale, ChromeCopy> = {
     notFound: {
       code: '404',
       title: 'Halaman tidak ditemukan',
-      quote: 'Tautan ini tidak mengarah ke mana pun: halamannya berganti nama atau memang tidak pernah ada.',
+      quote: 'Link ini tidak mengarah ke mana pun: halamannya sudah pindah atau memang tidak pernah ada.',
       linkLabel: 'ke halaman utama panduan',
       linkText: 'Kembali ke panduan',
     },

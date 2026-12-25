@@ -1250,6 +1250,14 @@
       }
     },
     {
+      "id": "tools-texting-video",
+      "hub": "tools",
+      "slugs": {
+        "ru": "video-s-perepiskoy",
+        "en": "text-message-video-maker"
+      }
+    },
+    {
       "id": "tools-best-ai",
       "hub": "tools",
       "slugs": {

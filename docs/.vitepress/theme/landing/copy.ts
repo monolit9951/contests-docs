@@ -629,6 +629,13 @@ export const localeOf = (lang: string): Locale =>
 export const formatDay = (date: string, locale: Locale): string =>
   (locale === 'ru' || locale === 'uk') && /^\d{4}-\d{2}-\d{2}$/.test(date) ? date.split('-').reverse().join('.') : date
 
+/**
+ * The hero's label without a bare trailing year: "Guide · 2026" prints "Guide". The hero shows the
+ * day of the last change right beside it, so the year says nothing more, and on 1 January it makes a
+ * page updated a week earlier look a year old. A full date ("counted December 25, 2026") stays.
+ */
+export const heroLabel = (kicker: string): string => kicker.replace(/\s*·\s*20\d\d$/, '')
+
 // Russian typesetting of a display line. A short preposition or conjunction left at a line's end
 // («Контент-завод на | DareBay», «для | рилс и | шортсов») and a compound broken at its hyphen
 // («контент- | завод») read as mistakes in a heading. Display only: the page's title, its snippet

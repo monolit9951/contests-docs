@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { CTA_KEYS, ctaAnchor } from '../../links'
 import { KNOWN_LOCALES } from '../../registry'
 import { ART, ICON_NAMES } from './art'
-import { LANDING_COPY, formatDay, headingHtml, keepShortWords } from './copy'
+import { LANDING_COPY, formatDay, headingHtml, heroLabel, keepShortWords } from './copy'
 import {
   HUB_CTA,
   SESSION_STORAGE_KEY,
@@ -19,6 +19,16 @@ import {
   itemLink,
   withoutSignup,
 } from './showcase'
+
+describe('heroLabel', () => {
+  it('drops a bare trailing year and keeps everything that carries a meaning', () => {
+    expect(heroLabel('Guide · 2026')).toBe('Guide')
+    expect(heroLabel('Payout access · Nigeria, Kenya, Ghana · 2026')).toBe('Payout access · Nigeria, Kenya, Ghana')
+    expect(heroLabel('Clipping rates · counted December 25, 2026')).toBe('Clipping rates · counted December 25, 2026')
+    expect(heroLabel('Guía · diciembre de 2026')).toBe('Guía · diciembre de 2026')
+    expect(heroLabel('Для брендов')).toBe('Для брендов')
+  })
+})
 
 describe('CTA buttons', () => {
   it('labels every key in every language, keeping the texts the CTA band always printed', () => {

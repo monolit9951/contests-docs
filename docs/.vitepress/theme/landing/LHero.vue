@@ -12,7 +12,7 @@
 import { useData } from 'vitepress'
 import { computed } from 'vue'
 import type { DareBayThemeConfig } from '../../chrome'
-import { LANDING_COPY, formatDay, headingHtml, localeOf } from './copy'
+import { LANDING_COPY, formatDay, headingHtml, heroLabel, localeOf } from './copy'
 import { visibleUpdatedDate } from '../../pageDates'
 import { ctaButton, heroAction, isCreatorSection, type CtaSpec, type LinkButton } from './showcase'
 
@@ -37,7 +37,7 @@ const actions = computed(() =>
 const proof = computed(() => (showcase.value ? hero.value.proof ?? [] : []))
 const fork = computed(() => (showcase.value && hero.value.fork ? { text: hero.value.fork.text, ...ctaButton(hero.value.fork, loc.value, copy.value) } : null))
 const art = computed(() => (showcase.value ? (frontmatter.value.art as { hero?: string } | undefined)?.hero ?? null : null))
-const kicker = computed(() => hero.value.kicker ?? hub.value?.title ?? '')
+const kicker = computed(() => heroLabel(hero.value.kicker ?? hub.value?.title ?? ''))
 const crumbHref = computed(() => (!isHub.value && hub.value?.path ? hub.value.path : null))
 // The config injects the git-derived day used by Article.dateModified and the sitemap.
 // hero.updated is not that day and the hero never prints it: it is a hand-kept source re-read that
@@ -67,7 +67,7 @@ const showByline = computed(
         <div class="lp-hero-meta">
           <a v-if="crumbHref" class="lp-breadcrumb" :href="crumbHref"><span aria-hidden="true">←</span> {{ hub?.title }}</a>
           <span v-else-if="kicker" class="lp-kicker">{{ kicker }}</span>
-          <span v-if="crumbHref && hero.kicker" class="lp-kicker">{{ hero.kicker }}</span>
+          <span v-if="crumbHref && hero.kicker" class="lp-kicker">{{ kicker }}</span>
           <span v-if="updated" class="lp-updated">{{ copy.updated }} <b><time :datetime="updated">{{ formatDay(updated, loc) }}</time></b></span>
           <a v-if="showByline && theme.authorLink" class="lp-updated lp-byline" :href="theme.authorLink.path" rel="author">{{ copy.byline }} <b>{{ theme.authorLink.name }}</b></a>
         </div>

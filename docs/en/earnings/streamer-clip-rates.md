@@ -69,7 +69,7 @@ The campaign is the permission, but only inside its rules. Before you cut, check
 - **What must be in the caption.** Often the streamer's name, a tag and an ad label.
 - **What you can keep.** Ask before you use the clip in a portfolio after the campaign.
 
-Clipping a streamer who has no campaign is different. Then you need their permission, and nobody has promised to pay you.
+Clipping a streamer who has no campaign is different. Then you need their permission, and nobody has promised to pay you. What counts as permission is explained in [is clipping legal](/en/earnings/is-clipping-legal).
 
 ## How to start
 

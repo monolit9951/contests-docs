@@ -80,7 +80,7 @@ Keep the original conversation and task link in either case. Do not publish othe
 
 ### Is clipping legit?
 
-Yes. Pay per view is an ordinary advertising deal: a brand buys reach, a clipper produces it. A scam is a specific platform or person, exposed by the flags above.
+Yes. Pay per view is an ordinary advertising deal: a brand buys reach, a clipper produces it. A scam is a specific platform or person, exposed by the flags above. Whether you may use a given video is a separate question: see [is clipping legal](/en/earnings/is-clipping-legal).
 
 ### Honest platform, small money. Is that a flag?
 

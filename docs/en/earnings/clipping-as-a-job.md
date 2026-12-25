@@ -100,9 +100,9 @@ Here's one clip as an example. It gets 20,000 views in a campaign that pays $1 p
 
 Usually not. A few campaigns ask for a minimum, and the campaign page says so. A bigger account still helps, because its videos get more views at the start.
 
-### Is clipping legal?
+### Do I need permission to clip a stream?
 
-Yes, if you have permission to use the footage. A campaign gives you that permission for its own material and only on its terms. Cutting a film or a match without rights can bring a strike or a claim, and no platform will pay for it.
+Yes. A campaign gives it to you for its own footage. For anything else, ask the owner first: naming the author isn't enough. Films, streams and music are sorted out in [is clipping legal](/en/earnings/is-clipping-legal).
 
 ### How long until the first payment?
 

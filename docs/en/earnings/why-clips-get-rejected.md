@@ -25,7 +25,7 @@ cta:
 The organizer takes a clip down, and the form demands a reason. Four common ones are presets: "Doesn't match the task", "Missing hashtag", "Fake views", "Someone else's video", the rest typed in.
 
 1. **Off the task terms.** "Doesn't match the task": wrong format or length, the product or moment the task is about is missing, no required mention. Reread the card, make a new clip.
-2. **Someone else's footage or a repost.** "Someone else's video": downloaded from another clipper, reposted from a channel, or built on an edit that is not yours. Cut from the task materials or shoot your own.
+2. **Someone else's footage or a repost.** "Someone else's video": downloaded from another clipper, reposted from a channel, or built on an edit that is not yours. Cut from the task materials or shoot your own. When you need permission, and what a strike costs, is in [is clipping legal](/en/earnings/is-clipping-legal).
 3. **No hashtag or no link.** "Missing hashtag": the tag from the terms is not in the caption. Its twin: a live video missing from the task because no link was sent and no account is connected. Tag as you post, then check your list of works.
 4. **Submission route.** Where a task imports a connected account, check that connection; a task accepting a video link uses its own submission form. Confirm the work appears in your list.
 5. **Wrong site.** The task names the site: TikTok, Shorts or Reels. A clip elsewhere cannot be counted; an Instagram photo post has no view counter. Post where the task says.

@@ -1,89 +1,80 @@
 ---
-title: "Earning on VK Clips: how VK pays and how DareBay fits"
-description: "VK Clips pay a share of ad revenue through the VK Video partner programme; DareBay pays the task’s rate per 1,000 views for the same edit on TikTok, Reels or Shorts."
-provenance: { snapshot_date: "2026-08-23", source: "darebay-prod" }
+title: "Does VK pay for Clips views? No, and here is who does"
+description: "VK's partner programme leaves vertical clips out, so views bring 0 rubles. Who pays for VK Clips instead: VK's author fund, brands and per-view tasks."
+provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
 numbers_used: []
 competitor_sources:
-  - { platform: "VK", url: "https://vk.company/ru/press/releases/11856/", date: "2026-09-04" }
-  - { platform: "VK", url: "https://vk.company/ru/press/releases/11895/", date: "2026-09-04" }
-  - { platform: "VK", url: "https://vk.company/ru/press/releases/12381/", date: "2026-10-12" }
-  - { platform: "VK", url: "https://vk.company/ru/press/releases/12291/", date: "2026-09-04" }
-  - { platform: "VK", url: "https://vk.company/ru/press/releases/11111/", date: "2026-09-04" }
+  - { platform: "VK Video, partner programme rules", url: "https://vk.ru/@vkvideoauthors-partnerskaya-programma-vk-video-pravila-programmy", date: "2026-12-25" }
+  - { platform: "VK, fund for original authors", url: "https://vk.ru/@authors-fond-avtorov", date: "2026-12-25" }
+  - { platform: "VK, clips in the VK Video app", url: "https://vk.company/ru/press/releases/11895/", date: "2026-12-25" }
 seo: true
 landing: true
+sources: visible
 hero:
-  kicker: "Guide · 2026"
-  lede: "VK Clips pay no rate per view: they pay a share of ad revenue nobody can work out in advance. Here is what that means for a creator, who VK suits, how to cut a clip for its feed, and how to top the same edit up in tasks that name the rate before you publish. VK is a Russian platform with a Russian-speaking audience, and every VK figure here comes from VK's own pages, dated."
+  updated: "2026-12-25"
+  kicker: "VK Clips · checked December 25, 2026"
+  lede: "VK pays nothing for views of vertical clips. The rules of its partner programme name VK Clips among the videos that don't take part, and only horizontal videos share the ad money. You can still earn on clips there through VK's fund for authors, brand orders and tasks that pay per view. Most of it is for people who live in Russia and post in Russian."
   takeaways:
-    - "<b>VK runs no separate pay-per-view for clips: they are monetized through the VK Video partner programme.</b> A creator gets 50 to 80% of the platform's ad income from their videos <!-- source: https://vk.company/ru/press/releases/11856/ 2026-09-04 -->, and clip views count toward that monetization <!-- source: https://vk.company/ru/press/releases/11895/ 2026-09-04 -->."
-    - "<b>Entry from 1 September 2026: 1,000 subscribers and 500 watch hours over 90 days</b> <!-- source: https://vk.company/ru/press/releases/12381/ 2026-10-12 -->; VK publishes no rate per 1,000 clip views, so a clip's income is known only after the payout."
-    - "<b>DareBay pays for the TikTok, Reels and Shorts copy.</b> Its tasks count views on TikTok, Instagram Reels, YouTube Shorts and Facebook Reels, not on VK, and the the task’s rate per 1,000 views rate is printed on the card before you publish."
-    - "<b>Region decides whether VK is worth your time at all.</b> Its audience is Russia and the CIS, it is blocked in Ukraine, and this page is a reference for readers where VK is open, not a reason to move your audience."
+    - "<b>A million clip views bring 0 rubles from VK itself.</b> The partner programme counts horizontal videos only."
+    - "<b>VK's fund pays 30,000 rubles a month</b> to small communities that post on a schedule. Clips are part of the plan."
+    - "<b>Brands pay 80 to 100 rubles per 1,000 views</b> on the Russian board Klipni, for videos you film yourself."
+    - "<b>In Ukraine VK is blocked,</b> and outside Russian-speaking countries few people watch it."
+method:
+  - "On December 25, 2026 we read VK's own rules for the VK Video partner programme (the edition of September 1, 2026), the page of its fund for authors and the open task cards on Klipni. All of them are in Russian; the wording here is our translation."
 cta:
-  title: "One edit, two places to earn from it"
-  lede: "Leave the VK copy to VK's programme and send the second copy where the terms are known up front. Publish on TikTok, Reels or Shorts, send the link, and the platform reads the site's public counter instead of asking you for a screenshot."
+  title: "Know the rate before you publish"
+  lede: "Every DareBay task prints its rate, the views it starts from and any cap per video. The task that's open now is for TikTok. It doesn't accept VK clips."
 ---
 
-## What VK Clips are and how they pay a creator
+## Does VK pay for clip views?
 
-A note on region first. VK is a Russian platform: its audience is in Russia and the CIS, creators are paid in rubles under VK's terms, and in Ukraine VK is blocked. This page is a reference for readers where VK is open and for anyone comparing platforms, not advice to switch audiences.
+No. Clause 1.2.1 of the VK Video partner programme excludes "vertical short videos uploaded to the VK Clips platform". Adding bars at the sides doesn't help: a vertical picture in a wide frame still doesn't count as horizontal. <!-- source: https://vk.ru/@vkvideoauthors-partnerskaya-programma-vk-video-pravila-programmy 2026-12-25 -->
 
-VK Clips are short vertical videos inside VKontakte and VK Video, with their own feed, music library and view counter. Clips are monetized through the VK Video partner programme, launched in September 2024 as a revenue share: an author of original content receives 50 to 80% of the platform's income from ads in their videos, paid within 20 days after the end of the month <!-- source: https://vk.company/ru/press/releases/11856/ 2026-09-04 -->. In VK's own words, views of short vertical videos are synchronized with the overall VK Clips counter and counted toward creator monetization <!-- source: https://vk.company/ru/press/releases/11895/ 2026-09-04 -->.
+Many guides say the opposite. They repeat a VK press release from November 2024, which said that clip views count toward monetization. <!-- source: https://vk.company/ru/press/releases/11895/ 2026-12-25 --> Until today our own page repeated it too. The rules in force since September 1, 2026 leave clips out.
 
-VK lowered the entry bar from 1 September 2026: original content, at least 1,000 subscribers on VK Video and 500 hours of total watch time over the last 90 days; creators short of the hours get a three-month adaptation period and a minimum-income mechanism <!-- source: https://vk.company/ru/press/releases/12381/ 2026-10-12 -->. VK publishes no rate per 1,000 clip views: the income depends on the ads sold next to your videos, and you learn it when the payout arrives.
+## Who pays for VK Clips now
 
-VK names the scale itself: more than 3 billion rubles paid to VK Video creators in 2025, with average partner-programme earnings up 6.4 times <!-- source: https://vk.company/ru/press/releases/12291/ 2026-09-04 -->. That is the pot for all video creators, not clips alone, and it says nothing about one clipper's income.
+| Who pays | How much | What you need |
+|---|---|---|
+| VK's fund for original authors | 30,000 rubles a month, for up to a year | A community with 1,000 to 100,000 followers; 12 posts and 2 clips in the month before you apply |
+| A brand, through VK AdBlogger | The price in the order | More than 100 followers and Russian tax residence |
+| Klipni tasks that accept VK | 80 to 100 rubles per 1,000 views | From 500 to 5,000 views, a video you film yourself, Russian self-employed status |
 
-## Who VK Clips suit, and who they do not
+<!-- source: https://vk.ru/@authors-fond-avtorov 2026-12-25 --> <!-- source: https://adblogger.vk.ru/for-authors 2026-12-25 --> <!-- source: https://klipni.com/c/cmxhdxdq2035q1mtdm8g9ksdd 2026-12-25 --> <!-- source: https://klipni.com/c/cmxbi7niq0b6g1mmotjpcpa85 2026-12-25 -->
 
-VK Clips suit a creator whose viewers are already there: in Russia and the CIS, in Russian. The clip feed follows the laws of any vertical platform: first seconds, completion, trends and sounds from its own library. Streamer clips, gaming, humour and family content grow here; VK names children's and family content, gaming and news as the top-earning categories of 2025 <!-- source: https://vk.company/ru/press/releases/12291/ 2026-09-04 -->.
+Klipni pays only people registered as self-employed or as sole traders in Russia: see [DareBay or Klipni](/en/earnings/darebay-vs-klipni). Of the ten Klipni cards we opened, four listed VK Clips among the accepted networks. Check the network icons on the card, because the text can name VK while the list doesn't.
 
-They do not suit anyone who needs a rate known before publishing (VK pays a share of ads, not a tariff), anyone whose viewers do not open VK (outside Russia and the CIS clips are barely watched), or anyone with no 1,000 subscribers and no watch time yet who needs money from the first clip. In that case the order is reversed: pay-per-view tasks first, VK later.
+## How the fund's 30,000 rubles work
 
-## Combining VK with pay-per-view tasks
+It's the one way where VK pays by itself and counts clips. The sum is fixed and doesn't depend on views.
 
-DareBay tasks count views on TikTok, Instagram Reels, YouTube Shorts and Facebook Reels, and a link to a VK clip is not accepted. So the combination is one edit, two publications: the copy for the task goes to the platform on the card, the VK copy lives for VK's programme.
+1. Open a public community and get 1,000 followers. A personal page doesn't fit.
+2. In 30 days post at least 12 original posts and 2 clips.
+3. Register in VK AdBlogger and apply there.
+4. After that keep the pace: 12 posts and 4 clips a month. Four of them must show products: two posts and two clips. <!-- source: https://vk.ru/@authors-fond-avtorov 2026-12-25 -->
 
-Before publishing on DareBay you know the rate per 1,000 views (set by the task), the threshold at which a clip enters the payout (set by the task, system default 1,000 views; not deducted: clear it and all views are paid) and the cap per clip (where the task sets one). The maths: views / 1,000 × rate, never above the cap. A hypothetical example: 20,000 / 1,000 × $1.00 = **$20.00**. A submission takes part after you send the link, a moderator checks the terms, and a wallet-backed task credits the earnings to your balance when it ends, or earlier with "Claim now" where the task shows it<!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->. Put your own numbers into the [clipping earnings calculator](/en/earnings/clipping-earnings-calculator); how the counted platforms read views is covered in [what TikTok pays for views](/en/earnings/tiktok-view-payouts).
+Reposts of other people's videos don't qualify.
 
-Before choosing a task, check that you can legally publish on its named site and receive the selected payout method. DareBay age and sanctions conditions also apply. Website access does not establish the availability of every social network or payment tool in your country. If a site is unavailable, choose a different suitable card. See [DareBay terms](/en/legal/terms) and the [platform comparison](/en/earnings/best-clipping-platforms).
+## Is VK worth it for a clipper?
 
-## Preparing a clip for VK
+It's worth a second upload if your clips are in Russian and you already have the file. Don't build a plan on it: a clip there earns only when a brand or a task pays for it.
 
-- Cover. The feed shows a freeze-frame, the profile and search show the cover: a face or an action and one large word, not a dark opening frame.
-- Description. The first line shows without expanding: the clip's thesis, plus the streamer and the game in words so VK search finds it.
-- Music. Tracks from the VK Clips library are licensed for the platform; a foreign track baked into the file risks a blocked sound. The TikTok copy gets its sound from TikTok's library.
-- Hashtags. Two or three on topic (streamer, game, genre) plus one trending tag if it fits; a dozen in a row reads as spam.
-- Format. Vertical 9:16, subtitles for viewing without sound, length set by the moment.
+If your clips are in English, choose a network that campaigns pay for. Most of them want TikTok, Instagram or YouTube: see the [comparison of clipping platforms](/en/earnings/best-clipping-platforms) and [who can be paid in Russia, Ukraine and the CIS](/en/earnings/clipping-platforms-that-pay-in-russia-and-cis). What TikTok pays by itself is in [how much TikTok pays per 1,000 views](/en/earnings/tiktok-view-payouts).
 
-Tools that caption, voice and reframe clips for vertical are compared in the [tools catalog for Reels, Shorts and TikTok](/en/tools/).
+DareBay publishes this guide. Its open task pays for [texting videos on TikTok](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) and doesn't count VK clips.
 
-## Inflated views and the rules
+<LMethod />
 
-Check the current original-content requirements and VK Video statistics for the partner programme. A separate VK promotion announced in 2022 does not establish a universal counting rule for every current clip. Artificial traffic cannot substitute for actual watch time and can breach programme rules.
+## Common questions
 
-On DareBay the filter is the same in spirit: views are read from the public counter, a submission with suspicious growth goes on review, and inflated views are filtered out: see [protection from view fraud](/en/help/protection-from-view-fraud) and [why clips get rejected](/en/earnings/why-clips-get-rejected). Rights to the source are settled before editing: for a task the buyer supplies materials, for VK you need the streamer's permission or your own footage.
+### How can a VK channel earn from ads?
 
-## Watch hours and a clip's view count answer different questions
+With horizontal videos. The channel needs 1,000 followers and 500 hours of watch time in 90 days, and the time from clips isn't included. <!-- source: https://vk.ru/@vkvideoauthors-partnerskaya-programma-vk-video-pravila-programmy 2026-12-25 -->
 
-VK Video's 500-hour entry requirement covers total watch time over 90 days, not starts of one clip. For scale, 1,000 complete plays of a 30-second video amount to 8 hours 20 minutes; a one-minute video amounts to 16 hours 40 minutes. This is an arithmetic example. Check actual watch time in channel analytics rather than assuming each start was watched in full.
+### Can I post the same clip to VK and TikTok?
 
-Before applying, check the three conditions: 1,000 subscribers, 500 hours in the previous 90 days and original content. These rules began on 1 September 2026; transition measures for existing creators do not guarantee a new applicant an income. VK's counter cannot be carried into a DareBay task: submit the separate publication on the site its card permits. <!-- source: https://vk.company/ru/press/releases/12381/ 2026-10-12 -->
+Yes, if the campaign or the owner of the footage allows both. Take the music from each network's own library, because a track licensed for one isn't licensed for the other.
 
-## Frequently asked questions
+### Does DareBay count views on VK?
 
-### Does DareBay count views on a VK clip?
-
-Check the task card: a VK link does not substitute for the posting site it names. A VK clip stays your separate stream under VK's programme; the task copy goes to the platform named on the card.
-
-### How much does VK pay per 1,000 clip views?
-
-There is no tariff. The VK Video partner programme gives a creator 50 to 80% of the platform's ad income from their videos <!-- source: https://vk.company/ru/press/releases/11856/ 2026-09-04 -->. A rate per 1,000 known in advance exists only on a pay-per-view task.
-
-### Can I earn from clips without joining the VK Video partner programme?
-
-Inside VK nobody pays you outside the programme, apart from viewer donations. Until the subscribers and watch hours are there, the money from clips comes from pay-per-view tasks on TikTok, Reels and Shorts, which pay for one clip's reach rather than the size of an account.
-
-### Can a track from the VK library go into the TikTok copy of a clip?
-
-No. The VK library licence applies inside VK; for the task copy take the sound from the library of the platform you publish on, or from the buyer's materials.
+Only if a task names VK, and the current one doesn't. The task card lists the networks that count.

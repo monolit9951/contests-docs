@@ -132,7 +132,7 @@ Socialinsider looked at 8 million TikTok videos from brand accounts in the first
 
 ## Can you make money with texting stories
 
-Yes, but not from TikTok's own program at first. Creator Rewards needs 10,000 followers, 100,000 views in 30 days and videos over a minute. It's open in eight countries, and it doesn't pay for ads or for videos with only text on screen. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program 2026-12-25 --> <!-- source: https://www.tiktok.com/creator-academy/article/creator-rewards-program 2026-12-25 -->
+Yes, but not from [TikTok's own program](/en/earnings/tiktok-view-payouts) at first. Creator Rewards needs 10,000 followers, 100,000 views in 30 days and videos over a minute. It's open in eight countries, and it doesn't pay for ads or for videos with only text on screen. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program 2026-12-25 --> <!-- source: https://www.tiktok.com/creator-academy/article/creator-rewards-program 2026-12-25 -->
 
 Apps and brands pay per 1,000 views instead, and followers don't matter. Compare the rate together with the cap:
 

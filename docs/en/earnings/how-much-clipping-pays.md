@@ -49,6 +49,8 @@ We took 661 live TikTok campaigns and ran the same clip through each one, with i
 
 Going from 100,000 to a million views adds only $45 in the middle campaign, because of the cap. Ten clips with 100,000 views each beat one viral clip by a wide margin.
 
+TikTok also has its own program for creators, with other rules. See [how much TikTok pays per 1,000 views](/en/earnings/tiktok-view-payouts).
+
 ## Which topics pay more per clip
 
 Brands choose the topic label themselves, and a campaign can have several. We kept topics with at least 12 campaigns and 1,000 approved clips.

@@ -169,7 +169,7 @@ These programs pay from your own channel, without a brand campaign. They need an
 
 | Program | What you need | Minimum payout |
 |---|---|---|
-| TikTok Creator Rewards | 10,000 followers, 100,000 views in 30 days, videos over a minute, one of 8 countries <!-- source: https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program 2026-12-25 --> | $10 <!-- source: https://www.tiktok.com/support/faq_detail?id=7543897461245450808 2026-09-24 --> |
+| [TikTok Creator Rewards](/en/earnings/tiktok-view-payouts) | 10,000 followers, 100,000 views in 30 days, videos over a minute, one of 8 countries <!-- source: https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program 2026-12-25 --> | $10 <!-- source: https://www.tiktok.com/support/faq_detail?id=7543897461245450808 2026-09-24 --> |
 | YouTube Shorts | 1,000 subscribers and 10 million Shorts views in 90 days <!-- source: https://support.google.com/youtube/answer/72851?hl=en 2026-09-24 --> | $100 <!-- source: https://support.google.com/youtube/answer/11602441?hl=en 2026-09-24 --> |
 | X Original Content Rewards | Premium, 500 verified followers, 500,000 views from verified users in 90 days <!-- source: https://help.x.com/en/using-x/original-content-rewards 2026-12-18 --> | $30 <!-- source: https://help.x.com/en/using-x/original-content-rewards 2026-12-18 --> |
 | Facebook Content Monetization | An invitation and one of 70 countries <!-- source: https://www.facebook.com/business/help/267128784014981 2026-09-24 --> | $5 in the US, $25 elsewhere <!-- source: https://www.facebook.com/business/help/194187525195870 2026-09-24 --> |

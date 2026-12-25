@@ -49,6 +49,8 @@ Pasamos el mismo clip por 661 campañas de TikTok abiertas, cada una con su tari
 
 Pasar de 100.000 a un millón de vistas solo suma US$45 en la campaña del medio, por culpa del tope. Diez clips de 100.000 vistas ganan mucho más que uno viral.
 
+Lo que paga la propia red está aparte: [cuánto paga TikTok por 1000 visitas](/es/ganar-dinero/cuanto-paga-tiktok-por-1000-visitas).
+
 ## Qué temas pagan más por clip
 
 Las marcas eligen la etiqueta del tema. Dejamos los que tienen al menos 12 campañas y 1000 clips aprobados.

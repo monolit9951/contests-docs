@@ -1,105 +1,128 @@
 ---
-title: What TikTok pays for views - two routes to monetization
-description: "TikTok Creator Rewards and brand tasks use different payout rules. Eligibility, qualified views, video length and the rate printed on a task card."
-provenance: { snapshot_date: "2026-08-23", source: "darebay-prod" }
-numbers_used: []
+title: "How much does TikTok pay per 1,000 views, and who gets paid"
+description: "TikTok publishes no rate and pays in 8 countries, from 10,000 followers. What creators report, and what 661 clip campaigns pay for 10,000 to 1M views."
+provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
+numbers_used: [commission_crypto]
 seo: true
+landing: true
+sources: visible
+hero:
+  updated: "2026-12-25"
+  kicker: "TikTok pay · checked December 25, 2026"
+  lede: "TikTok doesn't publish a rate. Guides usually say $0.40 to $1.00 per 1,000 qualified views, and creators have reported anything from $0.04 to almost $10. You need 10,000 followers and an account in one of 8 countries. Below that, brands can still pay you for views on a single video."
+  takeaways:
+    - "<b>TikTok pays only for qualified views.</b> They come from the For You feed in 8 countries and last at least 5 seconds. The number under your video is higher."
+    - "<b>To get in:</b> 10,000 followers, 100,000 views in the last 30 days, age 18, and original videos of at least one minute."
+    - "<b>Brand campaigns ask for no program.</b> The middle one pays $11.25 for 10,000 TikTok views and $135 for a million, after the fee."
+    - "<b>One video can't earn both.</b> TikTok doesn't reward paid promotions, so a clip for a brand earns nothing from Creator Rewards."
+method:
+  - "On December 25, 2026 we read TikTok's help pages, its Creator Academy and its US program terms. Rates that creators report come from their own posts and from other guides. TikTok hasn't confirmed them."
+  - "Campaign pay is our own count. We ran the same view counts through 661 live TikTok campaigns on Content Rewards, each with its own rate, minimum and cap, and took off the 10% fee."
+cta:
+  title: "Get paid per view without 10,000 followers"
+  lede: "Every DareBay task prints its rate, the views it starts from and any cap per video. You need no followers. Read the card, make the video, send the link."
 ---
 
-# What TikTok pays for views
+## How much TikTok pays per 1,000 views
 
-You can be paid for views before you have a single follower, and that is the whole difference between the two routes below. A platform's creator programme pays you for the audience you have already built. A contest on an intermediary platform pays for the reach of one specific video: no audience needed, and you see the rate before you sit down to edit. On DareBay, each contest sets its rate per 1000 views and its view threshold (system default 1000 views), both printed on the card; once a submission clears that threshold, it enters the split. The site is set by the contest: submissions are accepted on TikTok, YouTube, Instagram and the other sites named in the task.
+TikTok calls the rate RPM: the average reward for 1,000 qualified views. It changes with watch time, country, searches and ads, so TikTok gives no number. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-rewards-program/how-rewards-work 2026-12-25 -->
 
-Read DareBay’s rate, threshold and cap on the current task card. TikTok eligibility and YouTube’s announced 2027 changes were checked against official help on 12 October 2026; account region also determines programme access.
+Two unofficial numbers help you plan:
 
-## The platform programmes: eligibility checked in October 2026
+- **$0.40 to $1.00** is the range most guides repeat. <!-- source: https://fourthwall.com/blog/how-much-does-tiktok-pay 2026-12-25 -->
+- **$0.04 to almost $10** is what creators wrote about their own accounts in 2026. One of them got $3.55 one month and 10 cents the next. <!-- source: https://sqmagazine.co.uk/how-much-does-tiktok-pay.md 2026-12-25 -->
 
-First, what is dead. The TikTok Creator Fund is closed. The YouTube Shorts Fund is closed too, replaced by a share of ad revenue inside the YouTube Partner Program. The guides to those two funds that fill search results describe programmes that no longer exist.
+You'll also see 2 to 4 cents per 1,000 views. That was the old Creator Fund, which Creator Rewards replaced. <!-- source: https://www.shopify.com/blog/how-much-does-tiktok-pay 2026-12-25 -->
 
-**TikTok Creator Rewards Program.** TikTok's help, checked on 12 October 2026, requires a personal account in good standing, age 18+ (19 in South Korea), 10,000 followers and 100,000 video views over the previous 30 days. The account must be registered in an eligible region; check the current availability for your account in TikTok Studio → Creator Rewards Program.
+| Views on one video | TikTok at $0.40 | TikTok at $1.00 | Middle brand campaign |
+|---|---|---|---|
+| 1,000 | $0.40 | $1 | $0 |
+| 10,000 | $4 | $10 | $11.25 |
+| 100,000 | $40 | $100 | $90 |
+| 1,000,000 | $400 | $1,000 | $135 |
 
-An eligible original video must be at least one minute long and posted after joining. Its public view counter is different from qualified For You views. TikTok publishes no fixed rate per thousand. <!-- source: https://support.tiktok.com/es/business-and-creator/creator-rewards-program/creator-rewards-program 2026-10-12 -->
+The TikTok columns assume that every view qualifies, so real payouts are lower. The last column is our count of 661 TikTok campaigns, after a 10% fee. At 1,000 views, 59% of them pay nothing. <!-- source: https://contentrewards.com/discover 2026-12-25 -->
 
-**YouTube Partner Program.** Getting in today: 1000 subscribers plus either 4000 valid public watch hours over the last 12 months, or 10 million valid Shorts views over the last 90 days. From 1 February 2027 the bar rises for new applications: 8000 hours over 365 days or 20 million Shorts views over 90 days, and to receive a share of ad and subscription revenue for Shorts a channel has to hold 10 million valid Shorts views over a rolling 90 days. Existing YPP status is retained; the monthly Shorts earnings requirement is a separate check.
+So brand campaigns win on small and medium videos. TikTok's own program wins when a long video goes viral, because it names no cap per video.
 
-A separate point on geography: because Google's ad systems are suspended in Russia, new connections to the YouTube Partner Program from there are unavailable. Kazakhstan, Armenia and Georgia are on the list of available countries. YouTube does not publish its rate either - it depends on ad auctions and shifts month to month. What an automated, AI-made Shorts channel can still monetize under YouTube's July 2026 clarification is covered in [YouTube Shorts automation after July 2026](/en/content-farm/youtube-shorts-automation).
+## Who can join TikTok Creator Rewards
 
-The common denominator of both programmes: build the audience first, find out what you are paid afterwards.
+You need all of this: <!-- source: https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program 2026-12-25 -->
 
-## A contest on an intermediary: who pays and on what terms
+- at least 10,000 followers. The terms for Japan and South Korea say 50,000; <!-- source: https://www.tiktok.com/legal/page/global/tiktok-creator-rewards-program-jp-kr/en 2026-12-25 -->
+- at least 100,000 video views in the last 30 days;
+- age 18 or older, 19 in South Korea;
+- a Personal Account in good standing.
 
-Here you are paid not by the site but by a specific buyer who announced a contest. DareBay stands between you and the buyer as intermediary and guarantor: in wallet-backed mode the contest budget is frozen on the platform before you take the brief, and the payout comes out of that frozen pool.
+You also have to live, and have your account registered, in one of 8 countries: the US, the UK, Germany, France, Japan, South Korea, Mexico or Brazil. <!-- source: https://www.tiktok.com/creator-academy/article/creator-rewards-program 2026-12-25 -->
 
-What is visible on the contest card **before you submit**: the rate per 1000 views, the view threshold, any cap on one submission, the publishing site and the brief itself. The buyer fixes the rate and the threshold at creation and does not move them after launch, and the cap per clip can only be raised, so you know in advance what you are playing for.
+Apply in the TikTok app: **Profile → Menu → TikTok Studio → Creator Rewards Program**. TikTok answers in about 3 days. Videos you posted before approval earn nothing. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program 2026-12-25 -->
 
-There are no follower requirements at all: the money is tied to the reach of one specific video, not to the size of a channel. A beginner clipper and an author with a million followers enter the same contest on the same terms. Taking part is free, and DareBay takes 0% from contest payouts; you pay 10% (default) only when you withdraw, and withdrawals start at 10 USDT<!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->.
+## Which views TikTok pays for
 
-The live sites for submissions are TikTok, YouTube, Instagram and the other sites named in the contest. Which one is needed is set by the individual contest, so earning from YouTube clips works here exactly like clipping for TikTok. On Instagram what counts is a video with views; a photo post gives no such metric. A submission enters the contest through the link you send to the published video; a hashtag is needed where the brief says so, and it is required for an anonymous submission.
+A video starts earning after 1,000 qualified views. A view qualifies when it comes from the For You feed, lasts at least 5 seconds and is the first one from that account. Paid, promoted and fake views don't count. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program 2026-12-25 -->
 
-The platform takes the views neither from your word nor from the buyer's: an independent counter reads the published view counter on the site. There is moderation and there are basic checks, and a submission with suspicious growth goes on hold.
+The viewer has to be in one of the 8 countries too. If most of your audience is in India or Nigeria, a big number under the video can bring very little. <!-- source: https://www.tiktok.com/creator-academy/article/creator-rewards-program 2026-12-25 -->
 
-## Six axes of comparison
+The video has to be original and at least one minute long. These don't earn: <!-- source: https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program 2026-12-25 -->
 
-| Axis | A platform creator programme | A contest on an intermediary |
+- Duets and Stitches;
+- other people's videos with small changes, such as a filter, a sticker or a higher speed;
+- looped clips, photo slideshows and videos with only text;
+- ads, paid promotions and sponsored videos.
+
+## When the money arrives
+
+TikTok adds up your rewards the month after and pays on the 15th. Its help page says you need at least $10. The US terms say $50, so check your own dashboard. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-rewards-program/how-rewards-work 2026-12-25 --> <!-- source: https://www.tiktok.com/legal/page/global/creator-rewards-program-us/en 2026-12-25 -->
+
+In the US, the UK, Germany, France, Brazil and South Korea the money comes only through PayPal. In Japan you choose Payoneer or a bank transfer. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-rewards-program/how-rewards-work 2026-12-25 -->
+
+## How to get paid for TikTok views without 10,000 followers
+
+Take a paid campaign. A brand sets a price per 1,000 views, you make a video for it and post it on your own account. Your follower count matters only if the campaign asks for one.
+
+1. **Pick a campaign you can finish.** Check the rate, the minimum views, the cap and which countries count. In the middle campaign a clip earns nothing before 2,000 views and stops at about $150. <!-- source: https://contentrewards.com/discover 2026-12-25 -->
+2. **Make the video from the brief,** and add the ad label if the campaign or your country requires it.
+3. **Send the link right after posting.** Many boards count views only from that moment.
+4. **Wait for approval.** A rejected clip isn't paid, whatever its views.
+
+Here's one you can open now. DareBay's task for [Brolivo texting videos](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.70 per 1,000 TikTok views from 3,000 views, up to $500 per video. That's $7 for 10,000 views and $70 for 100,000. At least 35% of the views must come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. DareBay publishes this guide, and its team makes Brolivo. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
+
+Other boards are in our [comparison of clipping platforms](/en/earnings/best-clipping-platforms). For pay by topic, see [clipping rates by niche](/en/earnings/clipping-rates-by-niche).
+
+## Creator Rewards or brand campaigns
+
+| | TikTok Creator Rewards | Brand campaign |
 |---|---|---|
-| Barrier to entry | An audience already built: 10,000 followers and 100,000 views over 30 days at TikTok, 1000 subscribers plus watch hours or millions of Shorts views at YouTube | No audience needed. The threshold is counted on the individual submission and printed on the contest card |
-| Who pays | The platform, out of its own revenue and by its own rules | A specific buyer: in a wallet-backed contest out of a budget frozen on the platform before the start, in a manual-payout contest directly<!-- source: https://darebay.com/en/about/payout-guarantee 2026-09-24 --> |
-| Is the rate known in advance | No. Neither TikTok nor YouTube publishes a tariff per 1000 views | Yes. The rate stands on the contest card and does not move after launch |
-| How the payout is worked out | The platform's closed formula: four quality metrics at TikTok, ad auctions at YouTube | Views are divided by 1000 and multiplied by the rate. The threshold is not subtracted: once a submission clears it, the whole counter goes into the maths. Nothing is paid above a cap on one submission, which the buyer can set, visible on the card before you submit |
-| How fast money starts | Money does not start with the first video but after the account has made up the programme's thresholds. That is months of work for nothing | The work takes part from the first video. The calculation is automatic, and your earnings reach your balance automatically when a wallet-backed contest ends, or earlier with Claim now where the contest shows it (that clip then stops earning); request a withdrawal from 10 USDT and the platform does the rest<!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 --> |
-| Availability | Creator Rewards depends on account region; check YPP against YouTube’s country list | DareBay age and sanctions terms, posting-site access and reward-method availability are separate checks |
+| Followers | 10,000 | set by the campaign, often none |
+| Country | 8 countries | set by the platform and the brand |
+| Video length | at least one minute | set by the brief, usually short |
+| Rate | you see it after the views come | printed before you start |
+| Most per video | no limit published | a cap, about $150 in the middle campaign |
+| Whose video | only your own original | often made from the brand's footage |
 
-## The two do not cancel each other out
+You can do both on one account, but with different videos. TikTok doesn't pay rewards for sponsored content. <!-- source: https://www.tiktok.com/creator-academy/article/creator-rewards-program 2026-12-25 -->
 
-This is not an either-or. A creator programme pays you for your channel, a contest pays for a specific video, and both flows can run on the same video at the same time. If an account has already been accepted into a platform's programme, taking part in contests does not break that.
+<LMethod />
 
-The order that works in practice: contests pay for the very first clips while the channel is still small, and at the same time bring it views and followers - exactly what is needed to get into a creator programme. Once the platform's thresholds are cleared, the programme is added on top rather than replacing contests.
+## Common questions
 
-One check before counting on both at once: a creator programme has its own requirements for the video itself, and it may not count a paid placement. Read a specific programme's terms with the platform, and a specific contest's terms on its card.
+### Does TikTok pay $1 per 1,000 views?
 
-## Why 1,000 public views may earn no Creator Rewards
+Sometimes. $1 is the top of the range that guides repeat, and it applies to qualified views only. If 60% of your views qualify, $1 per 1,000 becomes $0.60 for every 1,000 views you see.
 
-An eligible video posted after joining the programme must reach **1,000 qualified For You feed views**. Repeat views by one account, paid or artificial views and very short views do not all count toward that figure. The public counter can exceed the view count used to calculate rewards. <!-- source: https://support.tiktok.com/es/business-and-creator/creator-rewards-program/creator-rewards-program 2026-10-12 -->
+### How much does TikTok pay for 1 million views?
 
-Check three cases before editing:
+About $400 to $1,000 if every view qualifies and you're in the program. A brand campaign usually pays $90 to $270 for the same million, because of the cap.
 
-- A 20-second clip may satisfy a brand task but falls short of Creator Rewards' one-minute video requirement.
-- An original one-minute video posted before admission does not earn programme rewards retroactively.
-- A qualifying video posted after admission still needs qualified views; 1,000 public starts do not guarantee it has reached that threshold.
+### How many views do you need to get paid on TikTok?
 
-Paid placements and sponsored clips require a separate eligibility check. Taking a task does not automatically make its video suitable for Creator Rewards. Compare the task rate and TikTok's own RPM using their respective metrics.
+100,000 in the last 30 days to join, together with 10,000 followers. After that, each video needs 1,000 qualified views. Brand campaigns set their own minimum, most often 1,000 to 5,000 views.
 
-## Frequently asked questions
+### Does TikTok pay for views without followers?
 
-### What should I choose if I have no audience yet?
+No. Creator Rewards starts at 10,000 followers. With fewer, you can earn from brand campaigns that pay per view.
 
-Contests. A creator programme is unavailable on a zero channel for pure arithmetic reasons: TikTok's 10,000 followers or YouTube's first thresholds have to be reached, and the platform pays nothing for the whole of that time. A contest pays for the reach of a video rather than the size of a channel, so a first payout is possible from the very first submission that clears the threshold.
+### Can I earn Creator Rewards on clips from streams and shows?
 
-### Where is the rate higher?
-
-There is nothing to compare directly: neither TikTok nor YouTube publishes a tariff per 1000 views, and for both it is the output of a closed formula and ad auctions. The honest comparison runs along a different line - in a contest the rate is known before the work starts, while with a platform it is known only once the money arrives.
-
-### The programme is unavailable in my country. Are contests too?
-
-Creator Rewards availability and task eligibility are separate checks. Check account region and programme access in TikTok Studio, then DareBay age and sanctions terms, task requirements and your available reward method. An unavailable creator programme does not make every task unavailable; an accessible website does not guarantee every payment tool.
-
-### Which site should I publish the work on?
-
-The one the contest named. The platform counts views for TikTok, YouTube, Instagram and the other sites named in the contest, the specific site is chosen by the buyer at contest creation, and it is stated on the card. Publishing on a different site does not count.
-
-### Is it worth waiting until I have an audience and only then starting?
-
-There is no point. Programme thresholds move up, not down: YouTube doubles the bar for new applications from 1 February 2027. Waiting for a way into a programme while earning nothing along the way is the worst of the available scenarios.
-
-These questions are covered on neighbouring pages, so as not to answer them twice:
-
-- whether followers matter and what the money comes to - [how much you can earn from clips](/en/earnings/how-much-clipping-pays);
-- how views are counted, the threshold, inflated views, and when and by what methods the money arrives - [how pay-per-view works](/en/earnings/how-pay-per-view-works);
-- where briefs and source footage come from - [where to find clipping work](/en/earnings/where-to-find-clipping-work).
-
-## Where to next
-
-- [Where to find clipping work](/en/earnings/where-to-find-clipping-work) - the open brief board
-- [How pay-per-view works](/en/earnings/how-pay-per-view-works) - from a wallet-backed budget to the payout
-- [How much clipping pays](/en/earnings/how-much-clipping-pays) - the calculation from rate to cap and the rate reference
-- [What fees does DareBay charge](/en/help/what-commission) - the terms for creation, the store and withdrawals
+Not with a plain cut. TikTok rewards videos you filmed and produced yourself, and it lists reposts with small edits as not original. Clips made from a brand's footage belong in paid campaigns.

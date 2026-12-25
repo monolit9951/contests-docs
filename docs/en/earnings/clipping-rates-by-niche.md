@@ -112,7 +112,7 @@ Every week. Half of the campaigns close within seven days and new ones open. Use
 
 ## How we counted
 
-On December 25, 2026 at 18:57 UTC we loaded every campaign on Content Rewards that pays per 1,000 views, 747 in total. For the printed rate we took the middle campaign in each niche. For real pay we divided money spent by counted views and by approved clips. Brands choose the niche label themselves, and a campaign can have several labels. Campaigns that pay by viewer country are counted at their highest rate.
+On December 25, 2026 at 18:57 UTC we loaded every campaign on Content Rewards that pays per 1,000 views, 747 in total. For the printed rate we took the middle campaign in each niche. For real pay we divided money spent by counted views and by approved clips. Brands choose the niche label themselves, and a campaign can have several labels. Campaigns that pay by viewer country are counted at their highest rate. You can use the table in your own article with a link to this page.
 
 ## Where to next
 

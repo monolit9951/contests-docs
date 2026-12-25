@@ -131,7 +131,7 @@ The three usual reasons: the clip stopped at the cap, part of the views came bef
 
 ## How we counted
 
-We loaded the full public list on Content Rewards on December 25, 2026 at 18:57 UTC and counted each campaign once. We divided the money spent by approved clips, views and creators. Totals grow every day, and 181 of the 747 campaigns hadn't spent anything yet. The totals include every kind of clip, also videos people filmed themselves. We didn't submit clips for this guide. DareBay publishes it and is a clipping platform too.
+We loaded the full public list on Content Rewards on December 25, 2026 at 18:57 UTC and counted each campaign once. We divided the money spent by approved clips, views and creators. Totals grow every day, and 181 of the 747 campaigns hadn't spent anything yet. The totals include every kind of clip, also videos people filmed themselves. We didn't submit clips for this guide. DareBay publishes it and is a clipping platform too. You can use these numbers in your own article with a link to this page.
 
 ## Where to next
 

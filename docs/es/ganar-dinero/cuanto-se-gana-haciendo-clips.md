@@ -115,7 +115,7 @@ Lo más común: el clip llegó al tope, parte de las vistas entró antes de envi
 
 ## Cómo contamos
 
-Cargamos la lista pública completa de Content Rewards el 25 de diciembre de 2026 a las 18:57 UTC y contamos cada campaña una vez. Los totales incluyen también videos grabados por los propios creadores. No enviamos clips para esta guía. DareBay la publica y también es una plataforma de clipping.
+Cargamos la lista pública completa de Content Rewards el 25 de diciembre de 2026 a las 18:57 UTC y contamos cada campaña una vez. Los totales incluyen también videos grabados por los propios creadores. No enviamos clips para esta guía. DareBay la publica y también es una plataforma de clipping. Puedes usar estos datos en tu artículo con un enlace a esta página.
 
 ## Sigue por aquí
 

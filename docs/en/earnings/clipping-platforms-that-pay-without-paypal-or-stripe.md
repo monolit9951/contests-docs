@@ -1,28 +1,28 @@
 ---
 title: "Clipping platforms that pay without PayPal or Stripe"
 description: "Compare bank, mobile wallet, USDT and Telegram Stars payouts for clipping work. Check network, minimum, fees and country rules before you post."
-provenance: { snapshot_date: "2026-09-18", source: "darebay-prod" }
+provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
 numbers_used: []
 seo: true
 landing: true
 sources: visible
 hero:
-  updated: "2026-12-18"
-  kicker: "Payout rails · 2026"
+  updated: "2026-12-25"
+  kicker: "Payout rails"
   lede: "Start with the account or wallet you can receive money in. Check whether the campaign pays through a provider you can use, which network it sends on and how much you need to earn before withdrawal."
   secondary: "Rail matrix"
   takeaways:
+    - "<b>Clipster pays straight into a bank account in seven places.</b> Europe, the UK, India, Pakistan, Nepal, the Philippines and Indonesia, from a $50 balance and for a 5% fee. It says USDT (ERC20) works in every country."
     - "<b>Check two country lists.</b> Whop supports payouts to Nigeria. Vyro pays through Whop and excludes Nigeria."
-    - "<b>Crypto is not one rail but one per network.</b> Clipping.net sends USDT and USDC on Ethereum mainnet and nothing else; DareBay sends USDT on TON; Prime Oracles names six token/network pairs on five chains."
+    - "<b>Each platform sends crypto on its own network.</b> Clipping.net sends USDT and USDC on Ethereum mainnet and nothing else; DareBay sends USDT on TON; Prime Oracles names six token/network pairs on five chains."
     - "<b>Telegram Stars are not cash.</b> Telegram's own terms say Stars in a personal balance cannot be sold, withdrawn or transferred - they are spent inside Telegram."
-    - "<b>Check the currency.</b> Whop supports payouts in Egypt, Kenya and Ghana but excludes crypto payouts there."
 compare:
   ids: [darebay, prime-oracles, klipni, clipping-net, vues, whop, vyro]
   columns: [payoutMethods, minPayout, fee]
   highlight: darebay
   title: "Payout methods, minimums and fees as each platform publishes them"
 method:
-  - "Every rail, network, minimum and fee below was read on 2026-09-18 from the platform's own help page, documentation or terms, and from the published pages of PayPal, Stripe, Tether, TON and Telegram; the platforms' table cells were read again on 2026-09-24. Vyro, Whop and Content Rewards, Prime Oracles, Vues and Wondeed were read again on 2026-11-14. That day Klipni was read again too, Reach.cat's site carried a closure notice and every page of Clipping.io's site returned a \"Page not found\" error; Reach.cat and Clipping.io have left the table. Numbered references at the end of the article name the page and the day it was read."
+  - "Every rail, network, minimum and fee comes from the platform's own help page, documentation or terms, with the date we read it. Clipster, Content Rewards, Whop, Vyro, Vues, Prime Oracles, Wondeed, MetaClip, Elev8or and Try Shoot were read on 25 December 2026. The pages of PayPal, Stripe, Tether, TON and Telegram were read on 18 September 2026. Numbered references at the end of the article name the page and the day."
   - "\"Not published\" means the platform states the figure nowhere on its public pages. It is not a zero and not a no: it is a question for that platform's support before you cut the first clip, and on a payout rail it is the most expensive kind of blank."
   - "DareBay's own figures come from its own public pages, its terms and help pages, not from marketing copy. Where a platform's marketing page and its terms disagree, the terms are quoted and the disagreement is named."
 cta:
@@ -32,86 +32,89 @@ cta:
 
 ## Check the entire payout path before making clips
 
-Vues now advertises bank or USDC **through Stripe** depending on country. USDC is an asset, not proof that the provider can be skipped; the page does not name its USDC network. It therefore cannot be recommended as a guaranteed route without Stripe.<!-- source: https://vues.app/ios 2026-11-14 -->
+Check five things in this order: your country and the identity check, the method this campaign uses, the currency and its network, the minimum and the fees, and what has to happen before the money is released. A matching wallet address solves only one of them.
 
-Clipping.net lists PayPal, USDC on Ethereum and USDT on Ethereum, but the campaign chooses its method. A PayPal-only campaign does not acquire a wallet alternative merely because the platform also supports crypto. Check, in order: your recipient country and verification, the actual campaign method, currency and network, minimum, fees and settlement event. A matching wallet address solves only the currency/network step.<!-- source: https://clipping.net/docs/clippers/payments 2026-10-12 -->
+Vues shows why. It pays to a bank account or a USDC wallet, set up through Stripe, and your country decides which one you get. <!-- source: https://vues.app/ios 2026-12-25 --> So it isn't a safe choice if Stripe is your problem.
+
+Clipping.net lists PayPal, USDC on Ethereum and USDT on Ethereum, but the campaign chooses its method. A PayPal-only campaign does not acquire a wallet alternative merely because the platform also supports crypto.<!-- source: https://clipping.net/docs/clippers/payments 2026-10-12 -->
 
 ## Does a supported country mean I can withdraw?
 
-The payment provider, the site offering the job and the brand can each set different rules. For example, on December 18, 2026, Whop listed Nigeria, Lebanon and Liberia for payouts. Vyro excluded all three. Whop also specified that crypto payouts were unavailable in Egypt, Kenya and Ghana. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-18 --> <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-18 -->
+The payment provider, the site offering the job and the brand can each set different rules. Whop lists Nigeria, Lebanon and Liberia for payouts. Vyro excludes all three. Whop also doesn't offer crypto payouts in Egypt, Kenya and Ghana. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 -->
 
-For a specific offer, ask the organiser which provider will send the money, what your verified account can receive and which countries’ views count towards the reward. See [the Nigeria, Kenya and Ghana comparison](/en/earnings/clipping-platforms-that-pay-in-nigeria-and-kenya) for a campaign that excluded Nigerian views.
+For a specific offer, ask the organiser which provider will send the money, what your verified account can receive and which countries’ views count towards the reward. See [the Nigeria, Kenya and Ghana comparison](/en/earnings/clipping-platforms-that-pay-in-nigeria-and-kenya) for a campaign that pays nothing for Nigerian views.
 
-So the useful filter is a rail, not a flag: a card or bank account, PayPal, a stablecoin sent to a wallet you control, or Telegram Stars. To choose on rate instead, use [the platform comparison](/en/earnings/best-clipping-platforms).
+So choose by payout method first: a bank account or card, PayPal, a stablecoin sent to a wallet you control, or Telegram Stars. To choose on rate instead, use [the platform comparison](/en/earnings/best-clipping-platforms).
 
 ## What PayPal and Stripe publish about where money can land
 
 PayPal publishes a table of the countries a payout can be sent to. On 2026-09-18 it named 93 countries and carried the note "Last updated: September 10, 2026". <!-- source: https://developer.paypal.com/payouts/supported-features 2026-09-18 --> It also says the feature set differs by country: "Receive and withdraw" means "Merchants cannot send payouts from this country", and only India and Mexico carry that label.
 
-Pakistan, Bangladesh, Nigeria, Egypt, Ghana, Nepal, Sri Lanka and Ukraine are not in that table at all — yet PayPal's own country picker offers a localised site for Nigeria, Egypt, Nepal, Sri Lanka and Ukraine. <!-- source: https://www.paypal.com/us/webapps/mpp/country-worldwide 2026-09-18 --> A PayPal website is not the same as a payout you can receive through it.
+Pakistan, Bangladesh, Nigeria, Egypt, Ghana, Nepal, Sri Lanka and Ukraine are not in that table at all. PayPal's own country picker still offers a localised site for Nigeria, Egypt, Nepal, Sri Lanka and Ukraine. <!-- source: https://www.paypal.com/us/webapps/mpp/country-worldwide 2026-09-18 --> A PayPal website is not the same as a payout you can receive through it.
 
 Stripe publishes a comparable list: "Stripe is currently supported in the following countries/regions, with more to come", 51 of them, with India and Indonesia marked "Preview" and Ghana, Kenya, Nigeria and South Africa marked "Extended network". <!-- source: https://stripe.com/global 2026-09-18 --> That list answers a different question: where a business can open a Stripe account.
 
 Being paid *through* somebody else's Stripe integration is governed by another page: "Platforms based in the United States, United Kingdom, EEA, Canada, and Switzerland can transfer funds to connected accounts located in any of these same regions", and "Stripe doesn't support self-serve cross-border payouts to countries outside the listed regions". <!-- source: https://docs.stripe.com/connect/cross-border-payouts 2026-09-18 --> Ghana and Nigeria are on stripe.com and still sit outside that shorter set. [Clipping platforms that pay in Indonesia and the Philippines](/en/earnings/clipping-platforms-that-pay-in-indonesia-and-the-philippines) sets Connect beside Stripe's separate Global Payouts product and reads both for those two countries.
 
-## Seven platforms by payout rail
-
-The table carries what the data card below does not: whether a rail exists, which chain a stablecoin arrives on, and what is demanded first.
+## Eight platforms by payout rail
 
 | Platform | PayPal | Stripe | Bank or card | Crypto: coin and network | ID check before payout |
 |---|---|---|---|---|---|
 | DareBay | no | no | per-contest reward only | USDT on TON | where the law requires it, per its terms<!-- source: https://darebay.com/en/legal/terms 2026-09-24 --> |
-| Prime Oracles | no | no | USD through Garna (Cyprus) to a verified Garna account, described in its agreement <!-- source: https://www.primeoracles.com/terms-agreement 2026-11-14 --> | USDT on Tron, BNB Smart Chain or Solana; USDC on Ethereum or Solana; TON <!-- source: https://www.primeoracles.com/terms-agreement 2026-11-14 --> | Garna's own KYC, to a verified Garna account; terms require consent to verification <!-- source: https://www.primeoracles.com/terms-agreement 2026-11-14 --> |
+| Clipster | yes, through a partner, but not in every country <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> | no | bank transfer in Europe, the UK, India, Pakistan, Nepal, the Philippines and Indonesia; a Visa prepaid card in some countries <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> | USDT on Ethereum (ERC20), in every country <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> | not published |
+| Prime Oracles | no | no | USD through Garna (Cyprus) to a verified Garna account, described in its agreement <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> | USDT on Tron, BNB Smart Chain or Solana; USDC on Ethereum or Solana; TON <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> | Garna's own KYC, to a verified Garna account; terms require consent to verification <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> |
 | Klipni | no | no | bank details, Russian tax status required <!-- source: https://klipni.com/legal/terms 2026-09-18 --> | no | tax status, verified in-app |
 | Clipping.net | yes | no | no | USDC and USDT, Ethereum mainnet only <!-- source: https://clipping.net/docs/clippers/payments 2026-09-18 --> | not published |
-| Vues | current public flow uses Stripe | country-dependent | verify onboarding before clipping | bank account or USDC wallet; network not publicly named <!-- source: https://vues.app/ios 2026-11-14 --> | checks may apply |
-| Whop Content Rewards | Content Rewards' help center names it<!-- source: https://help.contentrewards.com/en/articles/16817239-withdraw-your-earnings 2026-11-14 -->, but Whop's docs tie PayPal payouts to PayPal purchases<!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-11-14 --> | not published | bank account or mobile wallet <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-11-14 --> | "crypto", coin and network not published | yes, including a document upload <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-18 --> |
-| Vyro | not as its own rail since 2 November 2026: "Whop replaces Stripe and PayPal"<!-- source: https://vyro.com/changelog/more-ways-to-get-paid-with-whop 2026-11-14 -->; its help center lists PayPal among the ways to cash out of the Whop wallet, by country<!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-11-14 --> | no, since 2 November 2026 | bank account or mobile wallet, out of the Whop wallet, by country<!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-11-14 --> | "crypto" out of the Whop wallet<!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-11-14 -->, coin and network not published | yes, by Whop, before you can join a campaign<!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-18 --> |
+| Vues | only if a brand offers it <!-- source: https://vues.app/terms 2026-12-25 --> | yes, payouts are set up through it <!-- source: https://vues.app/ios 2026-12-25 --> | bank account, by country <!-- source: https://vues.app/ios 2026-12-25 --> | USDC, by country; the network isn't named <!-- source: https://vues.app/ios 2026-12-25 --> | may be required <!-- source: https://vues.app/terms 2026-12-25 --> |
+| Whop Content Rewards | Content Rewards' help center names it <!-- source: https://help.contentrewards.com/en/articles/16817239-withdraw-your-earnings 2026-12-25 -->, while Whop's docs tie it to sales paid through PayPal <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 --> | not published | bank account or mobile wallet, by country <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 --> | crypto wallet, by country; coin and network not published <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 --> | yes, including a document upload <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> |
+| Vyro | from the Whop wallet, by country <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 --> | no <!-- source: https://vyro.com/changelog/more-ways-to-get-paid-with-whop 2026-12-25 --> | bank account or mobile wallet, from the Whop wallet <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 --> | crypto from the Whop wallet, coin and network not published <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 --> | yes, by Whop, before you can join a campaign <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> |
 
 <LCompare />
 
-**Whop** lists Pakistan, Bangladesh, Egypt, Ghana, Nepal, India and Nigeria among its payout destinations. The methods vary by country. [Content Rewards](/en/earnings/whop-content-rewards-review) has a separate creator fee of 10% on CPM and Pool earnings. Check the withdrawal fees in Whop too. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-18 --> <!-- source: https://contentrewards.com/terms 2026-12-18 -->
+**Clipster** is the clearest answer if you want a bank transfer without PayPal or Stripe. You need a $50 balance, it takes 5% of each withdrawal, and the form shows the exact amount in your currency before you confirm. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> Check its content rules first: clips aimed mainly at a South Asian audience are rejected. <!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-25 --> The [Clipster review](/en/earnings/clipster-review) has the details.
 
-**Vues** advertises withdrawals "straight to your bank account or a USDC wallet, powered by Stripe" on its homepage <!-- source: https://vues.app/ 2026-11-14 -->, while under its terms of 5 October 2026 payouts go "through the methods a Brand makes available through the Service, which may include cryptocurrency (such as USDT), PayPal, or Zelle". <!-- source: https://vues.app/terms 2026-11-14 --> The same terms move the obligation: "The Brand, not Vues, is responsible for paying the Clipper", and Vues "does not own, custody, receive, convert, exchange, or transmit the funds". <!-- source: https://vues.app/terms 2026-11-14 --> The [Vues review](/en/earnings/vues-review) sets that clause against its homepage, its iPhone app and its blog.
+**Whop** lists Pakistan, Bangladesh, Egypt, Ghana, Nepal, India and Nigeria among its payout destinations. The methods vary by country. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> [Content Rewards](/en/earnings/whop-content-rewards-review) has a separate creator fee of 10% on CPM and Pool earnings. <!-- source: https://contentrewards.com/terms 2026-12-25 --> Check the withdrawal fees in Whop too.
 
-**[Prime Oracles](/en/earnings/prime-oracles-review)** is geographically inverted, and since 9 November 2026 its own documents disagree on how far. The agreement of that date lets residents and nationals of the EU, the UK and the US "access and use the Platform solely in the capacity of Creators": they may earn and withdraw, not fund a reward or buy <!-- source: https://www.primeoracles.com/terms-agreement 2026-11-14 -->. Its AML policy of 1 June 2026 still lists the same people among those the platform "does not provide services to" <!-- source: https://www.primeoracles.com/aml-policy 2026-11-14 -->. The agreement also prints the rails: USDT on Tron, BNB Smart Chain or Solana, USDC on Ethereum or Solana, TON on its own network, a 10% withdrawal fee, a minimum of $5 to $12 by network and USD through Garna (Cyprus) to a verified Garna account <!-- source: https://www.primeoracles.com/terms-agreement 2026-11-14 -->. **Klipni** is the local-rail case: bank details, a Russian tax status, a 5% cut. India's rupee boards are the UPI version of that case; [ClipGrow](/en/earnings/clipgrow-review) and [INDclipping](/en/earnings/indclipping-review) have full reviews. [Wondeed](/en/earnings/is-wondeed-legit), a rupee board until October 2026, now pays by PayPal or USDC/USDT <!-- source: https://www.wondeed.com/docs/payouts 2026-11-14 -->.
+**Vues** pays to a bank account or a USDC wallet through Stripe. <!-- source: https://vues.app/ios 2026-12-25 --> Its terms also allow what a brand switches on, "which may include cryptocurrency (such as USDT), PayPal, or Zelle". <!-- source: https://vues.app/terms 2026-12-25 --> They make the brand responsible for paying you. The [Vues review](/en/earnings/vues-review) explains what that means.
 
-Two boards the table carried in September have left it. **Reach.cat**, which paid in USDT, is closed: its site says the platform permanently closed on 1 November 2026, and the notice does not say what happens to unpaid balances <!-- source: https://reach.cat/ 2026-11-14 -->. Its clipper landing page still showed "Start Clipping for Free" on 14 November 2026, a button that led to the same notice <!-- source: https://reach.cat/become-a-clipper/ 2026-11-14 -->; the [Reach.cat review](/en/earnings/reach-cat-review) keeps the record of what its terms said. **Clipping.io** could not be re-read: on 14 November 2026 every page of its site returned a "Page not found" error <!-- source: https://www.clipping.io/ 2026-11-14 -->, so what we know is what its pages said on 24 September 2026, when they named no payout method in text or terms <!-- source: https://www.clipping.io/ 2026-09-24 -->.
+**[Prime Oracles](/en/earnings/prime-oracles-review)** pays in crypto and takes 10% when you withdraw, from $5 to $12 depending on the network. <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> If you live in the EU, the UK or the US, its own documents disagree. The agreement lets you join as a creator only <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 -->, while its AML policy lists you among the people it doesn't serve. <!-- source: https://www.primeoracles.com/aml-policy 2026-12-25 -->
+
+**Local boards** pay into local accounts. Klipni needs a Russian tax status and takes 5%. In India, [ClipGrow](/en/earnings/clipgrow-review) and [INDclipping](/en/earnings/indclipping-review) pay by UPI. [Wondeed](/en/earnings/is-wondeed-legit) pays by UPI, PayPal or USDC/USDT, and had 1 live campaign on 25 December 2026. <!-- source: https://www.wondeed.com/docs/payouts 2026-12-25 --> <!-- source: https://www.wondeed.com/campaigns 2026-12-25 -->
+
+Reach.cat, which paid in USDT, closed on 1 November 2026. <!-- source: https://reach.cat/ 2026-12-25 --> Our [Reach.cat review](/en/earnings/reach-cat-review) keeps what its terms said.
 
 ## USDT is a coin plus a network, and both have to match
 
 Tether issues USDT on fourteen protocols today, TON among them, and says the tokens "exist on multiple blockchains and should be treated equally and interchangeably, i.e. 1 TETHER token on Blockchain X = 1 TETHER token on Blockchain Y". <!-- source: https://tether.to/en/supported-protocols/ 2026-09-18 --> Equal in value, yes; interchangeable in transit, no. An address belongs to one chain.
 
-Clipping.net states the consequence in its documentation: "CLIPPING sends USDC and USDT on Ethereum mainnet only - not Tron, BSC, Solana, Polygon, or any other chain", plus "Wallet addresses can't be reversed once a payout is sent... double-check the network". <!-- source: https://clipping.net/docs/clippers/payments 2026-09-18 -->
+Clipping.net states the consequence in its documentation: "CLIPPING sends USDC and USDT on Ethereum mainnet only - not Tron, BSC, Solana, Polygon, or any other chain", plus "Wallet addresses can't be reversed once a payout is sent... double-check the network". <!-- source: https://clipping.net/docs/clippers/payments 2026-09-18 --> Clipster and Try Shoot also send USDT on Ethereum. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> <!-- source: https://tryshoot.com/help/what-currencies-can-i-withdraw-in 2026-12-25 -->
 
 Each chain charges its own network fee, which is why platforms differ on the smallest sum worth sending. TON publishes a fixed one: "USDt transfers cost ~0,001 Gram. All fees are fixed and do not depend on network load". <!-- source: https://ton.org/ 2026-09-18 --> A wallet may add a service fee on top. Turning a stablecoin into local money is a separate question answered differently in every country, and those rules change - check your own regulator. Those answers are written out country by country: for [India](/en/earnings/clipping-platforms-that-pay-in-india), for [Pakistan](/en/earnings/clipping-platforms-that-pay-in-pakistan), for [Bangladesh and Nepal](/en/earnings/clipping-platforms-that-pay-in-bangladesh-and-nepal), for [Indonesia and the Philippines](/en/earnings/clipping-platforms-that-pay-in-indonesia-and-the-philippines), for [Nigeria, Kenya and Ghana](/en/earnings/clipping-platforms-that-pay-in-nigeria-and-kenya) and for [Egypt and the Arab countries](/en/earnings/clipping-platforms-that-pay-in-egypt-and-arab-countries), each quoting that country's own regulator and tax authority.
 
 ## Telegram Stars: what they are and what they are not
 
-Here is Telegram's own definition: "Telegram Stars are virtual items that allow users to purchase digital goods and services from bots and mini apps inside the Telegram ecosystem, send gifts to content creators on the Telegram platform, and more". <!-- source: https://telegram.org/tos/stars 2026-09-18 -->
+Telegram calls Stars "virtual items" for buying digital goods and services inside Telegram. You can't turn a personal Star balance into money: "You may not sell, withdraw, transfer or use Stars in your personal balance for any other purpose than those explicitly outlined in these Terms". If you lose the account, you lose the Stars. <!-- source: https://telegram.org/tos/stars 2026-09-18 -->
 
-The sentence that matters for anyone treating them as a bank substitute: "You may not sell, withdraw, transfer or use Stars in your personal balance for any other purpose than those explicitly outlined in these Terms". A personal Star balance is spending money inside Telegram, not money on its way to a card. The same terms add that a lost account forfeits the balance.
-
-A cash-out path exists and belongs to a different holder: a channel or bot accrues its own balance, and "Star balance rewards require 21 days" before withdrawal, through a third party - "Telegram currently outsources the processing of all Content Creator Rewards to Fragment", which "may be unable to issue rewards for certain users or in certain countries". <!-- source: https://telegram.org/tos/content-creator-rewards 2026-09-18 --> Stars are a real rail if Telegram is where you spend, not an answer to "PayPal will not work for me".
+A channel or a bot has its own Star balance, and that one can be withdrawn after 21 days through Fragment. Telegram says Fragment "may be unable to issue rewards for certain users or in certain countries". <!-- source: https://telegram.org/tos/content-creator-rewards 2026-09-18 --> So choose Stars only if you spend inside Telegram.
 
 ## Payoneer, Wise and plain bank transfer
 
-The obvious substitutes are not options here. Payoneer says it can "receive payments from clients in 190+ countries and territories" <!-- source: https://www.payoneer.com/receiving-accounts/ 2026-09-18 --> and Wise publishes a per-country list of where it can send. <!-- source: https://wise.com/help/articles/2571942/what-countriesregions-can-i-send-to 2026-09-18 --> Neither is named as a payout method by a single platform on this page.
+The eight platforms above don't pay to Payoneer or Wise by name. Three smaller boards do. MetaClip, mostly for Roblox clips, pays local accounts through Wise in 40 countries, including India, Pakistan, Nigeria, Kenya and the Philippines, from $10. <!-- source: https://metaclip.app/payouts 2026-12-25 --> It keeps 15%. <!-- source: https://metaclip.app/tos 2026-12-25 --> Try Shoot sends bank transfers through Wise to a USD, GBP or EUR account, takes 7% plus the transfer cost and pays from $10. <!-- source: https://tryshoot.com/help/shoot-fees-explained 2026-12-25 --> <!-- source: https://tryshoot.com/help/what-currencies-can-i-withdraw-in 2026-12-25 --> It holds your earnings for 10 days first. <!-- source: https://tryshoot.com/help/when-do-you-get-paid 2026-12-25 --> Elev8or accepts a payment link from Payoneer, Wise, PayPal and other services, or a UPI ID in India. <!-- source: https://www.elev8or.io/help/payments/creator-payouts 2026-12-25 -->
 
-What exists instead is an ordinary bank transfer, each time with a condition: Whop's setup ends in identity verification, Klipni's needs a Russian tax status, and a Vues brand opens what it chooses.
+A plain bank transfer always comes with a condition. Clipster covers seven places. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> Whop checks your identity first. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> Klipni needs a Russian tax status.
 
 ## Four things to check in your wallet before the first clip
 
 1. **Which rail the platform sends on, in writing.** A campaign card naming "crypto" is not a network, and a homepage is not the terms.
 2. **Whether your wallet holds that exact chain.** An address from another network looks valid and the transfer is unrecoverable.
 3. **Custodial or self-custodial, and whether it opens where you live.** Wallet in Telegram splits the two - "In a custodial wallet, we protect your crypto and manage the keys for you"; in a self-custodial one "you hold your own private keys (called a seed phrase)... if you lose your seed phrase, there's no way to recover it" - and states it "is not available in every country". <!-- source: https://wallet.tg/ 2026-09-18 -->
-4. **What is demanded before the first payout.** Whop's setup ends in "Complete the KYC setup - fill in your details, link your bank, and upload ID"<!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-18 -->, and Vyro hands the same check to Whop before you can join a campaign<!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-18 -->; Prime Oracles' agreement requires consent to verification<!-- source: https://www.primeoracles.com/terms-agreement 2026-11-14 -->. A landing page that mentions no check is not the rule - the terms are.
+4. **What is demanded before the first payout.** Whop asks you to fill in your details, link your bank and upload an ID. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> Vyro hands the same check to Whop before you can join a campaign. <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> Prime Oracles' agreement requires consent to verification. <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> If a landing page mentions no check, read the terms anyway.
 
 ## Fake details and borrowed accounts end the same way
 
-The workaround people ask about - a relative's account abroad, an address that is not yours - is written into the rules it is meant to get around.
+Don't use a relative's account abroad or an address that isn't yours. The payment services forbid it.
 
-PayPal lists among its Restricted Activities "Provide false, inaccurate or misleading information", and the published consequences include "closing or suspending your PayPal account... immediately and without penalty to us", plus holding the balance "for up to 180 days". <!-- source: https://www.paypal.com/us/legalhub/paypal/useragreement-full 2026-09-18 --> Stripe forbids any attempt "to create a Stripe Account on behalf of or for the benefit of a user whose use of the Stripe services was suspended or terminated by Stripe". <!-- source: https://stripe.com/legal/ssa 2026-09-18 --> What is at risk is not the account but the balance sitting in it when the check runs - the earnings you were trying to release.
+PayPal lists among its Restricted Activities "Provide false, inaccurate or misleading information", and the published consequences include "closing or suspending your PayPal account... immediately and without penalty to us", plus holding the balance "for up to 180 days". <!-- source: https://www.paypal.com/us/legalhub/paypal/useragreement-full 2026-09-18 --> Stripe forbids any attempt "to create a Stripe Account on behalf of or for the benefit of a user whose use of the Stripe services was suspended or terminated by Stripe". <!-- source: https://stripe.com/legal/ssa 2026-09-18 --> Whop wants every payout method to belong to you and to match the name on your payout account. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 --> If a check fails, you can lose the money you were trying to withdraw.
 
 ## When another platform suits you better than DareBay
 
@@ -119,12 +122,12 @@ DareBay pays a credited balance out in USDT on the TON network, or you receive t
 
 So others fit better in four situations:
 
-- **You need dollars in a bank account or on PayPal.** DareBay's wizard offers neither. Whop reaches a bank account, a mobile wallet or crypto; Clipping.net pays by PayPal, and Vyro sends cash-outs to a Whop wallet, where it lists a bank account and PayPal among the ways out, depending on your country <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-11-14 -->.
-- **You need a chain other than TON.** Prime Oracles names Tron, BNB Smart Chain, Solana and Ethereum; Clipping.net uses Ethereum mainnet.
-- **You want a smaller floor or a machine-handled release.** DareBay's floor is 10 USDT and a person reviews every request; Prime Oracles' floor runs from $5 to $12 depending on the network, so it undercuts 10 USDT only on some of them.
-- **You want more live campaigns at once.** Whop and Vyro carry more, and a clipper tied to one board waits when its budgets drain.
+- **You need money in a bank account or on PayPal.** DareBay's wizard offers neither. Clipster reaches bank accounts in seven places and PayPal in some countries. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> Whop reaches a bank account, a mobile wallet or crypto <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 -->; Clipping.net pays by PayPal, and Vyro sends cash-outs to a Whop wallet, where it lists a bank account and PayPal among the ways out, depending on your country. <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 -->
+- **You need a chain other than TON.** Prime Oracles names Tron, BNB Smart Chain, Solana and Ethereum; Clipster and Clipping.net use Ethereum.
+- **You want a smaller floor or a machine-handled release.** DareBay's floor is 10 USDT and a person reviews every request; Prime Oracles' floor runs from $5 to $12 depending on the network <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 -->, so it undercuts 10 USDT only on some of them.
+- **You want more live campaigns at once.** On 25 December 2026 Content Rewards had 766 <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> and Clipster 101. <!-- source: https://www.clipster.com/discover 2026-12-25 --> A clipper tied to one board waits when its budgets drain.
 
-The trade is visible: those rails come with a country list, an identity check or both - Whop asks for a document before paying out, and Vyro keeps a list of 28 countries it does not pay<!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-18 -->. DareBay's comes with one chain, a manual review and, per its terms, identity verification where the law requires it<!-- source: https://darebay.com/en/legal/terms 2026-09-24 -->.
+Those options come with a country list, an identity check or both. Whop asks for a document before paying out, and Vyro keeps a list of 28 countries it does not pay<!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 -->. DareBay's comes with one chain, a manual review and, per its terms, identity verification where the law requires it<!-- source: https://darebay.com/en/legal/terms 2026-09-24 -->.
 
 <LMethod />
 
@@ -132,19 +135,26 @@ The trade is visible: those rails come with a country list, an identity check or
 
 ### Which clipping platforms pay without PayPal or Stripe?
 
-Three of the seven here use neither: DareBay (USDT on TON, or the payout received in Telegram Stars), Prime Oracles (USDT, USDC or TON on five chains) and Klipni (bank details, Russian tax status). Whop pays through its balance to a bank, a mobile wallet or crypto, and its docs tie PayPal payouts to PayPal purchases<!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-11-14 -->; Vues advertises a bank account or a USDC wallet through Stripe, depending on your country<!-- source: https://vues.app/ios 2026-11-14 -->, while its terms let a brand make other methods available, "which may include cryptocurrency (such as USDT), PayPal, or Zelle"<!-- source: https://vues.app/terms 2026-11-14 -->; Vyro, which used to offer only PayPal or Stripe, has sent cash-outs to a Whop wallet since 2 November 2026<!-- source: https://vyro.com/changelog/more-ways-to-get-paid-with-whop 2026-11-14 -->.
+Four of the eight here can pay you without either:
+
+- Clipster: a bank transfer in seven places, or USDT on Ethereum in every country. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 -->
+- DareBay: USDT on TON, or the payout received in Telegram Stars.
+- Prime Oracles: USDT, USDC or TON on five chains. <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 -->
+- Klipni: Russian bank details and a Russian tax status.
+
+Content Rewards and Vyro pay into a Whop balance, and Whop then offers a bank account, a mobile wallet or crypto, depending on your country. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 -->
 
 ### How do I withdraw from Whop if PayPal is not offered in my country?
 
-Whop's documentation says the methods shown to you depend on your country and names a bank account, a mobile wallet and crypto; it ties PayPal payouts to PayPal purchases<!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-11-14 -->. Which ones appear is decided at withdrawal time, after identity verification.
+Whop's documentation says the methods shown to you depend on your country and names a bank account, a mobile wallet and crypto; it ties PayPal payouts to PayPal purchases<!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 -->. You see your options when you withdraw, after the identity check.
 
 ### In which countries does Whop support payouts?
 
-Whop lists more than 170 countries and territories, including Nigeria, Kenya, Ghana, India and Pakistan. Check your country and withdrawal method in [Whop’s payout guide](https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts). <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-18 -->
+Whop lists more than 170 countries and territories, including Nigeria, Kenya, Ghana, India and Pakistan. Check your country and withdrawal method in [Whop’s payout guide](https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts). <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 -->
 
 ### Should I use ERC-20 or TRC20 for a USDT payout?
 
-The platform decides which chains it sends on, and you supply an address on one of them. Clipping.net sends USDT on Ethereum mainnet only; Prime Oracles sends USDT on Tron, BNB Smart Chain or Solana; DareBay uses TON.
+The platform decides which chains it sends on, and you supply an address on one of them. Clipping.net sends USDT on Ethereum mainnet only, and Clipster uses ERC-20 too. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> Prime Oracles sends USDT on Tron, BNB Smart Chain or Solana; DareBay uses TON.
 
 ### Can I cash out Telegram Stars?
 
@@ -152,8 +162,8 @@ Not from a personal balance: Telegram's terms say Stars there may not be sold, w
 
 ### Do I need ID verification to get paid for clipping?
 
-That depends on the rail. Whop's payout setup asks you to upload an identity document and Prime Oracles' terms require consent to verification. Vyro now hands the check to Whop as well: identity verification and payout setup come before you can join a campaign<!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-18 -->. DareBay's terms say identity verification applies where the law requires it<!-- source: https://darebay.com/en/legal/terms 2026-09-24 -->, and its team reviews each withdrawal request by hand<!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->.
+That depends on the rail. Whop's payout setup asks you to upload an identity document and Prime Oracles' terms require consent to verification. Vyro hands the check to Whop as well: identity verification and payout setup come before you can join a campaign<!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 -->. DareBay's terms say identity verification applies where the law requires it<!-- source: https://darebay.com/en/legal/terms 2026-09-24 -->, and its team reviews each withdrawal request by hand<!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->.
 
 ### Does Payoneer or Wise work with clipping platforms?
 
-Not as a named payout method on any platform here. Payoneer says it can receive payments from clients in over 190 countries, but a clipping platform has to offer a bank transfer or a stablecoin first - and then you are using that rail, not either brand.
+On three small boards, yes. MetaClip pays through Wise in 40 countries. <!-- source: https://metaclip.app/payouts 2026-12-25 --> Elev8or takes a payment link from Payoneer or Wise. <!-- source: https://www.elev8or.io/help/payments/creator-payouts 2026-12-25 --> Try Shoot sends bank transfers through Wise. <!-- source: https://tryshoot.com/help/shoot-fees-explained 2026-12-25 --> Elsewhere you need a platform that offers a bank transfer, and an account that can receive it.

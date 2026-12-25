@@ -2,7 +2,7 @@ export type PublisherLocale = 'en' | 'ru' | 'uk'
 export const publisherLocale = (language: string): PublisherLocale =>
   language === 'ru' || language === 'uk' ? language : 'en'
 
-// The web test build is available separately from the unpublished mobile apps.
+// The apps have been in the App Store and Google Play since 8 December 2026; the pages' Markdown links both listings.
 // These are destinations on Brolivo, not routes owned by the docs manifest.
 export const BROLIVO_WEB_URLS = {
   en: 'https://brolivo.com/',
@@ -17,8 +17,8 @@ export const PUBLISHER_COPY = {
     navProduct: 'Our app', navContact: 'Contact', back: 'All products',
     eyebrow: 'Independent apps by DareBay', title: ['Small apps.', 'Useful every day.'],
     lede: 'Apps for the moments you want to go for it. Meet Brolivo: your wingman for bolder flirting and a better next move.',
-    primary: 'Open Brolivo', secondary: 'About Brolivo', status: 'Test web version',
-    statusNote: 'The test version is available in your browser. Mobile apps are not yet published in the App Store or Google Play.',
+    primary: 'Open Brolivo', secondary: 'About Brolivo', status: 'On iPhone and Android',
+    statusNote: 'Out since December 8, 2026 in the App Store and Google Play. Adults only, 18+.',
     catalogLabel: 'Our first app', catalogTitle: 'Flirt bolder.',
     productCategory: 'Your flirting wingman · 18+',
     productSummary: 'Turn a chat screenshot into a reply with a little spark. Tease back, ask them out or turn up the heat when the feeling is mutual.',
@@ -40,8 +40,8 @@ export const PUBLISHER_COPY = {
     navProduct: 'Наше приложение', navContact: 'Контакты', back: 'Все продукты',
     eyebrow: 'Приложения от DareBay', title: ['Полезные приложения', 'на каждый день.'],
     lede: 'Приложения для моментов, когда хочется решиться. Начинаем с Brolivo: твоего напарника для смелого флирта и следующего шага.',
-    primary: 'Открыть Brolivo', secondary: 'Подробнее о Brolivo', status: 'Тестовая веб-версия',
-    statusNote: 'Пока доступна тестовая версия в браузере. Мобильные приложения ещё не опубликованы в App Store и Google Play.',
+    primary: 'Открыть Brolivo', secondary: 'Подробнее о Brolivo', status: 'Для iPhone и Android',
+    statusNote: 'С 8 декабря 2026 года в App Store и Google Play. Только для взрослых, 18+. В российском App Store приложения нет.',
     catalogLabel: 'Наше первое приложение', catalogTitle: 'Флиртуй смелее.',
     productCategory: 'Твой напарник во флирте · 18+',
     productSummary: 'Преврати скрин переписки в ответ с искрой. Подхвати флирт, позови на встречу или добавь огня, когда интерес взаимный.',
@@ -63,8 +63,8 @@ export const PUBLISHER_COPY = {
     navProduct: 'Наш застосунок', navContact: 'Контакти', back: 'Усі продукти',
     eyebrow: 'Застосунки від DareBay', title: ['Корисні застосунки', 'на щодень.'],
     lede: 'Застосунки для моментів, коли хочеться наважитися. Починаємо з Brolivo: твого напарника для сміливого флірту й наступного кроку.',
-    primary: 'Відкрити Brolivo', secondary: 'Докладніше про Brolivo', status: 'Тестова вебверсія',
-    statusNote: 'Наразі доступна тестова версія в браузері. Мобільні застосунки ще не опубліковані в App Store і Google Play.',
+    primary: 'Відкрити Brolivo', secondary: 'Докладніше про Brolivo', status: 'Для iPhone та Android',
+    statusNote: 'З 8 грудня 2026 року в App Store і Google Play. Лише для дорослих, 18+.',
     catalogLabel: 'Наш перший застосунок', catalogTitle: 'Фліртуй сміливіше.',
     productCategory: 'Твій напарник у флірті · 18+',
     productSummary: 'Перетвори скрин листування на відповідь з іскрою. Підхопи флірт, запроси на зустріч або додай вогню, коли інтерес взаємний.',

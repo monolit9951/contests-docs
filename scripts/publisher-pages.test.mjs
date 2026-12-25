@@ -20,7 +20,7 @@ const fixture = (context) => `<div class="lp publisher"><main>
 </main></div>`
 
 describe('publisher page delivery contract', () => {
-  it.each(Object.keys(BROLIVO_WEB_URLS))('opens the %s web test build and preserves product discovery', (locale) => {
+  it.each(Object.keys(BROLIVO_WEB_URLS))('opens the %s Brolivo site and preserves product discovery', (locale) => {
     for (const mode of ['products', 'brolivo']) {
       const context = contextFor(locale, mode)
       const html = fixture(context)
@@ -31,20 +31,23 @@ describe('publisher page delivery contract', () => {
         .toContain('product discovery link missing')
     }
   })
-  it('keeps the card actionable and the test status visible near the primary CTA', () => {
+  it('keeps the card actionable and the availability visible near the primary CTA', () => {
     const context = contextFor()
     const html = fixture(context)
     expect(publisherPageFindings(html.replace('class="publisher-product-link"', 'class="missing"'), context))
       .toContain('product card does not open the localized web app')
     expect(publisherPageFindings(html.replace(context.availability, 'Available now'), context))
-      .toContain('web test availability missing')
+      .toContain('availability missing')
   })
-  it('rejects the creator funnel, unpublished store links and the old QA port', () => {
+  it('rejects the creator funnel, foreign store links and the old QA port', () => {
     const context = contextFor()
     const html = fixture(context)
     expect(publisherPageFindings(html + '<div class="lp-cta"></div>', context)).toContain('creator task funnel rendered')
-    for (const destination of ['https://apps.apple.com/app/brolivo', 'https://play.google.com/store/apps/details?id=brolivo']) {
-      expect(publisherPageFindings(html + `<a href="${destination}">Get app</a>`, context)).toContain('unpublished mobile app advertised')
+    for (const destination of ['https://apps.apple.com/us/app/other/id1', 'https://play.google.com/store/apps/details?id=com.other.app']) {
+      expect(publisherPageFindings(html + `<a href="${destination}">Get app</a>`, context)).toContain('store link is not a Brolivo listing: ' + destination)
+    }
+    for (const listing of ['https://apps.apple.com/us/app/brolivo-vibe-check-replies/id6820898250', 'https://play.google.com/store/apps/details?id=com.darebay.brolivo']) {
+      expect(publisherPageFindings(html + `<a href="${listing}">Get app</a>`, context)).toEqual([])
     }
     expect(publisherPageFindings(html + '<a href="https://qa.example:8443/">Open app</a>', context)).toContain('old QA port advertised')
   })

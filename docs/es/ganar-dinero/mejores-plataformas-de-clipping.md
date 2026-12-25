@@ -125,6 +125,17 @@ Casi siempre es por un detalle del brief: <!-- source: https://contentrewards.co
 - No dice qué empresa está detrás.
 - Solo enseña capturas de pagos. Envía un clip, retira ese dinero y después haz diez más.
 
+## Las redes sociales que pagan por vistas por su cuenta
+
+Estos programas pagan desde tu propio canal, sin campaña de una marca. Primero necesitas audiencia, y no pagan por republicar videos ajenos.
+
+| Programa | Qué necesitas | Pago mínimo |
+|---|---|---|
+| TikTok Creator Rewards | 10.000 seguidores, 100.000 vistas en 30 días, videos de más de un minuto. En América Latina solo México y Brasil <!-- source: https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program 2026-12-25 --> | US$10 <!-- source: https://www.tiktok.com/support/faq_detail?id=7543897461245450808 2026-09-24 --> |
+| YouTube Shorts | 1000 suscriptores y 10 millones de vistas de Shorts en 90 días <!-- source: https://support.google.com/youtube/answer/72851?hl=en 2026-09-24 --> | US$100 <!-- source: https://support.google.com/youtube/answer/11602441?hl=en 2026-09-24 --> |
+| X Original Content Rewards | Premium, 500 seguidores verificados y 500.000 impresiones de usuarios verificados en 90 días <!-- source: https://help.x.com/en/using-x/original-content-rewards 2026-12-18 --> | US$30 <!-- source: https://help.x.com/en/using-x/original-content-rewards 2026-12-18 --> |
+| Facebook Content Monetization | Una invitación y uno de sus 70 países <!-- source: https://www.facebook.com/business/help/267128784014981 2026-09-24 --> | US$5 en EE. UU., US$25 en el resto <!-- source: https://www.facebook.com/business/help/194187525195870 2026-09-24 --> |
+
 ## Preguntas frecuentes
 
 ### ¿Cuál es la mejor plataforma de clipping para empezar?

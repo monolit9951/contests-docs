@@ -74,7 +74,7 @@ Klipbait может подойти, если тебя смотрят в США �
 
 Если твоя аудитория в России и СНГ, такие просмотры на Klipbait, скорее всего, не оплатят. Тогда смотри [Клипни](/zarabotok/klipni-obzor), [Prime Oracles](/zarabotok/prime-oracles-obzor) и [другие платформы для СНГ](/zarabotok/platformy-dlya-narezchikov-kotorye-platyat-v-sng).
 
-DareBay, который ведёт эту страницу, работает иначе. Условия задания видны до входа, оператор и правила опубликованы, списка стран нет. Сейчас открыто [задание на ролики с перепиской](https://darebay.com/tasks/brolivo-texting-videos-tiktok) на английском: $0.70 за 1000 просмотров, это меньше, чем обещает Klipbait, зато бюджет и срок указаны на странице. <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
+DareBay, который ведёт эту страницу, работает иначе. Условия задания видны до входа, оператор и правила опубликованы, списка стран нет. Сейчас открыто [задание на ролики с перепиской](https://darebay.com/tasks/brolivo-texting-videos-tiktok) на английском: $0.70 за 1000 просмотров, от 3 000 просмотров, это меньше, чем обещает Klipbait, зато бюджет и срок указаны на странице. <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
 
 <LMethod />
 

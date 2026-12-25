@@ -41,7 +41,7 @@ cta:
 | You're new and have no followers | [Content Rewards](/en/earnings/whop-content-rewards-review) | 668 of its 747 per-view campaigns need no application. Send the link within 30 minutes of posting <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> <!-- source: https://contentrewards.com/terms 2026-12-25 --> |
 | You want MrBeast or Beast Games footage | [Vyro](/en/earnings/vyro-review) | All five Beast Games campaigns were already closed to new posts on December 25. Each post needs 5,000 views before it pays <!-- source: https://vyro.com/campaigns 2026-12-25 --> |
 | You make music edits | [Clipster](/en/earnings/clipster-review) | 65 of its 101 campaigns are music. You need $50 to withdraw <!-- source: https://www.clipster.com/discover 2026-12-25 --> |
-| Your viewers are in the US, the UK or Canada | [The Brolivo task on DareBay](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) | $0.70 per 1,000 views, up to $500 per TikTok video, in English. The payout can be cut if your videos bring few app installs <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> |
+| Your viewers are in the US, the UK or Canada | [The Brolivo task on DareBay](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) | $0.70 per 1,000 views from 3,000 views, up to $500 per TikTok video, in English. The payout can be cut if your videos bring few app installs <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> |
 | PayPal, Stripe and Whop don't work for you | [DareBay](/en/help/darebay-withdrawals) or Clipster | Both pay in USDT, on different networks <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> |
 | You'd rather edit than post | [ClipGrow](/en/earnings/clipgrow-review), India | Fixed pay per approved clip, once a month by UPI <!-- source: https://clipgrow.in/for-clippers 2026-12-25 --> |
 
@@ -76,7 +76,7 @@ These are amounts for one clip after the platform's fee. For the first row we ra
 | Content Rewards, Modo Rips on TikTok: $1.50, cap $350 | $13.50 | $135 | $315 |
 | Vyro, a $2 campaign, cap $1,000 | $20 | $200 | $1,000 |
 | Clipster, middle campaign: $1, cap $350 | $9.50 | $95 | $332.50 |
-| DareBay, Brolivo task: $0.70, cap $500 | $6.30 | $63 | $450 |
+| DareBay, Brolivo task: $0.70, from 3,000 views, cap $500 | $6.30 | $63 | $450 |
 
 <!-- source: https://contentrewards.com/c/campaigns/20d56579-a0c2-46dd-96d3-3f68df810602 2026-12-25 --> <!-- source: https://contentrewards.com/terms 2026-12-25 --> <!-- source: https://vyro.com/help/earnings-and-payments/whats-the-most-i-can-earn-per-clip 2026-12-25 --> <!-- source: https://www.clipster.com/discover 2026-12-25 --> <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
 

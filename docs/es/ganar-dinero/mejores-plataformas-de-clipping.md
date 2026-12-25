@@ -41,7 +41,7 @@ cta:
 | Quieres material de Beast Games | Vyro | El 25 de diciembre sus cinco campañas de Beast Games ya estaban cerradas. Cada publicación necesita 5000 vistas para empezar a pagar <!-- source: https://vyro.com/campaigns 2026-12-25 --> |
 | Haces ediciones con música | Clipster | 65 de sus 101 campañas son de música. Necesitas US$50 para retirar <!-- source: https://www.clipster.com/discover 2026-12-25 --> |
 | Vives en Brasil y tienes una clave PIX | Cut.Pro | Paga en reales <!-- source: https://cut.pro/championships-policy 2026-11-14 --> |
-| Haces videos en inglés | [La tarea de Brolivo en DareBay](https://darebay.com/es/tasks/brolivo-texting-videos-tiktok) | US$0,70 por cada 1000 vistas, hasta US$500 por video. Pueden reducir el pago si tus videos traen pocas descargas <!-- source: https://darebay.com/es/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> |
+| Haces videos en inglés | [La tarea de Brolivo en DareBay](https://darebay.com/es/tasks/brolivo-texting-videos-tiktok) | US$0,70 por cada 1000 vistas desde las 3000, hasta US$500 por video. Pueden reducir el pago si tus videos traen pocas descargas <!-- source: https://darebay.com/es/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> |
 
 ## Cuántas campañas hay abiertas ahora
 
@@ -66,7 +66,7 @@ Es lo que queda por un clip después de la comisión de la plataforma. Para la p
 | Content Rewards, campaña típica de TikTok | US$11,25 | US$90 | US$135 |
 | Vyro, campaña de US$2, tope US$1000 | US$20 | US$200 | US$1000 |
 | Clipster, campaña típica: US$1, tope US$350 | US$9,50 | US$95 | US$332,50 |
-| DareBay, tarea de Brolivo: US$0,70, tope US$500 | US$6,30 | US$63 | US$450 |
+| DareBay, tarea de Brolivo: US$0,70, desde 3000 vistas, tope US$500 | US$6,30 | US$63 | US$450 |
 
 <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> <!-- source: https://vyro.com/help/earnings-and-payments/whats-the-most-i-can-earn-per-clip 2026-12-25 --> <!-- source: https://www.clipster.com/discover 2026-12-25 --> <!-- source: https://darebay.com/es/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
 

@@ -90,7 +90,7 @@ What you make matters as much as the topic. On Content Rewards, clipping someone
 
 <!-- source: https://www.clipster.com/discover 2026-12-25 --> <!-- source: https://vyro.com/campaigns 2026-12-25 --> <!-- source: https://www.promote.fun/campaigns/ 2026-12-25 --> <!-- source: https://www.ssemble.com/clip-rewards 2026-12-25 -->
 
-Fees, minimum withdrawals and countries are in the [comparison of clipping platforms](/en/earnings/best-clipping-platforms). On DareBay, which publishes this page, each task sets its own rate, minimum and cap. The current one pays $0.70 per 1,000 views, up to $500 per video. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
+Fees, minimum withdrawals and countries are in the [comparison of clipping platforms](/en/earnings/best-clipping-platforms). On DareBay, which publishes this page, each task sets its own rate, minimum and cap. The current one pays $0.70 per 1,000 views from 3,000 views, up to $500 per video. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
 
 ## Common questions
 

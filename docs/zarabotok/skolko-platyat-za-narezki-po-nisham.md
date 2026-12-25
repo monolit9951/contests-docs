@@ -103,7 +103,7 @@ cta:
 
 ### Сколько платит DareBay?
 
-Ставку, порог и потолок ставит каждое задание. Сейчас открыты [ролики с перепиской](https://darebay.com/tasks/brolivo-texting-videos-tiktok): $0.70 за 1000 просмотров, до $500 за ролик. Комиссия 10% только при выводе. <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
+Ставку, порог и потолок ставит каждое задание. Сейчас открыты [ролики с перепиской](https://darebay.com/tasks/brolivo-texting-videos-tiktok): $0.70 за 1000 просмотров, от 3 000 просмотров, до $500 за ролик. Комиссия 10% только при выводе. <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
 
 ### Как часто меняются ставки?
 

@@ -48,7 +48,7 @@ These are approved clips. If a third of your clips get rejected or stay under th
 
 1. **Pick a topic that pays.** An average streamer or finance clip brings $16 to $19. An average gaming clip brings $2.43. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
 2. **Post the clip on two networks when the brief allows it.** Many campaigns pay for TikTok and Instagram separately. Each post has to pass the minimum alone. <!-- source: https://vyro.com/help/clips-and-content/can-i-post-the-same-clip-on-multiple-accounts 2026-12-25 -->
-3. **Take a task with a high cap.** The current [Brolivo task on DareBay](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.70 per 1,000 views, but up to $500 per video. A video with 400,000 views brings $252 after the fee. The payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
+3. **Take a task with a high cap.** The current [Brolivo task on DareBay](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.70 per 1,000 views from 3,000 views, but up to $500 per video. A video with 400,000 views brings $252 after the fee. The payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
 4. **Make videos that don't need footage.** A [texting story](/en/tools/text-message-video-maker) takes a script and a few taps, so it's easier to make every day.
 
 Don't upload the same file from several accounts to one campaign. Moderators reject copies, and some platforms ban the account.

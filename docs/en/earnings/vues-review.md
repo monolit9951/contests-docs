@@ -1,83 +1,82 @@
 ---
-title: "Is Vues legit? Vues app review 2026: who pays clippers"
+title: "Is Vues legit? Vues clipping app review: who really pays"
 description: "Is Vues (vues.app) legit? Its terms say brands, not Vues, pay clippers and it holds no campaign money. Payout rails, fees and red flags, checked and dated."
-provenance: { snapshot_date: "2026-09-18", source: "darebay-prod" }
+provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
 numbers_used: []
 seo: true
 landing: true
 sources: visible
 hero:
-  updated: "2026-11-14"
-  kicker: "Platform review · 2026"
-  lede: "Vues is a clipping marketplace with a web app and an iPhone app. As checked on 14 November 2026, its homepage and iOS page offer Stripe payouts to a bank account or USDC wallet, depending on country. Its 5 October terms still make the brand responsible for payment and say Vues does not custody campaign funds. Here is what changed, what remains conditional and what to verify before posting."
+  updated: "2026-12-25"
+  kicker: "Platform review"
+  lede: "Vues is a working clipping marketplace with a web app and an iPhone app. You can withdraw to a bank account or as USDC, depending on your country, and Vues takes 10%. Two things need care. Its terms say the brand owes you the money, and Vues holds none of it. Its public page names the brands, mostly casinos and betting sites, and shows no rates. We opened no account and made no withdrawal."
   secondary: "Comparison table"
   takeaways:
-    - "<b>The brand is your debtor, not the platform.</b> Vues calls itself a neutral intermediary that holds no campaign money; each payout is authorized by the brand that ran the campaign."
-    - "<b>The public roster leans one way.</b> Vues describes its brands as weighted toward crypto, prediction markets, betting and gaming, and it shows rates only inside the app."
-    - "<b>The current payout pages say bank or USDC through Stripe.</b> The available option depends on your country; the app no longer describes a USDT ERC-20-only setup."
-    - "<b>The cash-out screen decides the rail, fee and minimum.</b> Public pages advertise on-demand withdrawals but the terms keep brand authorization, verification and processing conditions."
+    - "<b>The brand owes you the money.</b> Vues calls itself a neutral intermediary. It holds no campaign funds and gives no guarantee that a brand will pay."
+    - "<b>Most of the work is gambling.</b> The public page listed 66 live campaigns across 15 brands on 25 December 2026, led by casino and betting names."
+    - "<b>You see a rate only in the app.</b> The brand list is public. The rates and the briefs open after you join."
+    - "<b>Vues takes 10% when you withdraw.</b> Its public pages don't say how much you need before you can cash out."
 compare:
   ids: [vues, whop, darebay]
   columns: [escrow, fee, payoutMethods, verification, cap]
   highlight: darebay
   title: "Who holds the money, what it costs and how views are checked"
 method:
-  - "The homepage, iOS page, terms, affiliate page, brands page, campaign directory and login page were re-read on 2026-11-14. The terms carry the edition of 5 October 2026. No account was opened and no payout was executed."
-  - "The directory labels its totals 'Stats as of October 2026', while the blog dates the same four totals July 2026. One blog post was re-read for that comparison; the other blog, privacy and DareBay references retain their earlier source dates and were not all rechecked during this update. Public marketing describes an available flow, not proof that a particular creator was paid."
-  - "The comparison table dates each field separately. USDC and USDT are different assets; an iOS payout description does not establish every web payout network."
+  - "Vues' home page, iPhone page, campaigns page, brand page, referral page, terms and one blog post were read on 25 December 2026. The terms carry the edition of 5 October 2026. No account was opened and no payout was made."
+  - "We counted the live campaigns on the public campaigns page. Vues says other campaigns run privately, so the real number can be higher. Payout and view totals are Vues' own figures and were not checked."
+  - "The comparison table dates each field separately. USDC and USDT are different assets."
 cta:
   title: "Know who is paying before you post"
   lede: "On DareBay a wallet-backed task has its budget locked on the platform before it opens, and the task card says which kind of task it is. Task payouts carry a 0% fee, and you pay 10% only when you withdraw: request a withdrawal from 10 USDT and the platform does the rest. You receive the money in USDT on TON or in Telegram Stars."
 ---
-## What changed in October: bank or USDC, not a USDT-only app
-
-Vues' [homepage](https://vues.app/) and [iOS page](https://vues.app/ios) now describe payouts through Stripe to a bank account or a **USDC wallet**, with availability depending on country. This replaces the older app description of a USDT ERC-20 address. **USDC is not USDT**: do not reuse an old deposit address or choose a network on the strength of this review. The public pages do not identify the USDC network; verify the asset, network, recipient and fee in your own payout setup before confirming. <!-- source: https://vues.app/ios 2026-11-14 --> <!-- source: https://vues.app/ 2026-11-14 -->
-
-The native app requires iOS 18 or later and works on iPhone and iPad. Android users can use the full web app in a mobile browser; a native Android app is not advertised. The iOS page describes connecting accounts, applying to a brand and submitting a published clip through the share sheet. <!-- source: https://vues.app/ios 2026-10-12 -->
-
 ## Who owes you the money
 
-The [terms dated 5 October 2026](https://vues.app/terms) name **Vues Technologies LLC**. They still place the payment obligation on the brand, keep campaign funds under brand control and give no general payout guarantee. Vues can request evidence that a brand reserved funds, but a withdrawal request by itself is not a transfer. <!-- source: https://vues.app/terms 2026-10-12 -->
+The terms are with **Vues Technologies LLC** and are dated 5 October 2026. They put the debt on the brand: "The Brand, not Vues, is responsible for paying the Clipper." Vues says it doesn't hold, receive or send the money, and it doesn't guarantee any payout. <!-- source: https://vues.app/terms 2026-12-25 -->
 
-This matters even though the homepage advertises fully funded campaigns and guaranteed payouts. The homepage describes Stripe payouts to a bank account or a USDC wallet, the brands page says only that creators are paid "Out of your campaign budget, automatically", and the terms retain examples such as USDT, PayPal and Zelle that depend on what the brand enables. A marketing payout option and legal responsibility for funding are separate questions. <!-- source: https://vues.app/ 2026-11-14 --> <!-- source: https://vues.app/brands 2026-11-14 --> <!-- source: https://vues.app/terms 2026-11-14 -->
+Vues may ask a brand to show that the money is reserved before a campaign goes live. Your withdrawal request doesn't move money by itself. The brand has to fund it and approve it. <!-- source: https://vues.app/terms 2026-12-25 -->
 
-Before joining, check the paying brand, funded budget still available, rate for your social network and payout method available to your country. A platform listing or a payment-provider logo does not confirm that those four checks passed.
+So before you join, check four things: which brand pays, how much budget is left, the rate for your network, and which payout method works in your country.
 
-## Rates and campaign statistics: what the public directory actually shows
+## What campaigns are on Vues
 
-Exact CPMs and briefs remain inside the app. The homepage's **$3 per 1,000 views is a calculator example**, not a rate promised across campaigns. <!-- source: https://vues.app/ 2026-10-12 --> The public directory listed 24 organizations on 14 November 2026 and said other campaigns run privately. <!-- source: https://vues.app/campaigns 2026-11-14 -->
+The public campaigns page listed 24 brands on 25 December 2026. Fifteen of them had live campaigns, 66 in total. <!-- source: https://vues.app/campaigns 2026-12-25 --> Most are casino, betting or prediction-market brands, such as CrownCoins, Roobet, Duel and BetOnline. <!-- source: https://vues.app/campaigns 2026-12-25 --> Google Flow and Higgsfield are two exceptions. <!-- source: https://vues.app/campaigns 2026-12-25 -->
 
-On 14 November 2026 the directory showed **$3M+ paid, 25.1B+ views, 301,000+ approved clips, 2,900+ clippers and 60+ funded brands under the label "Stats as of October 2026"** <!-- source: https://vues.app/campaigns 2026-11-14 -->. Its blog prints the same $3M+, 25.1B+, 301,000+ and 60+ "as of July 2026" <!-- source: https://vues.app/blog/best-clipping-platforms-that-pay-crypto 2026-11-14 -->, so either those four totals did not move in three months or one of the two labels is stale; Vues does not say which. Roobet, Duel and Polymarket feature among its published organizations; the roster includes betting and prediction-market campaigns. Choose a brief that you can lawfully publish to your audience and that the social network permits. <!-- source: https://vues.app/campaigns 2026-11-14 -->
+Check that you may promote gambling where you live, and that your network allows it. Every clip is paid promotion, so you must label it as an ad. A missing label can cost you the payout. <!-- source: https://vues.app/terms 2026-12-25 -->
 
-The top-ten earnings on the same page are lifetime figures still dated July 2026, not a typical monthly income or a beginner forecast. For a useful comparison, calculate your own eligible views and the campaign's constraints instead.
+"Exact CPM rates and briefs live inside the app", says the same page. <!-- source: https://vues.app/campaigns 2026-12-25 --> The home page shows a $2.00 rate in its example, and that isn't a promise for real campaigns. <!-- source: https://vues.app/ 2026-12-25 -->
 
-## Calculate the campaign before you commit
+Vues sets no follower minimum. <!-- source: https://vues.app/campaigns 2026-12-25 --> You can join some campaigns at once, and others need an application. <!-- source: https://vues.app/ 2026-12-25 --> Read the requirements of each campaign, because a brand can set its own.
 
-A hypothetical campaign paying $3 per 1,000 eligible views produces **$60 gross from 20,000 views**. If that brief caps a post at $40, the clip earns at most $40 before fees. If the confirmation screen then charges 10%, $36 remains, before any provider or network charge. These are examples, not a current Vues offer or a published universal cap.
+## What one clip can earn
 
-Vues' earlier explanation allows caps per post or profile, and freezes payable earnings at the campaign end time; later views can appear in reports without adding earnings. Preserve the brief and end time alongside the post link. That explanation was read on 18 September, rather than revalidated as an account screen in October. <!-- source: https://vues.app/blog/how-cpm-payouts-work 2026-09-18 -->
+Say a campaign pays $3 per 1,000 eligible views. A clip with 20,000 views earns **$60 before fees**. If the brief caps a post at $40, the clip earns $40, and $36 is left after the 10% fee. This is our own example.
+
+A campaign can set a minimum and a maximum per post, and a maximum per profile. Your earnings freeze when the campaign ends. Views after that don't pay. <!-- source: https://vues.app/blog/how-cpm-payouts-work 2026-12-25 --> Save the brief and the end date together with your post link.
 
 <LCompare />
 
-## Withdrawal fee, minimum and timing
+## Withdrawals: 10%, to a bank or as USDC
 
-The current homepage advertises on-demand withdrawal after the minimum is reached. It does not publish the minimum as a number. The affiliate page illustrates a **10% withdrawal fee**, explicitly presents its arithmetic as illustrative and tells users that the exact fee appears at cash-out. A $100 withdrawal at that example fee leaves $90, before any separately shown provider charge. <!-- source: https://vues.app/ 2026-10-12 --> <!-- source: https://vues.app/affiliate 2026-10-12 -->
+- **Methods.** A bank account or a USDC wallet, set up once through Stripe. Which one you get depends on your country. <!-- source: https://vues.app/ios 2026-12-25 --> The terms also allow methods that a brand switches on, such as USDT, PayPal or Zelle. <!-- source: https://vues.app/terms 2026-12-25 -->
+- **Speed.** A few business days to a bank. USDC usually takes minutes. <!-- source: https://vues.app/ 2026-12-25 -->
+- **Fee.** Vues takes a 10% platform fee from each withdrawal. You see the exact amount before you confirm. <!-- source: https://vues.app/affiliate 2026-12-25 --> Of $100 you keep $90.
+- **Minimum.** There is one, and Vues doesn't publish it. <!-- source: https://vues.app/campaigns 2026-12-25 -->
 
-The creator login page no longer advertises Friday payments. On 14 November 2026 it says only "Browse paid campaigns, submit your links, and watch the views turn into payouts." <!-- source: https://vues.app/login 2026-11-14 --> That leaves the homepage's on-demand message: "Your earnings sit in a balance that's yours to cash out whenever it clears the minimum. No waiting on a pay cycle." <!-- source: https://vues.app/ 2026-11-14 --> Do not turn that slogan into a guaranteed receipt time: the terms require brand funding and authorization and permit minimums, verification, provider screening and processing. <!-- source: https://vues.app/terms 2026-10-12 -->
+USDC isn't USDT, and the public pages don't name the network. Check the coin, the network and the address in your own payout screen before you confirm. <!-- source: https://vues.app/ios 2026-12-25 -->
 
-The earlier country guide publishes no fixed country list. A fresh Stripe-based setup makes it especially useful to check onboarding eligibility before editing clips. The absence of a public country ban is not confirmation that bank or USDC payout works where you live. <!-- source: https://vues.app/blog/clipping-from-any-country 2026-09-18 -->
+Vues publishes no country list. <!-- source: https://vues.app/terms 2026-12-25 --> Set up your payout method before you edit anything, so you know that it works where you live.
 
-## Rights complaints: a useful change in the October terms
+## If someone complains about your clip
 
-The updated terms describe notice and a reasonable opportunity to provide evidence before a final adverse payout decision on disputed rights. A complaint alone does not establish a violation, and unaffected legitimately earned payouts remain payable. They also require removal or disabling of affected content within 24 hours of notice. Save the creator's permission, supplied assets and campaign brief before publishing; an appeal needs that evidence. <!-- source: https://vues.app/terms 2026-10-12 -->
+A rights complaint alone doesn't cost you the money. The terms promise you notice and a fair chance to send evidence before a final decision. Your other earnings stay payable. You have to take the clip down within 24 hours of a notice. <!-- source: https://vues.app/terms 2026-12-25 -->
 
-Permission to make a clip and permission to promote a brand are not automatically interchangeable. A gambling brief also needs the disclosure and audience restrictions applicable to the post. The platform's public campaign roster does not settle those questions for you.
+Keep proof that you may use the footage: the creator's permission, the supplied files and the brief. Vues says permission for personal posting isn't enough for a paid campaign. <!-- source: https://vues.app/terms 2026-12-25 -->
 
 ## Vues or DareBay: choose the payout and funding model
 
-Vues is worth checking when the brand fits your audience, your country is eligible for its current bank or USDC setup, and you want its iPhone submission flow. Verify the paying brand and cash-out conditions first.
+Vues is worth a look if you're fine with its brands, your country works with its bank or USDC setup, and you like sending clips from an iPhone.
 
-On DareBay, wallet-backed tasks lock the budget on the platform before opening; manual-payout tasks, where the organizer pays directly, are labelled on the card. Task earnings carry 0% commission, and withdrawal requests start at 10 USDT with 10% deducted at withdrawal. Payouts are USDT on TON or Telegram Stars. Those DareBay facts retain their 24 September source snapshot. <!-- source: https://darebay.com/en/about/payout-guarantee 2026-09-24 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 --> <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->
+On DareBay, wallet-backed tasks lock the budget on the platform before opening; manual-payout tasks, where the organizer pays directly, are labelled on the card. Task earnings carry 0% commission, and withdrawal requests start at 10 USDT with 10% deducted at withdrawal. Payouts are USDT on TON or Telegram Stars. <!-- source: https://darebay.com/en/about/payout-guarantee 2026-09-24 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 --> <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->
 
 Compare the actual terms in [the best clipping platforms](/en/earnings/best-clipping-platforms), and check [platforms that pay without PayPal or Stripe](/en/earnings/clipping-platforms-that-pay-without-paypal-or-stripe) if payment-provider eligibility is your constraint.
 
@@ -87,20 +86,24 @@ Compare the actual terms in [the best clipping platforms](/en/earnings/best-clip
 
 ### Is Vues legit, and does that mean my payout is guaranteed?
 
-Vues publishes terms, a campaign directory and an iOS app. Those establish a public service, not independent proof of every payout. Its October terms make the brand responsible for paying and give no universal guarantee.
+Vues is a real service with terms, a public campaign page and an iPhone app. Your payout isn't guaranteed. The terms make the brand responsible for paying you. <!-- source: https://vues.app/terms 2026-12-25 -->
 
 ### Does Vues pay USDT or USDC?
 
-Its current homepage and iOS page advertise **USDC or bank transfer through Stripe**, depending on country. The terms also allow brand-enabled methods including USDT. The public iOS page no longer describes USDT ERC-20 as its sole rail, and it does not name a USDC network.
+USDC, or a bank transfer, depending on your country. <!-- source: https://vues.app/ios 2026-12-25 --> USDT is possible only if a brand offers it. <!-- source: https://vues.app/terms 2026-12-25 -->
 
 ### How much is the Vues withdrawal fee?
 
-The affiliate example uses 10%, but the exact fee is shown at cash-out. Read that screen together with any provider fees and the minimum withdrawal.
+10%, according to its referral page. <!-- source: https://vues.app/affiliate 2026-12-25 --> Its iPhone page says only that Vues makes its money from the brands. <!-- source: https://vues.app/ios 2026-12-25 --> Read the withdrawal screen: it shows the exact fee before you confirm.
 
 ### Can I use Vues on Android?
 
-The web app works in a mobile browser. The only native app advertised on its current iOS page is for iPhone and iPad on iOS 18 or later.
+Yes, in your phone's browser. The app itself is only for iPhone and iPad with iOS 18 or later. <!-- source: https://vues.app/ios 2026-12-25 -->
 
-### How current are the payout statistics Vues publishes?
+### Why does Vues say no followers are needed when a campaign asks for them?
 
-On 14 November 2026 the directory labeled its totals "Stats as of October 2026", but its blog dates the same $3M+ paid, 25.1B+ views, 301,000+ clips and 60+ brands "as of July 2026", and the top-ten table still says July. They are Vues' own lifetime statistics, not independently audited receipts or a typical creator's earnings.
+The platform and the brand set separate rules. Vues has no follower minimum. <!-- source: https://vues.app/campaigns 2026-12-25 --> A brand can still choose who gets in, so read the campaign's requirements before you edit.
+
+### Can I trust the totals Vues publishes?
+
+Treat them as advertising. In December the campaigns page claimed $3.7M+ paid out and 142,000+ clippers. <!-- source: https://vues.app/campaigns 2026-12-25 --> The home page still showed the October total of $3M+. <!-- source: https://vues.app/ 2026-12-25 --> We can't check either number, and they don't tell you what a typical clipper earns.

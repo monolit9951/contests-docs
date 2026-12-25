@@ -1,7 +1,7 @@
 ---
-title: "Clipping.net alternatives: 5 clipping platforms to try in 2026"
+title: "Is Clipping.net legit? What it pays, and 5 alternatives"
 description: "Is Clipping.net legit? Its own pages on rates and payout cycles, the operator they do not name, then five alternatives by threshold, cap and countries."
-provenance: { snapshot_date: "2026-08-23", source: "darebay-prod" }
+provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_min_views_threshold_live, ppv_default_min_views_threshold, ppv_max_per_work_typical, ppv_max_per_work_band_high, commission_crypto, commission_fiat]
 competitor_sources:
   - { platform: "Clipping.net", url: "https://clipping.net/clip", date: "2026-09-05" }
@@ -13,39 +13,33 @@ competitor_sources:
   - { platform: "Clipping.net", url: "https://web.archive.org/web/20261003063735/https://clipping.net/policies/clipper-terms-and-conditions", date: "2026-10-03" }
   - { platform: "Clipping.net", url: "https://web.archive.org/web/20261006124622/https://clipping.net/", date: "2026-10-06" }
   - { platform: "Clipping.net", url: "https://web.archive.org/web/20261012161559/https://clipping.net/c/elf-x-clipping", date: "2026-10-12" }
-  - { platform: "Whop Content Rewards", url: "https://contentrewards.com/discover", date: "2026-09-18" }
-  - { platform: "Whop Content Rewards", url: "https://contentrewards.com/discover", date: "2026-11-14" }
-  - { platform: "Whop Content Rewards", url: "https://contentrewards.com/creators", date: "2026-09-18" }
-  - { platform: "Whop Content Rewards", url: "https://contentrewards.com/", date: "2026-09-18" }
-  - { platform: "Whop Content Rewards", url: "https://docs.whop.com/memberships-and-access/third-party-apps/content-rewards", date: "2026-09-02" }
-  - { platform: "Whop Content Rewards", url: "https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries", date: "2026-09-18" }
-  - { platform: "Vyro", url: "https://vyro.com/campaigns", date: "2026-11-14" }
-  - { platform: "Vyro", url: "https://vyro.com/help/earnings-and-payments/how-many-views-do-i-need-before-i-can-start-earning", date: "2026-11-14" }
-  - { platform: "Vyro", url: "https://vyro.com/help/earnings-and-payments/whats-the-most-i-can-earn-per-clip", date: "2026-11-14" }
-  - { platform: "Vyro", url: "https://vyro.com/help/earnings-and-payments/payouts", date: "2026-11-14" }
-  - { platform: "Vyro", url: "https://vyro.com/help/earnings-and-payments/eligibility", date: "2026-11-14" }
-  - { platform: "Vyro", url: "https://vyro.com/help/earnings-and-payments/why-arent-my-earnings-matching-the-cpm-on-the-campaign", date: "2026-11-14" }
-  - { platform: "Vyro", url: "https://vyro.com/changelog/more-ways-to-get-paid-with-whop", date: "2026-11-14" }
-  - { platform: "Vyro", url: "https://vyro.com/creator-terms", date: "2026-11-14" }
-  - { platform: "Vues", url: "https://vues.app/", date: "2026-09-18" }
-  - { platform: "Vues", url: "https://vues.app/", date: "2026-11-14" }
-  - { platform: "Vues", url: "https://vues.app/affiliate", date: "2026-09-18" }
-  - { platform: "Vues", url: "https://vues.app/blog/how-cpm-payouts-work", date: "2026-09-18" }
-  - { platform: "Vues", url: "https://vues.app/terms", date: "2026-09-02" }
-  - { platform: "Reach.cat", url: "https://reach.cat/", date: "2026-11-14" }
+  - { platform: "Whop Content Rewards", url: "https://contentrewards.com/c/discover", date: "2026-12-25" }
+  - { platform: "Whop Content Rewards", url: "https://contentrewards.com/terms", date: "2026-12-25" }
+  - { platform: "Whop Content Rewards", url: "https://contentrewards.com/brands-terms", date: "2026-12-25" }
+  - { platform: "Whop Content Rewards", url: "https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries", date: "2026-12-25" }
+  - { platform: "Vyro", url: "https://vyro.com/campaigns", date: "2026-12-25" }
+  - { platform: "Vyro", url: "https://vyro.com/help/earnings-and-payments/whats-the-most-i-can-earn-per-clip", date: "2026-12-25" }
+  - { platform: "Vyro", url: "https://vyro.com/help/earnings-and-payments/payouts", date: "2026-12-25" }
+  - { platform: "Vyro", url: "https://vyro.com/help/earnings-and-payments/eligibility", date: "2026-12-25" }
+  - { platform: "Vyro", url: "https://vyro.com/help/earnings-and-payments/why-arent-my-earnings-matching-the-cpm-on-the-campaign", date: "2026-12-25" }
+  - { platform: "Vyro", url: "https://vyro.com/creator-terms", date: "2026-12-25" }
+  - { platform: "Vues", url: "https://vues.app/", date: "2026-12-25" }
+  - { platform: "Vues", url: "https://vues.app/campaigns", date: "2026-12-25" }
+  - { platform: "Vues", url: "https://vues.app/affiliate", date: "2026-12-25" }
+  - { platform: "Vues", url: "https://vues.app/terms", date: "2026-12-25" }
+  - { platform: "Reach.cat", url: "https://reach.cat/", date: "2026-12-25" }
   - { platform: "Klipni", url: "https://klipni.com/calculator", date: "2026-09-21" }
   - { platform: "Klipni", url: "https://klipni.com/creators", date: "2026-09-21" }
   - { platform: "Klipni", url: "https://klipni.com/about", date: "2026-09-21" }
   - { platform: "Klipni", url: "https://klipni.com/legal/terms", date: "2026-09-21" }
   - { platform: "Klipni", url: "https://klipni.com/legal/advertiser", date: "2026-09-21" }
-  - { platform: "Clipping.io", url: "https://www.clipping.io/", date: "2026-09-24" }
-  - { platform: "Clipping.io", url: "https://www.clipping.io/", date: "2026-11-14" }
-  - { platform: "Prime Oracles", url: "https://www.primeoracles.com/terms-agreement", date: "2026-09-24" }
+  - { platform: "Clipping.io", url: "https://www.clipping.io/", date: "2026-12-25" }
+  - { platform: "Prime Oracles", url: "https://www.primeoracles.com/terms-agreement", date: "2026-12-25" }
 seo: true
 landing: true
 hero:
-  kicker: "Clipping.net alternatives · 2026"
-  updated: "2026-09-25"
+  kicker: "Clipping.net alternatives"
+  updated: "2026-12-25"
   lede: "If Clipping.net stops you with rates quoted per 100,000 views, campaign bars in the hundreds of thousands and money only once a cycle closes, you have somewhere to go. Here are five platforms clippers move to with exactly those complaints, sorted along four axes, with every competitor figure taken from its own page."
   secondary: "Compare them"
   takeaways:
@@ -60,8 +54,8 @@ compare:
   ranked: false
   title: "Clipping.net and five alternatives on nine fields"
 method:
-  - "Clipping.net was read on 5 September 2026 from its own clipper pages: the campaign cards, the payments documentation and the clipper terms; its table cells were read again on 24 September 2026. On 14 November 2026 its live site answered automated readers with a security check, so the section on whether Clipping.net is legit, and the rate and fee cells of the table, rest on archive copies of its pages dated 17 September to 12 October 2026. The other platforms were read from their own pages on the dates shown next to each figure; a blank cell means the platform does not publish that figure."
-  - "The five alternatives are sorted along the four axes in the text: threshold and cap, who holds the budget, countries and payout rails, follower gates. Reach.cat and Clipping.io left this list after their sites were checked again on 14 November 2026; the paragraph under the list says why. DareBay's figures come from its own public pages."
+  - "Clipping.net was read on 5 September 2026 from its own clipper pages: the campaign cards, the payments documentation and the clipper terms; its table cells were read again on 24 September 2026. On 14 November 2026 its live site answered automated readers with a security check, so the section on whether Clipping.net is legit, and the rate and fee cells of the table, rest on archive copies of its pages dated 17 September to 12 October 2026. The other platforms were read from their own pages on the dates shown next to each figure, and Content Rewards, Vyro and Vues were read again on 25 December 2026; a blank cell means the platform does not publish that figure."
+  - "The five alternatives are sorted along the four axes in the text: threshold and cap, who holds the budget, countries and payout rails, follower gates. Reach.cat closed, and Clipping.io publishes no terms for clippers, so neither is on the list. DareBay's figures come from its own public pages."
 cta:
   title: "Take a task whose threshold sits on the clip"
   lede: "On DareBay you read the rate, the threshold and any cap on the card before you submit, you file the withdrawal request yourself, and the payout goes out in USDT on TON, or you receive it in Telegram Stars; there is no country list. No followers needed, no application to send."
@@ -101,13 +95,17 @@ Payouts are cycle-based: no withdraw button, the sponsor closes the cycle, cycle
 
 ## What separates the alternatives: four axes
 
-**Threshold and cap.** Vyro pays after 5,000 views per post on most campaigns, and each brief states its own minimum<!-- source: https://vyro.com/help/earnings-and-payments/how-many-views-do-i-need-before-i-can-start-earning 2026-11-14 -->; Whop has no platform-wide threshold, the brand sets a minimum payout per video<!-- source: https://docs.whop.com/memberships-and-access/third-party-apps/content-rewards 2026-09-02 -->. On DareBay the task owner sets it, 1,000 views by default, and it is not deducted: clear it and every view is paid. Caps: up to $1,000 per clip on Vyro per its help pages<!-- source: https://vyro.com/help/earnings-and-payments/whats-the-most-i-can-earn-per-clip 2026-11-14 -->, though its Creator Terms of 28 October 2026 say view payouts have no per-clip cap<!-- source: https://vyro.com/creator-terms 2026-11-14 -->; on Whop the cap is set per campaign and per network, its help centre calls $200 the usual cap, and the campaign pages checked on 24 September 2026 ran from $80 to $1,500 per clip<!-- source: https://help.contentrewards.com/en/articles/15319800-which-pricing-model-should-i-use 2026-09-24 -->; on DareBay a task can set a cap stated on the task card.
+**Threshold and cap.** Vyro asked for 5,000 views per post on all 18 of its campaigns on 25 December 2026. <!-- source: https://vyro.com/campaigns 2026-12-25 --> On Content Rewards the brand sets a minimum payout per clip, and that takes about 2,000 views on the middle campaign. <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> On DareBay the task owner sets the threshold, 1,000 views by default, and it is not deducted: clear it and every view is paid.
 
-**Who holds the budget.** Whop keeps the brand's budget against the campaign<!-- source: https://contentrewards.com/ 2026-09-18 -->, Klipni takes prepayment from the brand by invoice<!-- source: https://klipni.com/legal/advertiser 2026-09-21 -->, Vues states that campaign money stays with the brand<!-- source: https://vues.app/terms 2026-09-02 -->; Clipping.net does not say. On DareBay a wallet-backed contest has its budget locked on the platform before the start; a manual-payout contest, where the organizer pays, is labelled on the card.
+Caps differ too. The middle Content Rewards campaign stops paying a clip at $150. <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> Vyro's help pages say a clip can earn up to $1,000 <!-- source: https://vyro.com/help/earnings-and-payments/whats-the-most-i-can-earn-per-clip 2026-12-25 -->, though its Creator Terms of 3 December 2026 say view payouts have no per-clip cap. <!-- source: https://vyro.com/creator-terms 2026-12-25 --> On DareBay a task can set a cap stated on the task card.
 
-**Countries and payout rails.** Whop's sanctioned list blocks Russia, Belarus and six regions of Ukraine<!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-09-18 -->, Vyro lists 28 countries it does not pay, among them Russia, Belarus, all of Ukraine and Nigeria<!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-11-14 -->; Clipping.net and Vues publish no list. Rails: a Whop wallet at Vyro since 2 November 2026, from which you withdraw to a bank account, PayPal, Venmo, a mobile wallet or crypto, depending on your country<!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-11-14 -->, rubles to a self-employed person's or sole trader's bank account at Klipni<!-- source: https://klipni.com/legal/terms 2026-09-21 -->. DareBay keeps no country list: it pays USDT on TON, or you receive the payout in Telegram Stars; request a withdrawal from 10 USDT and the platform does the rest, with 10% (default) of what you withdraw deducted inside the request.
+**Who holds the budget.** On Content Rewards the brand funds a campaign before it runs. <!-- source: https://contentrewards.com/brands-terms 2026-12-25 --> Klipni takes prepayment from the brand by invoice. <!-- source: https://klipni.com/legal/advertiser 2026-09-21 --> Vues says campaign money stays with the brand. <!-- source: https://vues.app/terms 2026-12-25 --> Clipping.net does not say. On DareBay a wallet-backed contest has its budget locked on the platform before the start; a manual-payout contest, where the organizer pays, is labelled on the card.
 
-**Follower gates.** None of the six requires followers; the gates sit elsewhere: some Whop campaigns need an application<!-- source: https://contentrewards.com/discover 2026-09-18 -->, Klipni needs Russian self-employed status<!-- source: https://klipni.com/creators 2026-09-21 -->, and a Klipni campaign may set its own follower minimum<!-- source: https://klipni.com/legal/terms 2026-09-21 -->. On DareBay a brand-new account can take a task, and the clip counts after you send the link.
+**Countries and payout rails.** Whop's sanctioned list blocks Russia, Belarus and six regions of Ukraine. <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> Vyro lists 28 countries it does not pay, among them Russia, Belarus, all of Ukraine and Nigeria. <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> Clipping.net and Vues publish no list.
+
+Vyro pays into a Whop wallet. From there you withdraw to a bank account, PayPal, Venmo, a mobile wallet or crypto, depending on your country. <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 --> Klipni pays rubles to a self-employed person's or sole trader's bank account. <!-- source: https://klipni.com/legal/terms 2026-09-21 --> DareBay keeps no country list: it pays USDT on TON, or you receive the payout in Telegram Stars; request a withdrawal from 10 USDT and the platform does the rest, with 10% (default) of what you withdraw deducted inside the request.
+
+**Follower gates.** None of the six requires followers; the gates sit elsewhere. On 25 December 2026, 81 of the 766 Content Rewards campaigns needed an application. <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> Klipni needs Russian self-employed status <!-- source: https://klipni.com/creators 2026-09-21 -->, and a Klipni campaign may set its own follower minimum. <!-- source: https://klipni.com/legal/terms 2026-09-21 --> On DareBay a brand-new account can take a task, and the clip counts after you send the link.
 
 ## Five alternatives
 
@@ -115,13 +113,13 @@ Payouts are cycle-based: no withdraw button, the sponsor closes the cycle, cycle
 
 **Klipni.** For Russian self-employed clippers who want rubles in a bank account: the rate is set per campaign, and the platform's own calculator defaults to 30 ₽ per 1,000 views with presets from 20 to 60 ₽<!-- source: https://klipni.com/calculator 2026-09-21 -->, a 5% fee on each approved payout, no lower limit<!-- source: https://klipni.com/creators 2026-09-21 -->, money within five business days once the bank accepts the payout<!-- source: https://klipni.com/legal/terms 2026-09-21 -->. VK Clips count too, and there are apps in the App Store and RuStore<!-- source: https://klipni.com/about 2026-09-21 -->. The minus: Russian self-employed or sole-trader status required, and the view threshold and the cap are set per campaign, with no platform-wide figure published<!-- source: https://klipni.com/legal/terms 2026-09-21 -->. Head to head: [DareBay vs Klipni](/en/earnings/darebay-vs-klipni).
 
-**Vues.** For bank or USDC payouts through Stripe, depending on your country<!-- source: https://vues.app/ 2026-11-14 -->, with no audience requirement: the rate shows only in the app, the homepage calculator using $3.00 per 1,000, and the clipper fee is not published as a rate — its homepage puts Vues' cut on the brand's budget and shows clippers a processing fee on withdrawal<!-- source: https://vues.app/ 2026-09-18 -->, while its referral page illustrates a 10% platform fee on each cash-out<!-- source: https://vues.app/affiliate 2026-09-18 -->. The minus: campaign money stays with the brand<!-- source: https://vues.app/terms 2026-09-02 -->; a campaign can set a minimum and a cap per post, with amounts shown only in the app<!-- source: https://vues.app/blog/how-cpm-payouts-work 2026-09-18 -->; country list unpublished.
+**Vues.** For bank or USDC payouts, with no follower minimum. <!-- source: https://vues.app/ 2026-12-25 --> <!-- source: https://vues.app/campaigns 2026-12-25 --> It takes 10% when you withdraw. <!-- source: https://vues.app/affiliate 2026-12-25 --> The minus: most of its brands are casinos and betting sites, and rates show only in the app. <!-- source: https://vues.app/campaigns 2026-12-25 --> The brand owes you the money, and Vues doesn't guarantee it. <!-- source: https://vues.app/terms 2026-12-25 --> More: [Vues review](/en/earnings/vues-review).
 
-**Vyro.** For clippers of large US creators: $1.00–$2.50 per 1,000 on its public board on 14 November 2026<!-- source: https://vyro.com/campaigns 2026-11-14 -->, 5,000 views per post on most campaigns<!-- source: https://vyro.com/help/earnings-and-payments/how-many-views-do-i-need-before-i-can-start-earning 2026-11-14 -->, a cap of up to $1,000 per clip per its help pages<!-- source: https://vyro.com/help/earnings-and-payments/whats-the-most-i-can-earn-per-clip 2026-11-14 -->, which its Creator Terms contradict by saying view payouts have no per-clip cap<!-- source: https://vyro.com/creator-terms 2026-11-14 -->. The minus: it lists 28 countries it does not pay, Russia, Belarus, Ukraine and Nigeria among them<!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-11-14 -->, and since 2 November 2026 every cash-out goes to a Whop wallet: Vyro says it charges nothing for that transfer<!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-11-14 -->, and Whop can charge a fee for some payout methods and for conversion from USD<!-- source: https://vyro.com/changelog/more-ways-to-get-paid-with-whop 2026-11-14 -->.
+**Vyro.** For clippers of large US creators. On 25 December 2026, 6 of its 18 campaigns were open, at $1 to $2.10 per 1,000 views. <!-- source: https://vyro.com/campaigns 2026-12-25 --> The minus: the 5,000-view minimum, and 28 countries it does not pay. <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> When a budget is nearly spent, Vyro shares out what's left in proportion, so you can get less than the printed rate. <!-- source: https://vyro.com/help/earnings-and-payments/why-arent-my-earnings-matching-the-cpm-on-the-campaign 2026-12-25 --> It charges nothing to move your money to Whop, and Whop can charge its own fee after that. <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 --> More: [Vyro review](/en/earnings/vyro-review).
 
-**Whop Content Rewards.** For US and EU clippers who want dozens of brand-funded campaigns: the first 50 campaigns on its Discover board on 14 November 2026 included 47 fixed-rate cards at $0.40–$6 per 1,000 views, most often $1<!-- source: https://contentrewards.com/discover 2026-11-14 -->, and its terms take 10% of CPM payouts<!-- source: https://contentrewards.com/terms 2026-09-24 -->. The minus: Russia, Belarus and six regions of Ukraine are on the sanctioned list<!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-09-18 -->. More: [Whop alternatives](/en/earnings/whop-content-rewards-alternatives).
+**Whop Content Rewards.** For clippers who want the widest choice: 766 live campaigns on 25 December 2026, with a median rate of $1.50 per 1,000 views. <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> It takes 10% of pay-per-view earnings. <!-- source: https://contentrewards.com/terms 2026-12-25 --> The minus: Russia, Belarus and six regions of Ukraine are on the sanctioned list <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 -->, and 20 of the 766 campaigns pay nothing for views from outside the countries they list. <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> More: [Whop alternatives](/en/earnings/whop-content-rewards-alternatives).
 
-Two boards have left this list. Reach.cat, which was listed here for USDT to a crypto wallet, is closed: its site says the platform permanently closed on 1 November 2026, and the notice does not say what happens to unpaid balances<!-- source: https://reach.cat/ 2026-11-14 -->; our [Reach.cat review](/en/earnings/reach-cat-review) keeps what its terms said. Clipping.io could not be re-read: on 14 November 2026 every page of its site returned a "Page not found" error<!-- source: https://www.clipping.io/ 2026-11-14 -->, so what we know is what its pages said on 24 September 2026, when they showed no rates, thresholds, fees, minimums or countries<!-- source: https://www.clipping.io/ 2026-09-24 -->. Among the five alternatives, the crypto rails that remain are DareBay's and Vues', each described above, and the ones reached through a Whop balance: Whop Content Rewards' own, listed in the table below, and Vyro's since 2 November 2026; [clipping platforms that pay without PayPal or Stripe](/en/earnings/clipping-platforms-that-pay-without-paypal-or-stripe) compares more boards by the rail the money leaves on.
+Two names from older lists are missing. Reach.cat closed on 1 November 2026 <!-- source: https://reach.cat/ 2026-12-25 -->, and our [Reach.cat review](/en/earnings/reach-cat-review) keeps what its terms said. Clipping.io is online again, with no rate, fee, minimum or country rule for clippers. <!-- source: https://www.clipping.io/ 2026-12-25 --> To choose by payout method, see [clipping platforms that pay without PayPal or Stripe](/en/earnings/clipping-platforms-that-pay-without-paypal-or-stripe).
 
 <LCompare />
 
@@ -131,19 +129,19 @@ Two boards have left this list. Reach.cat, which was listed here for USDT to a c
 
 **A beginner with no audience.** You need a threshold per clip and a payout you trigger yourself. On Clipping.net the real gate is 25,000 per campaign and the 100,000 bars on the cards. On DareBay, where a task shows "Claim now", an approved submission can be locked in once its earnings are 24 hours old, and you file the withdrawal request from 10 USDT yourself. Checklist: [nine questions before choosing a platform](/en/earnings/how-to-choose-a-clipping-platform).
 
-**A clipper in Russia, Ukraine or CIS.** Clipping.net names no countries, so ask support in writing before your first clip; Whop is closed to Russia and Belarus, Vyro to Ukraine as well. DareBay keeps no country list and pays clippers in Russia, Belarus, Ukraine, Kazakhstan and the rest of CIS, in USDT on TON, or you receive the payout in Telegram Stars. Russian self-employed clippers can use Klipni; Prime Oracles' terms name ten CIS states in a tax clause, Ukraine not among them<!-- source: https://www.primeoracles.com/terms-agreement 2026-09-24 -->. The rest: [comparison of clipping platforms](/en/earnings/best-clipping-platforms).
+**A clipper in Russia, Ukraine or CIS.** Clipping.net names no countries, so ask support in writing before your first clip; Whop is closed to Russia and Belarus, Vyro to Ukraine as well. DareBay keeps no country list and pays clippers in Russia, Belarus, Ukraine, Kazakhstan and the rest of CIS, in USDT on TON, or you receive the payout in Telegram Stars. Russian self-employed clippers can use Klipni; Prime Oracles' terms name ten CIS states in a tax clause, Ukraine not among them<!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 -->. The rest: [comparison of clipping platforms](/en/earnings/best-clipping-platforms).
 
-**A high-volume clipper.** If you pull hundreds of thousands of views a week, Clipping.net's model works for you: the bars are within reach and pot-style campaigns pay by share of views. Vyro's help pages cap a clip at up to $1,000<!-- source: https://vyro.com/help/earnings-and-payments/whats-the-most-i-can-earn-per-clip 2026-11-14 -->, while its Creator Terms of 28 October 2026 say view payouts have no per-clip cap<!-- source: https://vyro.com/creator-terms 2026-11-14 -->. On DareBay a task can set a cap stated on the task card, so volume comes from several tasks in parallel.
+**A high-volume clipper.** If you pull hundreds of thousands of views a week, Clipping.net's model works for you: the bars are within reach and pot-style campaigns pay by share of views. On Vyro, watch the budget: its six open campaigns had about $22,100 left between them on 25 December 2026. <!-- source: https://vyro.com/campaigns 2026-12-25 --> On DareBay a task can set a cap stated on the task card, so volume comes from several tasks in parallel.
 
 ## Frequently asked questions
 
 ### Why does Clipping.net quote rates per 100,000 views?
 
-That is how its cards and calculator work<!-- source: https://clipping.net/clip 2026-09-05 -->. Divide by 100: "up to $40 per 100K" is $0.40 per 1,000. On DareBay and Whop the card already shows the rate per 1,000; Vyro's cards show it per 1M views and its briefs per 1,000<!-- source: https://vyro.com/help/earnings-and-payments/why-arent-my-earnings-matching-the-cpm-on-the-campaign 2026-11-14 -->.
+That is how its cards and calculator work<!-- source: https://clipping.net/clip 2026-09-05 -->. Divide by 100: "up to $40 per 100K" is $0.40 per 1,000. On DareBay and Whop the card already shows the rate per 1,000; Vyro's cards show it per 1M views and its briefs per 1,000<!-- source: https://vyro.com/help/earnings-and-payments/why-arent-my-earnings-matching-the-cpm-on-the-campaign 2026-12-25 -->.
 
 ### What does "min 100K views to qualify" mean on a Clipping.net campaign?
 
-It is the entry condition for a payout, above the usual 25,000 per campaign<!-- source: https://clipping.net/policies/clipper-terms-and-conditions 2026-09-05 -->: until the bar is met nothing is paid; ask the campaign's Discord how it is counted. Prefer a threshold per clip: set by each task on DareBay, 1,000 views by default, and 5,000 per post on most Vyro campaigns<!-- source: https://vyro.com/help/earnings-and-payments/how-many-views-do-i-need-before-i-can-start-earning 2026-11-14 -->.
+It is the entry condition for a payout, above the usual 25,000 per campaign<!-- source: https://clipping.net/policies/clipper-terms-and-conditions 2026-09-05 -->: until the bar is met nothing is paid; ask the campaign's Discord how it is counted. Prefer a threshold per clip: set by each task on DareBay, 1,000 views by default, and 5,000 per post on every Vyro campaign we counted<!-- source: https://vyro.com/campaigns 2026-12-25 -->.
 
 ### Which countries does Clipping.net pay to?
 

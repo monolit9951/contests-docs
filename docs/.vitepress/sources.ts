@@ -75,6 +75,8 @@ const SOURCE_COMMENT_OPENER = /<!--\s*source:/g
  * Extended 2026-11-14 with the boards the November wave cites from their own pages: Clipster's new home clipster.com,
  * MetaClip (Pakistan), MenaFly (Saudi Arabia), Kliply (Russia), Elev8or and Try Shoot (new rows of the English
  * roundup), and Reellu, Kreatli and Clipur, which that roundup names under "Not in the table".
+ * Extended 2026-12-25 with Clip Farm and Musubi (new rows of the English roundup), ClipRaft and Clipstake, which it
+ * names as boards to avoid, and VibeVO and Revosty, which the Russian roundup describes in prose.
  *
  * Matched by host, so `docs.whop.com` and `www.vyro.com` need no entry of their own. A trailing
  * `.*` means "this brand under any TLD" — `klipni.*` and `vues.*` are one small platform each and
@@ -148,6 +150,12 @@ export const COMPETITOR_SOURCE_HOSTS: readonly string[] = [
   'reellu.com',
   'kreatli.com',
   'clipur.com',
+  'clip.farm',
+  'musubiclip.com',
+  'clipraft.in',
+  'clipstake.com',
+  'vibevo.io',
+  'revosty.com',
 ]
 
 /** The host as a reader would say it — what `LPlatforms.vue` already prints for the same sources. */

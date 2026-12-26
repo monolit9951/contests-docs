@@ -1,6 +1,6 @@
 ---
 title: "Как сделать видео с перепиской для TikTok: сервисы и сценарий"
-description: "Где сделать видео с перепиской бесплатно: 11 сервисов с ценами и водяными знаками. Пошагово с телефона, готовый сценарий и правила TikTok для рекламы."
+description: "Где сделать видео с перепиской бесплатно: 11 сервисов с ценами и водяными знаками. Пошагово с телефона, готовый сценарий и правила публикации."
 provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
 competitor_sources:
   - { platform: "Brolivo, режим автора", url: "https://brolivo.com/app/creator", date: "2026-12-25" }
@@ -14,7 +14,6 @@ competitor_sources:
   - { platform: "texting.video", url: "https://texting.video/", date: "2026-12-25" }
   - { platform: "TextingStory", url: "https://apps.apple.com/ru/app/textingstory-chat-story-maker/id1083676922", date: "2026-12-25" }
   - { platform: "TryMyPost", url: "https://www.trymypost.com/chat/custom/video", date: "2026-12-25" }
-  - { platform: "TikTok, справка", url: "https://support.tiktok.com/ru/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service", date: "2026-12-25" }
 seo: true
 landing: true
 sources: visible
@@ -26,7 +25,6 @@ hero:
     - "<b>Бесплатно и без водяного знака:</b> режим автора Brolivo. В каждом ролике виден ответ Brolivo, поэтому он подходит для платного задания, а не для любой истории."
     - "<b>Бесплатно для любой истории:</b> texting.video работает в браузере без регистрации и оставляет маленький знак."
     - "<b>Начни с 20–30 секунд.</b> Это 9–12 коротких сообщений, и проблема должна быть уже в первом."
-    - "<b>Ролик за деньги?</b> Включи в TikTok пометку о рекламе. Отметки бренда в описании мало."
 cta:
   title: "Получай деньги за просмотры"
   lede: "Сейчас открыто задание: $0.70 за 1000 просмотров ролика с перепиской на английском, до $500 за ролик. Участие бесплатное, подписчики не нужны."
@@ -126,10 +124,9 @@ CapCut в таблице нет: сам он переписку не собир�
 
 Сервис Socialinsider изучил 8 миллионов роликов брендов в TikTok за первую половину 2026 года. У видео на 15–30 секунд лучшая вовлечённость, 6%, но половина набрала не больше 1 000 просмотров. У роликов на 2–3 минуты вовлечённость 5,5%, а медиана 11 136 просмотров. Это ролики брендов, а не переписки, поэтому растягивать первую часть не нужно. Лучше сними продолжение и сравни. <!-- source: https://www.socialinsider.io/blog/how-long-are-tiktok-videos/ 2026-12-25 -->
 
-## Правила TikTok, если ролик оплачивают
+## Правила для роликов с перепиской
 
-- **Включи пометку о рекламе.** На экране публикации открой «Другие параметры», затем «Пометка типа контента и реклама». Включи «Пометить коммерческий контент» и выбери «Брендированный контент». По словам TikTok, на показы это не влияет, а без пометки ролик могут скрыть или удалить. <!-- source: https://support.tiktok.com/ru/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service 2026-12-25 -->
-- **Для зрителей из США напиши «Ad» прямо в видео.** Американский регулятор FTC считает, что отметки бренда или строки в описании мало. Правило касается и авторов из других стран, если ролик смотрят американцы. <!-- source: https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers 2026-12-25 --> <!-- source: https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking 2026-12-25 -->
+- **Если ролик оплачивают, для зрителей из США напиши «Ad» прямо в видео.** Американский регулятор FTC считает, что отметки бренда или строки в описании мало. Правило касается и авторов из других стран, если ролик смотрят американцы. <!-- source: https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers 2026-12-25 --> <!-- source: https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking 2026-12-25 -->
 - **Переписку придумай.** Не выкладывай чужой настоящий чат, имя или фото без согласия. Герои должны быть взрослыми, без откровенных сцен. <!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/privacy-security 2026-12-25 -->
 - **Не публикуй ролик с чужим водяным знаком.** TikTok может не показывать такое видео в рекомендациях. <!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity 2026-12-25 -->
 - **Пометка «создано ИИ» обычно не нужна.** Нарисованный чат с обычным компьютерным голосом её не требует. Реалистичный человек из нейросети или скопированный голос требует. <!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity 2026-12-25 -->

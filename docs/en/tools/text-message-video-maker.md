@@ -1,6 +1,6 @@
 ---
 title: "Text message video maker: free ways to make texting stories"
-description: "Free text message video makers for TikTok compared by watermark, size and price. Plus steps, a ready script and TikTok's rules for paid texting videos."
+description: "Free text message video makers for TikTok compared by watermark, size and price. Plus steps, a ready script and the rules for texting videos."
 provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
 competitor_sources:
   - { platform: "Brolivo Creator Mode", url: "https://brolivo.com/app/creator", date: "2026-12-25" }
@@ -14,19 +14,17 @@ competitor_sources:
   - { platform: "texting.video", url: "https://texting.video/", date: "2026-12-25" }
   - { platform: "TextingStory", url: "https://apps.apple.com/us/app/textingstory-chat-story-maker/id1083676922", date: "2026-12-25" }
   - { platform: "TryMyPost", url: "https://www.trymypost.com/chat/custom/video", date: "2026-12-25" }
-  - { platform: "TikTok", url: "https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service", date: "2026-12-25" }
 seo: true
 landing: true
 sources: visible
 hero:
   updated: "2026-12-25"
   kicker: "Texting stories · checked December 25, 2026"
-  lede: "A texting story shows a chat appearing line by line over a moving background. You don't film anything or show your face. Here's which maker to use, how to write the chat, and what TikTok asks for when the video is paid."
+  lede: "A texting story shows a chat appearing line by line over a moving background. You don't film anything or show your face. Here's which maker to use, how to write the chat, and which rules to follow."
   takeaways:
     - "<b>Free, no watermark:</b> Brolivo's Creator Mode. Every video includes a Brolivo reply, so it suits the paid Brolivo task, not any story."
     - "<b>Free, any story:</b> texting.video works in the browser without sign-up and leaves a small mark."
     - "<b>Start with 20 to 30 seconds.</b> That's 9 to 12 short messages, with the trouble in the first one."
-    - "<b>Paid video?</b> Turn on TikTok's paid partnership label. Tagging the brand isn't enough."
 cta:
   title: "Get paid for the views"
   lede: "A live DareBay task pays $0.70 per 1,000 counted views for English texting videos on TikTok, up to $500 per video. It's free to join, and you don't need followers."
@@ -122,10 +120,9 @@ Start with 20 to 30 seconds. Go longer only when people already watch to the end
 
 Socialinsider looked at 8 million TikTok videos from brand accounts in the first half of 2026. Videos of 15 to 30 seconds had the best engagement, 6%, but a median of only 1,000 views. Videos of two to three minutes had 5.5% and a median of 11,136 views. These were brand videos, not texting stories, so treat it as a reason to test a longer part two, not to pad the first one. <!-- source: https://www.socialinsider.io/blog/how-long-are-tiktok-videos/ 2026-12-25 -->
 
-## TikTok rules for paid texting videos
+## Rules for texting videos
 
-- **Turn on the ad label.** On the post screen, open More options, then Content disclosure and ads. Turn on Disclose commercial content and choose Branded content. TikTok says the label doesn't reduce your reach, but it can remove or restrict a paid post without it. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service 2026-12-25 -->
-- **Put "Ad" in the video for US viewers.** The FTC says a tag or a line in the caption isn't clear enough. The rule covers creators abroad when their posts reach people in the US. <!-- source: https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers 2026-12-25 --> <!-- source: https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking 2026-12-25 -->
+- **If you're paid, put "Ad" in the video for US viewers.** The FTC says a tag or a line in the caption isn't clear enough. The rule covers creators abroad when their posts reach people in the US. <!-- source: https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers 2026-12-25 --> <!-- source: https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking 2026-12-25 -->
 - **Invent the chat.** Don't post a real conversation, name or photo of someone who didn't agree to it. Make both people adults and keep it clean. <!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/privacy-security 2026-12-25 -->
 - **Skip other tools' watermarks.** TikTok can keep unoriginal clips with someone else's logo out of the For You feed. <!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity 2026-12-25 -->
 - **AI label: usually not needed.** A drawn chat with a generic computer voice doesn't need it. A realistic AI person or a copied voice does. <!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity 2026-12-25 -->
@@ -174,7 +171,7 @@ No. It's a common habit, but we found no proof that it keeps people watching. Th
 
 ### Why did my texting video get rejected in a paid task?
 
-Usually because of a detail in the brief, a missing ad label or low quality. Read the task once more right before you post. <!-- source: https://vyro.com/creators 2026-12-25 -->
+Usually because of a detail in the brief or low quality. Read the task once more right before you post. <!-- source: https://vyro.com/creators 2026-12-25 -->
 
 ## How we checked
 

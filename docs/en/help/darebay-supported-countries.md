@@ -20,14 +20,14 @@ Before you start work, check that local rules allow you to take part and receive
 
 **“US viewers” describes where people watch the video.** A requirement for the creator to live in the US would need to say so separately.
 
-Take a real case. The [Brolivo texting-video task](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok), open until January 31, 2027, pays $0.70 per 1,000 views for TikTok videos in English and asks that at least 35% of the views come from the US, the UK or Canada. It sets no country of residence for the creator, so you can live in Lagos, Dhaka or Almaty and take it.
+Take a real case. The [Brolivo texting-video task](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok), open until January 31, 2027, pays $0.75 per 1,000 views for TikTok or Instagram videos in English and asks that at least 35% of the views come from the US, the UK or Canada. You don't need a VPN or a proxy: videos in English usually get recommended in these countries anyway. The task sets no country of residence for the creator, so you can live in Lagos, Dhaka or Almaty and take it.
 
 What decides is the list of viewer countries in your own video analytics. An English voice or caption alone tells you nothing about that share. Check it on your last few videos before you start, and keep the screen: the organizer may ask for a screenshot.
 
 Here is how to check a real task before you record anything.
 
 1. Open a task in the [catalogue](/en/tasks) and check whether it still accepts submissions.
-2. Read the requirements for the account, language and platform. The Brolivo task, for example, takes TikTok videos only and wants the caption to start with @brolivo_app.
+2. Read the requirements for the account, language and platform. The Brolivo task, for example, takes only TikTok videos and Instagram Reels and wants the caption to start with @brolivo_app.
 3. For a task that pays per view, check which views count, when earnings start and whether there is a cap per video. In the same task a video starts earning at 3,000 views, is then paid from the first view, and can earn up to $500. Then follow the [submission steps](/en/help/submit-your-work).
 
 ## How do I receive the money?

@@ -13,13 +13,13 @@ hero:
   secondary: "Lihat tabel platform"
   secondaryHref: "#tabel"
   takeaways:
-    - "<b>Tarif yang umum sekitar $1 sampai $2 per 1.000 views.</b> Di Content Rewards, median khusus clipping $1,10. Tugas DareBay yang sedang dibuka membayar $0,70, di bawah itu."
+    - "<b>Tarif yang umum sekitar $1 sampai $2 per 1.000 views.</b> Di Content Rewards, median khusus clipping $1,10. Tugas DareBay yang sedang dibuka membayar $0,75, di bawah itu."
     - "<b>Cek syarat bahasa dan negara di tiap campaign.</b> Di Content Rewards, hampir semua campaign clipping membayar tarif yang sama untuk semua negara. Vyro dan Clipster minta bahasa Inggris."
     - "<b>Perhatikan minimal penarikan.</b> Content Rewards mulai dari $1 ke saldo Whop, Clipster baru bisa ditarik setelah $50."
     - "<b>Lihat dulu jalurnya.</b> Clipster bisa mengirim rupiah langsung ke rekening bank. Whop, PayPal, dan USDT punya aturan dan biaya sendiri di Indonesia."
 cta:
   title: "Lihat tugas yang sedang dibuka di DareBay"
-  lede: "$0,70 per 1.000 views, mulai dari 3.000 views, sampai $500 per video, dibayar dalam USDT. Tanpa syarat followers, tapi videonya harus berbahasa Inggris dan minimal 35% views dari Amerika, Inggris, atau Kanada. Situsnya berbahasa Inggris."
+  lede: "$0,75 per 1.000 views, mulai dari 3.000 views, sampai $500 per video, dibayar dalam USDT. Tanpa syarat followers, tapi videonya harus berbahasa Inggris dan minimal 35% views dari Amerika, Inggris, atau Kanada. Situsnya berbahasa Inggris."
 ---
 
 ## Perbandingan platform clipper luar negeri {#tabel}
@@ -31,7 +31,7 @@ cta:
 | **Clipster** | $1 di hampir separuh campaign; kategori clipping $0,25 sampai $4 <!-- source: https://www.clipster.com/discover 2026-12-25 --> | 5% tiap penarikan <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> | $50 | transfer bank langsung dalam rupiah, atau USDT (ERC20); PayPal tergantung negara <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> |
 | **Ssemble Clip Rewards** | $1 di campaign miliknya sendiri <!-- source: https://www.ssemble.com/clip-rewards 2026-12-25 --> | tidak ditulis di FAQ-nya | $10 | lewat Stripe; Indonesia ada di 51 negara yang didukung <!-- source: https://www.ssemble.com/clip-rewards 2026-12-25 --> |
 | **Clipping.net** | $0,20 sampai $0,75 ke atas menurut FAQ-nya <!-- source: https://clipping.net/clip 2026-09-24 --> | tidak dipublikasikan | tidak ada nominal; biasanya 25.000 views per campaign <!-- source: https://web.archive.org/web/20261003063735/https://clipping.net/policies/clipper-terms-and-conditions 2026-10-03 --> | PayPal, atau USDC/USDT di Ethereum <!-- source: https://clipping.net/docs/clippers/payments 2026-09-24 --> |
-| **DareBay** | $0,70 di tugas yang terbuka, mulai dari 3.000 views; bisa dikurangi kalau videonya membawa sedikit unduhan dan langganan <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> | 0% dari bayaran, 10% saat saldo ditarik <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-29 --> | 10 USDT | USDT di jaringan TON <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-29 --> |
+| **DareBay** | $0,75 di tugas yang terbuka, mulai dari 3.000 views; bisa dikurangi kalau videonya membawa sedikit unduhan dan langganan <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> | 0% dari bayaran, 10% saat saldo ditarik <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-29 --> | 10 USDT | USDT di jaringan TON <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-29 --> |
 
 Data Clipping.net berasal dari 24 September 2026: pada 25 Desember situsnya memblokir pengecekan otomatis kami. Cek dulu halamannya sebelum mengandalkan angka itu.
 
@@ -50,7 +50,7 @@ Tergantung platformnya:
 - **Content Rewards:** umumnya ya. Pada 30 November 2026, 513 dari 523 campaign clipping membayar satu tarif untuk semua negara<!-- source: https://contentrewards.com/articles/clipping-campaigns-india 2026-12-25 -->. Pada 3 Desember ada dua campaign yang menyasar kreator Indonesia, masing-masing $1 per 1.000 views<!-- source: https://contentrewards.com/articles/indonesia-clipping-campaigns 2026-12-25 -->.
 - **Vyro:** ya, views dihitung dari negara mana pun<!-- source: https://vyro.com/help/earnings-and-payments/what-are-eligible-views 2026-12-25 -->, tapi clip yang bukan berbahasa Inggris biasanya ditolak<!-- source: https://vyro.com/help/clips-and-content 2026-12-25 -->.
 - **Clipster:** campaign-nya menyasar penonton di Amerika, Inggris, Kanada, atau Australia, dan caption wajib berbahasa Inggris<!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-25 -->.
-- **DareBay:** tugas yang sedang dibuka minta minimal 35% views dari Amerika, Inggris, atau Kanada<!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->. Tempat tinggal kreatornya bebas.
+- **DareBay:** tugas yang sedang dibuka minta minimal 35% views dari Amerika, Inggris, atau Kanada<!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->. Tempat tinggal kreatornya bebas.
 
 Sebelum ikut campaign dollar:
 

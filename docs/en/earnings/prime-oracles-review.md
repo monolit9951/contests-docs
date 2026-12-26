@@ -91,7 +91,7 @@ So start small: one video, one withdrawal, and only then the next ten.
 
 Take Prime Oracles if you want a wallet that isn't on TON, a minimum below 10 USDT, or a dollar route through Garna.
 
-Take DareBay if you live in the EU, the UK, the US or Ukraine and don't want to guess whether you're allowed. The current task pays $0.70 per 1,000 views for [texting videos](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok), up to $500 per video. That's less per view than most tasks above, but the cap is higher. The payout can be cut if your videos bring few app installs. DareBay publishes this review. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-29 -->
+Take DareBay if you live in the EU, the UK, the US or Ukraine and don't want to guess whether you're allowed. The current task pays $0.75 per 1,000 views for [texting videos](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok), up to $500 per video. That's less per view than most tasks above, but the cap is higher. The payout can be cut if your videos bring few app installs. DareBay publishes this review. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-29 -->
 
 For more choice, look at the [comparison of clipping platforms](/en/earnings/best-clipping-platforms). Content Rewards alone had 766 campaigns that day.
 

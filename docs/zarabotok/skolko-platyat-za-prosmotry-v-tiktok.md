@@ -45,13 +45,13 @@ cta:
 | Кто платит | За 100 тысяч | За миллион | Платят от |
 |---|---|---|---|
 | Подкаст СПОРТА, через Prime Oracles | $100 | $100, это потолок | 2 000 |
-| Задание Brolivo на DareBay | $70 | $500, это потолок | 3 000 |
+| Задание Brolivo на DareBay | $75 | $500, это потолок | 3 000 |
 | Дима Масленников, через Prime Oracles | $50 | $100, это потолок | 6 000 |
 | Злой | $25 | $225 | 100 000 |
 | Мистер Бизнес | $20 | $140 | 100 000 |
 | Playerok, баннер в ролике | 450 ₽ | 4 500 ₽ | 50 000 |
 
-<!-- source: https://www.primeoracles.com/rewards 2026-12-25 --> <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> <!-- source: https://t.me/ZLOYnEdit/199 2026-12-25 --> <!-- source: https://t.me/BiznesuhaEdit/80 2026-12-25 --> <!-- source: https://t.me/playerokclips/109 2026-12-25 -->
+<!-- source: https://www.primeoracles.com/rewards 2026-12-25 --> <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> <!-- source: https://t.me/ZLOYnEdit/199 2026-12-25 --> <!-- source: https://t.me/BiznesuhaEdit/80 2026-12-25 --> <!-- source: https://t.me/playerokclips/109 2026-12-25 -->
 
 Суммы на Prime Oracles и DareBay до комиссии: обе площадки берут 10% при выводе. <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 --> Условия стримеров, остатки бюджетов и проверка выплат собраны в разборе [какие стримеры платят за нарезки](/zarabotok/kto-iz-strimerov-platit-za-narezki).
 

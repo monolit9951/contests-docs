@@ -27,7 +27,7 @@ hero:
     - "<b>Start with 20 to 30 seconds.</b> That's 9 to 12 short messages, with the trouble in the first one."
 cta:
   title: "Get paid for the views"
-  lede: "A live DareBay task pays $0.70 per 1,000 counted views for English texting videos on TikTok, up to $500 per video. It's free to join, and you don't need followers."
+  lede: "A live DareBay task pays $0.75 per 1,000 counted views for English texting videos on TikTok or Instagram, up to $500 per video. It's free to join, and you don't need followers."
 ---
 
 DareBay publishes this guide, and our team also makes Brolivo. No other tool here pays us, and there are no referral links.
@@ -135,15 +135,15 @@ Apps and brands pay per 1,000 views instead, and followers don't matter. Compare
 
 | | Brolivo task on DareBay | Typical campaign on Content Rewards |
 |---|---|---|
-| Rate per 1,000 views | $0.70 | $1.00 |
+| Rate per 1,000 views | $0.75 | $1.00 |
 | Most you can earn per video | $500 | $200 |
-| 100,000 views | $70 | $100 |
-| 500,000 views | $350 | $200 |
+| 100,000 views | $75 | $100 |
+| 500,000 views | $375 | $200 |
 | Fee | 10% when you withdraw | 10% of earnings |
 
-<!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> <!-- source: https://contentrewards.com/articles/what-is-content-rewards 2026-12-25 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
+<!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> <!-- source: https://contentrewards.com/articles/what-is-content-rewards 2026-12-25 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
 
-The [Brolivo task](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) runs until January 31, 2027. The video has to be in English and on TikTok, the Brolivo reply should show up in the first half, and the caption starts with @brolivo_app. At least 35% of views must come from the US, the UK or Canada. Payment starts at 3,000 views and covers all of them. The task page also says the payout can be cut if your videos bring few downloads and subscriptions. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
+The [Brolivo task](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) runs until January 31, 2027. The video has to be in English and on TikTok or Instagram Reels, the Brolivo reply should show up in the first half, and the caption starts with @brolivo_app. At least 35% of views must come from the US, the UK or Canada. You don't need a VPN or a proxy for that: videos in English usually get recommended in these countries anyway. Payment starts at 3,000 views and covers all of them. The task page also says the payout can be cut if your videos bring few downloads and subscriptions. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
 
 More campaigns are in our [comparison of clipping platforms](/en/earnings/best-clipping-platforms).
 

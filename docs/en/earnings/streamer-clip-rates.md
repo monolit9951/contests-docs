@@ -17,7 +17,7 @@ hero:
     - "<b>Average result:</b> an approved streamer clip brought $19.11, more than in most niches."
 cta:
   title: "No footage to cut? Make a texting video"
-  lede: "The live DareBay task pays $0.70 per 1,000 counted views for English texting videos on TikTok, up to $500 per video. You write the chat, a free tool makes the video."
+  lede: "The live DareBay task pays $0.75 per 1,000 counted views for English texting videos on TikTok or Instagram, up to $500 per video. You write the chat, a free tool makes the video."
 ---
 
 ## Streamers paying per 1,000 views

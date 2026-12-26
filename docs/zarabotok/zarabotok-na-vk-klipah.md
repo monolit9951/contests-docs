@@ -26,7 +26,7 @@ hero:
     - "<b>Проверяй значки площадок в карточке.</b> В описании может стоять VK, а в списке площадок его нет."
 cta:
   title: "Ставка видна до публикации"
-  lede: "На DareBay ставка, порог и потолок стоят в карточке задания. Сейчас открыто задание для TikTok, клипы VK оно не принимает."
+  lede: "На DareBay ставка, порог и потолок стоят в карточке задания. Сейчас открыто задание для TikTok и Instagram, клипы VK оно не принимает."
 ---
 
 ## Платит ли ВК за просмотры клипов
@@ -60,7 +60,7 @@ cta:
 
 С карточкой AbradiyA (30 ₽ за 1000) осторожнее. В её тексте VK Клипы названы, а среди значков стоят только Shorts, TikTok и Instagram. Спроси поддержку до публикации, иначе ролик в VK могут не засчитать. <!-- source: https://klipni.com/c/cmwwa9c7a000p1nqg835f1lyl 2026-12-25 -->
 
-Задание DareBay здесь не подойдёт: [ролики с перепиской](https://darebay.com/tasks/brolivo-texting-videos-tiktok) принимают только в TikTok и только на английском. <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
+Задание DareBay здесь не подойдёт: [ролики с перепиской](https://darebay.com/tasks/brolivo-texting-videos-tiktok) принимают только в TikTok и Instagram и только на английском. <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
 
 ## Как получать 30 000 ₽ в месяц от фонда VK
 

@@ -23,7 +23,7 @@ method:
   - "On December 25, 2026 we read VK's own rules for the VK Video partner programme (the edition of September 1, 2026), the page of its fund for authors and the open task cards on Klipni. All of them are in Russian; the wording here is our translation."
 cta:
   title: "Know the rate before you publish"
-  lede: "Every DareBay task prints its rate, the views it starts from and any cap per video. The task that's open now is for TikTok. It doesn't accept VK clips."
+  lede: "Every DareBay task prints its rate, the views it starts from and any cap per video. The task that's open now is for TikTok and Instagram. It doesn't accept VK clips."
 ---
 
 ## Does VK pay for clip views?
@@ -61,7 +61,7 @@ It's worth a second upload if your clips are in Russian and you already have the
 
 If your clips are in English, choose a network that campaigns pay for. Most of them want TikTok, Instagram or YouTube: see the [comparison of clipping platforms](/en/earnings/best-clipping-platforms) and [who can be paid in Russia, Ukraine and the CIS](/en/earnings/clipping-platforms-that-pay-in-russia-and-cis). What TikTok pays by itself is in [how much TikTok pays per 1,000 views](/en/earnings/tiktok-view-payouts).
 
-DareBay publishes this guide. Its open task pays for [texting videos on TikTok](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) and doesn't count VK clips.
+DareBay publishes this guide. Its open task pays for [texting videos on TikTok and Instagram](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) and doesn't count VK clips.
 
 <LMethod />
 

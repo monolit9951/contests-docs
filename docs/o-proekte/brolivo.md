@@ -11,7 +11,7 @@ provenance: { snapshot_date: 2026-12-25 }
 
 Скачай приложение: **[Brolivo для iPhone](https://apps.apple.com/us/app/brolivo-vibe-check-replies/id6820898250)** или **[Brolivo для Android](https://play.google.com/store/apps/details?id=com.darebay.brolivo)**. Оно вышло 8 декабря 2026 года, в российском App Store его нет. Как всё работает, показано на [сайте Brolivo](https://brolivo.com/ru). <!-- source: https://apps.apple.com/us/app/brolivo-vibe-check-replies/id6820898250 2026-12-25 --> <!-- source: https://play.google.com/store/apps/details?id=com.darebay.brolivo 2026-12-25 -->
 
-Хочешь снимать ролики о Brolivo для TikTok? Начни с гайда [как сделать видео с перепиской](/instrumenty/video-s-perepiskoy).
+Хочешь снимать ролики о Brolivo для TikTok или Instagram? Начни с гайда [как сделать видео с перепиской](/instrumenty/video-s-perepiskoy).
 
 ## Скрин → ответ → твой ход {#how-it-works}
 

@@ -86,7 +86,7 @@ Take a paid campaign. A brand sets a price per 1,000 views, you make a video for
 3. **Send the link right after posting.** Many boards count views only from that moment.
 4. **Wait for approval.** A rejected clip isn't paid, whatever its views.
 
-Here's one you can open now. DareBay's task for [Brolivo texting videos](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.70 per 1,000 TikTok views from 3,000 views, up to $500 per video. That's $7 for 10,000 views and $70 for 100,000. At least 35% of the views must come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. DareBay publishes this guide, and its team makes Brolivo. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
+Here's one you can open now. DareBay's task for [Brolivo texting videos](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.75 per 1,000 views on TikTok or Instagram from 3,000 views, up to $500 per video. That's $7.50 for 10,000 views and $75 for 100,000. At least 35% of the views must come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. DareBay publishes this guide, and its team makes Brolivo. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
 
 Other boards are in our [comparison of clipping platforms](/en/earnings/best-clipping-platforms). For pay by topic, see [clipping rates by niche](/en/earnings/clipping-rates-by-niche).
 

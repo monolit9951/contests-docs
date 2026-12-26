@@ -42,10 +42,10 @@ cta:
 | تريد أن تعمل بالعربية | [الحملات العربية على Content Rewards](/ar/earnings/clipping-platforms-that-pay-in-egypt-and-arab-countries#arabic-campaigns) | وجدنا ثماني حملات، بسعر من 0.40 إلى 1 دولار لكل 1,000 مشاهدة <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> |
 | تريد مقاطع MrBeast أو Beast Games | [Vyro](/en/earnings/vyro-review) | في 25 ديسمبر كانت حملات Beast Games الخمس كلها مغلقة أمام المنشورات الجديدة. ويحتاج كل منشور إلى 5,000 مشاهدة قبل أن يربح <!-- source: https://vyro.com/campaigns 2026-12-25 --> |
 | تحب المونتاج على الأغاني | [Clipster](/en/earnings/clipster-review) | 65 من أصل 101 حملة للموسيقى. تحتاج إلى 50 دولارًا حتى تسحب <!-- source: https://www.clipster.com/discover 2026-12-25 -->، وحملات الموسيقى ترفض العربية إلا إذا سمحت بها شروط الحملة <!-- source: https://www.clipster.com/general-campaign-rules 2026-12-25 --> |
-| مشاهدوك في الولايات المتحدة أو بريطانيا أو كندا | [مهمة Brolivo على DareBay](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) | 0.70 دولار لكل 1,000 مشاهدة ابتداءً من 3,000 مشاهدة، وحتى 500 دولار لكل فيديو على تيك توك. اقرأ الشروط تحت الجدول <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> |
+| مشاهدوك في الولايات المتحدة أو بريطانيا أو كندا | [مهمة Brolivo على DareBay](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) | 0.75 دولار لكل 1,000 مشاهدة ابتداءً من 3,000 مشاهدة، وحتى 500 دولار لكل فيديو على تيك توك أو إنستغرام. اقرأ الشروط تحت الجدول <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> |
 | لا يعمل لديك PayPal ولا Stripe ولا Whop | [DareBay](/en/help/darebay-withdrawals) أو Clipster | كلتاهما تدفع بعملة USDT، لكن على شبكتين مختلفتين. اعرف قانون بلدك أولًا <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> |
 
-**شروط مهمة Brolivo.** فريق DareBay، الذي ينشر هذه الصفحة، هو الذي يصنع تطبيق Brolivo. يجب أن يكون الفيديو بالإنجليزية، وأن تأتي 35% على الأقل من المشاهدات من الولايات المتحدة أو بريطانيا أو كندا. وقد يُخفَّض المبلغ إذا جلبت فيديوهاتك عددًا قليلًا من تنزيلات التطبيق. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> فإذا كان معظم مشاهديك عربًا، فالحملات العربية أنسب لك.
+**شروط مهمة Brolivo.** فريق DareBay، الذي ينشر هذه الصفحة، هو الذي يصنع تطبيق Brolivo. يجب أن يكون الفيديو بالإنجليزية، وأن تأتي 35% على الأقل من المشاهدات من الولايات المتحدة أو بريطانيا أو كندا. وقد يُخفَّض المبلغ إذا جلبت فيديوهاتك عددًا قليلًا من تنزيلات التطبيق. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> فإذا كان معظم مشاهديك عربًا، فالحملات العربية أنسب لك.
 
 روابط المنصات في هذا الجدول تفتح صفحات بالإنجليزية.
 
@@ -90,9 +90,9 @@ cta:
 | Content Rewards، حملة Modo Rips على تيك توك بسعر $1.50 وحد أقصى $350 | $13.50 | $135 | $315 |
 | Vyro، حملة بسعر $2 وحد أقصى $1,000 | $20 | $200 | $1,000 |
 | Clipster، حملة من منتصف القائمة بسعر $1 وحد أقصى $350 | $9.50 | $95 | $332.50 |
-| DareBay، مهمة Brolivo بسعر $0.70 وحد أقصى $500 | $6.30 | $63 | $450 |
+| DareBay، مهمة Brolivo بسعر $0.75 وحد أقصى $500 | $6.75 | $67.50 | $450 |
 
-<!-- source: https://contentrewards.com/c/campaigns/20d56579-a0c2-46dd-96d3-3f68df810602 2026-12-25 --> <!-- source: https://contentrewards.com/terms 2026-12-25 --> <!-- source: https://vyro.com/help/earnings-and-payments/whats-the-most-i-can-earn-per-clip 2026-12-25 --> <!-- source: https://www.clipster.com/discover 2026-12-25 --> <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
+<!-- source: https://contentrewards.com/c/campaigns/20d56579-a0c2-46dd-96d3-3f68df810602 2026-12-25 --> <!-- source: https://contentrewards.com/terms 2026-12-25 --> <!-- source: https://vyro.com/help/earnings-and-payments/whats-the-most-i-can-earn-per-clip 2026-12-25 --> <!-- source: https://www.clipster.com/discover 2026-12-25 --> <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
 
 بألف مشاهدة فقط، 59% من حملات الصف الأول لا تدفع شيئًا. <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> وثلاثة أشياء أخرى تغيّر المبلغ:
 

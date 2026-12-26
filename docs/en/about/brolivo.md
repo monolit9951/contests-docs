@@ -11,7 +11,7 @@ There is a spark in the conversation, but the right line is not coming to you. B
 
 Get the app: **[Brolivo for iPhone](https://apps.apple.com/us/app/brolivo-vibe-check-replies/id6820898250)** or **[Brolivo for Android](https://play.google.com/store/apps/details?id=com.darebay.brolivo)**. It came out on December 8, 2026. The [Brolivo site](https://brolivo.com/) shows how it works. <!-- source: https://apps.apple.com/us/app/brolivo-vibe-check-replies/id6820898250 2026-12-25 --> <!-- source: https://play.google.com/store/apps/details?id=com.darebay.brolivo 2026-12-25 -->
 
-Making TikTok videos about Brolivo? Start with the [guide to texting-story videos](/en/tools/text-message-video-maker).
+Making TikTok or Instagram videos about Brolivo? Start with the [guide to texting-story videos](/en/tools/text-message-video-maker).
 
 ## Screenshot → reply → your next move {#how-it-works}
 

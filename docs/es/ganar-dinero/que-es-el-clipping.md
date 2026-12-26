@@ -13,7 +13,7 @@ hero:
   secondaryHref: "#cuanto-se-gana"
   takeaways:
     - "<b>Pagan por el clip, no por tus seguidores.</b> En una tarea pagada por vistas cuentan las vistas del video, así que puedes empezar sin seguidores."
-    - "<b>La fórmula es simple:</b> vistas ÷ 1000 × tarifa, desde el mínimo de vistas y hasta el tope de cada campaña. A US$0,70, 100.000 vistas son US$70 antes de la comisión de retiro."
+    - "<b>La fórmula es simple:</b> vistas ÷ 1000 × tarifa, desde el mínimo de vistas y hasta el tope de cada campaña. A US$0,75, 100.000 vistas son US$75 antes de la comisión de retiro."
     - "<b>Las redes no pagan por copiar.</b> TikTok y YouTube dejan fuera el contenido ajeno sin aporte propio. El dinero del clipping sale de marcas y streamers."
     - "<b>Nunca pagues para poder cobrar.</b> Participar en una campaña seria es gratis, y la tarifa se ve antes de editar."
 cta:
@@ -64,14 +64,14 @@ Quita el saludo y las repeticiones, pero conserva cualquier aclaración que camb
 
 ## ¿Cuánto se gana haciendo clips? {#cuanto-se-gana}
 
-La fórmula del pago por vistas es siempre la misma: **vistas ÷ 1000 × tarifa**. Veámosla con una tarea abierta en DareBay el 25 de diciembre de 2026: paga US$0,70 por cada 1000 vistas en TikTok, desde 3000 vistas y hasta US$500 por video<!-- source: https://darebay.com/es/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->.
+La fórmula del pago por vistas es siempre la misma: **vistas ÷ 1000 × tarifa**. Veámosla con una tarea abierta en DareBay el 26 de diciembre de 2026: paga US$0,75 por cada 1000 vistas en TikTok o Instagram, desde 3000 vistas y hasta US$500 por video<!-- source: https://darebay.com/es/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->.
 
 | Vistas del video | Lo que gana, antes de la comisión de retiro |
 |---|---|
 | 2000 | US$0: no llega al mínimo |
-| 10.000 | US$7 |
-| 100.000 | US$70 |
-| 500.000 | US$350 |
+| 10.000 | US$7,50 |
+| 100.000 | US$75 |
+| 500.000 | US$375 |
 | 800.000 | US$500: el tope de la tarea |
 
 Con la comisión estándar del 10%, de US$70 te llegan US$63. El mínimo no se descuenta: al pasarlo cuentan todas las vistas, desde la primera.

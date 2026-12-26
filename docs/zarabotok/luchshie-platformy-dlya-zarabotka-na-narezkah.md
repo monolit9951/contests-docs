@@ -39,10 +39,10 @@ cta:
 | Украина | [DareBay](/earn/clips) | Vyro Украину не обслуживает, Whop закрыт для шести регионов |
 | Казахстан и другие страны СНГ | Whop Content Rewards, DareBay | Больше всего заданий на Whop, но нужны ролики на английском |
 | Хочешь резать стримеров | [Программы стримеров](/zarabotok/kto-iz-strimerov-platit-za-narezki) | Почти все платят только со 100 тысяч просмотров |
-| Умеешь делать ролики на английском | [Задание Brolivo на DareBay](https://darebay.com/tasks/brolivo-texting-videos-tiktok) | $0.70 за 1000 просмотров, до $500 за ролик. Если ролики приводят мало скачиваний, выплату могут уменьшить |
+| Умеешь делать ролики на английском | [Задание Brolivo на DareBay](https://darebay.com/tasks/brolivo-texting-videos-tiktok) | $0.75 за 1000 просмотров, до $500 за ролик. Если ролики приводят мало скачиваний, выплату могут уменьшить |
 | Готов ставить чужой баннер | Revosty, [Kliply](/zarabotok/kliply-obzor) | В основном реклама VPN по 4–12 ₽ за 1000 |
 
-<!-- source: https://klipni.com/legal/terms 2026-12-25 --> <!-- source: https://apps.apple.com/ru/app/id6805494317 2026-12-25 --> <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> <!-- source: https://docs.vibevo.io/docs/creator/withdraw 2026-12-25 --> <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> <!-- source: https://app.revosty.com/campaigns 2026-12-25 --> <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-25 -->
+<!-- source: https://klipni.com/legal/terms 2026-12-25 --> <!-- source: https://apps.apple.com/ru/app/id6805494317 2026-12-25 --> <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> <!-- source: https://docs.vibevo.io/docs/creator/withdraw 2026-12-25 --> <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> <!-- source: https://app.revosty.com/campaigns 2026-12-25 --> <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
 
 ## Сколько останется за 100 тысяч просмотров
 
@@ -52,12 +52,12 @@ cta:
 |---|---|---|
 | Vyro, кампания за $2 | $200 | $200, но с порогом 5 000 просмотров |
 | Whop Content Rewards, обычная кампания для TikTok | $100 | $90 |
-| DareBay, ролики-переписки за $0.70 | $70 | $63 |
+| DareBay, ролики-переписки за $0.75 | $75 | $67.50 |
 | Prime Oracles, нарезки Масленникова за $0.50 | $50 | $45 |
 | Клипни, стримы AbradiyA за 30 ₽ | 3 000 ₽ | 2 850 ₽, дальше налог |
 | Revosty, баннер VPN за 10 ₽ | 1 000 ₽ | комиссия не указана |
 
-<!-- source: https://vyro.com/campaigns 2026-12-25 --> <!-- source: https://contentrewards.com/articles/clipping-pay-rate-index 2026-12-25 --> <!-- source: https://contentrewards.com/terms 2026-12-25 --> <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-25 --> <!-- source: https://www.primeoracles.com/rewards/41efcf97-d922-4b70-b65e-f15cfc9e9270 2026-12-25 --> <!-- source: https://klipni.com/c/cmwwa9c7a000p1nqg835f1lyl 2026-12-25 --> <!-- source: https://app.revosty.com/campaigns/cmw89qlue02fgqq0jociok3bb 2026-12-25 -->
+<!-- source: https://vyro.com/campaigns 2026-12-25 --> <!-- source: https://contentrewards.com/articles/clipping-pay-rate-index 2026-12-25 --> <!-- source: https://contentrewards.com/terms 2026-12-25 --> <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> <!-- source: https://www.primeoracles.com/rewards/41efcf97-d922-4b70-b65e-f15cfc9e9270 2026-12-25 --> <!-- source: https://klipni.com/c/cmwwa9c7a000p1nqg835f1lyl 2026-12-25 --> <!-- source: https://app.revosty.com/campaigns/cmw89qlue02fgqq0jociok3bb 2026-12-25 -->
 
 Высокая ставка ещё не значит большие деньги. Мы прогнали миллион просмотров через 661 открытую кампанию Whop для TikTok: из-за потолков в середине списка выходит всего $135 после комиссии. А задания за $2 на Vyro быстро закрываются: 25 декабря из 18 кампаний ролики принимали шесть. <!-- source: https://vyro.com/campaigns 2026-12-25 --> <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
 

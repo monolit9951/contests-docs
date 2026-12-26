@@ -81,7 +81,7 @@ Tugas ini mudah dikerjakan: kamu tidak perlu merekam apa pun dan tidak perlu men
 - **Budget campaign:** $50.000, dibuka sampai 31 Januari 2027.
 - **Kapan masuk ke saldo:** setelah tugas berakhir, dijadwalkan 31 Januari 2027.
 - **Alatnya gratis:** [pembuat video di situs Brolivo](https://brolivo.com/app/creator), tanpa instal. Percakapannya bisa kamu susun dengan bantuan ChatGPT.
-- **Syarat utama:** video berbahasa Inggris, minimal 35% views dari Amerika, Inggris, atau Kanada, dan caption diawali @brolivo_app.
+- **Syarat utama:** video berbahasa Inggris dan minimal 35% views dari Amerika, Inggris, atau Kanada. Di TikTok caption diawali @brolivo_app, di Instagram link pribadimu dipasang di bio.
 
 Semua syarat ada di [halaman tugasnya](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok)<!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->. Langkah membuat videonya ada di [panduan video percakapan chat](/en/tools/text-message-video-maker) (bahasa Inggris).
 

@@ -27,7 +27,7 @@ What decides is the list of viewer countries in your own video analytics. An Eng
 Here is how to check a real task before you record anything.
 
 1. Open a task in the [catalogue](/en/tasks) and check whether it still accepts submissions.
-2. Read the requirements for the account, language and platform. The Brolivo task, for example, takes only TikTok videos and Instagram Reels and wants the caption to start with @brolivo_app.
+2. Read the requirements for the account, language and platform. The Brolivo task, for example, takes only TikTok videos and Instagram Reels. On TikTok the caption has to start with @brolivo_app, on Instagram your personal link has to be in your bio.
 3. For a task that pays per view, check which views count, when earnings start and whether there is a cap per video. In the same task a video starts earning at 3,000 views, is then paid from the first view, and can earn up to $500. Then follow the [submission steps](/en/help/submit-your-work).
 
 ## How do I receive the money?

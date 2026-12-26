@@ -149,7 +149,7 @@ CapCut в таблице нет: сам он переписку не собир�
 
 <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> <!-- source: https://contentrewards.com/articles/what-is-content-rewards 2026-12-25 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
 
-[Задание Brolivo](https://darebay.com/tasks/brolivo-texting-videos-tiktok) идёт до 31 января 2027 года. Ролик нужен на английском, выложить его можно в TikTok или Instagram Reels. Ответ Brolivo виден в первой половине, подпись начинается с @brolivo_app. От 35% просмотров должны прийти из США, Великобритании или Канады. VPN и прокси для этого не нужны: ролики на английском обычно и так рекомендуют в этих странах. Платят с 3 000 просмотров, и сразу за все. Если ролики приводят мало скачиваний и подписок, выплату могут уменьшить. <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
+[Задание Brolivo](https://darebay.com/tasks/brolivo-texting-videos-tiktok) идёт до 31 января 2027 года. Ролик нужен на английском, выложить его можно в TikTok или Instagram Reels. Ответ Brolivo виден в первой половине. В TikTok подпись начинается с @brolivo_app, в Instagram в био стоит твоя личная ссылка из задания. От 35% просмотров должны прийти из США, Великобритании или Канады. VPN и прокси для этого не нужны: ролики на английском обычно и так рекомендуют в этих странах. Платят с 3 000 просмотров, и сразу за все. Если ролики приводят мало скачиваний и подписок, выплату могут уменьшить. <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
 
 Другие предложения собраны в [сравнении платформ для нарезок](/zarabotok/luchshie-platformy-dlya-zarabotka-na-narezkah).
 

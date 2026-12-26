@@ -77,7 +77,7 @@ cta:
 
 **Prime Oracles.** На русской доске 25 декабря было 32 открытых задания. Нарезки оплачивали по $0.12–$2 за 1000 просмотров. Вывод от $5–12 в криптовалюте, комиссия 10%. Часть обзоров в сети оплачена самой площадкой, об этом в [обзоре Prime Oracles](/zarabotok/prime-oracles-obzor). <!-- source: https://www.primeoracles.com/rewards 2026-12-25 --> <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 -->
 
-**DareBay.** Заданий немного, зато условия видны без входа, а просмотры считает платформа. Вывод от 10 USDT в сети TON или в Telegram Stars, комиссия 10% только при выводе. Списка стран и требования к подписчикам нет. <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 --> <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-29 -->
+**DareBay.** Заданий немного, зато ставка, порог и бюджет видны без входа, а просмотры считает платформа. Вывод от 10 USDT в сети TON или в Telegram Stars, комиссия 10% только при выводе. Списка стран и требования к подписчикам нет. <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 --> <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-29 -->
 
 **VibeVO.** Платит в USDT и TON, с декабря ещё и на PayPal с удержанием 11%. На карту напрямую не выводит. Просмотры считают только три дня после загрузки, за один ролик дают до $150. Каталог закрыт до регистрации. Зато площадка опубликовала реальные доходы авторов, они ниже. <!-- source: https://docs.vibevo.io/docs/creator/withdraw 2026-12-25 --> <!-- source: https://docs.vibevo.io/docs/platform-rules/creator 2026-12-25 -->
 

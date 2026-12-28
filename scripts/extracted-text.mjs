@@ -2,7 +2,7 @@
 // text converter, an answer engine quoting a comparison. Pure functions over the BUILT HTML, which
 // `dist-seo-gates.mjs` applies to `dist`.
 //
-// Three invariants, each of which shipped broken while every page looked right:
+// Four invariants, each of which shipped broken while every page looked right:
 //
 //  1. A SOURCE MARKER IS "[n]" SET APART FROM THE FIGURE. A superscript is only paint: extracted,
 //     "$1–$4 per 1,000 views" followed by a raised 1 became "$1–$4 per 1,000 views1". Every marker —
@@ -23,6 +23,9 @@
 //     name into its "best for" line, a source address into its date ("…/campaign-9052026-09-18").
 //     Checked inside the blocks that carry the comparison's figures (`TEXT_REGIONS`); the site chrome
 //     (menus, the hero's meta line) is outside this gate.
+//
+//  4. NO LIST WITHOUT ITEMS. Until 2026-12-28 nineteen articles printed the label "Sources" over
+//     nothing: the block's list was empty and only its heading was left on the page.
 
 // U+200A as the build writes it (Vue decodes the template's `&#8202;`), or still as an entity.
 const HAIR_SPACE = String.raw`(?:\u200a|&#8202;|&#x200a;)`
@@ -37,6 +40,11 @@ const markupOnly = (html) =>
 const classesOf = (attrs) => (attrs.match(/\bclass\s*=\s*"([^"]*)"/i)?.[1] ?? '').split(/\s+/).filter(Boolean)
 const hrefOf = (attrs) => attrs.match(/\bhref\s*=\s*"([^"]*)"/i)?.[1]
 const clip = (value, length = 140) => (value.length > length ? `${value.slice(0, length)}…` : value)
+
+/** Invariant 4: a list the page prints has at least one item. */
+export function emptyListFindings(html) {
+  return [...markupOnly(html).matchAll(/<(ul|ol)\b[^>]*>\s*<\/\1>/gi)].map(([whole]) => `a list without items: ${clip(whole)}`)
+}
 
 /** Invariant 1: the shape of every source marker and of every Sources list item. */
 export function sourceMarkerFindings(html) {

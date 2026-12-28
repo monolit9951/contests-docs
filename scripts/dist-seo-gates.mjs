@@ -4,7 +4,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { gluedTextFindings, sourceMarkerFindings, tableNumberingFindings } from './extracted-text.mjs'
+import { emptyListFindings, gluedTextFindings, sourceMarkerFindings, tableNumberingFindings } from './extracted-text.mjs'
 import { MIN_INBOUND, inboundSources, inboundVerdict, internalNofollowAnchors } from './internal-links.mjs'
 import { showcaseWeightFindings } from './showcase-weight.mjs'
 import { hubDirectoryFinding } from './hub-directory.mjs'
@@ -109,6 +109,7 @@ for (const page of PAGES) {
     for (const finding of sourceMarkerFindings(html)) fail('source-marker', `${path}: ${finding}`)
     for (const finding of tableNumberingFindings(html)) fail('table-number', `${path}: ${finding}`)
     for (const finding of gluedTextFindings(html)) fail('glued-text', `${path}: ${finding}`)
+    for (const finding of emptyListFindings(html)) fail('empty-list', `${path}: ${finding}`)
 
     if (page.id === 'about-products' || page.id === 'about-brolivo') {
       const mode = page.id === 'about-brolivo' ? 'brolivo' : 'products'

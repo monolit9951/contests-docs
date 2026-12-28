@@ -101,6 +101,7 @@ body:has(.lp) { min-width: 0; }
 .lp-takeaways li > span { display: block; min-width: 0; }
 .lp-takeaways li::before { content: counter(tk, decimal-leading-zero); content: counter(tk, decimal-leading-zero) / ""; counter-increment: tk; font-family: var(--lp-body); font-size: 11px; font-weight: 700; color: var(--lp-accent); padding-top: 2px; }
 .lp-takeaways li b { color: var(--lp-text); }
+.lp-takeaways li a { color: var(--lp-accent); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--lp-accent) 40%, transparent); text-underline-offset: 3px; }
 .lp-hero--hub { padding: 56px 0 32px; background: radial-gradient(ellipse at 85% 0, rgba(200,245,66,.06), transparent 55%); }
 .lp-hero--hub .lp-hero-in { max-width: var(--lp-container); }
 .lp-hero--hub h1 { max-width: 26ch; font-size: clamp(1.8rem, 3.7vw, 3.05rem); }
@@ -276,6 +277,7 @@ body:has(.lp) { min-width: 0; }
 
 /* ---- methodology + sources --------------------------------------------- */
 .lp-method { background: var(--lp-band); border: 1px solid var(--lp-line); border-radius: 22px; padding: 28px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 28px; }
+.lp-method-text { grid-template-columns: minmax(0, 1fr); }
 @media (max-width: 860px) { .lp-method { grid-template-columns: 1fr; } }
 .lp-method p { margin: 0 0 10px; color: rgba(245, 247, 250, 0.86); font-size: 15px; }
 .lp-method ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 13.5px; }

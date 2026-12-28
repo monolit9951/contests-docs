@@ -23,6 +23,8 @@ export interface LandingCopy {
   review: string
   notPublished: string
   methodTitle: string
+  /** Title of the same block on an article that compares no platforms. */
+  methodTitleText: string
   calcTitle: string
   calcViews: string
   calcRate: string
@@ -242,6 +244,7 @@ export const LANDING_COPY: Record<Locale, LandingCopy> = {
     review: '{name} review →',
     notPublished: 'not published',
     methodTitle: 'How this comparison was built',
+    methodTitleText: 'How we checked this',
     calcTitle: 'Example calculation for one DareBay clip',
     calcViews: 'Counted views on one clip',
     calcRate: 'Rate per 1,000 views',
@@ -300,6 +303,7 @@ export const LANDING_COPY: Record<Locale, LandingCopy> = {
     review: 'Обзор {name} →',
     notPublished: 'не публикует',
     methodTitle: 'Как строили сравнение',
+    methodTitleText: 'Как мы это проверили',
     calcTitle: 'Пример расчёта для одного ролика на DareBay',
     calcViews: 'Засчитанных просмотров на ролике',
     calcRate: 'Ставка за 1000',
@@ -358,6 +362,7 @@ export const LANDING_COPY: Record<Locale, LandingCopy> = {
     review: 'Огляд {name} →',
     notPublished: 'не публікує',
     methodTitle: 'Як будували порівняння',
+    methodTitleText: 'Як ми це перевірили',
     calcTitle: 'Приклад розрахунку для одного ролика на DareBay',
     calcViews: 'Зарахованих переглядів на ролику',
     calcRate: 'Ставка за 1000',
@@ -421,6 +426,7 @@ export const LANDING_COPY: Record<Locale, LandingCopy> = {
     review: 'مراجعة {name} ←',
     notPublished: 'غير معلن',
     methodTitle: 'كيف أُعدّت هذه المقارنة',
+    methodTitleText: 'كيف تحققنا من هذا',
     calcTitle: 'مثال حساب لمقطع واحد على DareBay',
     calcViews: 'المشاهدات المحتسبة لمقطع واحد',
     calcRate: 'السعر لكل 1,000 مشاهدة',
@@ -484,6 +490,7 @@ export const LANDING_COPY: Record<Locale, LandingCopy> = {
     review: 'Reseña de {name} →',
     notPublished: 'no publicado',
     methodTitle: 'Cómo se hizo esta comparación',
+    methodTitleText: 'Cómo lo comprobamos',
     calcTitle: 'Cálculo de ejemplo para un clip en DareBay',
     calcViews: 'Vistas contabilizadas de un clip',
     calcRate: 'Tarifa por cada 1000 vistas',
@@ -546,6 +553,7 @@ export const LANDING_COPY: Record<Locale, LandingCopy> = {
     review: 'Ulasan {name} →',
     notPublished: 'tidak dipublikasikan',
     methodTitle: 'Cara perbandingan ini dibuat',
+    methodTitleText: 'Cara kami memeriksanya',
     calcTitle: 'Contoh hitungan satu clip di DareBay',
     calcViews: 'Views yang dihitung dari satu clip',
     calcRate: 'Tarif per 1.000 views',

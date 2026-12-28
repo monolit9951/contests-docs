@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { TEXT_REGIONS, gluedTextFindings } from './extracted-text.mjs'
+import { TEXT_REGIONS, emptyListFindings, gluedTextFindings } from './extracted-text.mjs'
 
 // The showcase blocks print figures and claims as much as a comparison table does: a tool card's
 // price and its date, a phone's label and its tag, a chip's name and its count. Read as text they
@@ -20,5 +20,19 @@ describe('glued text in the showcase blocks', () => {
     const card = (dt) => `<section class="lp-tools"><dl><div><dt>${dt}</dt><dd class="lp-money">от $15 в месяц</dd></div></dl></section>`
     expect(gluedTextFindings(card('Цена <a class="lp-tsrc" href="https://x.example/">на 29.09.2026</a>'))).toEqual([])
     expect(gluedTextFindings(card('Цена<a class="lp-tsrc" href="https://x.example/">на 29.09.2026</a>'))).toEqual(['"Цена" runs into "на 29.09.2026"'])
+  })
+})
+
+// "How this comparison was built" prints a source list only when the page has one. The label alone,
+// over an empty list, reads as a page that failed to load.
+describe('lists without items', () => {
+  it('finds a list that Vue rendered from an empty array', () => {
+    expect(emptyListFindings('<div><span>Источники</span><ul><!--[--><!--]--></ul></div>')).toEqual(['a list without items: <ul></ul>'])
+    expect(emptyListFindings('<ol class="steps">\n</ol>')).toHaveLength(1)
+  })
+
+  it('accepts a list with an item and a page without lists', () => {
+    expect(emptyListFindings('<ul><!--[--><li>[1] contentrewards.com</li><!--]--></ul>')).toEqual([])
+    expect(emptyListFindings('<p>Условия взяты из каналов стримеров.</p>')).toEqual([])
   })
 })

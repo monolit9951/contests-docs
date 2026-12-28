@@ -13,18 +13,18 @@ import { isSiteHost, SITE_HOST } from './siteHost.ts'
 // open the English interface, a Spanish one's the Spanish interface under `/es`. The addresses
 // below are that one rule applied, not a table per language that could say otherwise.
 //
-// TELEGRAM is the channel, not the bot: `@darebay_app_bot` is the mini-app entry point and belongs
-// in product surfaces, not in a docs "follow us" slot.
+// TELEGRAM is the one-way channel, an official profile of the organisation (`Organization.sameAs`).
+// Nothing on the site invites a reader into it: people go to the creators' chat (`TELEGRAM_CHAT`).
 export const HOMEPAGE = 'https://darebay.com'
 export const TELEGRAM = 'https://t.me/darebay_app'
 /** The Discord server «DareBay · Creators»: its permanent invite, the same one the app uses. */
 export const DISCORD = 'https://discord.gg/unCNzuhcHP'
 
-// The community is one room per language (founder, 2026-09-26): Russian and Ukrainian readers follow
-// the Telegram channel, everyone else joins the Discord server. Which room a locale names is declared
-// next to its copy (`CHROME_COPY[locale].community`), so a label can never point at the other room.
+// The community is one room per language (founder, 2026-09-26): Russian and Ukrainian readers join the
+// creators' chat on Telegram, everyone else the Discord server (`COMMUNITY_ROOM`). Which room a locale
+// names is declared next to its copy (`CHROME_COPY[locale].community`), so a label can never point at
+// the other room.
 export type CommunityPlatform = 'telegram' | 'discord'
-export const COMMUNITY_URL: Record<CommunityPlatform, string> = { telegram: TELEGRAM, discord: DISCORD }
 /** The founder's personal Telegram: the contact a brand is sent to, and `Person.sameAs`. */
 export const FOUNDER_TELEGRAM = 'https://t.me/ruslanbwork'
 

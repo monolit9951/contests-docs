@@ -88,10 +88,11 @@ describe('CTA buttons', () => {
     const ru = LANDING_COPY.ru
     expect(bandButtons('farm', {}, 'ru', ru)).toEqual([ctaButton({ to: 'tasks' }, 'ru', ru), ctaButton({ to: 'founder' }, 'ru', ru)])
     expect(bandButtons('tools', {}, 'en', LANDING_COPY.en)).toEqual([ctaButton({ to: 'tasks' }, 'en', LANDING_COPY.en), ctaButton({ to: 'community' }, 'en', LANDING_COPY.en)])
-    expect(bandButtons('tools', {}, 'ru', ru)[1]?.anchor.href).toBe('https://t.me/darebaycreatorschat')
-    expect(bandButtons('brands', {}, 'uk', LANDING_COPY.uk).map((button) => button?.anchor.href)).toEqual([ctaAnchor('business', 'uk').href, ctaAnchor('founder', 'uk').href])
-    // No pair: the catalogue, and the chrome's room for the second button (LCta.vue).
-    expect(bandButtons('earnings', {}, 'ru', ru)).toEqual([ctaButton({ to: 'tasks' }, 'ru', ru), null])
+    expect(bandButtons('tools', {}, 'ru', ru)[1].anchor.href).toBe('https://t.me/darebaycreatorschat')
+    expect(bandButtons('brands', {}, 'uk', LANDING_COPY.uk).map((button) => button.anchor.href)).toEqual([ctaAnchor('business', 'uk').href, ctaAnchor('founder', 'uk').href])
+    // No pair: the catalogue, and the community room of the page's language, a chat and not the
+    // one-way channel.
+    expect(bandButtons('earnings', {}, 'ru', ru)).toEqual([ctaButton({ to: 'tasks' }, 'ru', ru), ctaButton({ to: 'community' }, 'ru', ru)])
     expect(bandButtons('farm', { primary: { to: 'teams' }, secondary: { to: 'community', label: 'Чат' } }, 'ru', ru)).toEqual([
       ctaButton({ to: 'teams' }, 'ru', ru),
       { label: 'Чат', anchor: ctaAnchor('community', 'ru') },

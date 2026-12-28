@@ -4,7 +4,7 @@ import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
   businessUrlForLocale,
-  COMMUNITY_URL,
+  COMMUNITY_ROOM,
   type CommunityPlatform,
   DISCORD,
   footerRooms,
@@ -232,7 +232,6 @@ const COMMUNITY_ICON: Record<CommunityPlatform, string> = {
 export const themeForLocale = (lang: Locale): DareBayThemeConfig => {
   const copy = CHROME_COPY[lang]
   const productUrl = productUrlForLocale(lang)
-  const communityUrl = COMMUNITY_URL[copy.community.platform]
 
   return {
     // Native VitePress config is reactive across client-side locale changes, so the
@@ -264,7 +263,7 @@ export const themeForLocale = (lang: Locale): DareBayThemeConfig => {
     socialLinks: [
       {
         icon: { svg: COMMUNITY_ICON[copy.community.platform] },
-        link: communityUrl,
+        link: COMMUNITY_ROOM[copy.community.platform],
         ariaLabel: copy.community.ariaLabel,
       },
     ],
@@ -276,10 +275,8 @@ export const themeForLocale = (lang: Locale): DareBayThemeConfig => {
       copyright: '© DareBay',
     },
     darebayCta: {
-      ...copy.cta,
       productUrl,
       tasksUrl: tasksUrlForLocale(lang),
-      communityUrl,
       businessUrl: businessUrlForLocale(lang),
     },
     authorLink: authorLinkForLocale(lang),

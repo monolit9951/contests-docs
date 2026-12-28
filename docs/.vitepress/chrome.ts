@@ -3,8 +3,8 @@ import type { CommunityPlatform } from './links'
 import type { Locale } from './registry'
 
 /**
- * The product and community addresses the shell prints on every page (LHero, LCta, LandingFooter),
- * in the page's language. Only what a component reads: every field here is serialised into the site
+ * The product addresses the shell prints on every page (LHero, LandingFooter), in the page's
+ * language. Only what a component reads: every field here is serialised into the site
  * data of every document, so an unread one costs bytes on all of them (the old CTA box's title, lede
  * and button label went with it on 2026-09-30).
  */
@@ -12,9 +12,6 @@ export interface DareBayCtaConfig {
   readonly productUrl: string
   /** Open-task catalogue in the page's language: the primary CTA target outside the brands section. */
   readonly tasksUrl: string
-  /** The community room of the page's language: the Telegram channel or the Discord server. */
-  readonly communityLabel: string
-  readonly communityUrl: string
   /** Business page in the page's language: the primary CTA target of the brands section. */
   readonly businessUrl: string
 }
@@ -57,7 +54,6 @@ interface ChromeCopy {
   }
   readonly navLabel: string
   readonly languageLabel: string
-  readonly cta: Pick<DareBayCtaConfig, 'communityLabel'>
 }
 
 /**
@@ -87,10 +83,9 @@ export const CHROME_COPY: Record<Locale, ChromeCopy> = {
     outlineLabel: 'На этой странице',
     previousPage: 'Предыдущая страница',
     nextPage: 'Следующая страница',
-    community: { platform: 'telegram', ariaLabel: 'Telegram-канал DareBay' },
+    community: { platform: 'telegram', ariaLabel: 'Чат нарезчиков DareBay в Telegram' },
     navLabel: 'Разделы',
     languageLabel: 'Язык',
-    cta: { communityLabel: 'Telegram-канал' },
   },
   uk: {
     navCta: 'Перейти на сайт →',
@@ -111,10 +106,9 @@ export const CHROME_COPY: Record<Locale, ChromeCopy> = {
     outlineLabel: 'На цій сторінці',
     previousPage: 'Попередня сторінка',
     nextPage: 'Наступна сторінка',
-    community: { platform: 'telegram', ariaLabel: 'Telegram-канал DareBay' },
+    community: { platform: 'telegram', ariaLabel: 'Чат нарізчиків DareBay у Telegram' },
     navLabel: 'Розділи',
     languageLabel: 'Мова',
-    cta: { communityLabel: 'Telegram-канал' },
   },
   en: {
     navCta: 'Go to the site →',
@@ -138,7 +132,6 @@ export const CHROME_COPY: Record<Locale, ChromeCopy> = {
     community: { platform: 'discord', ariaLabel: 'DareBay Discord server' },
     navLabel: 'Sections',
     languageLabel: 'Language',
-    cta: { communityLabel: 'Join our Discord' },
   },
   // Right-to-left: an arrow that means "onward" points left. The product buttons open the
   // English interface (the application has no Arabic one — `appLocaleOf` in the registry), and
@@ -165,7 +158,6 @@ export const CHROME_COPY: Record<Locale, ChromeCopy> = {
     community: { platform: 'discord', ariaLabel: 'خادم DareBay على Discord' },
     navLabel: 'الأقسام',
     languageLabel: 'اللغة',
-    cta: { communityLabel: 'انضم إلى Discord' },
   },
   // Neutral Spanish for Spain and Latin America, addressed with «tú», in the application's own
   // terms (contests-frontend locales/es). The product buttons open the application's Spanish
@@ -194,7 +186,6 @@ export const CHROME_COPY: Record<Locale, ChromeCopy> = {
     community: { platform: 'discord', ariaLabel: 'Servidor de DareBay en Discord' },
     navLabel: 'Secciones',
     languageLabel: 'Idioma',
-    cta: { communityLabel: 'Únete a nuestro Discord' },
   },
   // Indonesian, addressed with «kamu». Clippers there keep the English words of the trade (clip,
   // clipper, campaign, views), and so do these labels. The product buttons open the English
@@ -221,6 +212,5 @@ export const CHROME_COPY: Record<Locale, ChromeCopy> = {
     community: { platform: 'discord', ariaLabel: 'Server Discord DareBay' },
     navLabel: 'Bagian',
     languageLabel: 'Bahasa',
-    cta: { communityLabel: 'Gabung Discord kami' },
   },
 }

@@ -96,18 +96,16 @@ export const ctaAfterStages = (stages: readonly string[]): ReadonlySet<string> =
 
 /**
  * The CTA band's two buttons (LCta.vue): the keys the page names (`cta.primary`, `cta.secondary`),
- * else its section's pair (`HUB_CTA`), else the task catalogue and `null` for the second, which
- * the band fills with the community room the site's chrome names for the page's language.
+ * else its section's pair (`HUB_CTA`), else the task catalogue and the community room.
  */
 export const bandButtons = (
   hub: string,
   cta: { readonly primary?: CtaSpec; readonly secondary?: CtaSpec },
   locale: Locale,
   copy: LandingCopy,
-): readonly [LinkButton, LinkButton | null] => {
-  const pair = HUB_CTA[hub]
-  const second = cta.secondary ?? (pair ? { to: pair[1] } : null)
-  return [ctaButton(cta.primary ?? { to: pair?.[0] ?? 'tasks' }, locale, copy), second ? ctaButton(second, locale, copy) : null]
+): readonly [LinkButton, LinkButton] => {
+  const [first, second] = HUB_CTA[hub] ?? (['tasks', 'community'] as const)
+  return [ctaButton(cta.primary ?? { to: first }, locale, copy), ctaButton(cta.secondary ?? { to: second }, locale, copy)]
 }
 
 // `?auth=signup` opens the application's registration dialog, and the application opens it for a

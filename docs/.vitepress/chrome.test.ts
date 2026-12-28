@@ -87,7 +87,7 @@ describe.each(CASES)('$locale shared chrome', (expected) => {
   // of them (2026-09-30); the old CTA box's copy was read by no component either.
   it('ships only what the shell reads: no sidebar, no copy of the retired CTA box', () => {
     expect(theme).not.toHaveProperty('sidebar')
-    expect(Object.keys(theme.darebayCta).sort()).toEqual(['businessUrl', 'communityLabel', 'communityUrl', 'productUrl', 'tasksUrl'])
+    expect(Object.keys(theme.darebayCta).sort()).toEqual(['businessUrl', 'productUrl', 'tasksUrl'])
   })
 })
 

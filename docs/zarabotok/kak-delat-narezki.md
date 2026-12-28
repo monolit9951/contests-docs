@@ -172,3 +172,4 @@ VN. Он работает и на телефоне, и на компьютере
 - [Сколько можно заработать на нарезках](/zarabotok/skolko-mozhno-zarabotat-na-narezkah): расчёт на реальных выплатах
 - [Почему ролик отклонили](/zarabotok/pochemu-rolik-otklonili-i-prosmotry-ne-zaschitali): что проверить до отправки
 - [Словарь клиппинга](/zarabotok/slovar-klippinga): порог, потолок и другие слова из условий
+- [Где искать тренды](/zarabotok/kak-iskat-trendy): как выбрать тему, которая ещё растёт

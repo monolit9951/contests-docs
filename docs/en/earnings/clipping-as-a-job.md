@@ -57,6 +57,8 @@ Campaigns are the easiest start, because nobody asks for a portfolio. Client wor
 | [Clipster](/en/earnings/clipster-review) | 82 live campaigns, most of them music <!-- source: https://www.clipster.com/discover 2026-12-28 --> | You need $50 before you can withdraw <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> |
 | [DareBay](https://darebay.com/en/tasks) | Three open campaigns: texting videos for TikTok or Instagram at $0.75 to $1 per 1,000 views, from 3,000 views, up to $500 per video. You make the video in a free tool, with no stream to watch <!-- source: https://darebay.com/en/tasks 2026-12-28 --> | Videos have to be in English. The full terms open after a free sign-up |
 
+Want to start with GTA 6? The open campaigns and what they really pay are in [how to make real money with GTA 6](/en/earnings/how-to-make-money-with-gta-6).
+
 DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for. All the boards we checked are in the [comparison of clipping platforms](/en/earnings/best-clipping-platforms).
 
 Is your country the problem? Start from the page about [India](/en/earnings/clipping-platforms-that-pay-in-india), [Pakistan](/en/earnings/clipping-platforms-that-pay-in-pakistan), [Nigeria and Kenya](/en/earnings/clipping-platforms-that-pay-in-nigeria-and-kenya) or [Indonesia and the Philippines](/en/earnings/clipping-platforms-that-pay-in-indonesia-and-the-philippines).

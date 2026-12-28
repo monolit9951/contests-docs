@@ -69,6 +69,8 @@ The campaign is the permission, but only inside its rules. Before you cut, check
 - **What must be in the caption.** Often the streamer's name, a tag and an ad label.
 - **What you can keep.** Ask before you use the clip in a portfolio after the campaign.
 
+GTA 6 clips have their own rules and their own campaigns: see [how to make real money with GTA 6](/en/earnings/how-to-make-money-with-gta-6).
+
 Clipping a streamer who has no campaign is different. Then you need their permission, and nobody has promised to pay you. What counts as permission is explained in [is clipping legal](/en/earnings/is-clipping-legal). The buttons and the edit are shown in [how to clip streams for TikTok](/en/earnings/how-to-clip-streams-for-tiktok).
 
 ## How to start

@@ -69,6 +69,8 @@ Las marcas eligen la etiqueta del tema. Dejamos los que tienen al menos 12 campa
 
 <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
 
+En esta tabla los videojuegos dejan menos por clip que ningún otro tema, pero cada campaña es distinta: qué piden y cuánto pagan las de GTA 6 está en [cómo ganar dinero con GTA 6](/es/ganar-dinero/como-ganar-dinero-con-gta-6).
+
 ## Cuánto puedes ganar en un mes
 
 Cuenta clips aprobados, no vistas de tu canal:

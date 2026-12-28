@@ -48,10 +48,10 @@ cta:
 | Задание Brolivo на DareBay | $75 | $500, это потолок | 3 000 |
 | Дима Масленников, через Prime Oracles | $50 | $100, это потолок | 6 000 |
 | Злой | $25 | $225 | 100 000 |
-| Мистер Бизнес | $20 | $140 | 100 000 |
+| Мистер Бизнес | $25 | $140 | 100 000 |
 | Playerok, баннер в ролике | 450 ₽ | 4 500 ₽ | 50 000 |
 
-<!-- source: https://www.primeoracles.com/rewards 2026-12-25 --> <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> <!-- source: https://t.me/ZLOYnEdit/199 2026-12-25 --> <!-- source: https://t.me/BiznesuhaEdit/80 2026-12-25 --> <!-- source: https://t.me/playerokclips/109 2026-12-25 -->
+<!-- source: https://www.primeoracles.com/rewards 2026-12-25 --> <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> <!-- source: https://t.me/ZLOYnEdit/199 2026-12-25 --> <!-- source: https://t.me/BiznesuhaEdit/84 2026-12-28 --> <!-- source: https://t.me/playerokclips/109 2026-12-25 -->
 
 Суммы на Prime Oracles и DareBay до комиссии: обе площадки берут 10% при выводе. <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 --> Условия стримеров, остатки бюджетов и проверка выплат собраны в разборе [какие стримеры платят за нарезки](/zarabotok/kto-iz-strimerov-platit-za-narezki).
 
@@ -77,6 +77,8 @@ cta:
 3. **Сделай один ролик строго по условиям:** нужная отметка в описании, исходники заказчика, пометка о рекламе, если её требуют.
 4. **Отправь ссылку сразу.** Многие считают просмотры с момента заявки.
 5. **Дождись первой выплаты** и только потом делай следующие десять роликов.
+
+Не знаешь, что снимать? Посмотри, [где искать тренды и как понять, что тренд ещё растёт](/zarabotok/kak-iskat-trendy).
 
 Сколько выйдет за месяц, посчитано в статье [сколько можно заработать на нарезках](/zarabotok/skolko-mozhno-zarabotat-na-narezkah).
 

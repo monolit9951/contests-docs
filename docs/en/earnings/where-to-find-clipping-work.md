@@ -145,6 +145,7 @@ The rest is covered where those questions live:
 ## Where to next
 
 - [What streamer clips pay](/en/earnings/streamer-clip-rates) - rates and parameters in the streamer niche
+- [How to make real money with GTA 6](/en/earnings/how-to-make-money-with-gta-6) - who pays for clips of the game and from how many views
 - [How much you can earn from clips](/en/earnings/how-much-clipping-pays) - the formula and what moves your figure
 - [Clipping as a job](/en/earnings/clipping-as-a-job) - the whole trade and the route from zero
 - [Earning from clips](/en/earn/clips) - the brief board and the way into contests

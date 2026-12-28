@@ -19,6 +19,8 @@ Participar es gratis para los creadores y la comisión sobre los pagos del concu
 |---|---|---|
 | ¿Qué hace exactamente un clipper? | [Qué es el clipping](/es/ganar-dinero/que-es-el-clipping) y el [glosario de clipping](/es/ganar-dinero/glosario-de-clipping) | El trabajo, desde el material hasta el enlace público enviado, y las palabras de una ficha |
 | ¿Esta tarea compensa mi tiempo? | [Cuánto se gana haciendo clips](/es/ganar-dinero/cuanto-se-gana-haciendo-clips) y la [calculadora](/en/earnings/clipping-earnings-calculator) (en inglés) | Tus supuestos, los límites del presupuesto y las comisiones |
+| ¿Se gana dinero real con GTA 6? | [Cómo ganar dinero con GTA 6](/es/ganar-dinero/como-ganar-dinero-con-gta-6) | Qué campañas pagan ahora, dos de ellas en español, y qué escenas retira Rockstar |
+| ¿Qué grabo hoy? | [Cómo encontrar tendencias](/es/ganar-dinero/como-encontrar-tendencias) | Qué tema sigue creciendo y dónde mirarlo gratis |
 | ¿TikTok me paga por mis vistas? | [Cuánto paga TikTok por 1000 visitas](/es/ganar-dinero/cuanto-paga-tiktok-por-1000-visitas) | Si tu país está en el programa y qué videos cuentan |
 | ¿Qué plataforma pruebo? | La [comparativa de plataformas](/es/ganar-dinero/mejores-plataformas-de-clipping), [Whop Content Rewards](/es/ganar-dinero/whop-content-rewards) y [DareBay frente a Whop](/es/ganar-dinero/darebay-vs-whop) | Requisitos, derechos sobre el material y cómo llega el pago |
 | ¿Quién paga en mi país? | [Venezuela](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-venezuela) y [México](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-mexico) | Qué plataformas aceptan tu país y cómo llega el dinero a tu moneda |

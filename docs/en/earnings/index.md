@@ -20,6 +20,8 @@ Entry is free for creators and the contest payout fee is 0%. Withdrawing an alre
 | What does a clipper actually do? | [Clipping as a job](/en/earnings/clipping-as-a-job) | The work from footage to a submitted public link |
 | Can this task pay for my time? | [Clipping pay](/en/earnings/how-much-clipping-pays) and the [calculator](/en/earnings/clipping-earnings-calculator) | Your assumptions, budget limits and fees |
 | Which platform should I try? | [Where to find work](/en/earnings/where-to-find-clipping-work) and [platform comparison](/en/earnings/best-clipping-platforms) | Eligibility, footage rights and the route to a payout |
+| Can I earn on GTA 6? | [Real money with GTA 6](/en/earnings/how-to-make-money-with-gta-6) | Open campaigns, minimum views and Rockstar's rules |
+| What should I post? | [How to find trends](/en/earnings/how-to-find-trends) | A topic that is still growing |
 | Why was a clip rejected? | [Rejection reasons](/en/earnings/why-clips-get-rejected) | A check against the brief and the published clip |
 
 ## Count the result after acceptance

@@ -43,13 +43,13 @@ cta:
 | [Ролики-переписки](https://darebay.com/tasks/brolivo-texting-videos-tiktok) на DareBay | 3 000 | $0.75 за 1000, до $500 за ролик | Ролик на английском. Полные условия открываются после бесплатной регистрации |
 | Стримы AbradiyA, на [Клипни](/zarabotok/klipni-obzor) | 5 000 | 30 ₽ за 1000 | Нужна самозанятость или ИП в России, комиссия 5% и налог |
 | Дима Масленников, на Prime Oracles | 6 000 | $0.50 за 1000, до $100 за ролик | До 8 января, осталось $1 581 |
-| Злой и Мистер Бизнес | 100 000 | $20–25 за 100 тысяч | Без площадки, заявка через Telegram |
+| Злой и Мистер Бизнес | 100 000 | $25 за 100 тысяч | Без площадки, заявка через Telegram |
 
-<!-- source: https://www.primeoracles.com/rewards 2026-12-25 --> <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> <!-- source: https://klipni.com/c/cmwwa9c7a000p1nqg835f1lyl 2026-12-25 --> <!-- source: https://t.me/ZLOYnEdit/199 2026-12-25 --> <!-- source: https://t.me/BiznesuhaEdit/80 2026-12-25 -->
+<!-- source: https://www.primeoracles.com/rewards 2026-12-25 --> <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> <!-- source: https://klipni.com/c/cmwwa9c7a000p1nqg835f1lyl 2026-12-25 --> <!-- source: https://t.me/ZLOYnEdit/199 2026-12-25 --> <!-- source: https://t.me/BiznesuhaEdit/84 2026-12-28 -->
 
 DareBay ведёт эту страницу, а Brolivo из второй строки делает наша команда. Стрим для этого задания резать не надо: переписку собираешь в бесплатном конструкторе, [вот инструкция](/instrumenty/video-s-perepiskoy).
 
-Полный список с условиями: [какие стримеры платят за нарезки](/zarabotok/kto-iz-strimerov-platit-za-narezki). Если важен способ вывода, открой [площадки, которые платят в Россию и СНГ](/zarabotok/platformy-dlya-narezchikov-kotorye-platyat-v-sng).
+Полный список с условиями: [какие стримеры платят за нарезки](/zarabotok/kto-iz-strimerov-platit-za-narezki). Если хочешь резать GTA 6, начни с разбора [кто платит за ролики по игре и сколько](/zarabotok/kak-zarabotat-na-gta-6). Если важен способ вывода, открой [площадки, которые платят в Россию и СНГ](/zarabotok/platformy-dlya-narezchikov-kotorye-platyat-v-sng).
 
 ## Как начать: шесть шагов {#kak-nachat}
 

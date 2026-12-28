@@ -623,6 +623,24 @@
       }
     },
     {
+      "id": "earnings-gta-6",
+      "hub": "earnings",
+      "slugs": {
+        "ru": "kak-zarabotat-na-gta-6",
+        "en": "how-to-make-money-with-gta-6",
+        "es": "como-ganar-dinero-con-gta-6"
+      }
+    },
+    {
+      "id": "earnings-find-trends",
+      "hub": "earnings",
+      "slugs": {
+        "ru": "kak-iskat-trendy",
+        "en": "how-to-find-trends",
+        "es": "como-encontrar-tendencias"
+      }
+    },
+    {
       "id": "earnings-film-clips",
       "hub": "earnings",
       "slugs": {

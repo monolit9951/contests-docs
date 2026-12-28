@@ -3,9 +3,9 @@
 > ⚙️ **Сгенерировано** из `docs/.vitepress/registry.ts`. Руками не править —
 > `node --experimental-strip-types scripts/print-addresses.mjs > ADDRESSES.md`.
 
-Страниц: **110** · адресов: **258** · редиректов со старых адресов: **312**
+Страниц: **118** · адресов: **277** · редиректов со старых адресов: **318**
 
-Из них **191** — производные написания тех же адресов: без `/docs`
+Из них **197** — производные написания тех же адресов: без `/docs`
 (`/faq/fees`), под старым префиксом корневой локали `/ru` (`/ru/o-proekte`) и имя файла
 `<раздел>/index`. Они выводятся в `registry.ts`, ведут туда же, куда исходный адрес, и ради
 них хост отдаёт контенту ещё 17 префиксов: `/faq`, `/getting-started`, `/platformy`, `/products`, `/ru/blog`, `/ru/brendam`, `/ru/faq`, `/ru/getting-started`, `/ru/instrumenty`, `/ru/kak-rabotaet`, `/ru/kontent-zavod`, `/ru/legal`, `/ru/o-proekte`, `/ru/platformy`, `/ru/pomoshch`, `/ru/products`, `/ru/zarabotok`.
@@ -29,6 +29,8 @@
 | `/docs/ru/kak-rabotaet/kak-rabotaet-oplata-za-prosmotry`<br>`/zarabotok/kak-schitayutsya-prosmotry-dlya-vyplaty`<br>`/ua/zarobitok/yak-rakhuiutsia-perehliady-dlia-vyplaty`<br>`/en/earnings/how-views-are-counted`<br>`/docs/ru/kak-rabotaet/kak-schitayutsya-prosmotry-dlya-vyplaty`<br>`/zarabotok/porog-prosmotrov-dlya-vyplaty`<br>`/ua/zarobitok/porih-perehliadiv-dlia-vyplaty`<br>`/en/earnings/view-threshold`<br>`/docs/ru/kak-rabotaet/porog-prosmotrov-dlya-vyplaty` | `/zarabotok/kak-rabotaet-oplata-za-prosmotry` | `earnings-ppv-mechanics` |
 | `/docs/ru/platformy/gde-brat-zakazy-na-narezki`<br>`/zarabotok/ploshchadki-i-komissii`<br>`/ua/zarobitok/maidanchyky-i-komisii`<br>`/en/earnings/platforms-and-fees`<br>`/docs/ru/platformy/`<br>`/docs/platformy/`<br>`/ua/zarobitok/de-braty-zamovlennia-na-narizky` | `/zarabotok/gde-brat-zakazy-na-narezki` | `earnings-where-to-find-work` |
 | — *(новая)* | `/zarabotok/kak-delat-narezki` | `earnings-how-to-clip` |
+| — *(новая)* | `/zarabotok/kak-zarabotat-na-gta-6` | `earnings-gta-6` |
+| — *(новая)* | `/zarabotok/kak-iskat-trendy` | `earnings-find-trends` |
 | — *(новая)* | `/zarabotok/zarabotok-na-narezkah-filmov` | `earnings-film-clips` |
 | — *(новая)* | `/zarabotok/zakonno-li-delat-narezki` | `earnings-is-clipping-legal` |
 | — *(новая)* | `/zarabotok/zarabotok-na-narezkah-v-youtube` | `earnings-youtube-clips` |
@@ -69,6 +71,10 @@
 | — *(новая)* | `/zarabotok/prime-oracles-obzor` | `prime-oracles-review` |
 | — *(новая)* | `/zarabotok/klipni-obzor` | `klipni-review` |
 | — *(новая)* | `/en/earnings/wusul-review` | `wusul-review` |
+| — *(новая)* | `/en/earnings/clipster-review` | `clipster-review` |
+| — *(новая)* | `/en/earnings/indclipping-review` | `indclipping-review` |
+| — *(новая)* | `/zarabotok/kliply-obzor` | `kliply-review` |
+| — *(новая)* | `/zarabotok/klipbait-obzor` | `klipbait-review` |
 
 ## Брендам — `/brendam/`
 
@@ -105,6 +111,7 @@
 | `/docs/ru/faq/fake-submissions`<br>`/docs/faq/fake-submissions` | `/pomoshch/zashchita-ot-nakrutki` | `help-fake-submissions` |
 | `/docs/ru/faq/illegal-content`<br>`/docs/faq/illegal-content` | `/pomoshch/zapreshchennyy-kontent` | `help-illegal-content` |
 | `/docs/ru/faq/kakaya-komissiya`<br>`/docs/faq/fees` | `/pomoshch/kakaya-komissiya` | `help-commission` |
+| — *(новая)* | `/pomoshch/darebay-strany-i-vyplaty` | `help-supported-countries` |
 | `/docs/ru/faq/no-submissions`<br>`/docs/faq/no-submissions` | `/pomoshch/esli-nikto-ne-uchastvuet` | `help-no-submissions` |
 
 ## Контент-завод — `/kontent-zavod/`
@@ -132,6 +139,7 @@
 | — *(новая)* | `/instrumenty/avtosubtitry-dlya-rils` | `tools-auto-captions` |
 | — *(новая)* | `/instrumenty/avtoposting-i-otlozhennyy-posting` | `tools-scheduling` |
 | — *(новая)* | `/instrumenty/neyroseti-dlya-sozdaniya-video` | `tools-ai-video` |
+| — *(новая)* | `/instrumenty/video-s-perepiskoy` | `tools-texting-video` |
 | — *(новая)* | `/en/tools/best-ai-tools-for-reels` | `tools-best-ai` |
 | — *(новая)* | `/instrumenty/antidetekt-brauzery` | `tools-multi-account` |
 

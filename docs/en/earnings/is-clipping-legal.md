@@ -81,8 +81,9 @@ Keep the answer, with the date. A "yes" in a direct message is better than nothi
 1. **Who owns the video?** The person who uploaded it may have taken it from someone else.
 2. **What exactly is allowed?** Networks, paid clips, ads, how long you may keep it up.
 3. **Is the music covered?** If you aren't sure, use a track from the network's own commercial library.
-4. **Does the cut change the meaning?** A quote without its second half can hurt a real person, and you'd be responsible for that too.
-5. **Is it advertising?** A paid clip needs an ad label.
+4. **Is it a game?** The publisher has its own rules. Rockstar, for example, takes down the ending and story scenes of GTA 6: [what it allows](/en/earnings/how-to-make-money-with-gta-6#what-rockstar-allows-and-what-it-takes-down).
+5. **Does the cut change the meaning?** A quote without its second half can hurt a real person, and you'd be responsible for that too.
+6. **Is it advertising?** A paid clip needs an ad label.
 
 One way around the question is to make the video yourself. [Texting stories](/en/tools/text-message-video-maker), for example, need no one else's footage. DareBay publishes this guide and has an [open task for them](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok).
 

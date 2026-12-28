@@ -191,4 +191,5 @@ No te sirve. Whop pide un documento de identidad y una cuenta de banco <!-- sour
 - [Mejores plataformas de clipping](/es/ganar-dinero/mejores-plataformas-de-clipping): cuánto pagan 100.000 vistas en cada una
 - [Alternativas a Whop Content Rewards](/es/ganar-dinero/alternativas-a-whop-content-rewards): para usar junto a Whop o en su lugar
 - [DareBay frente a Whop](/es/ganar-dinero/darebay-vs-whop): las dos plataformas comparadas campo por campo
+- [Cómo ganar dinero con GTA 6](/es/ganar-dinero/como-ganar-dinero-con-gta-6): qué campañas hay abiertas y cuánto deja un clip
 - [Plataformas de clipping que pagan en México](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-mexico): dónde cobrar desde México

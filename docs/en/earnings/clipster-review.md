@@ -63,6 +63,8 @@ Clipster's own example: a post has 22,000 views when you submit it and later rea
 
 <LCompare />
 
+Clipster also runs GTA 6 song campaigns: see [what a GTA 6 clip pays there and elsewhere](/en/earnings/how-to-make-money-with-gta-6).
+
 ## Clipster withdrawals: from $50, for 5%
 
 You can withdraw once your balance is at least $50. Clipster says this minimum "cannot be waived". It takes 5% of each withdrawal, so $54 pays out about $51. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 -->

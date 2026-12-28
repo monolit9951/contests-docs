@@ -50,6 +50,8 @@ cta:
 | Podcasts | 14 | $1.12 | $0.88 | $2.50 | $175 |
 | Gaming | 66 | $1.50 | $0.85 | $2.43 | $150 |
 
+One game got its own count: [what GTA 6 clips pay](/en/earnings/how-to-make-money-with-gta-6).
+
 Some niches paid more than their printed rate. That happens when one large campaign with a higher rate brings most of the views.
 
 All amounts are before the platform's 10% fee. How we counted is at the [end of the page](#how-we-counted).

@@ -114,6 +114,8 @@ Four things to check before you export:
 - **The reply comes before the middle.** Many viewers never reach the end, so don't save your best line for it.
 - **People can follow it on mute.** The chat is its own subtitles. Sound only helps.
 
+Out of ideas for the story? Take a topic that's growing this week: [how to find trends](/en/earnings/how-to-find-trends).
+
 ## How long a texting story should be
 
 Start with 20 to 30 seconds. Go longer only when people already watch to the end.

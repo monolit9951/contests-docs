@@ -112,4 +112,4 @@ Yes. The brand reviews the final public post separately. Save the brief and draf
 
 Where the app offers an appeal, the terms allow one appeal within 30 days of rejection. Some decisions, including rejections by a verified organization, are excluded. If you think the brand misapplied its rules, send support the brief, post URL, rejection reason and evidence for the disputed requirement. Even a successful appeal depends on remaining budget. <!-- source: https://contentrewards.com/terms 2026-12-25 -->
 
-For other offers, compare [Whop alternatives](/en/earnings/whop-content-rewards-alternatives) or check [DareBay and Content Rewards side by side](/en/earnings/darebay-vs-whop).
+For other offers, compare [Whop alternatives](/en/earnings/whop-content-rewards-alternatives) or check [DareBay and Content Rewards side by side](/en/earnings/darebay-vs-whop). Want GTA 6 campaigns? See [which ones are open and what a clip pays](/en/earnings/how-to-make-money-with-gta-6).

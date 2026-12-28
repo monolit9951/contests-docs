@@ -20,6 +20,8 @@ numbers_used: []
 | Никогда не делал нарезки | [Работа нарезчиком](/zarabotok/rabota-narezchikom), затем [как делать нарезки](/zarabotok/kak-delat-narezki) | Порядок от материала до опубликованного ролика |
 | Нужно понять деньги | [Сколько платят](/zarabotok/skolko-mozhno-zarabotat-na-narezkah) и [калькулятор](/zarabotok/kalkulyator-zarabotka-na-narezkah) | Расчёт своего сценария с бюджетом и комиссиями |
 | Нужен заказчик | [Где брать заказы](/zarabotok/gde-brat-zakazy-na-narezki) и [сравнение платформ](/zarabotok/luchshie-platformy-dlya-zarabotka-na-narezkah) | Проверку условий, права на материал и способа выплаты |
+| Хочешь заработать на GTA 6 | [Кто платит за клипы по игре](/zarabotok/kak-zarabotat-na-gta-6) | Кампании, пороги и правила Rockstar |
+| Не знаешь, что снимать | [Где искать тренды](/zarabotok/kak-iskat-trendy) | Тему, которая ещё растёт |
 | Ролик отклонили | [Почему не засчитывают работу](/zarabotok/pochemu-rolik-otklonili-i-prosmotry-ne-zaschitali) | Причину, которую можно проверить по карточке и ссылке |
 
 ## Считай результат после проверки

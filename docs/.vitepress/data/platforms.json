@@ -39,7 +39,7 @@
       "fields": {
         "rate": {
           "text": {
-            "en": "$0.75 to $1 per 1,000 views on the 3 open campaigns (28 December 2026); each task sets its own rate",
+            "en": "$0.75 to $1 per 1,000 views on the 3 open campaigns (28 December 2026); each campaign sets its own rate",
             "ru": "$0.75–1 за 1000 просмотров в 3 открытых заданиях (28 декабря 2026); ставку задаёт задание",
             "uk": "$0.75–1 за 1000 переглядів у 3 відкритих завданнях (28 грудня 2026); ставку задає завдання",
             "ar": "من $0.75 إلى $1 لكل 1,000 مشاهدة في المهام الثلاث المفتوحة (28 ديسمبر 2026)؛ وتحدد كل مهمة سعرها",
@@ -67,7 +67,7 @@
         },
         "cap": {
           "text": {
-            "en": "$500 per video on the 3 open campaigns; each task sets its own cap",
+            "en": "$500 per video on the 3 open campaigns; each campaign sets its own cap",
             "ru": "$500 за ролик в 3 открытых заданиях; потолок задаёт задание",
             "uk": "$500 за ролик у 3 відкритих завданнях; стелю задає завдання",
             "ar": "$500 لكل فيديو في المهام الثلاث المفتوحة؛ وتحدد كل مهمة سقفها",
@@ -164,7 +164,7 @@
         },
         "networks": {
           "text": {
-            "en": "TikTok, YouTube Shorts, Instagram Reels, Facebook Reels (per task terms)",
+            "en": "TikTok, YouTube Shorts, Instagram Reels, Facebook Reels (per campaign terms)",
             "ru": "TikTok, YouTube Shorts, Instagram Reels, Facebook Reels (по условиям задания)",
             "uk": "TikTok, YouTube Shorts, Instagram Reels, Facebook Reels (за умовами завдання)",
             "es": "TikTok, YouTube Shorts, Instagram Reels y Facebook Reels (según las condiciones de cada tarea)"
@@ -283,7 +283,7 @@
         },
         "payoutSpeed": {
           "text": {
-            "en": "on the open campaigns, once a video is approved and past the minimum; otherwise when the task ends. Withdraw from 10 USDT",
+            "en": "on the open campaigns, once a video is approved and past the minimum; otherwise when the campaign ends. Withdraw from 10 USDT",
             "es": "en las campañas abiertas, cuando el video está aprobado y supera el mínimo; si no, al terminar la tarea. Retiro desde 10 USDT"
           },
           "source": {
@@ -312,7 +312,7 @@
           "No country list: USDT on TON or Telegram Stars",
           "No followers, portfolio or application",
           "Wallet-backed budgets are locked before the contest starts",
-          "Offer tasks can add a fixed fee per accepted clip and a share of sales on top of the per-view rate"
+          "Offer campaigns can add a fixed fee per accepted clip and a share of sales on top of the per-view rate"
         ],
         "ru": [
           "Бюджет каждого открытого задания $25 000–50 000 (28 декабря 2026), поэтому хит можно оплатить целиком",
@@ -2307,7 +2307,7 @@
         },
         "threshold": {
           "text": {
-            "en": "Minimum payout per video: $0.10 to $25 on the Russian board (25 December 2026). Tiered tasks pay nothing below the first tier.",
+            "en": "Minimum payout per video: $0.10 to $25 on the Russian board (25 December 2026). Tiered campaigns pay nothing below the first tier.",
             "ru": "Минимальная выплата за ролик от $0,10 до $25 (25.12.2026). При оплате по ступеням ниже первого порога платят $0.",
             "uk": "Мінімальна виплата за ролик від $0,10 до $25 (25.12.2026). За рівневої оплати нижче першого порога платять $0.",
             "ar": "حد أدنى للدفع عن كل مقطع: من 0.10 إلى 25 دولارًا في النسخة الروسية (25 ديسمبر 2026). في الدفع بالشرائح لا مكافأة قبل الشريحة الأولى.",
@@ -2320,7 +2320,7 @@
         },
         "cap": {
           "text": {
-            "en": "$10 to $300 per video on the 32 tasks open on the Russian board (25 December 2026). Each card shows its cap.",
+            "en": "$10 to $300 per video on the 32 campaigns open on the Russian board (25 December 2026). Each card shows its cap.",
             "ru": "От $10 до $300 за ролик в 32 заданиях, открытых в русской версии (25.12.2026). Потолок указан в карточке.",
             "uk": "Від $10 до $300 за ролик у 32 завданнях, відкритих у російській версії (25.12.2026). Стелю вказано в картці.",
             "ar": "من 10 إلى 300 دولار للمقطع في 32 مهمة مفتوحة بالروسية (25 ديسمبر 2026). تذكر كل بطاقة سقفها.",
@@ -2415,7 +2415,7 @@
         },
         "networks": {
           "text": {
-            "en": "The Domer task listed TikTok, YouTube and Instagram on 25 December 2026. Check each card.",
+            "en": "The Domer campaign listed TikTok, YouTube and Instagram on 25 December 2026. Check each card.",
             "ru": "25.12.2026 в задании Домера были указаны TikTok, YouTube и Instagram. Сверь площадки в своей карточке.",
             "uk": "25.12.2026 у завданні Домера було вказано TikTok, YouTube та Instagram. Звір платформи у своїй картці."
           },
@@ -8052,17 +8052,17 @@
       "founded": "not published; its terms are dated 18 April 2026 and the domain was registered on 17 April 2026",
       "operator": "not published: the terms and the privacy policy say only \"the Administration\", with no company, sole proprietor, tax number or address",
       "bestFor": {
-        "en": "clippers in Russia who want rubles on a card and tasks from Russian-speaking streamers, artists and podcasters",
+        "en": "clippers in Russia who want rubles on a card and campaigns from Russian-speaking streamers, artists and podcasters",
         "ru": "нарезчики из России, которым нужны рубли на карту и задания русскоязычных стримеров, артистов и подкастеров"
       },
       "summary": {
-        "en": "A Russian-language platform whose terms are dated 18 April 2026: clippers take clipping or banner tasks and are paid a fixed sum per approved clip or per 1,000 unique views. Tasks and rates are visible only after login. Its blog promises rubles to a card, yet its own pages state the minimum withdrawal three ways (none, 1,000 ₽ and 2,000 ₽), and the terms allow up to 7 business days for a withdrawal where the home page says instant. The terms name no legal entity as operator and call the platform an information intermediary.",
+        "en": "A Russian-language platform whose terms are dated 18 April 2026: clippers take clipping or banner campaigns and are paid a fixed sum per approved clip or per 1,000 unique views. Campaigns and rates are visible only after login. Its blog promises rubles to a card, yet its own pages state the minimum withdrawal three ways (none, 1,000 ₽ and 2,000 ₽), and the terms allow up to 7 business days for a withdrawal where the home page says instant. The terms name no legal entity as operator and call the platform an information intermediary.",
         "ru": "Русскоязычная площадка с соглашением от 18 апреля 2026 года: нарезчик берёт задание на нарезку или баннер и получает фикс за одобренный ролик или оплату за 1000 уникальных просмотров. Задания и ставки видны только после входа. Блог обещает рубли на карту, но минимум вывода на её же страницах назван тремя способами (нет, 1 000 ₽ и 2 000 ₽), а соглашение даёт на вывод до 7 рабочих дней там, где главная пишет «моментальный». Юридическое лицо в документах не названо, площадка называет себя информационным посредником."
       },
       "fields": {
         "rate": {
           "text": {
-            "en": "not published: tasks and rates open only after login; two models are named, a fixed sum per approved clip or pay per 1,000 unique views with a counting window (14 days in its example)",
+            "en": "not published: campaigns and rates open only after login; two models are named, a fixed sum per approved clip or pay per 1,000 unique views with a counting window (14 days in its example)",
             "ru": "не публикует: задания и ставки открываются только после входа; моделей две, фикс за одобренный ролик или оплата за 1000 уникальных просмотров с окном отсчёта (в примере 14 дней)"
           },
           "value": null,
@@ -8073,7 +8073,7 @@
         },
         "threshold": {
           "text": {
-            "en": "not published: no view threshold is named on its public pages; task conditions open after login",
+            "en": "not published: no view threshold is named on its public pages; campaign conditions open after login",
             "ru": "не публикует: порога просмотров на открытых страницах нет; условия задания видны после входа"
           },
           "value": null,
@@ -8084,7 +8084,7 @@
         },
         "cap": {
           "text": {
-            "en": "set per task by the advertiser: a maximum payout per clip, a budget limit per offer and a number of clipper slots; amounts open after login",
+            "en": "set per campaign by the advertiser: a maximum payout per clip, a budget limit per offer and a number of clipper slots; amounts open after login",
             "ru": "задаёт рекламодатель в задании: максимум выплаты за ролик, лимит бюджета на задание и число мест для нарезчиков; суммы видны после входа"
           },
           "value": null,
@@ -8300,7 +8300,7 @@
       "cons": {
         "en": [
           "No operator is named: the terms and the privacy policy say only \"the Administration\", with no company, tax number or address",
-          "Tasks, rates, thresholds and caps are visible only after registration",
+          "Campaigns, rates, thresholds and caps are visible only after registration",
           "The minimum withdrawal is stated three ways on its own pages: none, 1,000 ₽ and 2,000 ₽",
           "The home page says instant withdrawal, while the terms allow up to 7 business days and up to 30 in some cases; moderation is 15 minutes on the home page and up to 72 hours in the terms",
           "Under the terms the platform is an information intermediary that is not liable for payouts an advertiser promised; a balance can be annulled for violations and is lost when the account is deleted",

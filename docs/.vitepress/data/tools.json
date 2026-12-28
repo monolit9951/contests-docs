@@ -2418,7 +2418,7 @@
       "url": "https://darebay.com/tasks",
       "whatFor": {
         "ru": "Версии оригинала задания с выбранной раскладкой и силой правок, если инструмент включён в карточке",
-        "en": "Versions of task originals with a chosen layout and edit strength, where the task enables the tool"
+        "en": "Versions of campaign originals with a chosen layout and edit strength, where the campaign enables the tool"
       },
       "priceFrom": {
         "ru": "Бесплатно для участника задания",
@@ -2459,7 +2459,7 @@
       "url": "https://darebay.com/tasks",
       "whatFor": {
         "ru": "До 20 активных аккаунтов автора в одном задании; новые публикации обнаруживаются периодически",
-        "en": "Up to 20 active accounts per creator in one task; new publications are discovered periodically"
+        "en": "Up to 20 active accounts per creator in one campaign; new publications are discovered periodically"
       },
       "priceFrom": {
         "ru": "Бесплатно для участника задания",
@@ -2500,7 +2500,7 @@
       "url": "https://darebay.com/tasks",
       "whatFor": {
         "ru": "В заданиях за продажи: по каждой ссылке видны переходы живых людей и продажи",
-        "en": "In pay-per-sale tasks: each link shows clicks from real people and sales"
+        "en": "In pay-per-sale campaigns: each link shows clicks from real people and sales"
       },
       "priceFrom": {
         "ru": "Бесплатно для участника задания",
@@ -2534,7 +2534,7 @@
       "url": "https://darebay.com/zarabotok/kalkulyator-zarabotka-na-narezkah",
       "whatFor": {
         "ru": "Доход по просмотрам на ролик, роликам в неделю и ставке задания",
-        "en": "Earnings from views per clip, clips per week and the task's rate"
+        "en": "Earnings from views per clip, clips per week and the campaign's rate"
       },
       "priceFrom": {
         "ru": "Бесплатно",

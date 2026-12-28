@@ -16,14 +16,14 @@ hero:
     - "<b>Clips are the fastest start.</b> You can post the first one today. The money usually comes about two weeks later."
     - "<b>Check the minimum before the rate.</b> That's how many views a clip needs before it pays. A typical GTA 6 Short gets about 1,300, and 18 of 23 campaigns pay nothing for that."
     - "<b>Skip cutscenes, the ending and leaks.</b> Rockstar takes those down. It can remove any paid clip, but we haven't found a report of an ordinary gameplay clip being removed."
-    - "<b>You can earn without the game, too.</b> <a href='#no-gta'>Three DareBay tasks</a> pay $0.75 or $1 per 1,000 views for texting videos about Brolivo, an app our team makes. They pay from 3,000 views, up to $500 a video."
+    - "<b>You can earn without the game, too.</b> <a href='#no-gta'>Three DareBay campaigns</a> pay $0.75 or $1 per 1,000 views for texting videos about Brolivo, an app our team makes. They pay from 3,000 views, up to $500 a video."
 method:
   - "We read the full public campaign list on Content Rewards on December 28, 2026 at 17:09 UTC: 750 campaigns. 24 of them mention GTA in the title or description, and 23 of those pay per view. We ran the same clip through each one with its own rate, minimum and cap, then took off the 10% fee."
   - "For the views we took 1,189 GTA 6 Shorts from 213 channels, 3 to 10 days old on December 28, 2026. The channels are ones that posted about the game that day, whether the video took off or not."
   - "Rockstar's rules come from its own pages, read the same day. This is general information, not legal advice."
 cta:
-  title: "Start with a task that needs no gameplay"
-  lede: "Three DareBay tasks are open until January 31, 2027. You see the rate, the minimum and the cap before you begin, and you need no followers."
+  title: "Start with a campaign that needs no gameplay"
+  lede: "Three DareBay campaigns are open until January 31, 2027. You see the rate, the minimum and the cap before you begin, and you need no followers."
 ---
 
 ## Can you make real money inside GTA 6?
@@ -47,7 +47,7 @@ The real money is in videos about the game. Millions of people watch them, and s
 
 - **Clip a streamer.** The three below pay from 10,000 or 20,000 views. Only 4 in 100 Shorts from channels under 100 subscribers get to 10,000.
 - **Cut an official trailer to a song.** Song campaigns pay from 1,000 to 3,000 views. Check which footage they take: YOGEV, for example, wants official trailers or gameplay you recorded yourself. <!-- source: https://www.heavyspinhq.com/brief/sabaku 2026-12-28 -->
-- **Do without GTA.** [DareBay's tasks](#no-gta) pay from 3,000 views and need no game footage at all.
+- **Do without GTA.** [DareBay's campaigns](#no-gta) pay from 3,000 views and need no game footage at all.
 
 **Got a console?** Your own footage is safer than a clip of somebody else's stream: that's one owner fewer who can object.
 
@@ -133,15 +133,15 @@ These are YouTube numbers. We didn't measure TikTok or Reels.
 
 ## Paid videos that need no GTA 6 footage {#no-gta}
 
-A GTA 6 clip depends on two things you don't control: the game and the streamer. DareBay has three tasks that need neither. They're open until January 31, 2027, start paying at 3,000 views and pay up to $500 per video. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
+A GTA 6 clip depends on two things you don't control: the game and the streamer. DareBay has three campaigns that need neither. They're open until January 31, 2027, start paying at 3,000 views and pay up to $500 per video. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
 
-| Task | Per 1,000 views |
+| Campaign | Per 1,000 views |
 |---|---|
 | [Texting Stories](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok): a chat that appears line by line | $0.75 |
 | [The Mentalist](https://darebay.com/en/tasks/brolivo-the-mentalist): a chat where he reads between the lines, cut with a mentalist's reaction | $1 |
 | [Shoot Your Shot](https://darebay.com/en/tasks/brolivo-shoot-your-shot): a chat cut together with basketball | $1 |
 
-**Which one to start with.** Texting Stories. The [free generator](/en/tools/text-message-video-maker) makes the whole video on your phone, with a background and ready-made chats in English. For the two $1 tasks it gives you pictures of the chat, and you cut them together with the other footage yourself, for example in CapCut.
+**Which one to start with.** Texting Stories. The [free generator](/en/tools/text-message-video-maker) makes the whole video on your phone, with a background and ready-made chats in English. For the two $1 campaigns it gives you pictures of the chat, and you cut them together with the other footage yourself, for example in CapCut.
 
 **How it compares.** These sums are before the 10% fee that both sites take. At 10,000 views the pay is about the same: $10 in the middle GTA 6 campaign, $7.50 to $10 here. When a video takes off, the cap makes the difference. Here's what 500,000 views earn:
 
@@ -151,7 +151,7 @@ A GTA 6 clip depends on two things you don't control: the game and the streamer.
 
 **The conditions.** The video has to be in English, go on TikTok or Instagram Reels, and show the Brolivo app in the first half. Brolivo suggests what to reply in a chat. The full terms open after a free sign-up, so read them before you make the video.
 
-**The money.** These are wallet-backed tasks, so the budget was locked on the platform before the start: $50,000 for Texting Stories and $25,000 for each of the other two. Once your video is approved, you can take what it earned without waiting for the task to end. You get it in USDT, a cryptocurrency worth about a dollar, or in Telegram Stars. The smallest withdrawal is 10 USDT: [how payouts work](/en/about/does-darebay-really-pay).
+**The money.** These campaigns are wallet-backed, so the budget was locked on the platform before the start: $50,000 for Texting Stories and $25,000 for each of the other two. Once your video is approved, you can take what it earned without waiting for the campaign to end. You get it in USDT, a cryptocurrency worth about a dollar, or in Telegram Stars. The smallest withdrawal is 10 USDT: [how payouts work](/en/about/does-darebay-really-pay).
 
 DareBay publishes this guide, and its team makes Brolivo. Don't put GTA 6 gameplay behind these videos: that would be promoting a product with Rockstar's footage. Use your own phone video as the background.
 

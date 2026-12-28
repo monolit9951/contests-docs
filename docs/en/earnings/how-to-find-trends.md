@@ -16,7 +16,7 @@ hero:
     - "<b>Look for outliers, not charts.</b> A chart shows what has already grown. A small account with a huge video shows what is growing now, and TikTok and YouTube now list such videos for free."
     - "<b>A meme gives you about two weeks.</b> Nine days up, then five more until half of the interest is gone. News gives you hours."
     - "<b>Big topics come in waves.</b> Missed the first one? Look for the next question people ask about the same thing."
-    - "<b>A trend only makes you money if somebody pays for the views.</b> Find the paid task first, then the trend that fits it. <a href='#paid-trend'>Three are open on DareBay</a> until January 31."
+    - "<b>A trend only makes you money if somebody pays for the views.</b> Find the paid campaign first, then the trend that fits it. <a href='#paid-trend'>Three are open on DareBay</a> until January 31."
 method:
   - "On December 28, 2026 we read the official help page of every tool listed here. We opened the ones that work without an account: Creative Center, Google Trends, TikTok Explore and YouTube's gaming chart. The steps inside TikTok Studio, Edits, Instagram and YouTube Studio come from their help pages. Country lists and limits are from that day."
   - "Memes: 25 memes and sounds of 2026, nearly all from English-language lists by BuzzFeed, CNN, Know Your Meme and Later. We kept only those with enough Google searches to draw a daily curve, took searches worldwide and counted the days from a tenth of the peak to the peak, and from the peak to half."
@@ -25,7 +25,7 @@ method:
   - "The GTA 6 curves are Google Trends data, worldwide, by day. Each search is compared with its own best day, so the lines show timing, not size."
 cta:
   title: "Get paid for your views"
-  lede: "Before you film, every DareBay task shows what it pays per 1,000 views, how many views you need to get paid and the most one video can earn. You don't need followers, only views."
+  lede: "Before you film, every DareBay campaign shows what it pays per 1,000 views, how many views you need to get paid and the most one video can earn. You don't need followers, only views."
 ---
 
 ## Where to see what's trending now
@@ -146,19 +146,19 @@ Don't repost somebody's video with a new caption. TikTok may take such copies ou
 
 Views alone rarely pay. TikTok's own program wants 10,000 followers and works in eight countries: the details are in [how much TikTok pays per 1,000 views](/en/earnings/tiktok-view-payouts). A faster way is to post a video that somebody has already agreed to pay for.
 
-So go in this order. First open the list of paid tasks, then look for the trend that fits one of them. On DareBay, for example, three tasks are open until January 31, 2027. They pay for short videos in English with a chat on the screen, from 3,000 views and up to $500 per video. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
+So go in this order. First open the list of [paid campaigns](https://darebay.com/en/tasks), then look for the trend that fits one of them. On DareBay, for example, three are open until January 31, 2027. They pay for short videos in English with a chat on the screen, from 3,000 views and up to $500 per video. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
 
-| Task | Per 1,000 views |
+| Campaign | Per 1,000 views |
 |---|---|
 | [Texting Stories](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok): a chat that unfolds line by line | $0.75 |
 | [The Mentalist](https://darebay.com/en/tasks/brolivo-the-mentalist): a chat where he reads between the lines, cut with a mentalist's reaction | $1 |
 | [Shoot Your Shot](https://darebay.com/en/tasks/brolivo-shoot-your-shot): a flirty chat cut together with basketball | $1 |
 
-New to this? Start with Texting Stories. The [free generator](/en/tools/text-message-video-maker) makes the whole video on your phone, so all you add is the trend: a fresh joke, a new opening line or a sound from the Commercial Music Library. For the two $1 tasks it gives you pictures of the chat, and you cut them together with the other footage yourself.
+New to this? Start with Texting Stories. The [free generator](/en/tools/text-message-video-maker) makes the whole video on your phone, so all you add is the trend: a fresh joke, a new opening line or a sound from the Commercial Music Library. For the two $1 campaigns it gives you pictures of the chat, and you cut them together with the other footage yourself.
 
 You post on TikTok or Instagram Reels, and the video has to show the Brolivo app in the first half. Brolivo suggests what to reply in a chat. The full terms open after a free sign-up, so read them before you make the video. On TikTok, turn on "Disclose commercial content" before you post: TikTok can remove ads without this label and says it doesn't cut your reach. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service 2026-12-28 -->
 
-These are wallet-backed tasks, so the budget was locked on the platform before the start. Once your video is approved, you can take the money without waiting for the task to end. You get it in USDT, a cryptocurrency worth about a dollar, or in Telegram Stars. The smallest withdrawal is 10 USDT, the fee is 10%, and you have to be of legal age in your country: [how payouts work](/en/about/does-darebay-really-pay). DareBay publishes this guide, and its team makes Brolivo.
+These campaigns are wallet-backed, so the budget was locked on the platform before the start. Once your video is approved, you can take the money without waiting for the campaign to end. You get it in USDT, a cryptocurrency worth about a dollar, or in Telegram Stars. The smallest withdrawal is 10 USDT, the fee is 10%, and you have to be of legal age in your country: [how payouts work](/en/about/does-darebay-really-pay). DareBay publishes this guide, and its team makes Brolivo.
 
 If you'd rather cut streams and podcasts, see [how to become a clipper](/en/earnings/clipping-as-a-job).
 

@@ -50,7 +50,7 @@ sent, and that is the video that gets read.
 
 - **Somebody else's work.** Re-uploads, lightly edited copies and content whose stated authorship
   does not hold up go to review.
-- **Wrong format for the task.** A contest that asks for original authored footage can reject
+- **Wrong format for the campaign.** A contest that asks for original authored footage can reject
   generated content on those terms.
 - **Fresh account patterns.** Accounts created minutes ago entering every contest at once are an
   ordinary moderation signal.

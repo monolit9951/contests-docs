@@ -27,7 +27,7 @@ method:
   - "Where a Clipster page and the Creator Terms disagree, both are quoted with their source. The other platforms in the table keep the date shown next to each of their sources. The table is in the order of its first column: what the middle live TikTok campaign can pay for one clip with a million views after the platform's fee, the cap and the money left. DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for."
 cta:
   title: "Read the rate, the threshold and the cap before you post"
-  lede: "On DareBay every campaign page shows its rate, its minimum and its cap. On December 28, 2026 three campaigns were open at $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. The full terms open after a free sign-up. There is no application and no follower minimum. Task earnings carry a 0% fee, 10% by default is deducted when you withdraw, and a withdrawal request starts at 10 USDT; the team checks the request before sending. The payout is USDT on the TON network, or Telegram Stars."
+  lede: "On DareBay every campaign page shows its rate, its minimum and its cap. On December 28, 2026 three campaigns were open at $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. The full terms open after a free sign-up. There is no application and no follower minimum. Campaign earnings carry a 0% fee, 10% by default is deducted when you withdraw, and a withdrawal request starts at 10 USDT; the team checks the request before sending. The payout is USDT on the TON network, or Telegram Stars."
 ---
 ## Who runs Clipster
 
@@ -139,10 +139,10 @@ DareBay's three open campaigns pay $0.75 to $1 per 1,000 views from 3,000 views,
 
 They differ in five more places.
 
-- **The payout floor and the fee.** Clipster: a $50 balance, then 5% of each withdrawal. DareBay: task earnings carry a 0% fee, 10% by default is deducted when you withdraw, and a withdrawal request starts at 10 USDT; the team checks the request before sending. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-11-14 -->
+- **The payout floor and the fee.** Clipster: a $50 balance, then 5% of each withdrawal. DareBay: campaign earnings carry a 0% fee, 10% by default is deducted when you withdraw, and a withdrawal request starts at 10 USDT; the team checks the request before sending. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-11-14 -->
 - **The rail.** Clipster: PayPal, prepaid card, gift card, USDT on ERC20, or a bank transfer in the seven places above. DareBay: USDT on the TON network, or Telegram Stars. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-11-14 -->
 - **Who may take part.** Clipster rejects content for several audiences and languages, and some campaigns ask for followers or an application. DareBay keeps no country list, and there is no application and no follower minimum. <!-- source: https://darebay.com/en/about/darebay-at-a-glance 2026-11-14 -->
-- **The budget.** On Clipster the home page and the Brand Terms describe the brand's payment differently, as quoted above. On DareBay a wallet-backed task locks its budget on the platform before it starts, and all three open campaigns work this way. <!-- source: https://darebay.com/en/about/payout-guarantee 2026-11-14 -->
+- **The budget.** On Clipster the home page and the Brand Terms describe the brand's payment differently, as quoted above. On DareBay a wallet-backed campaign locks its budget on the platform before it starts, and all three open campaigns work this way. <!-- source: https://darebay.com/en/about/payout-guarantee 2026-11-14 -->
 - **Which views count.** Clipster counts only the views after you submit. <!-- source: https://www.clipster.com/help-centre/getting-started/how-does-clipster-work 2026-12-25 --> DareBay counts the video's whole public view counter, including the views from before you sent the link.
 
 Start from the thing you can't change. If you need a bank transfer or PayPal, choose Clipster. If you can only use a TON wallet, or your videos can take off, choose DareBay. If your first payouts will be small, compare the floors: $50 against 10 USDT. Nothing stops you from using both.

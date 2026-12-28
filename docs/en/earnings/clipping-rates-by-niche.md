@@ -25,7 +25,7 @@ hero:
     - "<b>Check the cap next to the rate.</b> The middle cap is $150 to $200 per clip."
 cta:
   title: "See what the rate is worth before you edit"
-  lede: "Every DareBay task shows its rate per 1,000 views, its view minimum and any cap before you start. There's no country list; only people on sanctions lists are barred."
+  lede: "Every DareBay campaign shows its rate per 1,000 views, its view minimum and any cap before you start. There's no country list; only people on sanctions lists are barred."
 ---
 
 ## Clipping rates by niche
@@ -92,7 +92,7 @@ What you make matters as much as the topic. On Content Rewards, clipping someone
 
 <!-- source: https://www.clipster.com/discover 2026-12-25 --> <!-- source: https://vyro.com/campaigns 2026-12-25 --> <!-- source: https://www.promote.fun/campaigns/ 2026-12-25 --> <!-- source: https://www.ssemble.com/clip-rewards 2026-12-25 -->
 
-Fees, minimum withdrawals and countries are in the [comparison of clipping platforms](/en/earnings/best-clipping-platforms). On DareBay, which publishes this page, each task sets its own rate, minimum and cap. The current one pays $0.75 per 1,000 views from 3,000 views, up to $500 per video. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
+Fees, minimum withdrawals and countries are in the [comparison of clipping platforms](/en/earnings/best-clipping-platforms). On DareBay, which publishes this page, each campaign sets its own rate, minimum and cap. The current one pays $0.75 per 1,000 views from 3,000 views, up to $500 per video. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
 
 ## Common questions
 

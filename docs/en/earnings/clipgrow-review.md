@@ -35,7 +35,7 @@ method:
   - "The INDclipping and ClipConnect India pages were read on the same day. Every source below carries its own date."
 cta:
   title: "Clipping outside India, or on TikTok? DareBay has no country list"
-  lede: "Each task sets its rate per 1,000 eligible views, plus its view threshold and any cap per clip, and shows them before you post. You send the link to your clip, with no account to connect and no follower count to meet. DareBay takes 0% from task payouts and 10% by default when you withdraw; withdrawals start at 10 USDT, and the money goes out in USDT on TON, or you receive the payout in Telegram Stars."
+  lede: "Each campaign sets its rate per 1,000 eligible views, plus its view threshold and any cap per clip, and shows them before you post. You send the link to your clip, with no account to connect and no follower count to meet. DareBay takes 0% from campaign payouts and 10% by default when you withdraw; withdrawals start at 10 USDT, and the money goes out in USDT on TON, or you receive the payout in Telegram Stars."
 ---
 ## What ClipGrow pays you for
 
@@ -76,7 +76,7 @@ When you send a clip, you give ClipGrow and the client a permanent licence to pu
 
 ClipGrow suits you if you like editing, want supplied footage and don't want to run a social account. In return you deliver a clip every day, wait for approval and get paid once a month.
 
-A pay-per-view task suits you if you post on your own channel and want to earn from reach. On DareBay, a task sets its rate per 1,000 eligible views, its threshold and any per-clip cap. Task payouts carry 0% commission; a 10% fee by default applies at withdrawal, with requests from 10 USDT and payouts in USDT on TON or Telegram Stars. <!-- source: https://darebay.com/en/earnings/how-much-clipping-pays 2026-09-24 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
+A pay-per-view campaign suits you if you post on your own channel and want to earn from reach. On DareBay, a campaign sets its rate per 1,000 eligible views, its threshold and any per-clip cap. Campaign payouts carry 0% commission; a 10% fee by default applies at withdrawal, with requests from 10 USDT and payouts in USDT on TON or Telegram Stars. <!-- source: https://darebay.com/en/earnings/how-much-clipping-pays 2026-09-24 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
 
 See [platforms that pay in India](/en/earnings/clipping-platforms-that-pay-in-india) for the other UPI boards, and [clipping as a job](/en/earnings/clipping-as-a-job) to compare fixed pay with income from views.
 

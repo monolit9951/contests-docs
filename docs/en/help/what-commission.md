@@ -25,7 +25,7 @@ Before confirmation, the form shows the requested amount, the fee and the amount
 
 ## How withdrawals are processed
 
-Your earnings reach your balance automatically when a wallet-backed task ends, or earlier with Claim now where the task shows it. Request a withdrawal from 10 USDT and the platform does the rest: 10% (default) comes off inside the request, and you see the amount to receive before you confirm.
+Your earnings reach your balance automatically when a wallet-backed campaign ends, or earlier with Claim now where the campaign shows it. Request a withdrawal from 10 USDT and the platform does the rest: 10% (default) comes off inside the request, and you see the amount to receive before you confirm.
 
 The product shows the status of every request, and questions about one go to support@darebay.com.
 

@@ -2377,11 +2377,11 @@
       "url": "https://darebay.com/tasks",
       "whatFor": {
         "ru": "Готовые ролики там, где заказчик включил их в задании; требования к версии смотри в карточке",
-        "en": "Ready clips where the task enables them; check the card for required account versions"
+        "en": "Ready clips where the campaign enables them; check the card for required account versions"
       },
       "priceFrom": {
         "ru": "Бесплатно для участника задания",
-        "en": "Free for task participants"
+        "en": "Free for campaign participants"
       },
       "priceCheckedAt": "2026-09-29",
       "freeTier": null,
@@ -2422,7 +2422,7 @@
       },
       "priceFrom": {
         "ru": "Бесплатно для участника задания",
-        "en": "Free for task participants"
+        "en": "Free for campaign participants"
       },
       "priceCheckedAt": "2026-09-29",
       "freeTier": null,
@@ -2463,7 +2463,7 @@
       },
       "priceFrom": {
         "ru": "Бесплатно для участника задания",
-        "en": "Free for task participants"
+        "en": "Free for campaign participants"
       },
       "priceCheckedAt": "2026-09-29",
       "freeTier": null,
@@ -2504,7 +2504,7 @@
       },
       "priceFrom": {
         "ru": "Бесплатно для участника задания",
-        "en": "Free for task participants"
+        "en": "Free for campaign participants"
       },
       "priceCheckedAt": "2026-09-29",
       "freeTier": null,

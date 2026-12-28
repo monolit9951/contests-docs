@@ -22,7 +22,7 @@ method:
   - "The editing advice is ours. It works in any free editor."
 cta:
   title: "Now get paid for the clip"
-  lede: "Every DareBay task shows the rate, the views it starts from, the cap and the end date before you edit. You need no followers."
+  lede: "Every DareBay campaign shows the rate, the views it starts from, the cap and the end date before you edit. You need no followers."
 ---
 
 ## What Twitch, Kick and YouTube give you
@@ -94,7 +94,7 @@ The clip now opens with a promise and ends on the reaction. Nobody has to wait f
 
 Don't expect much from one clip. An approved clip brings $5.65 on average, and the usual minimum is about 2,000 views. <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> See [which GTA 6 campaigns pay](/en/earnings/how-to-make-money-with-gta-6), [which streamers pay for clips](/en/earnings/streamer-clip-rates), the [comparison of clipping platforms](/en/earnings/best-clipping-platforms) and [how to become a clipper](/en/earnings/clipping-as-a-job).
 
-No stream you're allowed to cut? You can make [texting stories](/en/tools/text-message-video-maker) from scratch. DareBay publishes this guide and has [a paid task for them](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok).
+No stream you're allowed to cut? You can make [texting stories](/en/tools/text-message-video-maker) from scratch. DareBay publishes this guide and has [a paid campaign for them](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok).
 
 <LMethod />
 

@@ -11,11 +11,11 @@ hero:
   takeaways:
     - "<b>One upload, the whole network.</b> Terms, materials and ready-made clips with built-in uniqueization go in once; creators pick the offer up themselves, and the platform hands every one of them a link and a promo code."
     - "<b>Conversions arrive by S2S postback</b> from the advertiser's or network's tracker and land on a named creator and a named clip, so there are no spreadsheets to reconcile: the platform credits the fixed fee and the sales share."
-    - "<b>Report view payments separately from confirmed sales.</b> Check the task terms before publishing and submitting the clip."
+    - "<b>Report view payments separately from confirmed sales.</b> Check the campaign terms before publishing and submitting the clip."
     - "<b>Anti-fraud comes with the pipeline:</b> incentivized, bot and pop traffic is filtered out before anything is credited, and a refund takes the share back from the creator's balance rather than the client's budget."
 cta:
   title: "Hand the offer to the network, let the platform keep score"
-  lede: "Creating a task is free, and the platform takes 0% from task payouts. A wallet-backed budget is locked on the platform, goes out only on counted views and confirmed conversions, and whatever is left comes back to your balance. The report per creator, clip and link is assembled for you."
+  lede: "Creating a campaign is free, and the platform takes 0% from campaign payouts. A wallet-backed budget is locked on the platform, goes out only on counted views and confirmed conversions, and whatever is left comes back to your balance. The report per creator, clip and link is assembled for you."
 ---
 
 For an agency or a CPA partner DareBay is a creator network you do not have to recruit: the offer and the budget live on the platform, and tracked links, promo codes, postbacks, anti-fraud, accruals and reports come with it. You keep the client, the offer terms and the clip selection. Everything between a click and a payout is counted for you, and the figures for each creator and each clip are waiting in the cabinet.
@@ -28,7 +28,7 @@ For an agency or a CPA partner DareBay is a creator network you do not have to r
 
 **Conversions arrive by S2S postback.** The advertiser's or affiliate network's tracker sends a postback to the platform for every action with the creator's tag; the platform checks the tag, the status and the amount, drops duplicates and records the conversion to the creator and the clip. There is no manual reconciliation of spreadsheets: the postback log is in the offer cabinet, and every conversion shows its source, time and status.
 
-**The platform does the accruals.** The fixed fee per accepted clip is credited after moderation; the sales share is credited as conversions are confirmed. A refund or chargeback takes the accrual back from the creator's balance, so the client never pays for a cancelled order. Pay per view, if the offer includes it, runs in parallel by the same formula as in ordinary tasks: views / 1,000 × rate, up to the cap.
+**The platform does the accruals.** The fixed fee per accepted clip is credited after moderation; the sales share is credited as conversions are confirmed. A refund or chargeback takes the accrual back from the creator's balance, so the client never pays for a cancelled order. Pay per view, if the offer includes it, runs in parallel by the same formula as in ordinary campaigns: views / 1,000 × rate, up to the cap.
 
 | Step | Who does it | What the cabinet shows |
 |---|---|---|
@@ -41,13 +41,13 @@ For an agency or a CPA partner DareBay is a creator network you do not have to r
 
 ## Three agency models
 
-**A markup on the per-view rate.** The client pays the agency a price per 1,000 views, the agency sets creators a lower rate and keeps the difference. The creators' rate is visible on the task card, so the markup rests on the contract with the client, not on a hidden number.
+**A markup on the per-view rate.** The client pays the agency a price per 1,000 views, the agency sets creators a lower rate and keeps the difference. The creators' rate is visible on the campaign card, so the markup rests on the contract with the client, not on a hidden number.
 
 **A management retainer.** The client pays a fixed monthly amount for running campaigns: terms, clip selection, reports. The creator budget passes through one to one and the client sees the full report. The model for regular clients with several campaigns a month.
 
-**A clips-plus-traffic package.** The agency sells the outcome: clips on the platforms plus views, clicks and sales. Both platform modes work inside the package: a pay-per-view task brings reach, an offer brings sales counted per creator. The margin is higher and the outcome risk sits with the agency.
+**A clips-plus-traffic package.** The agency sells the outcome: clips on the platforms plus views, clicks and sales. Both platform modes work inside the package: a pay-per-view campaign brings reach, an offer brings sales counted per creator. The margin is higher and the outcome risk sits with the agency.
 
-Client campaigns never mix: every task and offer has its own budget, terms, list of works, conversion log and accruals. An agency can run ten clients from one cabinet, and the report for any of them is assembled from that campaign's data.
+Client campaigns never mix: every campaign and offer has its own budget, terms, list of works, conversion log and accruals. An agency can run ten clients from one cabinet, and the report for any of them is assembled from that campaign's data.
 
 ## What the agency gets from the platform
 
@@ -66,7 +66,7 @@ The economics of every model come down to one formula: the price to the client p
 
 > price to client = creators' rate × (1 + markup)
 
-A hypothetical example. Client budget $2,000, creators' rate $1.00 per 1,000 views (a hypothetical rate for this calculation), agency markup say 25%. The price to the client is $1.25 per 1,000, and the budget buys 2,000 / 1.25 × 1,000 = 1,600,000 counted views. Creators receive 1,600,000 / 1,000 × $1.00 = **$1,600.00**, the agency keeps **$400.00**, and creating the task costs nothing. The view threshold you set on the task cuts off clips with no reach, and the cap per work spreads the sum across many clips by different creators. On an offer the sales share comes on top: it is counted from confirmed conversions, not from views, so it is not part of the reach budget. DareBay's figures come from its own public pages; the markup is illustrative.
+A hypothetical example. Client budget $2,000, creators' rate $1.00 per 1,000 views (a hypothetical rate for this calculation), agency markup say 25%. The price to the client is $1.25 per 1,000, and the budget buys 2,000 / 1.25 × 1,000 = 1,600,000 counted views. Creators receive 1,600,000 / 1,000 × $1.00 = **$1,600.00**, the agency keeps **$400.00**, and creating the campaign costs nothing. The view threshold you set on the campaign cuts off clips with no reach, and the cap per work spreads the sum across many clips by different creators. On an offer the sales share comes on top: it is counted from confirmed conversions, not from views, so it is not part of the reach budget. DareBay's figures come from its own public pages; the markup is illustrative.
 
 Put your own budget, rate and cap into the calculator:
 
@@ -75,7 +75,7 @@ Put your own budget, rate and cap into the calculator:
 ## How to start
 
 1. **Collect the offer and the materials from the client.** The target action, payout terms, creative restrictions, footage or the product to film; for a network, the tracker link and the postback parameters.
-2. **Create the task or the offer.** From the agency's or the client's account: platforms, rate per 1,000 views, fee per clip, sales share, threshold, cap, budget. Creating a task is free, and the platform takes 0% from task payouts<!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->. Step by step: [Set up a clipping contest](/en/for-brands/set-up-a-clipping-contest).
+2. **Create the campaign or the offer.** From the agency's or the client's account: platforms, rate per 1,000 views, fee per clip, sales share, threshold, cap, budget. Creating a campaign is free, and the platform takes 0% from campaign payouts<!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->. Step by step: [Set up a clipping contest](/en/for-brands/set-up-a-clipping-contest).
 3. **Connect the postback.** Put the platform's postback URL into the advertiser's tracker, send a test conversion and check it in the cabinet log.
 4. **Fund the budget.** A wallet-backed budget is locked on the platform before the start<!-- source: https://darebay.com/en/about/payout-guarantee 2026-09-24 -->.
 5. **Accept works and watch conversions.** Reject clips that break the terms; views, conversions and accruals are counted by the platform.
@@ -85,7 +85,7 @@ Put your own budget, rate and cap into the calculator:
 
 ### Does the client see the rate creators are paid?
 
-Yes, by opening the task: the rate, the threshold and the cap sit on the card for everyone. So a markup on the rate only works with a transparent contract with the client. If the client wants to see everything, a retainer is the more honest model.
+Yes, by opening the campaign: the rate, the threshold and the cap sit on the card for everyone. So a markup on the rate only works with a transparent contract with the client. If the client wants to see everything, a retainer is the more honest model.
 
 ### Which trackers work with the postback?
 
@@ -93,7 +93,7 @@ Any tracker that can send an S2S postback to a URL with parameters: the platform
 
 ### Who pays the creators on an offer, the agency or the platform?
 
-The platform: creators get the fixed fee and the sales share credited to their balance, payouts come from the offer budget, and the advertiser or the network settles with the platform under the offer terms. If the agency runs an ordinary pay-per-view task, creators are paid by the formula from the agency's own wallet-backed budget, which is locked on the platform at launch. If a client needs its own settlement terms with creators, contact the founder on Telegram: [@ruslanbwork](https://t.me/ruslanbwork).
+The platform: creators get the fixed fee and the sales share credited to their balance, payouts come from the offer budget, and the advertiser or the network settles with the platform under the offer terms. If the agency runs an ordinary pay-per-view campaign, creators are paid by the formula from the agency's own wallet-backed budget, which is locked on the platform at launch. If a client needs its own settlement terms with creators, contact the founder on Telegram: [@ruslanbwork](https://t.me/ruslanbwork).
 
 ### What happens to incentivized traffic?
 

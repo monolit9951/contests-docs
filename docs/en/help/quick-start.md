@@ -1,5 +1,5 @@
 ---
-title: "Quick start on DareBay: your first task from zero"
+title: "Quick start on DareBay: your first campaign from zero"
 description: "Quick start on DareBay: pick one of three roles and go. Launch a contest, submit work, or watch and vote. One account covers the site and Telegram."
 provenance: { snapshot_date: "2026-10-12", source: "darebay-prod" }
 numbers_used: []
@@ -35,7 +35,7 @@ contest the reward reaches the winner's balance automatically.
 
 ## If you want to take part
 
-Browse the active contests and read the terms. There are two shapes of task, and
+Browse the active contests and read the terms. There are two shapes of campaign, and
 which one you are looking at changes everything about how you work:
 
 - **Pay per view.** You publish the video on the site the contest names, send back
@@ -71,6 +71,6 @@ outcome without submitting a single entry.
 
 ## A participant's first five minutes
 
-Open one task and note the publication network, submission deadline and payment rule. Check source access before editing. After publishing, submit the link to that task and confirm the work appears in its list: a hashtag alone does not create an entry.
+Open one campaign and note the publication network, submission deadline and payment rule. Check source access before editing. After publishing, submit the link to that campaign and confirm the work appears in its list: a hashtag alone does not create an entry.
 
 Return to the work for review and credit status. Winner selection, reward credit and available-balance withdrawal are separate steps. Start with [submitting work](/en/help/submit-your-work); for an already credited amount, read [withdrawals](/en/help/darebay-withdrawals).

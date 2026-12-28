@@ -8,7 +8,7 @@ seo: true
 
 # Is DareBay a scam?
 
-No. But the word "no" is worth nothing until you can check it, so every point below is one you can check yourself. Start with the mechanics: in a wallet-backed contest the budget is charged from the organizer and locked against that contest **before** anyone picks the task up, the rate per 1000 views and the view threshold sit on the contest card before you edit a single frame, and the sum you are owed is worked out by formula from a counter neither side can type into.
+No. But the word "no" is worth nothing until you can check it, so every point below is one you can check yourself. Start with the mechanics: in a wallet-backed contest the budget is charged from the organizer and locked against that contest **before** anyone picks the campaign up, the rate per 1000 views and the view threshold sit on the contest card before you edit a single frame, and the sum you are owed is worked out by formula from a counter neither side can type into.
 
 The money side is just as checkable: **0% on contest payouts; 10% (default) only when you withdraw**, deducted inside the request, with the amount to receive shown before you confirm. DareBay never asks you to pay anything up front.
 
@@ -36,9 +36,9 @@ DareBay also supports contests without a locked pool, where the organizer settle
 - **Moderation that protects your share.** A submission with suspicious view dynamics is flagged and goes on hold until it is reviewed: a pause, not a verdict, so suspicious growth does not eat the budget meant for honest clips.
 - **A guarantor, not a smart contract.** DareBay is an intermediary and guarantor holding real money, and in a wallet-backed contest the budget is locked on the platform before the start. It earns trust for reasons you can check, not because a blockchain is involved.
 
-## Check a real task rather than a screenshot of a promise
+## Check a real campaign rather than a screenshot of a promise
 
-Open the task at the platform address yourself, rather than through an unknown “manager.” Find its payment and funding terms and compare them with the message you received. A promise of fixed income for registering differs from a card paying views on submitted work.
+Open the campaign at the platform address yourself, rather than through an unknown “manager.” Find its payment and funding terms and compare them with the message you received. A promise of fixed income for registering differs from a card paying views on submitted work.
 
 Check an unlock-payment request through the product form and support. Keep the link and message, but do not share a password, login code or wallet key. DareBay in an avatar does not establish the sender's authority.
 

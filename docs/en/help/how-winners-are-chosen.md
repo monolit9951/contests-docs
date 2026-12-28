@@ -35,7 +35,7 @@ winner themselves, by the **selection deadline** they fixed at creation.
 - **Good for:** subjective quality (design, copy, craft), curated
   contests.
 - **Feels like:** classic judging.
-- **What the participant does:** follows the task to the letter and shows
+- **What the participant does:** follows the brief to the letter and shows
   real quality.
 - **On trust:** contests decided by the organizer lean heavily on their
   **rating**. Low-rated organizers who judge their own contests draw few

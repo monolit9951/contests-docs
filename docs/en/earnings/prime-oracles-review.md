@@ -9,10 +9,10 @@ sources: visible
 hero:
   updated: "2026-12-25"
   kicker: "Platform review · checked December 25, 2026"
-  lede: "Prime Oracles is a small task board that pays for views in crypto. Its rules and its operator are public, and joining is free. But we found no independent proof of a payout in November or December, and some of its video reviews were paid for by the platform. We didn't withdraw any money ourselves."
+  lede: "Prime Oracles is a small campaign board that pays for views in crypto. Its rules and its operator are public, and joining is free. But we found no independent proof of a payout in November or December, and some of its video reviews were paid for by the platform. We didn't withdraw any money ourselves."
   secondary: "Comparison table"
   takeaways:
-    - "<b>Few tasks in English.</b> 8 rewards were open on December 25, at $0.20 to $3 per 1,000 views. The Russian board had 32."
+    - "<b>Few campaigns in English.</b> 8 rewards were open on December 25, at $0.20 to $3 per 1,000 views. The Russian board had 32."
     - "<b>You pay 10% when you withdraw,</b> plus the network fee. The minimum is $5 to $12, depending on the network."
     - "<b>Its two documents disagree about the EU, the UK and the US.</b> One lets residents earn, the other says they aren't served. Ask support before you edit."
     - "<b>Read reviews carefully.</b> The platform pays $8 per 1,000 views for Russian videos about itself."
@@ -23,10 +23,10 @@ compare:
   title: "Payout minimum, fee, methods and who holds the budget"
 method:
   - "On December 25, 2026 we read the rewards board in English and Russian, the reward cards, the user agreement dated December 11 and the AML policy dated December 10, without an account."
-  - "We searched for reviews and checked who paid for them. We didn't complete a task or withdraw money. DareBay's figures come from its own public pages."
+  - "We searched for reviews and checked who paid for them. We didn't complete a campaign or withdraw money. DareBay's figures come from its own public pages."
 cta:
   title: "Read the rules before the first clip"
-  lede: "DareBay has no country list: only people on sanctions lists are barred. A task payout has no fee, the only fee is 10% when you withdraw, and withdrawals start at 10 USDT. The rate, the minimum views and any cap are on every task card."
+  lede: "DareBay has no country list: only people on sanctions lists are barred. A campaign payout has no fee, the only fee is 10% when you withdraw, and withdrawals start at 10 USDT. The rate, the minimum views and any cap are on every campaign card."
 ---
 
 ## What Prime Oracles pays now
@@ -44,9 +44,9 @@ These were all the open rewards on the English board on December 25, 2026. <!-- 
 | JGGL, clips from official content | $1 | $150 | 1,000 views |
 | Cash Worms, streamer reaction clips | $0.20 | $100 | 5,000 views |
 
-Budgets are small, from $200 to $5,000, so check what's left before you start. If you speak Russian, switch the language: the Russian board had 32 open tasks at $0.05 to $8.
+Budgets are small, from $200 to $5,000, so check what's left before you start. If you speak Russian, switch the language: the Russian board had 32 open campaigns at $0.05 to $8.
 
-**Example.** A stream clip with 40,000 views in the $2.50 task earns $100. After the 10% withdrawal fee you have $90, minus the network fee. With 100,000 views you'd stop at the $150 cap.
+**Example.** A stream clip with 40,000 views in the $2.50 campaign earns $100. After the 10% withdrawal fee you have $90, minus the network fee. With 100,000 views you'd stop at the $150 cap.
 
 ## How submitting works
 
@@ -79,11 +79,11 @@ You need an email, a name or nickname and a password to sign up. Identity checks
 
 Here's what speaks for it and against it.
 
-**For:** the operator is named in the documents, a sole trader registered in Georgia. The fee, the payout rules and every task's budget are public. Joining costs nothing.
+**For:** the operator is named in the documents, a sole trader registered in Georgia. The fee, the payout rules and every campaign's budget are public. Joining costs nothing.
 
 **Against:** we found no independent proof that someone was paid in November or December 2026. The counter on the site showed $63,125 paid out in total, but you can't see who got it. <!-- source: https://www.primeoracles.com/rewards 2026-12-25 -->
 
-**Reviews.** On the Russian board there's a task that pays $8 per 1,000 views, up to $300, for a video about Prime Oracles. It even suggests the topic "honest report with numbers". Two YouTube reviews from November and December say they were paid. Another creator showed a zero balance, because the video stopped at 1,300 views. <!-- source: https://www.primeoracles.com/rewards/cc261b16-2f50-4d5b-9de3-6da7b2736c5b 2026-12-25 -->
+**Reviews.** On the Russian board there's a campaign that pays $8 per 1,000 views, up to $300, for a video about Prime Oracles. It even suggests the topic "honest report with numbers". Two YouTube reviews from November and December say they were paid. Another creator showed a zero balance, because the video stopped at 1,300 views. <!-- source: https://www.primeoracles.com/rewards/cc261b16-2f50-4d5b-9de3-6da7b2736c5b 2026-12-25 -->
 
 So start small: one video, one withdrawal, and only then the next ten.
 
@@ -91,7 +91,7 @@ So start small: one video, one withdrawal, and only then the next ten.
 
 Take Prime Oracles if you want a wallet that isn't on TON, a minimum below 10 USDT, or a dollar route through Garna.
 
-Take DareBay if you live in the EU, the UK, the US or Ukraine and don't want to guess whether you're allowed. The current task pays $0.75 per 1,000 views for [texting videos](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok), up to $500 per video. That's less per view than most tasks above, but the cap is higher. The full terms open after a free sign-up. DareBay publishes this review. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-29 -->
+Take DareBay if you live in the EU, the UK, the US or Ukraine and don't want to guess whether you're allowed. The current campaign pays $0.75 per 1,000 views for [texting videos](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok), up to $500 per video. That's less per view than most campaigns above, but the cap is higher. The full terms open after a free sign-up. DareBay publishes this review. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-29 -->
 
 For more choice, look at the [comparison of clipping platforms](/en/earnings/best-clipping-platforms). Content Rewards alone had 766 campaigns that day.
 

@@ -10,17 +10,17 @@ hero:
   lede: "Gameplay clips reach players where a trailer no longer does: short-video feeds, cut by clippers on their own accounts, paid for only on counted views. Here are the five formats that sell a game, the folder of material clippers need from you, what a launch, an update and a season cost under pay-per-view, and the bans worth writing into the brief up front."
   takeaways:
     - "<b>Five formats sell a game, so name them in the brief:</b> the gameplay moment, the fail or the clutch, the how-to-beat-it guide, the streamer reaction and the before-and-after of an update."
-    - "<b>Nobody buys your game to enter a task, you hand it over:</b> the build or keys, gameplay captures, partner streams and spoiler rules live in one folder linked from the brief."
-    - "<b>Specify the build, embargo and permitted scenes.</b> Check the task terms before publishing and submitting the clip."
-    - "<b>Launch, update and season are three separate tasks,</b> not one big one: different formats, pools and deadlines, and views you can compare directly."
+    - "<b>Nobody buys your game to enter a campaign, you hand it over:</b> the build or keys, gameplay captures, partner streams and spoiler rules live in one folder linked from the brief."
+    - "<b>Specify the build, embargo and permitted scenes.</b> Check the campaign terms before publishing and submitting the clip."
+    - "<b>Launch, update and season are three separate campaigns,</b> not one big one: different formats, pools and deadlines, and views you can compare directly."
 cta:
-  title: "Launch the first task for your game"
+  title: "Launch the first campaign for your game"
   lede: "The formats, materials and bans on this page drop straight into the brief fields. You set the rate, the threshold, the cap and the budget when you create the contest, a wallet-backed budget goes out only on counted views, and anything unspent comes back to you."
 ---
 
 ## Which clips sell a game
 
-Trailers announce a game; moments sell it. Five formats work consistently on game tasks; name them in the brief so nobody invents a sixth.
+Trailers announce a game; moments sell it. Five formats work consistently on game campaigns; name them in the brief so nobody invents a sixth.
 
 - **The gameplay moment.** One 15-to-30-second episode: a boss, a race, a rare drop, action from the first frame.
 - **The fail or the clutch.** A wipe on the last second or a win with one hit point left: the most reposted format, because viewers see themselves in it.
@@ -28,11 +28,11 @@ Trailers announce a game; moments sell it. Five formats work consistently on gam
 - **The streamer reaction.** A slice of a stream with a real reaction; needs partner streams and the right to cut them.
 - **Before and after an update.** Old version against new: graphics, balance, content. The format for patches and seasons.
 
-One format per task is easier to moderate than five; for all of them, run several tasks and compare the views.
+One format per campaign is easier to moderate than five; for all of them, run several campaigns and compare the views.
 
 ## Materials for clippers
 
-A clipper will not buy the game for a task: everything a clip needs sits in one folder linked from the brief and opens without an access request.
+A clipper will not buy the game for a campaign: everything a clip needs sits in one folder linked from the brief and opens without an access request.
 
 1. **A build or access.** Keys for PC and consoles, the store link for a mobile game, a test account with content unlocked; limit keys per creator.
 2. **Gameplay captures.** Ten to twenty minutes of clean 1080p footage without overlays or watermarks.
@@ -46,7 +46,7 @@ All five map onto the Materials, Must-be-in-the-clip and Not-allowed fields of t
 
 The primary mode for a game is pay per view: you set a rate per 1,000 views, a threshold and a cap per clip, and fund the budget. The clipper publishes on their own TikTok, Reels or Shorts account and sends the link; the platform reads views from the site's public counter, reconciles several times a day and drops inflated views.
 
-You set the rate per 1,000 views on the task card. The threshold defaults to 1,000 views and above that the figure is yours to set; a clip below it earns nothing, a clip above it is paid for its whole counter. The cap per clip is yours too, set for the task, so no single viral clip takes the whole pool. A hypothetical example:
+You set the rate per 1,000 views on the campaign card. The threshold defaults to 1,000 views and above that the figure is yours to set; a clip below it earns nothing, a clip above it is paid for its whole counter. The cap per clip is yours too, set for the campaign, so no single viral clip takes the whole pool. A hypothetical example:
 
 > 20,000 / 1,000 × $1.00 = **$20.00**
 
@@ -60,13 +60,13 @@ The scenarios use the formula at $1 per 1,000 views and a $100 cap per clip in t
 |---|---:|---:|---:|---|
 | Launch | $800 | 800,000 | 8 | moments and fails, deadline two weeks after release |
 | Update | $300 | 300,000 | 3 | before-and-after of one patch, one-week deadline |
-| Season | $500 a month | 500,000 a month | 5 | a new task every season, how-to guides and partner streams |
+| Season | $500 a month | 500,000 a month | 5 | a new campaign every season, how-to guides and partner streams |
 
 **Launch.** The largest pool and two formats at once; hand out materials before release under a publication-date embargo, so clips land in the first week.
 
 **Update.** A small pool and one format; keep the cap at the low end, or three clips take the whole pool.
 
-**Season.** A series of tasks instead of one big one; creators who earned last season come back first.
+**Season.** A series of campaigns instead of one big one; creators who earned last season come back first.
 
 Creating a contest is free, the contest fee is 0% and topping up the budget is 0%: the whole pool goes to creators. Put your budget and rate into the calculator:
 
@@ -85,7 +85,7 @@ A ban missing from the brief cannot be applied afterwards, so the ban list for a
 - **False promises.** "Free gems", "paid for watching", giveaways you are not running.
 - **Other people's clips.** A re-upload under your hashtag is rejected without pay.
 
-A submission enters the task only through the creator's link and a moderator's check; a clip that breaks a ban is rejected in the selection window and is not paid.
+A submission enters the campaign only through the creator's link and a moderator's check; a clip that breaks a ban is rejected in the selection window and is not paid.
 
 ## How to read the results
 
@@ -97,11 +97,11 @@ A campaign has three sources of data, and none replaces the others.
 
 **The store side.** Installs and purchases are not counted by the platform: watch organic installs by day in the store console, clicks on tagged links and promo code activations; on a CPA offer, conversions per creator arrive by postback.
 
-You do not have to hunt for clippers: the task goes into the feed, where creators worldwide see it. More ways to bring them in: [how to find clippers](/en/for-brands/how-to-find-clippers); the setup order: [how to set up a contest](/en/for-brands/set-up-a-clipping-contest); the terms for studios: the [business page](/en/for-business).
+You do not have to hunt for clippers: the campaign goes into the feed, where creators worldwide see it. More ways to bring them in: [how to find clippers](/en/for-brands/how-to-find-clippers); the setup order: [how to set up a contest](/en/for-brands/set-up-a-clipping-contest); the terms for studios: the [business page](/en/for-business).
 
 ## Tie the clip to a game build
 
-State the build number, platform and embargo date in the task. For a before-and-after patch comparison, provide both recordings and label the versions: mixed builds can show a bug already fixed in the release.
+State the build number, platform and embargo date in the campaign. For a before-and-after patch comparison, provide both recordings and label the versions: mixed builds can show a bug already fixed in the release.
 
 List permitted scenes and hidden story details. If creators need a key, define how to obtain it; a key does not replace agreed payment. Separate gameplay views, store-page visits and installs in the results where you can measure them.
 
@@ -121,4 +121,4 @@ No. The platform counts views from the site's public counter and pays by the for
 
 ### How many keys should clippers get?
 
-One per creator for the main platform, plus a reserve for consoles if needed. Hand keys out on request through the task, not as an open list: an open list is gone within an hour without a single clip.
+One per creator for the main platform, plus a reserve for consoles if needed. Hand keys out on request through the campaign, not as an open list: an open list is gone within an hour without a single clip.

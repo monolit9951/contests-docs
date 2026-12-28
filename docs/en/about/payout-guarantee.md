@@ -8,7 +8,7 @@ seo: true
 
 # The DareBay payout guarantee
 
-You take a task and you want one answer: is the money for it actually there? In a wallet-backed contest it is, and this page shows exactly what stands behind that yes.
+You take a campaign and you want one answer: is the money for it actually there? In a wallet-backed contest it is, and this page shows exactly what stands behind that yes.
 
 DareBay is an intermediary and guarantor. It holds the budget of every wallet-backed contest, records the arithmetic and keeps the obligation, and the card tells you before you start which kind of contest you are in.
 
@@ -24,11 +24,11 @@ DareBay is an intermediary and guarantor. It holds the budget of every wallet-ba
 
 **Suspicious views are held back.** Moderation and basic checks sit on top of the count, and a clip with suspicious dynamics goes on hold pending review, so suspicious growth does not eat into the budget meant for honest clips.
 
-**Your earnings reach your balance automatically.** What each clip earned is credited in full when a wallet-backed task ends, or earlier with Claim now where the task shows it. Request a withdrawal from 10 USDT and the platform does the rest: 10% (default) comes off inside the request, and you see the amount to receive before you confirm.
+**Your earnings reach your balance automatically.** What each clip earned is credited in full when a wallet-backed campaign ends, or earlier with Claim now where the campaign shows it. Request a withdrawal from 10 USDT and the platform does the rest: 10% (default) comes off inside the request, and you see the amount to receive before you confirm.
 
 ## Wallet-backed and direct-charge contests
 
-The funding mode changes what the platform can promise, so it is stated on the contest before anyone takes the task.
+The funding mode changes what the platform can promise, so it is stated on the contest before anyone takes the campaign.
 
 | | Wallet-backed contest | Contest without a locked pool |
 |---|---|---|

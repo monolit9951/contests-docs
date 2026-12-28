@@ -12,7 +12,7 @@ An identity, funding and a fee are separate facts. [Who writes the guides](/en/a
 
 [DareBay at a glance](/en/about/darebay-at-a-glance) separates platform rules from earnings examples. An article's update date records an editorial change; a source date records when a specific price or observation was checked. Editing a page in October does not turn a September experiment into a new measurement. To report an error, include the page and the exact disputed claim so its source can be checked.
 
-DareBay is a marketplace where brands and ordinary people post content tasks, and creators
+DareBay is a marketplace where brands and ordinary people post content campaigns, and creators
 make their own videos and get paid for them. What counts is the reach the video actually
 collected: views, not followers, a portfolio or account age.
 
@@ -29,20 +29,20 @@ and nobody to ask. This one has a name, and someone who answers.
 
 ## What holds the money in place
 
-The reward is funded by whoever posts the task. In a wallet-backed contest the budget is charged
-and locked against that contest before anyone picks the task up, and the buyer cannot pull it back
+The reward is funded by whoever posts the campaign. In a wallet-backed contest the budget is charged
+and locked against that contest before anyone picks the campaign up, and the buyer cannot pull it back
 or spend it elsewhere. The calculation is automatic, and the result is recorded as a credit or
 payout obligation with a status you can follow. Earnings reach your balance automatically when a
-wallet-backed task ends, or earlier with Claim now where the task shows it.
+wallet-backed campaign ends, or earlier with Claim now where the campaign shows it.
 
 Nobody types the view count in by hand. The platform's independent counter reads the published
 view counter on the site the video was posted on, so the buyer and the creator look at the same
 figure and neither can nudge it. The contest sets the site: view statistics are collected today
-for TikTok, YouTube, Instagram and the other sites named in the task.
+for TikTok, YouTube, Instagram and the other sites named in the campaign.
 
-The rate per 1000 views, the view threshold and the cap per submission are stated in the task
+The rate per 1000 views, the view threshold and the cap per submission are stated in the campaign
 itself, before a creator takes it on. There is no single platform-wide rate: it is set by whoever
-posts the task.
+posts the campaign.
 
 Taking part is free for creators: there is no entry fee, deposit or access charge.
 Request a withdrawal from 10 USDT. The default fee is 10%, deducted within the
@@ -58,7 +58,7 @@ state it in the text. When a claim changes, we check its source and date it; his
 
 We publish our own figures, never other people's results passed off as ours. What a creator
 earns is set by the views their video gets: the views it pulls are the money it pays, at the
-rate printed on the task before anyone starts.
+rate printed on the campaign before anyone starts.
 
 ## How to report an error
 

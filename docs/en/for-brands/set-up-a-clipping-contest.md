@@ -16,7 +16,7 @@ Every figure on this page comes from the platform's own data (snapshot: 2026-08-
 
 ### 1. Set the rate per 1000 views
 
-The rate defines what you pay for every thousand counted views of a clipper submission. You state it when creating the contest, and it does not change after launch - creators work on the terms they saw. The higher the rate, the more readily creators take the task and the faster the budget burns. For more on how the calculation works, see [how pay-per-view works](/en/earnings/how-pay-per-view-works).
+The rate defines what you pay for every thousand counted views of a clipper submission. You state it when creating the contest, and it does not change after launch - creators work on the terms they saw. The higher the rate, the more readily creators take the campaign and the faster the budget burns. For more on how the calculation works, see [how pay-per-view works](/en/earnings/how-pay-per-view-works).
 
 ### 2. Set the minimum view threshold
 
@@ -30,11 +30,11 @@ The cap limits the most any single submission can be paid. You set it yourself, 
 
 ### 4. Fund the budget
 
-The full budget is charged when the contest is created, and DareBay holds it as intermediary and guarantor: the money is tied to that one contest, it cannot be taken back before the end, and the clippers can see the payout is covered. That visibility is the reason funded tasks get picked up faster than a promise to pay later.
+The full budget is charged when the contest is created, and DareBay holds it as intermediary and guarantor: the money is tied to that one contest, it cannot be taken back before the end, and the clippers can see the payout is covered. That visibility is the reason funded campaigns get picked up faster than a promise to pay later.
 
 ### 5. Clippers publish and send links
 
-Once the contest is live, creators take the task, produce the video and publish it on the site your terms name - statistics are collected today for TikTok, YouTube, Instagram and the other sites named in the task - then send DareBay the link. **A submission enters the contest when that link arrives**, so the calculation covers exactly the videos creators sent in for your task. Ask for a tag only if you actually want one in the description; it is separately required from anyone submitting anonymously.
+Once the contest is live, creators take the campaign, produce the video and publish it on the site your terms name - statistics are collected today for TikTok, YouTube, Instagram and the other sites named in the campaign - then send DareBay the link. **A submission enters the contest when that link arrives**, so the calculation covers exactly the videos creators sent in for your campaign. Ask for a tag only if you actually want one in the description; it is separately required from anyone submitting anonymously.
 
 ### 6. The counter is read
 
@@ -54,7 +54,7 @@ Whatever the clippers did not earn returns to your organizer balance.
 |-----------|--------------------------------|---------------|
 | Rate per 1000 views | set by the organizer | What you pay for every thousand counted views |
 | View threshold | set by the organizer (system default is 1000) | The minimum views for a submission to take part in the split |
-| Cap per submission |Stated on the particular task card| The maximum payout for a single submission |
+| Cap per submission |Stated on the particular campaign card| The maximum payout for a single submission |
 | Publishing site | set by the organizer | TikTok, YouTube, Instagram or another site named in the contest. For Instagram it has to be a video with a view count |
 
 You set the rate, the threshold and the cap yourself when creating the contest. The exact set of fields is shown on the contest creation screen. One system-level limit exists as a typo guard rather than a market signal: the validator refuses a contest with a rate above $100 per 1000 views.
@@ -81,19 +81,19 @@ The cap protects the budget from a situation where one video takes everything. I
 
 ### Which sites can clippers publish on?
 
-TikTok, YouTube, Instagram and the other sites named in the task: statistics are collected for them today. Your contest terms name the one you want. For Instagram it has to be a video with a view count, because a photo post produces no such metric and there would be nothing to read.
+TikTok, YouTube, Instagram and the other sites named in the campaign: statistics are collected for them today. Your contest terms name the one you want. For Instagram it has to be a video with a view count, because a photo post produces no such metric and there would be nothing to read.
 
 ### Does a clipper need a minimum audience?
 
-No. Entry is free, with no deposits and no follower requirements. To be paid, a creator has to meet the terms of the task and clear the view threshold, and that is the whole test. It is why usable work also comes from creators with no following: you are buying the reach of one video, not the size of a channel.
+No. Entry is free, with no deposits and no follower requirements. To be paid, a creator has to meet the terms of the campaign and clear the view threshold, and that is the whole test. It is why usable work also comes from creators with no following: you are buying the reach of one video, not the size of a channel.
 
-### Should I attach source material to the task?
+### Should I attach source material to the campaign?
 
 You can, and it is worth considering. Without material, clippers source their own footage; attaching yours narrows what comes back to what you actually wanted, at the cost of writing a tighter brief.
 
 ### How do clippers find out about the contest?
 
-The contest goes straight into the public catalogue on [DareBay](https://darebay.com), where creators look for tasks in their own topic and format. You do not have to find anyone or message them one by one.
+The contest goes straight into the public catalogue on [DareBay](https://darebay.com), where creators look for campaigns in their own topic and format. You do not have to find anyone or message them one by one.
 
 ## Where to next
 

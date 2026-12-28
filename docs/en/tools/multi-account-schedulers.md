@@ -18,10 +18,10 @@ hero:
     - "<b>Native schedulers are free.</b> TikTok Studio on the web and Instagram both schedule up to 30 days ahead."
     - "<b>TikTok has bulk upload.</b> Creators with over 1,000 followers can upload up to 30 videos at once."
     - "<b>The billing unit sets the price.</b> Brands, social sets and single accounts price ten accounts very differently."
-    - "<b>You post, DareBay counts the views.</b> Scheduled clips reach a task by link or from connected accounts."
+    - "<b>You post, DareBay counts the views.</b> Scheduled clips reach a campaign by link or from connected accounts."
 cta:
   title: "Clips on a schedule? Get paid for their views"
-  lede: "DareBay tasks pay per counted view on TikTok, Reels, Shorts and Facebook Reels. Connect up to 20 accounts to one offer task and new clips are pulled in for you, each with its own views and payout. Withdraw to your wallet from 10 USDT."
+  lede: "DareBay campaigns pay per counted view on TikTok, Reels, Shorts and Facebook Reels. Connect up to 20 accounts to one offer campaign and new clips are pulled in for you, each with its own views and payout. Withdraw to your wallet from 10 USDT."
 ---
 
 To schedule clips for several TikTok, Reels and Shorts accounts, start with the free schedulers built into each app, then add a multi-account tool such as Later, Metricool, Publer, Repurpose.io or SocialPilot once switching between accounts starts eating your day. A multi-account scheduler is a service that holds posts for many profiles in one calendar and publishes each at its set time, so you upload once instead of logging in and out of every account.
@@ -32,7 +32,7 @@ DareBay, a platform that pays clippers per counted view, put this comparison tog
 
 Run one post through each network before filling a month's calendar. Record the selected account, time zone, scheduled time, actual publication time and final public link. Open that link while signed out to check visibility, then inspect the crop, captions, audio and required tags in the published version.
 
-Keep “queued”, “published” and “submitted to the task” as separate statuses. A scheduler's green check is not a paid view or task acceptance. On YouTube the video is private until its scheduled time<!-- source: https://support.google.com/youtube/answer/1270709?hl=en 2026-10-12 -->; if a deadline matters, leave time to inspect and submit the live post. When publication fails, inspect the account authorization and error before resending, so a retry does not create duplicate posts. The [submission guide](/en/help/submit-your-work) covers the next step after publication.
+Keep “queued”, “published” and “submitted to the campaign” as separate statuses. A scheduler's green check is not a paid view or campaign acceptance. On YouTube the video is private until its scheduled time<!-- source: https://support.google.com/youtube/answer/1270709?hl=en 2026-10-12 -->; if a deadline matters, leave time to inspect and submit the live post. When publication fails, inspect the account authorization and error before resending, so a retry does not create duplicate posts. The [submission guide](/en/help/submit-your-work) covers the next step after publication.
 
 ## What the built-in schedulers allow
 
@@ -81,16 +81,16 @@ A scheduler saves time; it can't tell a good calendar from spam.
 - **Ten clips in one minute.** A burst of posts looks like bot activity. A working pace is one or two clips a day per account, at the hours its viewers are online; the other reasons reach drops are in the [account warm-up and shadowban guide](/en/earnings/account-warm-up-and-shadowban).
 - **A clip that went out private.** A scheduled YouTube video stays private until its time<!-- source: https://support.google.com/youtube/answer/1270709?hl=en 2026-09-29 -->, and TikTok keeps posts from unaudited apps private<!-- source: https://developers.tiktok.com/doc/content-posting-api-get-started 2026-09-29 -->. Check the clip is public before you count it as posted.
 
-## How a scheduled clip gets into a DareBay task
+## How a scheduled clip gets into a DareBay campaign
 
-Posting always stays with the account owner: under section 8.2 of the [DareBay terms](/en/legal/terms), DareBay doesn't post on your behalf. Whether a clip went out by hand or through a scheduler, it reaches a task in one of two ways.
+Posting always stays with the account owner: under section 8.2 of the [DareBay terms](/en/legal/terms), DareBay doesn't post on your behalf. Whether a clip went out by hand or through a scheduler, it reaches a campaign in one of two ways.
 
-1. **By link.** Once the clip is live, open the task card and send the link to the published video. If the task asks for a hashtag, put it in the caption when you schedule. The steps are in [how to submit your work](/en/help/submit-your-work).
-2. **From connected accounts.** Offer tasks let you connect up to 20 accounts to one task across TikTok, Instagram, YouTube and Facebook. New clips are pulled in for you, and every clip on every account is its own entry, with its own views and its own payout.
+1. **By link.** Once the clip is live, open the campaign card and send the link to the published video. If the campaign asks for a hashtag, put it in the caption when you schedule. The steps are in [how to submit your work](/en/help/submit-your-work).
+2. **From connected accounts.** Offer campaigns let you connect up to 20 accounts to one campaign across TikTok, Instagram, YouTube and Facebook. New clips are pulled in for you, and every clip on every account is its own entry, with its own views and its own payout.
 
-Tasks pay for real views only; botted views are not paid. Where enabled in an offer task, DareBay provides ready clips and tools for account versions, so the scheduler only has to spread them across the week.
+Campaigns pay for real views only; botted views are not paid. Where enabled in an offer campaign, DareBay provides ready clips and tools for account versions, so the scheduler only has to spread them across the week.
 
-Running ten or more accounts and want them working as a [content farm](/en/content-farm/)? [Message Ruslan on Telegram](https://t.me/ruslanbwork) with your platforms, account count and how you post today, and we'll help you set it up. Sign-up is free with email, Google, Discord or Telegram, and new tasks and answers are posted in the [DareBay Discord](https://discord.gg/unCNzuhcHP).
+Running ten or more accounts and want them working as a [content farm](/en/content-farm/)? [Message Ruslan on Telegram](https://t.me/ruslanbwork) with your platforms, account count and how you post today, and we'll help you set it up. Sign-up is free with email, Google, Discord or Telegram, and new campaigns and answers are posted in the [DareBay Discord](https://discord.gg/unCNzuhcHP).
 
 ## Frequently asked questions
 
@@ -114,6 +114,6 @@ On September 29, 2026, Metricool's Starter plan with 10 brands cost $36 a month 
 
 TikTok keeps everything an unaudited app posts private until the app passes TikTok's audit<!-- source: https://developers.tiktok.com/doc/content-posting-api-get-started 2026-09-29 -->. Ask the scheduler whether its TikTok integration is audited.
 
-### Does a scheduled clip count in a DareBay task?
+### Does a scheduled clip count in a DareBay campaign?
 
 Yes. DareBay, which publishes this page, counts the views on the published clip, however it was posted. Send the link once the clip is live, since a scheduled YouTube video stays private until its set time<!-- source: https://support.google.com/youtube/answer/1270709?hl=en 2026-09-29 -->.

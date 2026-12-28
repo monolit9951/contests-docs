@@ -31,7 +31,7 @@ method:
   - "Statements about the law come from each regulator's own publication, read on 18 September 2026, with the number and the date it carries. For Tunisia, Jordan and Lebanon we could not open an official text, so this page quotes none."
   - "\"Not listed\" means the platform's public page doesn't name the country. Nothing here is legal or tax advice."
 cta:
-  title: "If your country allows USDT, take a DareBay task"
+  title: "If your country allows USDT, take a DareBay campaign"
   lede: "Three campaigns are open with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video, with no application. The full terms open after a free sign-up. DareBay pays in USDT on the TON network, so it fits wherever receiving USDT sits within your local law."
 ---
 
@@ -164,7 +164,7 @@ DareBay keeps no country list, and only people on sanctions lists are barred. <!
 
 You can take the money once a video is approved, without waiting for the campaign to end; that video then stops earning. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 --> Entering is free and the contest fee is 0%; the only charge is 10% (default) on a withdrawal, deducted inside a request of at least 10 USDT, and you see the amount to receive before you confirm. The steps are on [how DareBay withdrawals work](/en/help/darebay-withdrawals).
 
-The money leaves in USDT on the TON network. You can also receive it in Telegram Stars, which you can spend only inside Telegram. In Egypt, Algeria and Iraq, read the crypto rules above first. A task can also name a card or a bank transfer as its reward, if its organizer sets one. The interface is in English, Russian, Ukrainian, Polish and Spanish.
+The money leaves in USDT on the TON network. You can also receive it in Telegram Stars, which you can spend only inside Telegram. In Egypt, Algeria and Iraq, read the crypto rules above first. A campaign can also name a card or a bank transfer as its reward, if its organizer sets one. The interface is in English, Russian, Ukrainian, Polish and Spanish.
 
 For rates, see [how much clipping pays](/en/earnings/how-much-clipping-pays). For the whole field, see [the best clipping platforms](/en/earnings/best-clipping-platforms).
 

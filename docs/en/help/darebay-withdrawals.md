@@ -14,7 +14,7 @@ Entering a contest is free. The current fee to create or top up a contest is 0%;
 
 ## How to request a withdrawal
 
-1. **Collect your earnings.** Your earnings reach your balance automatically when a wallet-backed task ends, or earlier with Claim now where the task shows it; a claimed clip then stops earning.
+1. **Collect your earnings.** Your earnings reach your balance automatically when a wallet-backed campaign ends, or earlier with Claim now where the campaign shows it; a claimed clip then stops earning.
 2. **Open the withdrawal form.** Enter an amount of at least 10 USDT and choose an available method.
 3. **Review the calculation.** Before confirmation, the form shows the requested amount, the 10% (default) fee and the amount to receive.
 4. **Submit the request.** The platform does the rest: it checks the details and sends the transfer, and you follow the status in DareBay.
@@ -29,7 +29,7 @@ Always rely on the methods shown in your request form. Never send money to an ex
 
 ## How long it takes
 
-The first part runs by itself: earnings reach your balance automatically once a wallet-backed task ends, or sooner with Claim now where the task shows it. After that a withdrawal is one request from 10 USDT: the platform checks the details and sends the transfer, and the request status shows each step.
+The first part runs by itself: earnings reach your balance automatically once a wallet-backed campaign ends, or sooner with Claim now where the campaign shows it. After that a withdrawal is one request from 10 USDT: the platform checks the details and sends the transfer, and the request status shows each step.
 
 If you have a question about a request, check the payout details you entered and write to support@darebay.com with the request identifier. Do not create duplicate requests or transfer the fee separately.
 

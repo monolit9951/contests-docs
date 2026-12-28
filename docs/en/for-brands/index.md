@@ -24,6 +24,6 @@ Name the audience and product, attach footage you can authorize, and list requir
 
 A wallet-backed contest locks its budget against the contest on DareBay and returns unspent funds to your balance. In manual mode the organizer pays creators directly and DareBay does not hold that prize budget. Agree the mode before launch so creators know who sends payment.
 
-The platform collects published view counts and applies the task's terms to eligible submissions that pass checks. A creator's screenshot does not replace collected statistics; a public view count does not establish sales either. Assess accepted clips, eligible views, spend and your target action separately. [Setting up a contest](/en/for-brands/set-up-a-clipping-contest) covers launch and permitted changes.
+The platform collects published view counts and applies the campaign's terms to eligible submissions that pass checks. A creator's screenshot does not replace collected statistics; a public view count does not establish sales either. Assess accepted clips, eligible views, spend and your target action separately. [Setting up a contest](/en/for-brands/set-up-a-clipping-contest) covers launch and permitted changes.
 
 The [business page](/en/for-business) describes collaboration options, while [fee help](/en/help/what-commission) lists money operations. Use the pilot's actual rejection reasons and results to improve the next brief before increasing the budget.

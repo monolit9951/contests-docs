@@ -31,8 +31,8 @@ crept upwards, and because the community (or whoever put up the prize) said:
 ## What DareBay is
 
 DareBay is a platform where people and brands launch all sorts of activities:
-challenges, battles, contests and creative tasks. Someone (a creator, a brand
-or simply a person with a budget) thinks up a task and puts up a reward.
+challenges, battles, contests and creative campaigns. Someone (a creator, a brand
+or simply a person with a budget) thinks up a campaign and puts up a reward.
 Participants make their own version of the content: text, image, video.
 Viewers watch, comment, vote. The winners get the reward. That is the whole
 cycle.
@@ -49,7 +49,7 @@ and the same product. Come in whichever way suits you, the cycle is the same.
 
 - **Proof beats metrics.** Likes are cheap. Finished work is not.
   Every contest ends with something you can point at.
-- **Bold creators deserve serious rewards.** You set the task and the price.
+- **Bold creators deserve serious rewards.** You set the campaign and the price.
   A contest can define money (by card, bank transfer or wallet), an item,
   Telegram Stars or a gift. The method is fixed in the contest before the start,
   and the product shows the reward's status.
@@ -128,6 +128,6 @@ When it changes, we will say exactly what changed.*
 
 ## Check a principle against an actual contest
 
-Compare one task's published requirement, submitted result and reward record. For pay per view, check the counter and calculation parameters; for organizer selection, check the announced criteria. The word “fair” does not replace that comparison.
+Compare one campaign's published requirement, submitted result and reward record. For pay per view, check the counter and calculation parameters; for organizer selection, check the announced criteria. The word “fair” does not replace that comparison.
 
 Start a money question with funding: was a wallet-backed pool deposited, or does the organizer pay directly? Assess the obligation within that mode rather than relying on a promise about another kind of contest.

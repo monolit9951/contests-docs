@@ -39,7 +39,7 @@ method:
   - "Public pages can't show who operates Wondeed, what its live campaign pays, or whether a payout arrives. The per-1,000 figures are our arithmetic on Wondeed's own examples."
 cta:
   title: "Rate, view threshold and cap on the card before you post"
-  lede: "A DareBay task card shows three numbers before you edit: the rate per 1,000 counted views, the view threshold and the cap per clip, each set by that task. On December 28, 2026 three campaigns were open at $0.75 to $1 per 1,000 views, up to $500 per video. The full terms open after a free sign-up. A new account can take a task: there is no application, no follower minimum and no country list. Task earnings carry a 0% fee; 10% by default is taken inside a withdrawal request, which starts at 10 USDT and is checked by the team before it is sent as USDT on the TON network or as Telegram Stars."
+  lede: "A DareBay campaign card shows three numbers before you edit: the rate per 1,000 counted views, the view threshold and the cap per clip, each set by that campaign. On December 28, 2026 three campaigns were open at $0.75 to $1 per 1,000 views, up to $500 per video. The full terms open after a free sign-up. A new account can take a campaign: there is no application, no follower minimum and no country list. Campaign earnings carry a 0% fee; 10% by default is taken inside a withdrawal request, which starts at 10 USDT and is checked by the team before it is sent as USDT on the TON network or as Telegram Stars."
 ---
 
 ## What Wondeed offers you
@@ -105,11 +105,11 @@ So start with one campaign. Take a screenshot of its rate, its minimum and its l
 Wondeed is the stronger pick in two cases:
 
 - **You want UPI or PayPal.** DareBay pays in USDT on the TON network or in Telegram Stars.
-- **You want to keep the full rate.** Wondeed takes nothing. DareBay takes 0% of task earnings and deducts 10% by default when you withdraw.
+- **You want to keep the full rate.** Wondeed takes nothing. DareBay takes 0% of campaign earnings and deducts 10% by default when you withdraw.
 
 The weak point is work: 1 live campaign, with a rate you see only after signing up.
 
-On DareBay the rate per 1,000 counted views, the view threshold and the cap per clip are set by each task and printed on its card. On December 28, 2026 three campaigns were open at $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> There is no application and no follower minimum, and DareBay keeps no country list: creators join worldwide under its Terms. A wallet-backed task locks its budget on the platform before it starts, and a manual-payout task, where the organizer pays directly, is labelled on the card. A withdrawal request starts at 10 USDT, and the team checks it before sending.
+On DareBay the rate per 1,000 counted views, the view threshold and the cap per clip are set by each campaign and printed on its card. On December 28, 2026 three campaigns were open at $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> There is no application and no follower minimum, and DareBay keeps no country list: creators join worldwide under its Terms. A wallet-backed campaign locks its budget on the platform before it starts, and a manual-payout campaign, where the organizer pays directly, is labelled on the card. A withdrawal request starts at 10 USDT, and the team checks it before sending.
 
 For more options, see [clipping platforms that pay in India](/en/earnings/clipping-platforms-that-pay-in-india) and [the best clipping platforms](/en/earnings/best-clipping-platforms). To turn a rate, a threshold and a cap into one clip's payout, use [how much clipping pays](/en/earnings/how-much-clipping-pays).
 

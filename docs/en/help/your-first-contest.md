@@ -92,7 +92,7 @@ One click. The contest moves from **UPCOMING** to **ACTIVE**, a wallet-backed
 prize pool leaves your balance for the contest, and participants start sending in
 work. In a pay-per-view contest they publish on the site you named - statistics
 are collected today for TikTok, YouTube, Instagram and the other sites
-named in the task - and send you the link.
+named in the campaign - and send you the link.
 
 ## Check that a participant can satisfy the requirement
 

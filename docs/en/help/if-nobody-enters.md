@@ -53,7 +53,7 @@ mid-contest, and so on).
 
 ## Find where a participant stopped
 
-Ask someone from the target audience to open the task and explain what to do. If the file will not open, fix access. If the criterion is unclear, clarify it. If the work is clear but nobody accepts, compare effort, publication conditions and reward with other available tasks.
+Ask someone from the target audience to open the campaign and explain what to do. If the file will not open, fix access. If the criterion is unclear, clarify it. If the work is clear but nobody accepts, compare effort, publication conditions and reward with other available campaigns.
 
 Do not rewrite expectations retroactively. Remove one barrier in the next launch and check the result. An unspent refund applies to a deposited wallet-backed budget; the platform cannot refund money it never received in an organizer-direct arrangement.
 

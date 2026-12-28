@@ -10,12 +10,12 @@ hero:
   lede: "A good brief saves you the private chat with every single creator: a clipper reads it once and knows what to cut, and you know in advance what you are paying for and what you can turn down. Copy the template, fill in ten fields with the notes below, run the checklist and publish."
   takeaways:
     - "<b>Ten fields answer the questions before anyone asks them:</b> goal, materials, format, platforms, hashtag, must-haves, banned content, rate with threshold and cap, deadline, acceptance."
-    - "<b>Add one accepted and one rejected submission example.</b> Check the task terms before publishing and submitting the clip."
-    - "<b>A clip enters the task only through the link the creator sends.</b> A moderator checks it against your terms and fake views are filtered out, so the brief is your acceptance tool: what is not in it cannot be demanded later."
+    - "<b>Add one accepted and one rejected submission example.</b> Check the campaign terms before publishing and submitting the clip."
+    - "<b>A clip enters the campaign only through the link the creator sends.</b> A moderator checks it against your terms and fake views are filtered out, so the brief is your acceptance tool: what is not in it cannot be demanded later."
     - "<b>Five phrasings bring you the wrong clips:</b> a vague goal, no bans, no example, 'like our competitor' and a deadline with no date. Each one is rewritten below."
 cta:
-  title: "Template ready? Launch the task"
-  lede: "Paste the text into the contest description, set the rate, threshold and cap, and fund the budget. From launch every clipper sees the task in the feed, and you pay only for counted views."
+  title: "Template ready? Launch the campaign"
+  lede: "Paste the text into the contest description, set the rate, threshold and cap, and fund the budget. From launch every clipper sees the campaign in the feed, and you pay only for counted views."
 ---
 
 ## The template to copy
@@ -51,7 +51,7 @@ HOW WORK IS ACCEPTED: (published link, moderator check, what gets rejected)
 
 **Not allowed.** The list a clip is rejected for: other people's clips, promises of income, shock content, music without rights, naming competitors. A ban missing from the brief cannot be applied afterwards.
 
-**Rate, threshold, cap.** The three numbers on the card: the task-specific rate per 1,000 views, the threshold defaults to 1,000 and is then set by each task, and the cap per clip is set per task. What each number buys: [clipping campaign cost](/en/for-brands/clipping-campaign-cost). Your rate from the creator's side: [earnings calculator](/en/earnings/clipping-earnings-calculator); what they compare you with: [platform comparison](/en/earnings/best-clipping-platforms).
+**Rate, threshold, cap.** The three numbers on the card: the campaign-specific rate per 1,000 views, the threshold defaults to 1,000 and is then set by each campaign, and the cap per clip is set per campaign. What each number buys: [clipping campaign cost](/en/for-brands/clipping-campaign-cost). Your rate from the creator's side: [earnings calculator](/en/earnings/clipping-earnings-calculator); what they compare you with: [platform comparison](/en/earnings/best-clipping-platforms).
 
 **Deadline.** Date, time and time zone: "by the end of the week" means something else to a clipper elsewhere.
 
@@ -80,7 +80,7 @@ HOW WORK IS ACCEPTED: published link through the task form; the moderator checks
 2. **A brief with no bans.** You get other people's clips under your hashtag, clickbait promises and music the site will mute, and nothing to reject them for.
 3. **No example.** "In our style" means nothing to someone who has never seen the brand. Two links you like and one you do not beat a paragraph of adjectives.
 4. **"Like our competitor."** The creator repeats the other campaign, including what did not work, and you pay for a copy instead of unique clips.
-5. **"As soon as possible."** Without a date the clipper has no reason to put your task first, and you have no grounds to reject a late clip.
+5. **"As soon as possible."** Without a date the clipper has no reason to put your campaign first, and you have no grounds to reject a late clip.
 
 ## Checking the brief before you publish
 
@@ -103,7 +103,7 @@ Separate requirements from preferences: duration and authorized footage may be m
 
 ### Is a hashtag required in the brief?
 
-No. A submission enters the task through the creator's link; the platform does not collect clips by hashtag. Ask for one only if you want the clips findable in search, and write it exactly.
+No. A submission enters the campaign through the creator's link; the platform does not collect clips by hashtag. Ask for one only if you want the clips findable in search, and write it exactly.
 
 ### How much source material should clippers get?
 

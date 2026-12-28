@@ -20,7 +20,7 @@ method:
   - "Campaign pay is our own count. We ran the same view counts through 661 live TikTok campaigns on Content Rewards, each with its own rate, minimum and cap, and took off the 10% fee."
 cta:
   title: "Get paid per view without 10,000 followers"
-  lede: "Every DareBay task prints its rate, the views it starts from and any cap per video. You need no followers. Read the card, make the video, send the link."
+  lede: "Every DareBay campaign prints its rate, the views it starts from and any cap per video. You need no followers. Read the card, make the video, send the link."
 ---
 
 ## How much TikTok pays per 1,000 views

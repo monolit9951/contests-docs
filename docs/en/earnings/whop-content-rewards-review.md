@@ -16,7 +16,7 @@ hero:
     - "<b>Allow time for review.</b> A typical pay-per-view round takes about ten days after both approval and the minimum payout. Withdrawing through Whop takes a separate step."
     - "<b>Check the amount after fees.</b> On a standard pay-per-view campaign, $30 in gross earnings leaves $27 before withdrawal costs."
 cta:
-  title: "Compare a campaign with a DareBay task"
+  title: "Compare it with a DareBay campaign"
   lede: "Look at the audience rules, the minimum views and how you can withdraw before choosing which video to make."
 ---
 

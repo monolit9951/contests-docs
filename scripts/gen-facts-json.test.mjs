@@ -32,8 +32,8 @@ describe('machine-readable fact card', () => {
       const fact = byId.get(id)
       expect(fact.liveOffer).toBe(false)
       expect(fact.scope).toMatch(/^historical-/)
-      expect(fact.text.en).toContain('set by the task')
-      expect(fact.note).toContain('task card')
+      expect(fact.text.en).toContain('set by the campaign')
+      expect(fact.note).toContain('campaign card')
     }
   })
   const expectReviewedRate = (rateFact) => {

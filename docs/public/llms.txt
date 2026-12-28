@@ -232,24 +232,24 @@
 
 ## English
 
-Guides to content tasks, participation, validated views and payouts on DareBay.
+Guides to clipping campaigns, participation, validated views and payouts on DareBay.
 
 ### Key facts
 
-- Rate per 1,000 views: set by the task per 1,000 views and shown on its page before you start
-- Cap per clip: set by the task, up to $500 per clip; the exact cap is on the task page
-- View threshold: set per task (system default 1,000 views)
+- Rate per 1,000 views: set by the campaign per 1,000 views and shown on its page before you start
+- Cap per clip: set by the campaign, up to $500 per clip; the exact cap is on the campaign page
+- View threshold: set per campaign (system default 1,000 views)
 - Contest creation fee: 0%
 - Contest budget top-up fee: 0%
 - Balance withdrawal fee: 10% by default of the requested amount, request from 10 USDT
 - Minimum withdrawal request: 10 USDT
 - Payout rails: USDT on TON, Telegram Stars
-- Platforms: TikTok, YouTube, Instagram and other sites named in the task
+- Platforms: TikTok, YouTube, Instagram and other sites named in the campaign
 - Geography of payouts: no country list; only people on sanctions lists are barred
 
 ### Machine-readable sources
 
-- [Open DareBay tasks](https://darebay.com/en/tasks): each task's rate, view threshold, cap, end date and budget; the page is refreshed hourly
+- [Open DareBay campaigns](https://darebay.com/en/tasks): each campaign's rate, view threshold, cap, end date and budget; the page is refreshed hourly
 - [DareBay facts as JSON](https://darebay.com/data/darebay-facts.json): every field of the fact card, each with its source and reading date
 - [Page registry as JSON](https://darebay.com/.well-known/darebay-content-pages.json): ids, languages and addresses of every guide on the site
 - [DareBay at a glance: rates, fees, payouts and countries](https://darebay.com/en/about/darebay-at-a-glance): the same facts as a table, each value with its source and date
@@ -274,11 +274,11 @@ Guides to content tasks, participation, validated views and payouts on DareBay.
 
 - [Earning from clipping: what it pays and how to start](https://darebay.com/en/earnings/): How clipping pays: choose a brief, calculate eligible views and budget limits, submit a clip and receive payment. Platform reviews, calculators and first steps.
 - [10 Whop Content Rewards alternatives for clippers in 2027](https://darebay.com/en/earnings/whop-content-rewards-alternatives): Which Whop Content Rewards alternative should you pick? Ten clipping platforms, best paid first: what one clip brings after the fee, the cap and the money left.
-- [Account warm-up and shadowban: diagnose low views](https://darebay.com/en/earnings/account-warm-up-and-shadowban): Low views and shadowban: check account notices, compare similar posts and separate reach from task eligibility.
+- [Account warm-up and shadowban: diagnose low views](https://darebay.com/en/earnings/account-warm-up-and-shadowban): Low views and shadowban: check account notices, compare similar posts and separate reach from campaign eligibility.
 - [Best clipping platforms in 2027, ranked by what a hit pays](https://darebay.com/en/earnings/best-clipping-platforms): We read the live campaigns on 10 clipping websites on December 28, 2026 and ranked them by what one clip with a million views can pay after fees and caps.
 - [Clipping earnings calculator: how much can you make a month?](https://darebay.com/en/earnings/clipping-earnings-calculator): Clipping earnings calculator with example assumptions: compute clips separately, apply the threshold and cap, then estimate fees and batch costs.
-- [Clipping glossary: the terms every clipper should know](https://darebay.com/en/earnings/clipping-glossary): Clipping glossary: read task terms, distinguish counters, accruals and withdrawals, and follow one example from CPM to received money.
-- [Clipping on X (Twitter): how X pays and how DareBay fits](https://darebay.com/en/earnings/clipping-on-x-twitter): X Original Content Rewards since September 2026: Premium, 500 verified followers, 500,000 impressions and original contribution. How a clipping task differs.
+- [Clipping glossary: the terms every clipper should know](https://darebay.com/en/earnings/clipping-glossary): Clipping glossary: read campaign terms, distinguish counters, accruals and withdrawals, and follow one example from CPM to received money.
+- [Clipping on X (Twitter): how X pays and how DareBay fits](https://darebay.com/en/earnings/clipping-on-x-twitter): X Original Content Rewards since September 2026: Premium, 500 verified followers, 500,000 impressions and original contribution. How campaigns differ.
 - [Clipping platforms that pay in Bangladesh and Nepal](https://darebay.com/en/earnings/clipping-platforms-that-pay-in-bangladesh-and-nepal): Clipping payouts in Bangladesh and Nepal: compare USDT on TON, Payoneer, bKash and local banks. Check local restrictions, crypto risks and taxes yourself.
 - [Clipping platforms that pay in Egypt, Saudi Arabia and the UAE](https://darebay.com/en/earnings/clipping-platforms-that-pay-in-egypt-and-arab-countries): Who pays clippers in Egypt, Saudi Arabia, the UAE, Morocco, Algeria, Tunisia, Jordan, Lebanon and Iraq, and how the money arrives: bank, card or USDT.
 - [Clipping platforms that pay in Indonesia and the Philippines](https://darebay.com/en/earnings/clipping-platforms-that-pay-in-indonesia-and-the-philippines): Which clipping platforms pay in Indonesia and the Philippines, how rupiah and pesos reach DANA or GCash, and what Bank Indonesia and BSP say about USDT.
@@ -290,14 +290,14 @@ Guides to content tasks, participation, validated views and payouts on DareBay.
 - [DareBay vs Klipni: two clipping platforms for Russia and CIS](https://darebay.com/en/earnings/darebay-vs-klipni): DareBay keeps no country list and pays USDT on TON or Telegram Stars; Klipni pays rubles only to Russian self-employed or sole traders. Rates and fees compared.
 - [DareBay vs Whop Content Rewards: which pays you and how much](https://darebay.com/en/earnings/darebay-vs-whop): DareBay pays more for a clip that takes off: $450 against $135 for a million TikTok views. Content Rewards has 742 campaigns to choose from. Fees and countries.
 - [Do Clippers Pay Taxes? Self-Employment, USDT Income and Records](https://darebay.com/en/earnings/taxes-for-clippers): Clipping income is taxable where you are tax resident, USDT included. Self-employed routes in Russia, Ukraine, Kazakhstan, records to keep, a 10-minute ledger.
-- [Does VK pay for Clips views? No, and here is who does](https://darebay.com/en/earnings/earning-on-vk-clips): VK's partner programme leaves vertical clips out, so views bring 0 rubles. Who pays for VK Clips instead: VK's author fund, brands and per-view tasks.
+- [Does VK pay for Clips views? No, and here is who does](https://darebay.com/en/earnings/earning-on-vk-clips): VK's partner programme leaves vertical clips out, so views bring 0 rubles. Who pays for VK Clips instead: VK's author fund, brands and per-view campaigns.
 - [How much do clippers make? Numbers from 209,000 paid clips](https://darebay.com/en/earnings/how-much-clipping-pays): We added up 747 live clipping campaigns. An approved clip brought $5.65 on average. See pay by views and topic, and how to work out your own month.
 - [How much does TikTok pay per 1,000 views, and who gets paid](https://darebay.com/en/earnings/tiktok-view-payouts): TikTok publishes no rate and pays in 8 countries, from 10,000 followers. What creators report, and what 661 clip campaigns pay for 10,000 to 1M views.
-- [How pay-per-view works: how views are counted and paid](https://darebay.com/en/earnings/how-pay-per-view-works): How pay-per-view counts eligible views: threshold, per-clip cap, task status and the difference between an accrual and a received payment.
+- [How pay-per-view works: how views are counted and paid](https://darebay.com/en/earnings/how-pay-per-view-works): How pay-per-view counts eligible views: threshold, per-clip cap, campaign status and the difference between an accrual and a received payment.
 - [How to become a clipper: start clipping and get paid](https://darebay.com/en/earnings/clipping-as-a-job): Clippers cut streams and podcasts into short videos and get paid per view. What you need, where to find campaigns and what a first month can bring.
 - [How to choose a clipping platform: nine questions to ask first](https://darebay.com/en/earnings/how-to-choose-a-clipping-platform): Nine questions to ask a clipping platform before you edit, each with a winner and the real numbers of DareBay, Content Rewards, Vyro, Clipster and Try Shoot.
 - [How to clip streams for TikTok: Twitch, Kick and YouTube](https://darebay.com/en/earnings/how-to-clip-streams-for-tiktok): Clip a moment on Twitch (up to 60 seconds) or Kick (up to 3 minutes), make it vertical, add captions and post it. Steps, an example and the usual errors.
-- [How to find clipping jobs on Telegram and check the pay](https://darebay.com/en/earnings/clipping-on-telegram): Check who is hiring, which views count and where to send your video. See what the ClipWave bot lists publicly and how to submit a DareBay task from Telegram.
+- [How to find clipping jobs on Telegram and check the pay](https://darebay.com/en/earnings/clipping-on-telegram): Check who is hiring, which views count and where to send your video. See what the ClipWave bot lists publicly and how to send a DareBay video from Telegram.
 - [How to find trends on TikTok, Reels and Shorts early](https://darebay.com/en/earnings/how-to-find-trends): Where to see TikTok, Reels and Shorts trends for free, how to find trending sounds, and how to tell a rising trend from a dead one in two minutes.
 - [How to make $1,000 a month clipping: how many clips it takes](https://darebay.com/en/earnings/make-1000-a-month-clipping): $1,000 a month takes about 197 average clips, 89 clips with 10,000 views or 12 with 100,000. Counted on live campaigns, plus a weekly plan.
 - [How to make real money with GTA 6: clipping and 5 more ways](https://darebay.com/en/earnings/how-to-make-money-with-gta-6): GTA 6 dollars can't be cashed out, but videos about the game pay. See who pays for clips right now, what 100,000 views earn and what Rockstar takes down.
@@ -314,10 +314,10 @@ Guides to content tasks, participation, validated views and payouts on DareBay.
 - [Is Wusul legit? Instapay, closed campaigns, draft terms](https://darebay.com/en/earnings/wusul-review): Wusul's board showed 0 campaigns on 25 December 2026. Who runs it, the 1,000-view minimum, Instapay in EGP, and legal pages still marked as drafts.
 - [Prime Oracles review: is it legit, what it pays and the 10% fee](https://darebay.com/en/earnings/prime-oracles-review): 8 open rewards at $0.20 to $3 per 1,000 views on December 25, 2026. How to withdraw in crypto, who is barred, and which reviews were paid for.
 - [Reach.cat review: the platform closed on 1 November 2026](https://darebay.com/en/earnings/reach-cat-review): Reach.cat closed on 1 November 2026, its site says. The notice is silent on unpaid balances; on 14 November its landing pages still advertised. Terms, dated.
-- [Where to find clipping work and clipping jobs for beginners](https://darebay.com/en/earnings/where-to-find-clipping-work): Where to find clipping work: direct clients, agencies and task boards, with a proposal checklist, source permissions and payment checks.
+- [Where to find clipping work and clipping jobs for beginners](https://darebay.com/en/earnings/where-to-find-clipping-work): Where to find clipping work: direct clients, agencies and campaign boards, with a proposal checklist, source permissions and payment checks.
 - [Which streamers pay for clips: live campaigns and rates](https://darebay.com/en/earnings/streamer-clip-rates): Lacy, YourRAGE, SypherPK and other streamers paying for clips on December 25, 2026: rate or prize pool, cap, minimum views and money left.
 - [Why clips get rejected and views go unpaid: ten reasons](https://darebay.com/en/earnings/why-clips-get-rejected): Rejected clips versus delayed earnings: inspect the exact status, collect evidence and separate submission, view counting and payment.
-- [Your first $100 from clipping: a 30-day plan](https://darebay.com/en/earnings/first-100-dollars-clipping): Plan your first $100 from clipping: choose a task, track payable attempts and distinguish gross earnings from money received.
+- [Your first $100 from clipping: a 30-day plan](https://darebay.com/en/earnings/first-100-dollars-clipping): Plan your first $100 from clipping: choose a campaign, track payable attempts and distinguish gross earnings from money received.
 
 ### For brands
 
@@ -327,10 +327,10 @@ Guides to content tasks, participation, validated views and payouts on DareBay.
 - [Clipping for agencies and CPA partners: offers at scale](https://darebay.com/en/for-brands/clipping-for-agencies-and-cpa-partners): Clipping for agencies and CPA partners: a tracked link and promo code per creator, S2S postback conversions, clip fees and sales share credited by the platform.
 - [Clipping for crypto projects: UGC paid per view in USDT](https://darebay.com/en/for-brands/clipping-for-crypto-projects): Promote a crypto project with explainer and tutorial clips: clippers earn USDT per view and the brief bans any promise of returns. Rules, formats and budget.
 - [Clipping for game marketing: a UGC campaign paid per view](https://darebay.com/en/for-brands/clipping-for-games): Promoting a game through clips: build and embargo, permitted scenes, creator materials, hypothetical budgets and separate install measurement.
-- [Clipping for music promotion: promote a song with clippers](https://darebay.com/en/for-brands/clipping-for-music-promotion): Music promotion with clips: track segments, permitted edits, sound rights, task view-payment terms and measuring track visits.
+- [Clipping for music promotion: promote a song with clippers](https://darebay.com/en/for-brands/clipping-for-music-promotion): Music promotion with clips: track segments, permitted edits, sound rights, campaign view-payment terms and measuring track visits.
 - [Clipping for podcasts: turn an episode into Shorts](https://darebay.com/en/for-brands/clipping-for-podcasts): One podcast episode yields 10 to 20 clips for TikTok, Reels and Shorts, and clippers are paid only for counted views. Three formats, handover and the maths.
 - [Clipping vs paid ads: what a thousand views cost](https://darebay.com/en/for-brands/clipping-vs-paid-ads): Clipping versus paid ads: compare counted views and ad impressions, dated CPM benchmarks, creative costs and cost per customer action.
-- [How to commission clips for a campaign on DareBay](https://darebay.com/en/for-brands/commission-clips-for-a-campaign): Commission clips for a campaign with one task: clippers take it from the feed, a wallet-backed budget pays for counted views, and the unspent part comes back.
+- [How to commission clips for a campaign on DareBay](https://darebay.com/en/for-brands/commission-clips-for-a-campaign): Commission clips with one DareBay campaign: clippers take it from the feed, a wallet-backed budget pays for counted views, and the unspent part comes back.
 - [How to find clippers for your content: four ways that work](https://darebay.com/en/for-brands/how-to-find-clippers): Find clippers in your chat and Discord, on freelance boards, in your own clip channel or on a pay-per-view platform. What they need from you and how to start.
 - [How to pay clippers per view: rate, threshold, cap](https://darebay.com/en/for-brands/paying-clippers-per-view): Paying clippers per view: you set the rate per 1000 views, the platform counts them for you, and an unspent wallet-backed budget comes back to you.
 - [How to set up a clipping contest on DareBay](https://darebay.com/en/for-brands/set-up-a-clipping-contest): Set up a clipping contest and pay only for counted views: how to choose the rate, the threshold and the cap, lock the budget and get the unspent part back.
@@ -341,13 +341,13 @@ Guides to content tasks, participation, validated views and payouts on DareBay.
 - [Can you pay with crypto on DareBay?](https://darebay.com/en/help/paying-with-crypto): Paying with crypto on DareBay means one coin: USDT on the TON network, for top-ups, budgets and withdrawals. Crypto is optional, COINS never leave it.
 - [Create your first contest on DareBay: rate, threshold, budget](https://darebay.com/en/help/your-first-contest): Your first DareBay contest takes under ten minutes: title, terms, format, selection type, prize and dates on one screen. What is locked after launch.
 - [DareBay fees - contests, store and withdrawals](https://darebay.com/en/help/what-commission): DareBay fees by operation: 0% to create, top up or enter a contest; 8% on a store purchase; 10% (default) to withdraw a balance, from a 10 USDT request.
-- [DareBay supported countries, task eligibility and payouts](https://darebay.com/en/help/darebay-supported-countries): DareBay has no country list. Check who can join and withdraw, which campaigns are open now, and how you get the money.
+- [DareBay supported countries, campaign eligibility and payouts](https://darebay.com/en/help/darebay-supported-countries): DareBay has no country list. Check who can join and withdraw, which campaigns are open now, and how you get the money.
 - [DareBay withdrawals - minimum, timing and what arrives](https://darebay.com/en/help/darebay-withdrawals): DareBay withdrawals: one request from 10 USDT, a 10% (default) fee taken inside it, the amount to receive shown before you confirm, USDT on TON or Telegram Stars.
 - [How to submit your work on DareBay: link and checks](https://darebay.com/en/help/submit-your-work): Submit work on DareBay without losing the payout: in a pay-per-view contest the entry arrives as a link to the published video, in the rest you upload a file.
 - [How winners are chosen on DareBay: a formula, not a jury](https://darebay.com/en/help/how-winners-are-chosen): How winners are chosen: one of four types, fixed before the start. A seeded draw, the organizer's own call, a viewer vote, or pay per view.
 - [Prizes and payouts on DareBay: how they accrue and arrive](https://darebay.com/en/help/prizes-and-payouts): Prizes and payouts on DareBay: money or an item as the reward, where the budget sits in a wallet-backed contest, and what happens once the result is in.
 - [Protection from view fraud and fake submissions](https://darebay.com/en/help/protection-from-view-fraud): View fraud protection on DareBay: the figure is read from the public counter on the site your video went out on, and suspicious growth goes on hold.
-- [Quick start on DareBay: your first task from zero](https://darebay.com/en/help/quick-start): Quick start on DareBay: pick one of three roles and go. Launch a contest, submit work, or watch and vote. One account covers the site and Telegram.
+- [Quick start on DareBay: your first campaign from zero](https://darebay.com/en/help/quick-start): Quick start on DareBay: pick one of three roles and go. Launch a contest, submit work, or watch and vote. One account covers the site and Telegram.
 - [Verification and trust on DareBay: who checks what](https://darebay.com/en/help/verification): Verification and ratings on DareBay: what a verified badge proves, how the organizer and participant ratings are built, and what changes when they drop.
 - [Watch, vote, win: how DareBay viewers take part](https://darebay.com/en/help/watch-vote-win): The viewer's side of DareBay: how the feed works, which contests your vote actually decides, where a like changes nothing, and what a clean record buys you.
 - [What if nobody enters your contest: budget and refund](https://darebay.com/en/help/if-nobody-enters): Nobody entered? A wallet-backed budget returns to your balance in full, the 0% fee on creation and top-ups leaves nothing to refund, and your rating holds.
@@ -355,12 +355,12 @@ Guides to content tasks, participation, validated views and payouts on DareBay.
 
 ### Content farm
 
-- [Content farm for TikTok, Reels and Shorts, paid per view](https://darebay.com/en/content-farm/): Your content farm already has a buyer: DareBay tasks pay per counted view on TikTok, Reels and Shorts, and offer tasks give each account its own clip version.
+- [Content farm for TikTok, Reels and Shorts, paid per view](https://darebay.com/en/content-farm/): Your content farm has a buyer: DareBay campaigns pay per counted view on TikTok, Reels and Shorts, and offer campaigns give each account its own clip version.
 - [How many TikTok accounts can you have on one phone?](https://darebay.com/en/content-farm/multiple-tiktok-accounts): Use multiple TikTok accounts on one phone. Learn why one email works for only one account, how to switch profiles and what to do if a number is already taken.
 - [How to build a TikTok content farm, step by step](https://darebay.com/en/content-farm/how-to-build-a-tiktok-content-farm): How to build a TikTok content farm: pick a niche, source clips, warm up accounts, give each its own version, post on schedule and get paid per view.
 - [How to start a clipping agency: clippers, accounts, margins](https://darebay.com/en/content-farm/how-to-start-a-clipping-agency): How to start a clipping agency: where paid campaigns come from, five roles on the team, who owns the accounts, three ways to pay clippers, margin formulas.
 - [What is a content farm? The short-video kind that gets paid](https://darebay.com/en/content-farm/what-is-a-content-farm): A content farm mass-produces content to capture traffic. What the term means in 2026, what TikTok, YouTube and Instagram penalize, and the kind that gets paid.
-- [YouTube Shorts automation after July 2026: what still pays](https://darebay.com/en/content-farm/youtube-shorts-automation): YouTube Shorts automation after the July 2026 policy clarification: what YPP still pays for, when AI needs a label, and per-view tasks that skip YPP.
+- [YouTube Shorts automation after July 2026: what still pays](https://darebay.com/en/content-farm/youtube-shorts-automation): YouTube Shorts automation after the July 2026 policy clarification: what YPP still pays for, when AI needs a label, and per-view campaigns that skip YPP.
 
 ### Tools
 

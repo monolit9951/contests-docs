@@ -1,6 +1,6 @@
 ---
 title: "YouTube Shorts automation after July 2026: what still pays"
-description: "YouTube Shorts automation after the July 2026 policy clarification: what YPP still pays for, when AI needs a label, and per-view tasks that skip YPP."
+description: "YouTube Shorts automation after the July 2026 policy clarification: what YPP still pays for, when AI needs a label, and per-view campaigns that skip YPP."
 provenance: { snapshot_date: "2026-10-12", source: "darebay-prod" }
 competitor_sources:
   - { platform: "YouTube", url: "https://support.google.com/youtube/answer/12843009", date: "2026-09-29" }
@@ -14,10 +14,10 @@ hero:
     - "<b>July 2026 spelled it out.</b> Generic or repetitive, off-putting, and AI-persona Shorts on sensitive topics don't monetize."
     - "<b>YPP gets harder in 2027.</b> From February 1, new channels need 20 million Shorts views in 90 days."
     - "<b>Label realistic AI.</b> YouTube and TikTok want a label when AI shows real-looking people or scenes."
-    - "<b>Per-view tasks skip YPP.</b> DareBay tasks pay for counted views from your first Short, with no subscriber threshold."
+    - "<b>Per-view campaigns skip YPP.</b> DareBay campaigns pay for counted views from your first Short, with no subscriber threshold."
 cta:
-  title: "Point your Shorts pipeline at paid tasks"
-  lede: "DareBay tasks pay per counted view on TikTok, Reels, Shorts and Facebook Reels, and each task sets its own rate. You post from your own accounts, and we'll help you set it up on Telegram."
+  title: "Point your Shorts pipeline at paid campaigns"
+  lede: "DareBay campaigns pay per counted view on TikTok, Reels, Shorts and Facebook Reels, and each campaign sets its own rate. You post from your own accounts, and we'll help you set it up on Telegram."
 ---
 
 YouTube Shorts automation means running a channel where software does most of the production: an AI model writes the script, a synthetic voice or avatar delivers it, a template edits it, and a workflow tool such as n8n hands each file to the next step. The pipeline still works in 2026, but YouTube's July 2026 clarification of its inauthentic content policy spells out that a channel of interchangeable, template-made Shorts will not earn from the YouTube Partner Program (YPP).
@@ -28,7 +28,7 @@ This guide covers the channel side; for the accounts themselves, start with [how
 
 On October 12, YouTube's official notice still sets February 1, 2027 as the date of the new ads and Premium entry thresholds and the monthly Shorts performance test. Current YPP members keep membership; missing the new monthly Shorts test affects that income stream. Review and accept the relevant updated terms in YouTube Studio by January 31, 2027<!-- source: https://support.google.com/youtube/answer/12843009 2026-10-12 -->.
 
-Keep three figures separate in your plan: eligibility in Studio, qualified Shorts views and actual Shorts revenue in Analytics. Total public views are not a substitute for the qualified-view counter. For a channel outside YPP, model a task or a direct client contract on its own acceptance rules; do not book both sources as guaranteed income from the same views. Automation becomes useful when it reduces production cost for videos that pass review, not when it produces the largest upload count.
+Keep three figures separate in your plan: eligibility in Studio, qualified Shorts views and actual Shorts revenue in Analytics. Total public views are not a substitute for the qualified-view counter. For a channel outside YPP, model a campaign or a direct client contract on its own acceptance rules; do not book both sources as guaranteed income from the same views. Automation becomes useful when it reduces production cost for videos that pass review, not when it produces the largest upload count.
 
 ## What YouTube clarified in July 2026
 
@@ -71,13 +71,13 @@ On YouTube you disclose AI with the "AI use" setting in YouTube Studio when a vi
 
 TikTok requires a label on AI-generated or significantly edited content that shows realistic scenes or people, and may remove, restrict or label an unlabeled video itself. It also keeps unoriginal or reused material with nothing new out of the For You feed<!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity 2026-09-29 -->. What TikTok's own creator program requires is covered in [what TikTok pays for views](/en/earnings/tiktok-view-payouts).
 
-## Pay-per-view tasks: income that doesn't wait for YPP
+## Pay-per-view campaigns: income that doesn't wait for YPP
 
-DareBay tasks pay for counted views on TikTok, Instagram Reels, YouTube Shorts and Facebook Reels: at the rate, view threshold and per-clip limit stated on each task card. Followers are not required, and only live views are paid, so botted views never earn. Some tasks pay per confirmed sale through your personal link instead.
+DareBay campaigns pay for counted views on TikTok, Instagram Reels, YouTube Shorts and Facebook Reels: at the rate, view threshold and per-clip limit stated on each campaign card. Followers are not required, and only live views are paid, so botted views never earn. Some campaigns pay per confirmed sale through your personal link instead.
 
-Offer tasks take over the hardest step of an automated setup: where enabled, DareBay provides ready clips and tools for account versions, so the edit does not have to be yours. You can connect up to 20 accounts to one task; new clips are picked up automatically and the platform counts the views. Publishing stays with you, by hand or with your own scheduler. Wallet-backed tasks credit earnings to your DareBay balance, with balance withdrawals requested from 10 USDT before fees. Organizer-direct payment follows the task’s own terms. The full count, from threshold to payout, is in [how pay-per-view works](/en/earnings/how-pay-per-view-works).
+Offer campaigns take over the hardest step of an automated setup: where enabled, DareBay provides ready clips and tools for account versions, so the edit does not have to be yours. You can connect up to 20 accounts to one campaign; new clips are picked up automatically and the platform counts the views. Publishing stays with you, by hand or with your own scheduler. Wallet-backed campaigns credit earnings to your DareBay balance, with balance withdrawals requested from 10 USDT before fees. Organizer-direct payment follows the campaign’s own terms. The full count, from threshold to payout, is in [how pay-per-view works](/en/earnings/how-pay-per-view-works).
 
-AI-made Shorts are fine in tasks unless a task says otherwise: label them wherever the platform asks, and never pass off an AI rework of someone else's clip as your own. Tools for each step are compared in [OpusClip alternatives for clippers](/en/tools/opus-clip-alternatives) and across the [tools section](/en/tools/), and everything DareBay offers a farm is on the [content farm page](/en/content-farm/). Want help pointing an existing channel setup at a task? [Message Ruslan on Telegram](https://t.me/ruslanbwork).
+AI-made Shorts are fine in campaigns unless a campaign says otherwise: label them wherever the platform asks, and never pass off an AI rework of someone else's clip as your own. Tools for each step are compared in [OpusClip alternatives for clippers](/en/tools/opus-clip-alternatives) and across the [tools section](/en/tools/), and everything DareBay offers a farm is on the [content farm page](/en/content-farm/). Want help pointing an existing channel setup at a campaign? [Message Ruslan on Telegram](https://t.me/ruslanbwork).
 
 ## Frequently asked questions
 
@@ -103,4 +103,4 @@ Yes. You can appeal within 21 days, or keep uploading original content and reapp
 
 ### Where else can automated Shorts earn besides YPP?
 
-TikTok's Creator Rewards Program pays only creators based in eight countries, with at least 10,000 followers and 100,000 views in the last 30 days<!-- source: https://www.tiktok.com/creator-academy/en/article/creator-rewards-program 2026-09-29 -->. Pay-per-view tasks on DareBay have no follower bar: they pay per 1,000 counted views at the rate each task sets.
+TikTok's Creator Rewards Program pays only creators based in eight countries, with at least 10,000 followers and 100,000 views in the last 30 days<!-- source: https://www.tiktok.com/creator-academy/en/article/creator-rewards-program 2026-09-29 -->. Pay-per-view campaigns on DareBay have no follower bar: they pay per 1,000 counted views at the rate each campaign sets.

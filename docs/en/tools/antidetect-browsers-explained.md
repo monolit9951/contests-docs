@@ -19,10 +19,10 @@ hero:
     - "<b>One profile per account.</b> An antidetect browser gives each login its own fingerprint, cookies and proxy."
     - "<b>Cloud phones run mobile apps.</b> Each account gets a cloud Android, paid by the minute or month."
     - "<b>Every tool here has a free option.</b> Paid plans start at $9 a month."
-    - "<b>Originality and real viewers aren't included.</b> DareBay tasks pay for live views; botted views earn nothing."
+    - "<b>Originality and real viewers aren't included.</b> DareBay campaigns pay for live views; botted views earn nothing."
 cta:
-  title: "Many accounts? One task takes up to 20"
-  lede: "Sign up free with email, Google, Discord or Telegram. Connect up to 20 accounts to a task, TikTok, Instagram, YouTube and Facebook combined, and each clip earns on its own counted views. Running a dozen accounts or a team? Ruslan will help you set it up."
+  title: "Many accounts? One campaign takes up to 20"
+  lede: "Sign up free with email, Google, Discord or Telegram. Connect up to 20 accounts to a campaign, TikTok, Instagram, YouTube and Facebook combined, and each clip earns on its own counted views. Running a dozen accounts or a team? Ruslan will help you set it up."
   primary: { to: "tasks" }
   secondary: { to: "founder", label: "Message us on Telegram" }
 ---
@@ -77,17 +77,17 @@ A clipper with a handful of accounts rarely needs any of this. TikTok lets you a
 ## What a new fingerprint doesn't change
 
 - **Originality.** A profile changes the browser, not the video. TikTok makes unoriginal or reused material with nothing new ineligible for the For You feed <!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity 2026-09-29 -->, so one file in ten profiles is still ten copies.
-- **Real viewers.** TikTok removes fake likes, followers and other inflated signals <!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity 2026-09-29 -->. DareBay tasks pay for live views only, and [why clips get rejected](/en/earnings/why-clips-get-rejected) lists every reason a clip is turned down.
+- **Real viewers.** TikTok removes fake likes, followers and other inflated signals <!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity 2026-09-29 -->. DareBay campaigns pay for live views only, and [why clips get rejected](/en/earnings/why-clips-get-rejected) lists every reason a clip is turned down.
 - **The person behind the accounts.** TikTok strictly prohibits automation tools, scripts or other tricks designed to bypass its systems and, for deceptive behavior, may also ban additional or new accounts you create <!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity 2026-09-29 -->. For a serious violation or an attempt to dodge enforcement, it may ban all of a person's accounts, including associated ones <!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/accounts-features 2026-09-29 -->.
 - **Login security.** Cloud sync puts every session in one place, so guard the antidetect password like a master password.
 
 ## Many accounts on DareBay
 
-On DareBay you keep one account, as the terms require, and connect your social accounts to it: up to 20 per task, TikTok, Instagram, YouTube and Facebook combined, with new clips pulled in on their own. Every clip is its own entry, with its own counted views and payout.
+On DareBay you keep one account, as the terms require, and connect your social accounts to it: up to 20 per campaign, TikTok, Instagram, YouTube and Facebook combined, with new clips pulled in on their own. Every clip is its own entry, with its own counted views and payout.
 
-You post the clips yourself, since DareBay doesn't post on your behalf, and each version goes to one account; in offer tasks DareBay hands out ready clips with a separate version for every account. Its terms forbid breaking TikTok, Instagram or YouTube terms on connected accounts, so the line is the platforms' own: live accounts, no botted views.
+You post the clips yourself, since DareBay doesn't post on your behalf, and each version goes to one account; in offer campaigns DareBay hands out ready clips with a separate version for every account. Its terms forbid breaking TikTok, Instagram or YouTube terms on connected accounts, so the line is the platforms' own: live accounts, no botted views.
 
-Running a team or more than ten accounts? [Message Ruslan on Telegram](https://t.me/ruslanbwork) with your account count and platforms, and we'll help you pick a task and plan the launch. The [teams page](/en/earn/teams) explains how each member gets paid to their own wallet, and new tasks and answers are posted in the [DareBay Discord](https://discord.gg/unCNzuhcHP).
+Running a team or more than ten accounts? [Message Ruslan on Telegram](https://t.me/ruslanbwork) with your account count and platforms, and we'll help you pick a campaign and plan the launch. The [teams page](/en/earn/teams) explains how each member gets paid to their own wallet, and new campaigns and answers are posted in the [DareBay Discord](https://discord.gg/unCNzuhcHP).
 
 ## Frequently asked questions
 
@@ -111,6 +111,6 @@ TikTok's Community Guidelines name no browser, but they prohibit tricks designed
 
 Start with the platform's own roles: YouTube channel permissions let people manage a channel without access to the owner's Google Account <!-- source: https://support.google.com/youtube/answer/9481328 2026-09-30 -->. In antidetect browsers, GoLogin shares profiles with viewing, editing or managing rights <!-- source: https://gologin.com/pricing/ 2026-09-29 -->, and Dolphin{anty} adds roles and permission-based sharing from its Base plan <!-- source: https://dolphin-anty.net/tarifs/ 2026-09-30 -->.
 
-### Do I need an antidetect browser for DareBay tasks?
+### Do I need an antidetect browser for DareBay campaigns?
 
-No. On DareBay, which publishes this explainer, your social accounts connect to one DareBay account, up to 20 per task across all platforms, and each clip earns on its own counted views.
+No. On DareBay, which publishes this explainer, your social accounts connect to one DareBay account, up to 20 per campaign across all platforms, and each clip earns on its own counted views.

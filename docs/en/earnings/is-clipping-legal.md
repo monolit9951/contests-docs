@@ -21,8 +21,8 @@ method:
   - "On December 25, 2026 we read the US Copyright Office's pages on fair use, YouTube's, TikTok's and Twitch's own rules, and the creator terms of Content Rewards."
   - "This is general information for clippers, not legal advice. Copyright rules differ by country. If a clip matters a lot, ask a lawyer where you live."
 cta:
-  title: "Take a task where the footage is no problem"
-  lede: "Every DareBay task says what you may use and where to post. Read it before you edit, and ask the organizer if something is missing."
+  title: "Take a campaign where the footage is no problem"
+  lede: "Every DareBay campaign says what you may use and where to post. Read it before you edit, and ask the organizer if something is missing."
 ---
 
 ## Which clips are legal
@@ -85,7 +85,7 @@ Keep the answer, with the date. A "yes" in a direct message is better than nothi
 5. **Does the cut change the meaning?** A quote without its second half can hurt a real person, and you'd be responsible for that too.
 6. **Is it advertising?** A paid clip needs an ad label.
 
-One way around the question is to make the video yourself. [Texting stories](/en/tools/text-message-video-maker), for example, need no one else's footage. DareBay publishes this guide and has an [open task for them](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok).
+One way around the question is to make the video yourself. [Texting stories](/en/tools/text-message-video-maker), for example, need no one else's footage. DareBay publishes this guide and has an [open campaign for them](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok).
 
 ## Legal doesn't mean the network pays you
 

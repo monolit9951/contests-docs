@@ -30,7 +30,7 @@ does not by itself change a fee: current terms depend on the operation and are
 listed [here](/en/help/what-commission).
 
 A contest without a badge has its budget and obligation recorded in the same way.
-The badge answers a different question: who wrote the task and what their track
+The badge answers a different question: who posted the campaign and what their track
 record looks like.
 
 ## Dual ratings
@@ -71,7 +71,7 @@ Verification can be done at any point, and you do not need it to start.
 
 A badge concerns identity or organization checks. A rating reflects participation history. Funding answers another question: who holds the money and pays the reward. A high rating or badge does not turn an organizer's direct payment into a locked wallet-backed budget.
 
-Check all three separately and read the task terms before working. Submit identity documents only through the product's designated process; a request for your password or seed phrase in a private message is not verification.
+Check all three separately and read the campaign terms before working. Submit identity documents only through the product's designated process; a request for your password or seed phrase in a private message is not verification.
 
 ---
 

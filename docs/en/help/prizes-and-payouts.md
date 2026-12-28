@@ -100,7 +100,7 @@ See ["How do I withdraw my winnings?"](/en/help/darebay-withdrawals).
 
 ## Similar prizes can follow different payout paths
 
-For a wallet-backed reward already credited to your available balance, the next step is a withdrawal request. For a reward delivered directly by the organizer, arrange payment details or delivery under that task. A withdrawal request cannot turn a physical prize or direct payment into a platform balance.
+For a wallet-backed reward already credited to your available balance, the next step is a withdrawal request. For a reward delivered directly by the organizer, arrange payment details or delivery under that campaign. A withdrawal request cannot turn a physical prize or direct payment into a platform balance.
 
 For a question, include the contest link, reward type and status. Support can identify the relevant obligation without access to your wallet or password.
 

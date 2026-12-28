@@ -1,6 +1,6 @@
 ---
 title: Where to find clipping work and clipping jobs for beginners
-description: 'Where to find clipping work: direct clients, agencies and task boards, with a proposal checklist, source permissions and payment checks.'
+description: 'Where to find clipping work: direct clients, agencies and campaign boards, with a proposal checklist, source permissions and payment checks.'
 provenance: { snapshot_date: "2026-08-23", source: "darebay-prod" }
 numbers_used:
 - ppv_cpm_min
@@ -11,16 +11,16 @@ seo: true
 landing: true
 hero:
   kicker: Clipper guide · 2026
-  lede: 'Where to find clipping work: direct clients, agencies and task boards, with a proposal checklist, source permissions and payment checks. When contacting a streamer or agency, send a small, specific proposal: which source you can use, one sample made with permission, the intended format and what a paid trial includes.'
+  lede: 'Where to find clipping work: direct clients, agencies and campaign boards, with a proposal checklist, source permissions and payment checks. When contacting a streamer or agency, send a small, specific proposal: which source you can use, one sample made with permission, the intended format and what a paid trial includes.'
   takeaways:
   - Turn a lead into a brief you can price.
-  - 'Where to find clipping work: direct clients, agencies and task boards, with a proposal checklist, source permissions and payment checks.'
+  - 'Where to find clipping work: direct clients, agencies and campaign boards, with a proposal checklist, source permissions and payment checks.'
 cta:
   title: Pick a brief off the board tonight
   lede: No application, no interview, no contractor rating to build up first. The rate, the threshold and any cap are set before you arrive, so you cut the clip, publish it on the site the brief names and send the link. After that, the maths runs on the rate and threshold fixed at the start.
 ---
 
-The cap is a parameter of the task, applied separately to each eligible submission. Check the card for a stated cap or the absence of one; a limit used in an example is only an assumption.
+The cap is a parameter of the campaign, applied separately to each eligible submission. Check the card for a stated cap or the absence of one; a limit used in an example is only an assumption.
 
 DareBay's figures come from its own public pages.
 
@@ -54,10 +54,10 @@ An intermediary runs one set of rules for everyone: nobody haggles the rate, and
 
 Openings for clippers are advertised in four places, and each publishes a different amount of the deal up front.
 
-- **Task boards on clipping platforms.** The card is the advert: rate, threshold, cap, deadline and site are printed before you take anything, and nothing needs approving - you submit a clip, not a candidacy.
+- **Campaign boards on clipping platforms.** The card is the advert: rate, threshold, cap, deadline and site are printed before you take anything, and nothing needs approving - you submit a clip, not a candidacy.
 - **Posts in Discord, Telegram and X.** Most "clipping jobs for beginners" messages live here, and so do the thinnest terms: a rate in one sentence, the rest agreed in DMs, nothing written down about what is counted.
 - **Freelance marketplaces.** A vacancy shape: you send a proposal, compete on rating and samples, and agree a fee per order rather than per 1000 views. On Upwork the proposal itself is paid for, in Connects at $0.15 each<!-- source: https://support.upwork.com/hc/en-us/articles/211062898-Understanding-and-using-Connects 2026-09-20 -->.
-- **Agency and studio hiring.** Closest to being employed, and the slowest door for a beginner: selection, a test task, sometimes reporting.
+- **Agency and studio hiring.** Closest to being employed, and the slowest door for a beginner: selection, a test campaign, sometimes reporting.
 
 Two filters separate paid work from a sales pitch wearing the word "job". First, which way the money travels: an advert charging for "training", a "starter pack", "verification" or a deposit is selling you something, and clipping work bills the buyer, never the clipper. Second, whether the terms can be read before you work - what is counted, from what mark, and what limits one payment. The longer check is in [clipping scams: nine red flags](/en/about/clipping-scams-red-flags).
 
@@ -102,7 +102,7 @@ DareBay is not the only place that pays for clips, and it should be chosen by th
 
 When contacting a streamer or agency, send a small, specific proposal: which source you can use, one sample made with permission, the intended format and what a paid trial includes. Ask who approves the result and whether you deliver a file or publish it yourself. Do not complete a full unpaid batch just to discover the client's expectations.
 
-For a task board, check a live card rather than a cached rate or an old screenshot. Save the submission window, permitted sites, required disclosures and links, source permissions, rate, threshold, cap and payment mode. If the brief lacks footage, ask whether you must obtain a license; public availability alone is not permission.
+For a campaign board, check a live card rather than a cached rate or an old screenshot. Save the submission window, permitted sites, required disclosures and links, source permissions, rate, threshold, cap and payment mode. If the brief lacks footage, ask whether you must obtain a license; public availability alone is not permission.
 
 Keep a lead sheet with the contact, brief link, agreed deliverable, approval date and payment status. A request for an activation deposit, passwords or control of your payout account is a reason to stop the arrangement. For organizer-direct payment, obtain written settlement terms; for a platform balance, check the withdrawal route before spending editing time. Revisit the card before every batch, since a closed campaign cannot supply next week's work.
 

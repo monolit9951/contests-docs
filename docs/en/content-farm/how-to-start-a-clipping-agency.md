@@ -24,9 +24,9 @@ This guide is for the side doing the clipping; streamers looking for clippers sh
 
 ## Close the week using settled earnings, not raw views
 
-Agree what an “accepted clip” means before promising a flat fee: passing the editing brief, being published, and earning on a campaign are different milestones. In the weekly sheet keep pending, credited and withdrawn amounts separate, with the task, clip link, account owner and agreed split.
+Agree what an “accepted clip” means before promising a flat fee: passing the editing brief, being published, and earning on a campaign are different milestones. In the weekly sheet keep pending, credited and withdrawn amounts separate, with the campaign, clip link, account owner and agreed split.
 
-For a hypothetical revenue-share job, first identify who receives the platform payment. Apply that person's actual withdrawal fee once, then calculate the share on the agreed gross or net base. Do not subtract a second platform fee merely because an editor is paid later. Put tools, revisions and direct client invoices on separate lines. If a task uses organizer-direct payment, record the organizer's confirmation separately from wallet balance credit. The [payout guarantee guide](/en/about/payout-guarantee) explains why the funding mode changes that evidence.
+For a hypothetical revenue-share job, first identify who receives the platform payment. Apply that person's actual withdrawal fee once, then calculate the share on the agreed gross or net base. Do not subtract a second platform fee merely because an editor is paid later. Put tools, revisions and direct client invoices on separate lines. If a campaign uses organizer-direct payment, record the organizer's confirmation separately from wallet balance credit. The [payout guarantee guide](/en/about/payout-guarantee) explains why the funding mode changes that evidence.
 
 ## Where the paid campaigns come from
 
@@ -52,22 +52,22 @@ Five roles rarely mean five people: early on, the lead does QA and one person so
 | QA | Checks clips against the rules, catches repeats, reads statuses | Go or no-go, rejection reasons |
 | Lead | Picks campaigns, assigns accounts, keeps the books, pays splits | Weekly sheet and payouts |
 
-Keep QA away from whoever edited the clip. On DareBay offer tasks that hand out finished clips, a unique version per account, editing drops out.
+Keep QA away from whoever edited the clip. On DareBay offer campaigns that hand out finished clips, a unique version per account, editing drops out.
 
 ## Who owns the accounts
 
-DareBay matches each clip's author against the connected social account and ties every account to one member, so owners should connect their accounts before the first task clip. Write down each account's owner on day one: payouts follow the owner, and so does the account if someone leaves.
+DareBay matches each clip's author against the connected social account and ties every account to one member, so owners should connect their accounts before the first campaign clip. Write down each account's owner on day one: payouts follow the owner, and so does the account if someone leaves.
 
 - **No shared passwords.** A YouTube channel owner can give a clipper the Editor role: they upload and publish but cannot delete the channel or published content or manage permissions, and never need the owner's Google password<!-- source: https://support.google.com/youtube/answer/9481328 2026-09-29 -->. Editor (Limited) adds one limit: no revenue data<!-- source: https://support.google.com/youtube/answer/9481328 2026-09-29 -->. Shared antidetect-browser profiles don't change who owns an account; see [what antidetect browsers cost and don't fix](/en/tools/antidetect-browsers-explained).
 - **No swapping out restricted accounts.** TikTok allows several accounts, but not to deceive others or break the rules: if one is restricted or banned, you may not create or use another to get around it, and buying or selling followers or engagement for financial gain counts as spam<!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity 2026-09-29 -->.
-- **One version per account.** On DareBay tasks a version is posted once, on one account: platforms cut the reach of repeats, and a task's moderation can take a copy down. Warm up new accounts first with the [account warm-up guide](/en/earnings/account-warm-up-and-shadowban).
+- **One version per account.** On DareBay campaigns a version is posted once, on one account: platforms cut the reach of repeats, and a campaign's moderation can take a copy down. Warm up new accounts first with the [account warm-up guide](/en/earnings/account-warm-up-and-shadowban).
 - **Live accounts only.** DareBay pays for real views; empty placeholder accounts and botted views earn nothing.
 
 ## The margin formulas
 
 None of this is a forecast.
 
-- **One clip:** `E = min(V ÷ 1,000 × R, C)`, with counted views V, the task's rate R per 1,000 views and its per-clip ceiling C. Below the task's view threshold, E is zero.
+- **One clip:** `E = min(V ÷ 1,000 × R, C)`, with counted views V, the campaign's rate R per 1,000 views and its per-clip ceiling C. Below the campaign's view threshold, E is zero.
 - **Agency income, hypothetical at the default withdrawal rate:** `I = 0.9 × (E_own + E_ref) + D`, with wallet-backed earnings on the agency’s own accounts, referral bonuses and separately received direct client income. The 0.9 assumes the default 10% balance withdrawal fee; use `1 − actual fee rate` if the recipient has a personal rate.
 - **Costs:** `K = F × N + S + T`, with a flat fee F for N accepted clips, shares S, and tools and devices T.
 - **Margin:** `M = I − K`.
@@ -87,16 +87,16 @@ With own accounts nothing is split: the lead earns 10% of each invited clipper's
 
 ## Tracking who earned what
 
-The platform counts the views: each member's dashboard shows clips, statuses, counted views and earnings per task, and on per-sale tasks each member's personal link shows clicks from real people and sales. The lead copies this into a weekly sheet, one row per clip: member, account, campaign, status, views, earnings, share owed, date paid. With one set of numbers, splits rarely turn into arguments.
+The platform counts the views: each member's dashboard shows clips, statuses, counted views and earnings per campaign, and on per-sale campaigns each member's personal link shows clicks from real people and sales. The lead copies this into a weekly sheet, one row per clip: member, account, campaign, status, views, earnings, share owed, date paid. With one set of numbers, splits rarely turn into arguments.
 
 ## Running the agency on DareBay
 
-- Tasks pay per counted view on TikTok, Reels, Shorts and Facebook Reels, with the rate and the cap set by each task. The three campaigns open on December 28, 2026 pay $0.75 to $1 per 1,000 views and up to $500 per video. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> Some tasks pay for every confirmed sale through a personal link.
-- Offer tasks include a setup per account: footage, an avatar, a video guide and platform instructions.
-- Each member connects up to 20 of their own accounts to a task, all platforms combined, and new clips are picked up automatically.
-- Wallet-backed tasks credit earnings to the recipient’s balance. A balance withdrawal starts at 10 USDT before fees; organizer-direct payment follows the task’s own procedure.
+- Campaigns pay per counted view on TikTok, Reels, Shorts and Facebook Reels, with the rate and the cap set by each campaign. The three campaigns open on December 28, 2026 pay $0.75 to $1 per 1,000 views and up to $500 per video. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> Some campaigns pay for every confirmed sale through a personal link.
+- Offer campaigns include a setup per account: footage, an avatar, a video guide and platform instructions.
+- Each member connects up to 20 of their own accounts to a campaign, all platforms combined, and new clips are picked up automatically.
+- Wallet-backed campaigns credit earnings to the recipient’s balance. A balance withdrawal starts at 10 USDT before fees; organizer-direct payment follows the campaign’s own procedure.
 
-Everything DareBay offers a content farm is on [the content farm page](/en/content-farm/), the solo version is in [how to build a TikTok content farm](/en/content-farm/how-to-build-a-tiktok-content-farm), and team terms are on the [page for teams and agencies](/en/earn/teams). Running several people or a dozen accounts? [Message Ruslan on Telegram](https://t.me/ruslanbwork) with your headcount and platforms, and we'll help set up the launch and agree terms for your volume. New tasks and answers are posted in the [DareBay Discord](https://discord.gg/unCNzuhcHP).
+Everything DareBay offers a content farm is on [the content farm page](/en/content-farm/), the solo version is in [how to build a TikTok content farm](/en/content-farm/how-to-build-a-tiktok-content-farm), and team terms are on the [page for teams and agencies](/en/earn/teams). Running several people or a dozen accounts? [Message Ruslan on Telegram](https://t.me/ruslanbwork) with your headcount and platforms, and we'll help set up the launch and agree terms for your volume. New campaigns and answers are posted in the [DareBay Discord](https://discord.gg/unCNzuhcHP).
 
 ## Frequently asked questions
 

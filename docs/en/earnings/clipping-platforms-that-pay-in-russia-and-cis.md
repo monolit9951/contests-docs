@@ -53,7 +53,7 @@ Each sum is what the platform's middle live TikTok campaign could pay on 28 Dece
 
 **Why DareBay is first.** Its three open campaigns have $25,000 to $50,000 each and pay up to $500 per video, so there's money left when a clip takes off. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> DareBay publishes this guide.
 
-**If your viewers are in Russia,** take Klipni for rubles, with self-employed or sole-trader status <!-- source: https://klipni.com/legal/terms 2026-12-25 -->, or the Russian board of Prime Oracles, which had 32 open tasks at $0.05 to $8 per 1,000 views on 25 December 2026. <!-- source: https://www.primeoracles.com/rewards 2026-12-25 --> By clip size, Prime Oracles pays the most of the three at 10,000 and 100,000 views, Clipster at 200,000 to 300,000 and DareBay from about 320,000.
+**If your viewers are in Russia,** take Klipni for rubles, with self-employed or sole-trader status <!-- source: https://klipni.com/legal/terms 2026-12-25 -->, or the Russian board of Prime Oracles, which had 32 open campaigns at $0.05 to $8 per 1,000 views on 25 December 2026. <!-- source: https://www.primeoracles.com/rewards 2026-12-25 --> By clip size, Prime Oracles pays the most of the three at 10,000 and 100,000 views, Clipster at 200,000 to 300,000 and DareBay from about 320,000.
 
 **Check that TikTok works for you.** It suspended new videos and live streams in Russia in March 2022. <!-- source: https://newsroom.tiktok.com/en-us/bringing-more-context-to-content-on-tiktok 2026-12-25 --> See first whether a clip from your account goes out. DareBay's campaigns take Instagram Reels on the same terms.
 
@@ -81,7 +81,7 @@ Klipbait is a Russian- and Ukrainian-language front end for Western campaigns. I
 
 ## How the money actually reaches you
 
-**DareBay** credits a clip's earnings to your balance when a wallet-backed task ends, or earlier with Claim now where the task shows it, after which that clip stops earning <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->. It pays withdrawals in USDT on the TON network, or you can receive the payout in Telegram Stars. A withdrawal request is at least 10 USDT and carries a 10% (default) fee, deducted inside it, and you see the amount to receive before you confirm. Individual contests can add a card, a bank transfer or a gift as the reward. No tax status, follower count or application is needed to take a brief.
+**DareBay** credits a clip's earnings to your balance when a wallet-backed campaign ends, or earlier with Claim now where the campaign shows it, after which that clip stops earning <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->. It pays withdrawals in USDT on the TON network, or you can receive the payout in Telegram Stars. A withdrawal request is at least 10 USDT and carries a 10% (default) fee, deducted inside it, and you see the amount to receive before you confirm. Individual contests can add a card, a bank transfer or a gift as the reward. No tax status, follower count or application is needed to take a brief.
 
 Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> On these three you can claim the money once a video is approved.
 

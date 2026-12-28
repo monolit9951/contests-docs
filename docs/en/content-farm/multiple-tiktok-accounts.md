@@ -14,7 +14,7 @@ hero:
     - "<b>Deleted an account?</b> Its email and phone stay linked during the 30-day deactivation period."
 cta:
   title: "Many accounts, one DareBay login"
-  lede: "Check the task’s posting rules and the account you intend to use before editing your next clip."
+  lede: "Check the campaign’s posting rules and the account you intend to use before editing your next clip."
 ---
 
 ## How many TikTok accounts can you have with one email?
@@ -36,7 +36,7 @@ If signing up takes you back to an old profile, you may have used its login agai
 
 Give every account a row containing its owner, recovery contact, niche, permitted source footage and most recent public post. Keep the recovery details private; the production sheet needs an owner and contact route, not passwords. Give every edit a version ID and record which account published it.
 
-When an account loses reach, compare its own recent posts and platform notices before moving the same clips elsewhere. Zero task earnings, a private upload and a recommendation restriction are different problems. A version ID also helps you find accidental duplicate uploads without relying on filenames alone. Start with the number of accounts you can review after publication, then add another when editing and checks fit the available time. Neither separate devices nor a larger register replaces the platform's rules.
+When an account loses reach, compare its own recent posts and platform notices before moving the same clips elsewhere. Zero campaign earnings, a private upload and a recommendation restriction are different problems. A version ID also helps you find accidental duplicate uploads without relying on filenames alone. Start with the number of accounts you can review after publication, then add another when editing and checks fit the available time. Neither separate devices nor a larger register replaces the platform's rules.
 
 ## What TikTok's rules say about several accounts
 
@@ -75,13 +75,13 @@ Where to start, from niche to first payout, is covered in [how to build a TikTok
 
 ## How DareBay pays for clips from many accounts
 
-DareBay’s [terms](/en/legal/terms) allow one DareBay account per person. Use the account settings in the task to check which social profiles and posting sites it accepts.
+DareBay’s [terms](/en/legal/terms) allow one DareBay account per person. Use the account settings in the campaign to check which social profiles and posting sites it accepts.
 
-Every clip on every account is its own entry, with its own counted views and its own payout. The task's view threshold, and its per-clip ceiling if it sets one, apply to each clip separately, and each task sets its rate.
+Every clip on every account is its own entry, with its own counted views and its own payout. The campaign's view threshold, and its per-clip ceiling if it sets one, apply to each clip separately, and each campaign sets its rate.
 
-Check whether the task supplies footage and whether you can make different versions from it. Follow the submission instructions for each post. See [why clips get rejected](/en/earnings/why-clips-get-rejected) for common mistakes.
+Check whether the campaign supplies footage and whether you can make different versions from it. Follow the submission instructions for each post. See [why clips get rejected](/en/earnings/why-clips-get-rejected) for common mistakes.
 
-Running a dozen accounts or a team? [Message Ruslan on Telegram](https://t.me/ruslanbwork) with your platforms and account count, and we'll help you pick a task and plan a version for each account. New tasks and answers are posted in the [DareBay Discord](https://discord.gg/unCNzuhcHP), and everything DareBay offers a farm is on the [content farm page](/en/content-farm/).
+Running a dozen accounts or a team? [Message Ruslan on Telegram](https://t.me/ruslanbwork) with your platforms and account count, and we'll help you pick a campaign and plan a version for each account. New campaigns and answers are posted in the [DareBay Discord](https://discord.gg/unCNzuhcHP), and everything DareBay offers a farm is on the [content farm page](/en/content-farm/).
 
 ## Frequently asked questions
 
@@ -103,4 +103,4 @@ Not as a way around the ban: TikTok's rules say that if your account is restrict
 
 ### Can one DareBay account hold all my TikTok accounts?
 
-Use a single DareBay account. Check the current task for its social account limits and supported networks before planning a batch of videos.
+Use a single DareBay account. Check the current campaign for its social account limits and supported networks before planning a batch of videos.

@@ -46,7 +46,7 @@ No. The terms of a contest can name a card, a bank transfer, Telegram Stars, a T
 
 “USDT” without a network is insufficient: the address and selected network must match the method in the form. Do not choose another network merely for a lower fee. Check asset, network, destination and amount before confirmation; recheck a saved address if your wallet changed.
 
-Nobody needs your private key to send you a payment. For an organizer's direct reward, confirm details under the task; for balance withdrawal, use the withdrawal form. The same currency does not make these the same operation.
+Nobody needs your private key to send you a payment. For an organizer's direct reward, confirm details under the campaign; for balance withdrawal, use the withdrawal form. The same currency does not make these the same operation.
 
 ---
 

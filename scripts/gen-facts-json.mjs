@@ -74,7 +74,7 @@ const WORDING = {
     ids: ['TIKTOK', 'YOUTUBE', 'INSTAGRAM'],
     ru: 'TikTok, YouTube, Instagram и другие сайты, названные в задании',
     uk: 'TikTok, YouTube, Instagram та інші сайти, названі в завданні',
-    en: 'TikTok, YouTube, Instagram and other sites named in the task',
+    en: 'TikTok, YouTube, Instagram and other sites named in the campaign',
     ar: 'TikTok وYouTube وInstagram ومواقع أخرى تحددها المهمة',
     es: 'TikTok, YouTube, Instagram y otros sitios que indique la tarea',
     id: 'TikTok, YouTube, Instagram, dan situs lain yang disebutkan di tugas',
@@ -331,7 +331,7 @@ export function buildFacts({ truth, intent, snapshot, now }) {
         const targetText = {
           ru: 'ставку за 1000 просмотров задаёт задание, она видна на его странице до начала работы',
           uk: 'ставку за 1000 переглядів задає завдання, її видно на його сторінці до початку роботи',
-          en: 'set by the task per 1,000 views and shown on its page before you start',
+          en: 'set by the campaign per 1,000 views and shown on its page before you start',
           ar: 'تحدده المهمة لكل 1,000 مشاهدة، ويظهر في صفحتها قبل أن تبدأ',
           es: 'la fija la tarea por cada 1000 vistas y se ve en su página antes de empezar',
           id: 'ditentukan oleh tugas per 1.000 views dan tertera di halamannya sebelum kamu mulai',
@@ -339,7 +339,7 @@ export function buildFacts({ truth, intent, snapshot, now }) {
         const reviewedText = {
           ru: `ставку задаёт задание; ${range} за 1000 просмотров — исторический проверенный диапазон на указанную дату, не текущий оффер`,
           uk: `ставку задає завдання; ${range} за 1000 переглядів — історичний перевірений діапазон на зазначену дату, не поточна пропозиція`,
-          en: `set by the task; ${range} per 1,000 views is the dated reviewed band, not a live offer`,
+          en: `set by the campaign; ${range} per 1,000 views is the dated reviewed band, not a live offer`,
           ar: `تحدده المهمة؛ ${range} لكل 1,000 مشاهدة نطاق تمت مراجعته في التاريخ المذكور، وليس عرضًا متاحًا الآن`,
           es: `la fija la tarea; ${range} por cada 1000 vistas es la franja revisada en la fecha indicada, no una oferta vigente`,
           id: `ditentukan oleh tugas; ${range} per 1.000 views adalah kisaran yang ditinjau pada tanggal yang tertulis, bukan tawaran yang sedang berlaku`,
@@ -348,7 +348,7 @@ export function buildFacts({ truth, intent, snapshot, now }) {
       }),
       source: cpmTargeted ? `product-intent.json#${cpmHighIntent.id}` : 'product-truth.json#ppv.stable.bands.cpm',
       asOf: cpmTargeted ? cpmHighIntent.decidedAt : truthAsOf,
-      note: `${cpmTargeted ? `Product target decided ${cpmHighIntent.decidedAt} (product-intent.json#${cpmHighIntent.id})` : 'Historical reviewed band'}. This historical value is not a live offer or a guaranteed platform-wide rate. Read the selected task card for its actual rate before working.`,
+      note: `${cpmTargeted ? `Product target decided ${cpmHighIntent.decidedAt} (product-intent.json#${cpmHighIntent.id})` : 'Historical reviewed band'}. This historical value is not a live offer or a guaranteed platform-wide rate. Read the selected campaign card for its actual rate before working.`,
     },
     {
       id: 'cap-per-clip',
@@ -360,7 +360,7 @@ export function buildFacts({ truth, intent, snapshot, now }) {
       text: localized((locale) => ({
         ru: `задаётся заданием, до ${money(capBand.high, locale)} за ролик; точный потолок на странице задания`,
         uk: `задається завданням, до ${money(capBand.high, locale)} за ролик; точна стеля на сторінці завдання`,
-        en: `set by the task, up to ${money(capBand.high, locale)} per clip; the exact cap is on the task page`,
+        en: `set by the campaign, up to ${money(capBand.high, locale)} per clip; the exact cap is on the campaign page`,
         ar: `تحدده المهمة، حتى ${money(capBand.high, locale)} لكل مقطع؛ والسقف الدقيق في صفحة المهمة`,
         es: `lo fija la tarea, hasta ${money(capBand.high, locale)} por clip; el tope exacto está en la página de la tarea`,
         id: `ditentukan oleh tugas, sampai ${money(capBand.high, locale)} per clip; batas pastinya ada di halaman tugas`,
@@ -369,7 +369,7 @@ export function buildFacts({ truth, intent, snapshot, now }) {
       asOf: truthAsOf,
       note:
         `Historical reviewed value, not the highest cap currently permitted by the platform. ` +
-        `Read the selected task card for its actual cap; a task may set none. After the start a cap may only be raised.`,
+        `Read the selected campaign card for its actual cap; a campaign may set none. After the start a cap may only be raised.`,
     },
     {
       id: 'view-threshold',
@@ -379,7 +379,7 @@ export function buildFacts({ truth, intent, snapshot, now }) {
       text: localized((locale) => ({
         ru: `задаёт задание (по умолчанию ${views(threshold.value, 'ru')})`,
         uk: `задає завдання (за замовчуванням ${views(threshold.value, 'uk')})`,
-        en: `set per task (system default ${views(threshold.value, 'en')})`,
+        en: `set per campaign (system default ${views(threshold.value, 'en')})`,
         ar: `تحدده المهمة (الافتراضي في النظام ${views(threshold.value, 'ar')})`,
         es: `lo fija cada tarea (valor predeterminado del sistema: ${views(threshold.value, 'es')})`,
         id: `ditentukan tiap tugas (bawaan sistem: ${views(threshold.value, 'id')})`,
@@ -387,7 +387,7 @@ export function buildFacts({ truth, intent, snapshot, now }) {
       source: 'product-truth.json#ppv.stable.defaultMinimumViews.value',
       asOf: truthAsOf,
       note:
-        `The system default a task starts from; a task may set any threshold inside the reviewed band ` +
+        `The system default a campaign starts from; a campaign may set any threshold inside the reviewed band ` +
         `${group(thresholdBand.low, 'en')}\u2013${group(thresholdBand.high, 'en')} views.`,
     },
     {
@@ -467,7 +467,7 @@ export function buildFacts({ truth, intent, snapshot, now }) {
       text: localized((locale) => WORDING.rails[locale]),
       source: 'product-truth.json#withdrawal.wizardMethods',
       asOf: truthAsOf,
-      note: 'USDT on TON, or the payout received in Telegram Stars. A single task may additionally award a card payout, a bank transfer or a gift.',
+      note: 'USDT on TON, or the payout received in Telegram Stars. A single campaign may additionally award a card payout, a bank transfer or a gift.',
     },
     {
       id: 'platforms',
@@ -476,7 +476,7 @@ export function buildFacts({ truth, intent, snapshot, now }) {
       text: localized((locale) => WORDING.platforms[locale]),
       source: 'gen-facts-json.mjs#WORDING.platforms',
       asOf: WORDING.reviewedAt,
-      note: 'Where a clip may be published; every task names its own platforms on the card.',
+      note: 'Where a clip may be published; every campaign names its own platforms on the card.',
     },
     {
       id: 'geography',
@@ -538,7 +538,7 @@ const cell = (value) => String(value).replaceAll('|', '\\|')
 export const SOURCE_LABELS = {
   'product-truth.json': { ru: 'правила платформы', uk: 'правила платформи', en: 'platform rules', ar: 'قواعد المنصة', es: 'reglas de la plataforma', id: 'aturan platform' },
   'product-intent.json': { ru: 'решение по продукту', uk: 'рішення щодо продукту', en: 'product decision', ar: 'قرار المنتج', es: 'decisión de producto', id: 'keputusan produk' },
-  'gen-facts-json.mjs': { ru: 'условия заданий', uk: 'умови завдань', en: 'task terms', ar: 'شروط المهام', es: 'condiciones de las tareas', id: 'syarat tugas' },
+  'gen-facts-json.mjs': { ru: 'условия заданий', uk: 'умови завдань', en: 'campaign terms', ar: 'شروط المهام', es: 'condiciones de las tareas', id: 'syarat tugas' },
   'contests-snapshot.json': { ru: 'живой каталог', uk: 'живий каталог', en: 'live catalogue', ar: 'قائمة المهام الحالية', es: 'catálogo actual', id: 'katalog saat ini' },
 }
 

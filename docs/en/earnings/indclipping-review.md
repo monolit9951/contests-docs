@@ -26,7 +26,7 @@ method:
   - "Public pages can't show who operates the platform, whether a withdrawal arrives, or what the live campaign pays. Dollar figures in brackets are our estimate at ₹94.24 per dollar, the cross rate of the European Central Bank's euro reference rates of 13 November 2026."
 cta:
   title: "No UPI ID to give? DareBay pays in USDT on TON and keeps no country list"
-  lede: "Each DareBay task prints its rate per 1,000 counted views, its view threshold and its cap per clip on the card. On December 28, 2026 three campaigns were open at $0.75 to $1 per 1,000 views, up to $500 per video. The full terms open after a free sign-up. There is no application, no follower minimum and no country list. DareBay takes 0% of task earnings and 10% by default when you withdraw; a withdrawal request starts at 10 USDT, the team checks it before sending, and the payout is USDT on the TON network or Telegram Stars."
+  lede: "Each DareBay campaign prints its rate per 1,000 counted views, its view threshold and its cap per clip on the card. On December 28, 2026 three campaigns were open at $0.75 to $1 per 1,000 views, up to $500 per video. The full terms open after a free sign-up. There is no application, no follower minimum and no country list. DareBay takes 0% of campaign earnings and 10% by default when you withdraw; a withdrawal request starts at 10 USDT, the team checks it before sending, and the payout is USDT on the TON network or Telegram Stars."
 ---
 
 ## What INDclipping is, and the operator its terms leave unnamed
@@ -110,12 +110,12 @@ Start small even then. Take one campaign, save a screenshot of its card, and ask
 | | INDclipping | DareBay |
 |---|---|---|
 | Rate | ₹30–₹100 per 1,000 verified views (about $0.32–$1.06), set by the brand <!-- source: https://www.indclipping.com/pricing 2026-12-25 --> | $0.75 to $1 per 1,000 views on the three campaigns open on December 28, 2026, for videos in English <!-- source: https://darebay.com/en/tasks 2026-12-28 --> |
-| Threshold and cap | release at 5,000 approved views on the campaign; no cap per clip published <!-- source: https://www.indclipping.com/terms 2026-12-25 --> | a view threshold and a cap per clip set by the task and printed on its card, up to $500 per clip |
-| Fee | 0% from you; 15% from the brand <!-- source: https://www.indclipping.com/pricing 2026-12-25 --> | 0% on task earnings; 10% by default, deducted inside the withdrawal request |
+| Threshold and cap | release at 5,000 approved views on the campaign; no cap per clip published <!-- source: https://www.indclipping.com/terms 2026-12-25 --> | a view threshold and a cap per clip set by the campaign and printed on its card, up to $500 per clip |
+| Fee | 0% from you; 15% from the brand <!-- source: https://www.indclipping.com/pricing 2026-12-25 --> | 0% on campaign earnings; 10% by default, deducted inside the withdrawal request |
 | Withdrawal | from ₹500, by UPI or NEFT/IMPS, 24–48 hours after approval <!-- source: https://www.indclipping.com/terms 2026-12-25 --> | a request starts at 10 USDT; the team checks it before sending |
 | Payout | rupees to a UPI ID or an Indian bank account | USDT on the TON network, or Telegram Stars |
 | Who can join | 18+, with an Indian payout account | no country list ([who can join](/en/help/darebay-supported-countries)); no application, no follower minimum |
-| Budget | paid in by the brand through Razorpay | a wallet-backed task locks its budget on the platform before it starts; a manual-payout task, where the organizer pays directly, is labelled on the card |
+| Budget | paid in by the brand through Razorpay | a wallet-backed campaign locks its budget on the platform before it starts; a manual-payout campaign, where the organizer pays directly, is labelled on the card |
 
 Choose INDclipping if you want rupees in an Indian bank account and its live campaign fits you. Choose DareBay if you want the rate, the view threshold and the cap on the card before you post, or a platform with no country list.
 

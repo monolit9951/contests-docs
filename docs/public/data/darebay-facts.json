@@ -39,14 +39,14 @@
       "text": {
         "ru": "ставку за 1000 просмотров задаёт задание, она видна на его странице до начала работы",
         "uk": "ставку за 1000 переглядів задає завдання, її видно на його сторінці до початку роботи",
-        "en": "set by the task per 1,000 views and shown on its page before you start",
+        "en": "set by the campaign per 1,000 views and shown on its page before you start",
         "ar": "تحدده المهمة لكل 1,000 مشاهدة، ويظهر في صفحتها قبل أن تبدأ",
         "es": "la fija la tarea por cada 1000 vistas y se ve en su página antes de empezar",
         "id": "ditentukan oleh tugas per 1.000 views dan tertera di halamannya sebelum kamu mulai"
       },
       "source": "product-intent.json#rate-band",
       "asOf": "2026-09-20",
-      "note": "Product target decided 2026-09-20 (product-intent.json#rate-band). This historical value is not a live offer or a guaranteed platform-wide rate. Read the selected task card for its actual rate before working."
+      "note": "Product target decided 2026-09-20 (product-intent.json#rate-band). This historical value is not a live offer or a guaranteed platform-wide rate. Read the selected campaign card for its actual rate before working."
     },
     {
       "id": "cap-per-clip",
@@ -65,14 +65,14 @@
       "text": {
         "ru": "задаётся заданием, до $500 за ролик; точный потолок на странице задания",
         "uk": "задається завданням, до $500 за ролик; точна стеля на сторінці завдання",
-        "en": "set by the task, up to $500 per clip; the exact cap is on the task page",
+        "en": "set by the campaign, up to $500 per clip; the exact cap is on the campaign page",
         "ar": "تحدده المهمة، حتى $500 لكل مقطع؛ والسقف الدقيق في صفحة المهمة",
         "es": "lo fija la tarea, hasta US$500 por clip; el tope exacto está en la página de la tarea",
         "id": "ditentukan oleh tugas, sampai $500 per clip; batas pastinya ada di halaman tugas"
       },
       "source": "product-truth.json#ppv.stable.bands.maxPerWork.high",
       "asOf": "2026-08-23",
-      "note": "Historical reviewed value, not the highest cap currently permitted by the platform. Read the selected task card for its actual cap; a task may set none. After the start a cap may only be raised."
+      "note": "Historical reviewed value, not the highest cap currently permitted by the platform. Read the selected campaign card for its actual cap; a campaign may set none. After the start a cap may only be raised."
     },
     {
       "id": "view-threshold",
@@ -89,14 +89,14 @@
       "text": {
         "ru": "задаёт задание (по умолчанию 1000 просмотров)",
         "uk": "задає завдання (за замовчуванням 1000 переглядів)",
-        "en": "set per task (system default 1,000 views)",
+        "en": "set per campaign (system default 1,000 views)",
         "ar": "تحدده المهمة (الافتراضي في النظام 1,000 مشاهدة)",
         "es": "lo fija cada tarea (valor predeterminado del sistema: 1000 vistas)",
         "id": "ditentukan tiap tugas (bawaan sistem: 1.000 views)"
       },
       "source": "product-truth.json#ppv.stable.defaultMinimumViews.value",
       "asOf": "2026-08-23",
-      "note": "The system default a task starts from; a task may set any threshold inside the reviewed band 1–2,000 views."
+      "note": "The system default a campaign starts from; a campaign may set any threshold inside the reviewed band 1–2,000 views."
     },
     {
       "id": "contest-creation-fee",
@@ -239,7 +239,7 @@
       },
       "source": "product-truth.json#withdrawal.wizardMethods",
       "asOf": "2026-08-23",
-      "note": "USDT on TON, or the payout received in Telegram Stars. A single task may additionally award a card payout, a bank transfer or a gift."
+      "note": "USDT on TON, or the payout received in Telegram Stars. A single campaign may additionally award a card payout, a bank transfer or a gift."
     },
     {
       "id": "platforms",
@@ -259,14 +259,14 @@
       "text": {
         "ru": "TikTok, YouTube, Instagram и другие сайты, названные в задании",
         "uk": "TikTok, YouTube, Instagram та інші сайти, названі в завданні",
-        "en": "TikTok, YouTube, Instagram and other sites named in the task",
+        "en": "TikTok, YouTube, Instagram and other sites named in the campaign",
         "ar": "TikTok وYouTube وInstagram ومواقع أخرى تحددها المهمة",
         "es": "TikTok, YouTube, Instagram y otros sitios que indique la tarea",
         "id": "TikTok, YouTube, Instagram, dan situs lain yang disebutkan di tugas"
       },
       "source": "gen-facts-json.mjs#WORDING.platforms",
       "asOf": "2026-09-17",
-      "note": "Where a clip may be published; every task names its own platforms on the card."
+      "note": "Where a clip may be published; every campaign names its own platforms on the card."
     },
     {
       "id": "geography",

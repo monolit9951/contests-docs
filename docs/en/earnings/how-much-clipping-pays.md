@@ -16,8 +16,8 @@ hero:
     - "<b>10,000 views on TikTok: about $11 after the fee.</b> At 1,000 views, 59% of campaigns pay nothing."
     - "<b>Very few people earn a lot.</b> In the public records we found, a small group takes most of the money."
 cta:
-  title: "Do the maths first, then take the task"
-  lede: "The rate, the threshold and any cap sit on every DareBay task card before you submit, so you can work out the payout before you start. Pick the task that fits your reach."
+  title: "Do the maths first, then take the campaign"
+  lede: "The rate, the threshold and any cap sit on every DareBay campaign card before you submit, so you can work out the payout before you start. Pick the campaign that fits your reach."
 ---
 
 ## What one clip really pays
@@ -100,7 +100,7 @@ For one clip: divide the views by 1,000, multiply by the rate, then stop at the 
 
 <LCalc />
 
-Before you take a task, write down four things from its page:
+Before you take a campaign, write down four things from its page:
 
 1. **The minimum views.** Look at your last ten clips. How many passed it?
 2. **The cap.** Divide it by the rate and multiply by 1,000. Views above that number don't pay.

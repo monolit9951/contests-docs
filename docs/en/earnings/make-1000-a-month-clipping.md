@@ -16,8 +16,8 @@ hero:
     - "<b>Views come first, volume second.</b> Doubling your clips while they stay under the minimum still pays nothing."
     - "<b>It's rare.</b> On one platform with open results, 44 of 941 paid creators made over $1,000 in the whole year."
 cta:
-  title: "Pick a task for your first batch"
-  lede: "Every DareBay task shows the rate, the minimum views, the cap and the deadline before you start. Joining is free and you don't need followers."
+  title: "Pick a campaign for your first batch"
+  lede: "Every DareBay campaign shows the rate, the minimum views, the cap and the deadline before you start. Joining is free and you don't need followers."
 ---
 
 ## How many clips make $1,000
@@ -48,7 +48,7 @@ These are approved clips. If a third of your clips get rejected or stay under th
 
 1. **Pick a topic that pays.** An average streamer or finance clip brings $16 to $19. An average gaming clip brings $2.43. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
 2. **Post the clip on two networks when the brief allows it.** Many campaigns pay for TikTok and Instagram separately. Each post has to pass the minimum alone. <!-- source: https://vyro.com/help/clips-and-content/can-i-post-the-same-clip-on-multiple-accounts 2026-12-25 -->
-3. **Take a task with a high cap.** The [three open campaigns on DareBay](https://darebay.com/en/tasks) pay $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. At $1, a video with 400,000 views brings $360 after the fee. The full terms open after a free sign-up. DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
+3. **Take a campaign with a high cap.** The [three open campaigns on DareBay](https://darebay.com/en/tasks) pay $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. At $1, a video with 400,000 views brings $360 after the fee. The full terms open after a free sign-up. DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
 4. **Make videos that don't need footage.** A [texting story](/en/tools/text-message-video-maker) takes a script and a few taps, so it's easier to make every day.
 
 Don't upload the same file from several accounts to one campaign. Moderators reject copies, and some platforms ban the account.

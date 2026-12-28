@@ -149,7 +149,7 @@ PayPal lists among its Restricted Activities "Provide false, inaccurate or misle
 
 DareBay pays a credited balance out in USDT on the TON network, or you receive the payout in Telegram Stars; it publishes no country list and asks for no followers, application or tax status. Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
 
-Entering is free and nothing is taken from a task budget; withdrawing a credited balance carries 10% (default), deducted inside a request that starts at 10 USDT, and the team checks every request by hand with no promised settlement time. Detail: [withdrawals](/en/help/darebay-withdrawals), [fees](/en/help/what-commission), [the wallet page](/en/help/paying-with-crypto).
+Entering is free and nothing is taken from a campaign budget; withdrawing a credited balance carries 10% (default), deducted inside a request that starts at 10 USDT, and the team checks every request by hand with no promised settlement time. Detail: [withdrawals](/en/help/darebay-withdrawals), [fees](/en/help/what-commission), [the wallet page](/en/help/paying-with-crypto).
 
 So others fit better in four situations:
 

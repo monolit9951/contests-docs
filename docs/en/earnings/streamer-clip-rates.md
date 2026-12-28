@@ -17,7 +17,7 @@ hero:
     - "<b>Average result:</b> an approved streamer clip brought $19.11, more than in most niches."
 cta:
   title: "No footage to cut? Make a texting video"
-  lede: "The live DareBay task pays $0.75 per 1,000 counted views for English texting videos on TikTok or Instagram, up to $500 per video. You write the chat, a free tool makes the video."
+  lede: "The live DareBay campaign pays $0.75 per 1,000 counted views for English texting videos on TikTok or Instagram, up to $500 per video. You write the chat, a free tool makes the video."
 ---
 
 ## Streamers paying per 1,000 views
@@ -103,7 +103,7 @@ Not for the campaigns above. You're paid for the views of the clip.
 
 ## How we checked
 
-We loaded the public campaign list on Content Rewards on December 25, 2026 at 18:57 UTC and took the campaigns that belong to streamers or gaming events. Money left and views change every hour, so open the page before you start. DareBay publishes this guide and has its own [paid tasks](/en/tasks).
+We loaded the public campaign list on Content Rewards on December 25, 2026 at 18:57 UTC and took the campaigns that belong to streamers or gaming events. Money left and views change every hour, so open the page before you start. DareBay publishes this guide and has its own [paid campaigns](/en/tasks).
 
 ## Where to next
 

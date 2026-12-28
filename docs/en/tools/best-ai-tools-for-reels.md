@@ -20,10 +20,10 @@ hero:
     - "<b>A faceless clip is four jobs.</b> Voice, visuals, captions and the hook each have their own tools."
     - "<b>Free plans are for testing.</b> Many add a watermark or leave out commercial use."
     - "<b>Label what looks real.</b> TikTok and YouTube require an AI label on realistic scenes and people."
-    - "<b>Tools make the clip; DareBay pays for its views.</b> Offer tasks include ready clips, one version per account."
+    - "<b>Tools make the clip; DareBay pays for its views.</b> Offer campaigns include ready clips, one version per account."
 cta:
   title: "Made it with AI? Get paid for the views"
-  lede: "DareBay tasks pay per counted view on TikTok, Reels, Shorts and Facebook Reels, whatever tool made the clip. Offer tasks come with ready clips, a separate version for every account. Sign-up is free."
+  lede: "DareBay campaigns pay per counted view on TikTok, Reels, Shorts and Facebook Reels, whatever tool made the clip. Offer campaigns come with ready clips, a separate version for every account. Sign-up is free."
 ---
 
 The best AI tools for faceless Reels, Shorts and TikTok in 2026 are ElevenLabs or TTSMaker for the voice, HeyGen for a talking avatar, Kling AI or Runway for generated footage, and Edits or Submagic for captions and the opening hook. A faceless clip is a short video with no one on camera: a voiceover carries it, while generated footage, an avatar or on-screen text fills the frame.
@@ -78,13 +78,13 @@ Use AI on footage you may use; [where to get source footage](/en/earnings/where-
 
 ## Getting paid for AI-made clips on DareBay
 
-AI tools stop at the export; DareBay pays for the views. Its tasks pay per counted view on TikTok, Instagram Reels, YouTube Shorts and Facebook Reels: at the rate, view threshold and per-clip limit stated on each task card. Real views count; inflated views aren't paid.
+AI tools stop at the export; DareBay pays for the views. Its campaigns pay per counted view on TikTok, Instagram Reels, YouTube Shorts and Facebook Reels: at the rate, view threshold and per-clip limit stated on each campaign card. Real views count; inflated views aren't paid.
 
-- **Offer tasks** come with ready clips, a separate version for every account, and a version builder, or video uniquifier, that turns a task original into up to 20 versions per request.
-- **Up to 20 accounts** across TikTok, Instagram, YouTube and Facebook connect to one task; new videos are pulled in, and each earns on its own views.
-- **AI-made clips are welcome** unless a task says otherwise; label them wherever the platform asks.
+- **Offer campaigns** come with ready clips, a separate version for every account, and a version builder, or video uniquifier, that turns a campaign original into up to 20 versions per request.
+- **Up to 20 accounts** across TikTok, Instagram, YouTube and Facebook connect to one campaign; new videos are pulled in, and each earns on its own views.
+- **AI-made clips are welcome** unless a campaign says otherwise; label them wherever the platform asks.
 
-In wallet-backed tasks, earnings are credited to your DareBay balance; a balance withdrawal starts at 10 USDT before fees. Organizer-direct tasks follow their own payment terms. Sign-up is free with email, Google, Discord or Telegram. Running several accounts? [Message Ruslan on Telegram](https://t.me/ruslanbwork) and we'll help you set it up; new tasks and answers are posted in the [DareBay Discord](https://discord.gg/unCNzuhcHP).
+In wallet-backed campaigns, earnings are credited to your DareBay balance; a balance withdrawal starts at 10 USDT before fees. Organizer-direct campaigns follow their own payment terms. Sign-up is free with email, Google, Discord or Telegram. Running several accounts? [Message Ruslan on Telegram](https://t.me/ruslanbwork) and we'll help you set it up; new campaigns and answers are posted in the [DareBay Discord](https://discord.gg/unCNzuhcHP).
 
 ## Frequently asked questions
 
@@ -106,4 +106,4 @@ According to YouTube, an AI disclosure neither narrows a video's audience nor af
 
 ### Why does DareBay publish tool picks?
 
-Its tasks pay for views, and better tools mean more clips that earn. Links here are plain for now; if affiliate links or DareBay's own products appear, they will be marked.
+Its campaigns pay for views, and better tools mean more clips that earn. Links here are plain for now; if affiliate links or DareBay's own products appear, they will be marked.

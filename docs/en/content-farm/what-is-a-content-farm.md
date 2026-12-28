@@ -12,10 +12,10 @@ hero:
     - "<b>One word, two meanings.</b> In search it means spam sites; in short video, a network of accounts."
     - "<b>Platforms punish copies, not headcount.</b> Several accounts are allowed; recycled clips and automation are not."
     - "<b>Fake views turn a farm into fraud.</b> Platforms strip them, and on DareBay botted views are never paid."
-    - "<b>The paid kind has a buyer.</b> DareBay tasks pay per counted view, at the rate each task sets."
+    - "<b>The paid kind has a buyer.</b> DareBay campaigns pay per counted view, at the rate each campaign sets."
 cta:
   title: "Someone already pays for the views"
-  lede: "DareBay tasks pay per counted view on TikTok, Instagram Reels, YouTube Shorts and Facebook Reels, at the rate each task sets. Sign-up is free, and if you run many accounts, message Ruslan and we'll help you set it up."
+  lede: "DareBay campaigns pay per counted view on TikTok, Instagram Reels, YouTube Shorts and Facebook Reels, at the rate each campaign sets. Sign-up is free, and if you run many accounts, message Ruslan and we'll help you set it up."
 ---
 
 A content farm is an operation that publishes content in bulk to capture traffic, putting volume ahead of originality. The term started on the web: Dictionary.com defines a content farm as a website that packs popular search terms into high-volume content to climb search results and attract advertisers, often with little attention to originality or quality <!-- source: https://www.dictionary.com/browse/content-farm 2026-09-29 -->.
@@ -26,7 +26,7 @@ In 2026 creators use the same words for something newer: a set of TikTok, Instag
 
 Permission, distribution and payment answer different questions. Permission means you may use the footage. Distribution means the platform may recommend the finished video. Payment means a buyer or creator program accepts the result under its own rules. Passing one test does not establish the other two.
 
-A permitted excerpt can still be too repetitive for recommendations or YPP, and a widely watched video can fail a task's brief. YouTube explicitly separates its reused-content monetization review from copyright permission<!-- source: https://support.google.com/youtube/answer/1311392 2026-10-12 -->. For each source, keep the permission, the purpose of the edit and the buyer's acceptance conditions together. That record turns a vague promise of “a farm that earns” into a production plan with a named customer and a result you can actually deliver.
+A permitted excerpt can still be too repetitive for recommendations or YPP, and a widely watched video can fail a campaign's brief. YouTube explicitly separates its reused-content monetization review from copyright permission<!-- source: https://support.google.com/youtube/answer/1311392 2026-10-12 -->. For each source, keep the permission, the purpose of the edit and the buyer's acceptance conditions together. That record turns a vague promise of “a farm that earns” into a production plan with a named customer and a result you can actually deliver.
 
 ## The original meaning: spam sites built for search
 
@@ -40,7 +40,7 @@ That history is why the phrase lands as an insult. On YouTube the label usually 
 |---|---|---|---|
 | SEO content farm | Thousands of thin web pages on trending searches | Display ads | May rank lower or vanish from Google results <!-- source: https://developers.google.com/search/docs/essentials/spam-policies 2026-09-29 --> |
 | AI slop channel | Templated AI videos, often with a synthetic voice | Platform payouts and ads | YouTube won't monetize mass-produced AI templates <!-- source: https://support.google.com/youtube/answer/1311392 2026-09-29 --> |
-| Short-video account network | Its own version of a clip on each niche account | Paid clipping tasks, offers, creator programs | Allowed, as long as nobody is deceived and each clip adds something new <!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity 2026-09-29 --> |
+| Short-video account network | Its own version of a clip on each niche account | Paid clipping campaigns, offers, creator programs | Allowed, as long as nobody is deceived and each clip adds something new <!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity 2026-09-29 --> |
 | Engagement farm | One clip pushed through hundreds of phones or bot accounts | Clients pay for inflated numbers | Fake likes and followers get stripped, accounts get banned <!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity 2026-09-29 --> |
 
 Only the third row is a business you can build without fighting the platforms' rules; the other three are what those rules were written against.
@@ -57,9 +57,9 @@ A brand-new account carries its own risk: the platform does not know yet who to 
 
 ## The kind that gets paid
 
-Strip out the copies, the scripts and the fake views, and what is left is simple: live accounts, each on its own niche, each posting its own version of a clip, watched by real people. The missing piece is a buyer. Platform programs pay only accounts that qualify, and only for content they rate as original <!-- source: https://www.tiktok.com/creator-academy/article/tiktok-originality-policy 2026-09-29 -->. A clipping task pays for the views a clip gets, whatever the size of the account.
+Strip out the copies, the scripts and the fake views, and what is left is simple: live accounts, each on its own niche, each posting its own version of a clip, watched by real people. The missing piece is a buyer. Platform programs pay only accounts that qualify, and only for content they rate as original <!-- source: https://www.tiktok.com/creator-academy/article/tiktok-originality-policy 2026-09-29 -->. A clipping campaign pays for the views a clip gets, whatever the size of the account.
 
-That is how DareBay tasks work. They pay per counted view on TikTok, Instagram Reels, YouTube Shorts and Facebook Reels, at the rate each task sets. Where an offer task supplies ready clips, review them against the brief and create the required account version before publishing. One person can connect up to 20 accounts to a task; new clips are picked up automatically and the platform counts the views. You post from your own accounts, and botted views are never paid; every reason a clip can be turned down is listed in [why clips get rejected](/en/earnings/why-clips-get-rejected).
+That is how DareBay campaigns work. They pay per counted view on TikTok, Instagram Reels, YouTube Shorts and Facebook Reels, at the rate each campaign sets. Where an offer campaign supplies ready clips, review them against the brief and create the required account version before publishing. One person can connect up to 20 accounts to a campaign; new clips are picked up automatically and the platform counts the views. You post from your own accounts, and botted views are never paid; every reason a clip can be turned down is listed in [why clips get rejected](/en/earnings/why-clips-get-rejected).
 
 Everything DareBay already offers such a farm is collected in the [content farm section](/en/content-farm/), and [how to build a TikTok content farm](/en/content-farm/how-to-build-a-tiktok-content-farm) walks through the launch step by step. Running a team? [How to start a clipping agency](/en/content-farm/how-to-start-a-clipping-agency) covers roles and margins, and [Ruslan on Telegram](https://t.me/ruslanbwork) will help you set it up.
 
@@ -87,4 +87,4 @@ Not as such: TikTok allows several accounts as long as they don't deceive people
 
 ### How do content farms make money?
 
-Web farms live on display ads. Short-video farms earn from creator programs once they qualify, from affiliate offers and brand deals, and from clipping tasks that pay per counted view.
+Web farms live on display ads. Short-video farms earn from creator programs once they qualify, from affiliate offers and brand deals, and from clipping campaigns that pay per counted view.

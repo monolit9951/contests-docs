@@ -1,5 +1,5 @@
 ---
-title: "DareBay supported countries, task eligibility and payouts"
+title: "DareBay supported countries, campaign eligibility and payouts"
 description: "DareBay has no country list. Check who can join and withdraw, which campaigns are open now, and how you get the money."
 provenance: { snapshot_date: "2026-12-28", source: "darebay-prod" }
 numbers_used: []
@@ -50,7 +50,7 @@ From the balance you open the withdrawal form and choose USDT to your own wallet
 
 The minimum request is **10 USDT**. The default fee is **10%** of the amount you request, and DareBay takes it out of that amount: 100 USDT requested means 90 USDT received. Your account may have a different rate, so check the form before confirming. The team reviews requests manually. See [how to withdraw](/en/help/darebay-withdrawals) and [how fees work](/en/help/what-commission).
 
-**If the task says “Organizer pays”**, the organizer sends the reward directly. Check the method and payment status on the task page. The [prizes and payouts guide](/en/help/prizes-and-payouts) explains how this works.
+**If the campaign says “Organizer pays”**, the organizer sends the reward directly. Check the method and payment status on the campaign page. The [prizes and payouts guide](/en/help/prizes-and-payouts) explains how this works.
 
 ## Country guides
 
@@ -72,12 +72,12 @@ These guides compare services available in different markets. A payment method l
 
 ### What if my country is missing from the table?
 
-It means we have no separate guide for it. Check the [Terms](/en/legal/terms), the requirements on the task and the payout options you can use locally. You can also [compare platforms by payment method](/en/earnings/clipping-platforms-that-pay-without-paypal-or-stripe).
+It means we have no separate guide for it. Check the [Terms](/en/legal/terms), the requirements on the campaign and the payout options you can use locally. You can also [compare platforms by payment method](/en/earnings/clipping-platforms-that-pay-without-paypal-or-stripe).
 
 ### Can I withdraw to a local bank, a card or a mobile money account?
 
 DareBay does not offer a direct balance withdrawal to those accounts. Converting USDT to local currency happens outside DareBay. Check whether a local service can accept the transfer and pay you in your currency.
 
-### Why does a friend in another country see a different task list?
+### Why does a friend in another country see a different campaign list?
 
-DareBay can filter the catalogue by region. A task may also have stopped accepting submissions. Check the current status and requirements on the task itself before making a video.
+DareBay can filter the catalogue by region. A campaign may also have stopped accepting submissions. Check the current status and requirements on the campaign itself before making a video.

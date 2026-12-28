@@ -60,17 +60,17 @@ that page, it is an error in the text, not a new term.
 ## Language and terms
 
 The texts are written in plain language. Established words do not change from
-page to page: the people who cut clips are clippers; what they take on is a task; the balance on the
-platform where a task's money sits and where the reward arrives is the wallet. The payment method is
+page to page: the people who cut clips are clippers; what they take on is a campaign; the balance on the
+platform where a campaign's money sits and where the reward arrives is the wallet. The payment method is
 never presented as the main reason to work on the platform.
 
 ## Corrections
 
 
-An error report should identify the page, sentence and primary source. A substantive correction changes the article date; a field's snapshot date remains its reading date. A task-term question is handled through that card rather than by editing a general review. Contacts and a report example are on [the author page](/en/about/who-writes-darebay-guides).
+An error report should identify the page, sentence and primary source. A substantive correction changes the article date; a field's snapshot date remains its reading date. A campaign-term question is handled through that card rather than by editing a general review. Contacts and a report example are on [the author page](/en/about/who-writes-darebay-guides).
 
 ## An example of a substantive update
 
-When another service changes a plan, correct that comparison entry and its source date. A closed task stops being an example of work available today. Reformatting a paragraph does not recheck its old prices or terms.
+When another service changes a plan, correct that comparison entry and its source date. A closed campaign stops being an example of work available today. Reformatting a paragraph does not recheck its old prices or terms.
 
 Mark calculations using invented view counts as hypothetical. Check the meaning in translation as well as the numbers: “reward,” “balance” and “withdrawal” are not interchangeable. Read the update date alongside the source for the particular fact you need.

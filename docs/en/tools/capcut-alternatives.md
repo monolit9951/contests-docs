@@ -21,10 +21,10 @@ hero:
     - "<b>Phone: VN, Edits or Adobe Premiere.</b> All three are free and, per their developers, export without a watermark."
     - "<b>Computer: Clipchamp or DaVinci Resolve.</b> Clipchamp's free plan exports up to 1080p with no watermark."
     - "<b>No CapCut in India's App Store.</b> CapCut also says Pro may be disabled for accounts created in India."
-    - "<b>For DareBay tasks, editing is often optional.</b> Offer tasks come with ready clips, a separate version per account."
+    - "<b>For DareBay campaigns, editing is often optional.</b> Offer campaigns come with ready clips, a separate version per account."
 cta:
   title: "Edited the clip? Get paid for its views"
-  lede: "DareBay tasks pay per counted view on TikTok, Reels, Shorts and Facebook Reels, whichever app you edit in. Offer tasks come with ready clips, a separate version for every account. No followers needed; withdraw to your wallet from 10 USDT."
+  lede: "DareBay campaigns pay per counted view on TikTok, Reels, Shorts and Facebook Reels, whichever app you edit in. Offer campaigns come with ready clips, a separate version for every account. No followers needed; withdraw to your wallet from 10 USDT."
 ---
 
 The best free CapCut alternatives with no watermark in 2026 are VN, Edits and Adobe Premiere on a phone and Clipchamp on a computer, with DaVinci Resolve as the free full studio for desktop. A CapCut alternative is any video editor that covers the same short-form job: a vertical 9:16 timeline, trims, text and captions, and a clean export for TikTok, Reels or Shorts.
@@ -76,15 +76,15 @@ Two other free apps come up in most lists. YouTube Create, Google's editor, is f
 - **India.** With CapCut missing from the App Store there, VN<!-- source: https://apps.apple.com/in/app/vn-photo-video-editor/id1343581380 2026-09-29 -->, Edits<!-- source: https://apps.apple.com/in/app/edits-video-editor/id6738967378 2026-09-29 --> and Adobe Premiere<!-- source: https://apps.apple.com/in/app/adobe-premiere-ai-video-editor/id6742757464 2026-09-29 --> are all listed in India's App Store.
 - **Long streams and podcasts.** Cutting hours of footage into clips is a job for AI clippers, compared in [OpusClip alternatives for clippers](/en/tools/opus-clip-alternatives).
 
-## Editing for DareBay tasks
+## Editing for DareBay campaigns
 
-DareBay tasks pay per counted view on TikTok, Reels, Shorts and Facebook Reels, and the app you edit in makes no difference to the payout. Offer tasks come with ready clips, a separate version for every account, so they need no editing; when a task hands you source footage instead, any free editor above is enough.
+DareBay campaigns pay per counted view on TikTok, Reels, Shorts and Facebook Reels, and the app you edit in makes no difference to the payout. Offer campaigns come with ready clips, a separate version for every account, so they need no editing; when a campaign hands you source footage instead, any free editor above is enough.
 
 - **One version per account.** Don't post one file on several accounts: platforms cut the reach of repeats, so each account needs its own version. The [account warm-up guide](/en/earnings/account-warm-up-and-shadowban) covers how duplicates cost reach.
-- **Up to 20 accounts in one task.** New clips from connected accounts are pulled in automatically, and each one earns on its own views.
-- **Only footage you may use.** Clip task sources or streams whose owners allow clipping; [where to get source footage](/en/earnings/where-to-find-clipping-work) lists the options.
+- **Up to 20 accounts in one campaign.** New clips from connected accounts are pulled in automatically, and each one earns on its own views.
+- **Only footage you may use.** Clip campaign sources or streams whose owners allow clipping; [where to get source footage](/en/earnings/where-to-find-clipping-work) lists the options.
 
-Sign-up is free with email, Google, Discord or Telegram. Already running several accounts? See how a [content farm runs on DareBay](/en/content-farm/), or [message Ruslan on Telegram](https://t.me/ruslanbwork) with your platforms and account count, and we'll help you set it up. New tasks and answers are posted in the [DareBay Discord](https://discord.gg/unCNzuhcHP).
+Sign-up is free with email, Google, Discord or Telegram. Already running several accounts? See how a [content farm runs on DareBay](/en/content-farm/), or [message Ruslan on Telegram](https://t.me/ruslanbwork) with your platforms and account count, and we'll help you set it up. New campaigns and answers are posted in the [DareBay Discord](https://discord.gg/unCNzuhcHP).
 
 ## Frequently asked questions
 
@@ -108,6 +108,6 @@ Yes: Edits says you can export videos in 4K with no watermark and share them to 
 
 Clipchamp runs in a browser with nothing to download<!-- source: https://clipchamp.com/en/pricing/ 2026-09-29 -->, and Kdenlive can edit through proxies for smooth playback on low-end systems<!-- source: https://kdenlive.org/ 2026-09-29 -->.
 
-### Do DareBay tasks require a paid editor?
+### Do DareBay campaigns require a paid editor?
 
-No. DareBay, which publishes this page, pays for counted views on the clip whatever app made it, and its offer tasks come with ready clips, a separate version for each account.
+No. DareBay, which publishes this page, pays for counted views on the clip whatever app made it, and its offer campaigns come with ready clips, a separate version for each account.

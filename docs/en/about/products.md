@@ -17,7 +17,7 @@ Brolivo is out for [iPhone](https://apps.apple.com/us/app/brolivo-vibe-check-rep
 
 ## One team, distinct products
 
-DareBay also runs a [platform for brands and creators](https://darebay.com/). Brolivo is a separate app for a different part of everyday life. You can learn about it without a creator account or a content task.
+DareBay also runs a [platform for brands and creators](https://darebay.com/). Brolivo is a separate app for a different part of everyday life. You can learn about it without a creator account or a content campaign.
 
 The platform’s [editorial policy](/en/about/editorial-policy) explains how we check and update its public guides.
 
@@ -25,7 +25,7 @@ For a product question or a collaboration idea, use the contact below. We will a
 
 ## Choose the product for your next action
 
-To publish a task, submit a clip or receive a content reward, open the DareBay platform. To prepare a reply in a personal conversation, start with Brolivo's product page and its example.
+To publish a campaign, submit a clip or receive a content reward, open the DareBay platform. To prepare a reply in a personal conversation, start with Brolivo's product page and its example.
 
 When contacting the team, name the product and the action where you stopped. An error screenshot helps when private messages and payment details are hidden. This identifies the specific app question without confusing it with a contest on the other platform.
 

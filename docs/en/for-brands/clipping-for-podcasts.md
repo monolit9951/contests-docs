@@ -10,12 +10,12 @@ hero:
   lede: "A podcast cuts more easily than any other source: the thoughts are already spoken, the questions are already asked, the faces are already on camera. Below are the three clip formats one episode produces, what to hand clippers, what an episode costs when you pay per counted view, and how to put clipping on a weekly cycle beside your releases."
   takeaways:
     - "<b>An hour of talk is 10 to 20 clips:</b> a quotable point, a disagreement or a moment of emotion, a question and answer. Your guest has already made the point and your host has already asked the question, so the clipper only picks the best seconds and adds a hook."
-    - "<b>Supply timestamps with the question and answer context.</b> Check the task terms before publishing and submitting the clip."
+    - "<b>Supply timestamps with the question and answer context.</b> Check the campaign terms before publishing and submitting the clip."
     - "<b>An episode with 120,000 counted views at $1.00 costs 120,000 / 1,000 × $1.00 = $120.00.</b> Launching is free and the contest fee is 0%."
     - "<b>The brief protects your guest, a verbal promise does not:</b> consent agreed before release, a list of topics nobody may lift out of context, and a required link to the full episode."
 cta:
   title: "The clips are already inside your episode"
-  lede: "Launching is free, the contest fee is 0%, and the editing time is not on your invoice. A link to the recording, three formats in the terms, a rate per 1,000 views, a threshold and a cap, and the task lands in the feed where clippers pick it up themselves."
+  lede: "Launching is free, the contest fee is 0%, and the editing time is not on your invoice. A link to the recording, three formats in the terms, a rate per 1,000 views, a threshold and a cap, and the campaign lands in the feed where clippers pick it up themselves."
 ---
 
 One episode is 10 to 20 clips for TikTok, Reels and Shorts, and on DareBay you pay for the views they count, not for the hours somebody spent editing. An hour of conversation already holds finished points, disagreements and answers, and faces on camera give a clip what a screen recording never will.
@@ -50,11 +50,11 @@ A point gets quoted, a disagreement gets watched to the end, and a question and 
 
 ## How many clips one episode yields and what it costs
 
-Hypothetically, clippers made 15 clips from an hour-long episode. Three missed the view threshold set on the task and are not paid; twelve gathered 120,000 counted views at a $1.00 rate.
+Hypothetically, clippers made 15 clips from an hour-long episode. Three missed the view threshold set on the campaign and are not paid; twelve gathered 120,000 counted views at a $1.00 rate.
 
 > 120,000 / 1,000 × $1.00 = **$120.00**
 
-If one clip takes off to 150,000 views, the formula gives $150.00, but with a $100 cap set on the task the creator gets $100. At a hypothetical $10.00 rate, 120,000 views would yield $1,200 before per-clip caps; a $100 cap stops each clip at that amount. Calculate clips separately rather than multiplying the episode total without caps. Creating the contest is free, the contest fee is 0% and topping up costs nothing.
+If one clip takes off to 150,000 views, the formula gives $150.00, but with a $100 cap set on the campaign the creator gets $100. At a hypothetical $10.00 rate, 120,000 views would yield $1,200 before per-clip caps; a $100 cap stops each clip at that amount. Calculate clips separately rather than multiplying the episode total without caps. Creating the contest is free, the contest fee is 0% and topping up costs nothing.
 
 A wallet-backed budget is locked on the platform before the start, spent on counted views, and the remainder comes back. Rate and cap for a pool: [clipping campaign cost](/en/for-brands/clipping-campaign-cost); the calculator below works any budget.
 
@@ -64,20 +64,20 @@ A wallet-backed budget is locked on the platform before the start, spent on coun
 
 **The guest's consent.** Agree before release that fragments with them will become short clips on clippers' accounts: one line in the email is enough. A topic the guest wants left out goes into the brief's bans, not a verbal request.
 
-**Rights to the recording.** Yours as the publisher. In the brief, allow the fragments only in clips for this task: the clip goes out on the creator's account and stays there, so write the reposting terms in advance.
+**Rights to the recording.** Yours as the publisher. In the brief, allow the fragments only in clips for this campaign: the clip goes out on the creator's account and stays there, so write the reposting terms in advance.
 
 **Context.** Ban edits that change the meaning: a question from one guest with another's answer, a sentence cut off mid-way, a title that puts words in the guest's mouth. Such a clip is rejected and not paid, but only if the ban is written down.
 
-**Bans.** Insults aimed at named third parties, the guest's medical or financial advice without their caveats, other products advertised in frame. A submission enters the task only after its link is sent, and the moderator checks both lists.
+**Bans.** Insults aimed at named third parties, the guest's medical or financial advice without their caveats, other products advertised in frame. A submission enters the campaign only after its link is sent, and the moderator checks both lists.
 
 ## How to make clipping a regular part of every episode
 
 Clips work when they go out every week with the episode, not once a season.
 
-1. **Recording day.** The recording goes into the task folder, the guest's name and any timecodes into the description.
+1. **Recording day.** The recording goes into the campaign folder, the guest's name and any timecodes into the description.
 2. **The next two days.** Clippers cut and publish; if the episode has a premiere, state the day before which clips are not accepted.
 3. **The rest of the week.** Clips gather views, you accept links in the selection window and note which formats worked.
-4. **The next recording.** A new episode into the same folder; the budget is topped up and the deadline extended: one task lives all season, so you set it up only once.
+4. **The next recording.** A new episode into the same folder; the budget is topped up and the deadline extended: one campaign lives all season, so you set it up only once.
 
 The best clips become announcements on your own accounts, and the accepted submissions become your Shorts library. Form walkthrough: [how to set up a clipping contest](/en/for-brands/set-up-a-clipping-contest); first creators: [how to find clippers](/en/for-brands/how-to-find-clippers); business formats: the [business page](/en/for-business).
 
@@ -93,7 +93,7 @@ Supply approved names, job titles and the full-episode link. Before reusing a cl
 
 Yes. Hand over the audio file, the cover art and a photo of the guest if you have one: the clipper builds a clip with subtitles and a waveform. Such clips usually get fewer views than faces, so turn on at least one camera.
 
-### How many episodes do I need to launch a task?
+### How many episodes do I need to launch a campaign?
 
 One is enough to test the formats and the rate. Regularity matters more than volume: creators who took the first episode return if the second lands in the same folder a week later.
 

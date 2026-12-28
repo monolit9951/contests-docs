@@ -21,27 +21,27 @@ hero:
     - "<b>All of it is income, USDT or not.</b> That covers view payouts, fixed fees per clip and shares of sales."
     - "<b>Nobody withholds the tax for you.</b> DareBay is not a tax agent and issues no tax statements."
     - "<b>You pick the tax status, and one usually fits.</b> Self-employed (NPD) in Russia, FOP in Ukraine, sole trader in Kazakhstan."
-    - "<b>Ten minutes a month covers the bookkeeping.</b> Record date, task, credited, withdrawn, rate and amount in local currency."
+    - "<b>Ten minutes a month covers the bookkeeping.</b> Record date, campaign, credited, withdrawn, rate and amount in local currency."
 cta:
   title: "First earn it, then declare it"
-  lede: "Open DareBay tasks pay in USDT for counted views, and every credit and every withdrawal stays in your cabinet history, ready to move into your monthly ledger. How you report that income is your own decision, under the rules of your country."
+  lede: "Open DareBay campaigns pay in USDT for counted views, and every credit and every withdrawal stays in your cabinet history, ready to move into your monthly ledger. How you report that income is your own decision, under the rules of your country."
 ---
 
 ## What counts as a clipper's income
 
-Start with the basis of the payment: counted views under task terms, a fixed editing fee or another agreed reward. Keep the task card or contract and payer details. The app name, payment in USDT and a similar amount do not determine the income classification.
+Start with the basis of the payment: counted views under campaign terms, a fixed editing fee or another agreed reward. Keep the campaign card or contract and payer details. The app name, payment in USDT and a similar amount do not determine the income classification.
 
 Timing is harder. Every payout has three dates: the credit to your balance, the withdrawal to your TON wallet and the swap into local currency. Which one is the date of income depends on the country and the regime; ask your tax office and meanwhile record all three.
 
 ## Worldwide: the freelancer's baseline
 
-Three rules hold almost everywhere. Tax is paid where you are tax resident, usually where you spend most of the year. For a resident, income from abroad is income like any other; a foreign platform does not exempt it. Regular task earnings count in many countries as self-employment with its own status, sole trader or freelancer; whether and from what turnover you must register depends on the country.
+Three rules hold almost everywhere. Tax is paid where you are tax resident, usually where you spend most of the year. For a resident, income from abroad is income like any other; a foreign platform does not exempt it. Regular campaign earnings count in many countries as self-employment with its own status, sole trader or freelancer; whether and from what turnover you must register depends on the country.
 
 What to keep:
 
 - the TON wallet statement;
-- credits exported from your DareBay cabinet, task by task;
-- the task terms and the platform's offer;
+- credits exported from your DareBay cabinet, campaign by campaign;
+- the campaign terms and the platform's offer;
 - every USDT-to-fiat swap with date and rate.
 
 Country pages elsewhere in this section carry tax notes of their own: [clipping platforms that pay in India](/en/earnings/clipping-platforms-that-pay-in-india) quotes the Income Tax Department on the flat rate for virtual digital assets and the Schedule VDA disclosure, [clipping platforms that pay in Nigeria, Kenya and Ghana](/en/earnings/clipping-platforms-that-pay-in-nigeria-and-kenya) quotes the Nigeria Revenue Service on income received in virtual assets and the KRA excise duty, and [clipping platforms that pay in Egypt and Arab countries](/en/earnings/clipping-platforms-that-pay-in-egypt-and-arab-countries) points to the turnover-based regime Egypt set out in Law No. 6 of 2025. The pages on [Bangladesh and Nepal](/en/earnings/clipping-platforms-that-pay-in-bangladesh-and-nepal) and on [Indonesia and the Philippines](/en/earnings/clipping-platforms-that-pay-in-indonesia-and-the-philippines) do the same: the first covers the exemption for listed digital services that Bangladesh's Finance Act 2026 widens to freelancing and content creation, and the advance tax deducted in Nepal from foreign-currency pay for social-media content; the second sets Indonesia's PPh brackets beside the flat-rate option the BIR sets out for the self-employed.
@@ -66,17 +66,17 @@ Elsewhere in CIS the principle is the same: declare income in local currency at 
 
 ## What the platform does and does not do
 
-DareBay pays for counted views in USDT but is not a tax agent: it withholds no tax and issues no statements in your tax office's format. It keeps the history of credits and withdrawals in your cabinet; no tax status is needed to take a task, so that decision is yours.
+DareBay pays for counted views in USDT but is not a tax agent: it withholds no tax and issues no statements in your tax office's format. It keeps the history of credits and withdrawals in your cabinet; no tax status is needed to take a campaign, so that decision is yours.
 
-In a wallet-backed task, the balance is credited when the task ends. If the task offers "Claim now", approved credits can be locked in earlier after the displayed maturation period. Withdrawal is a separate operation: a request of at least 10 USDT, a default 10% fee deducted inside the request, and the team checks the details and sends it; see [DareBay withdrawals](/en/help/darebay-withdrawals) and [DareBay fees](/en/help/what-commission). Record both the requested and the received amount: they differ by that fee (a 100 USDT request at the default rate pays out 90 USDT), and a tax office may ask for either. Telegram Stars are "get it in Stars", not a cash withdrawal; how a tax office treats them is its call.
+In a wallet-backed campaign, the balance is credited when the campaign ends. If the campaign offers "Claim now", approved credits can be locked in earlier after the displayed maturation period. Withdrawal is a separate operation: a request of at least 10 USDT, a default 10% fee deducted inside the request, and the team checks the details and sends it; see [DareBay withdrawals](/en/help/darebay-withdrawals) and [DareBay fees](/en/help/what-commission). Record both the requested and the received amount: they differ by that fee (a 100 USDT request at the default rate pays out 90 USDT), and a tax office may ask for either. Telegram Stars are "get it in Stars", not a cash withdrawal; how a tax office treats them is its call.
 
 ## A ten-minute monthly ledger
 
 Once a month, combine cabinet, wallet and exchange operations in one ledger. Record actual dates and amounts; fill the tax valuation and recognition date according to the rule your accountant or tax office confirms for your regime.
 
-| Date | Task | Credited, USDT | Withdrawn, USDT | Rate | Local currency |
+| Date | Campaign | Credited, USDT | Withdrawn, USDT | Rate | Local currency |
 |---|---|---:|---:|---|---|
-| submission approved | task, clip link | cabinet amount | 0 | rate that day | credited × rate |
+| submission approved | campaign, clip link | cabinet amount | 0 | rate that day | credited × rate |
 | withdrawal request | request number | 0 | requested / received | rate that day | received × rate |
 | swap | exchange | 0 | 0 | deal rate | deal amount |
 
@@ -84,11 +84,11 @@ Which total you report, credited or withdrawn, depends on how your country reads
 
 ## One work payment, three linked events
 
-Hypothetical example: a task credits 20 USDT, a withdrawal request for 20 USDT sends 18 USDT after the default 10% fee, and you later exchange it for local currency. These are linked events, rather than three equal work payments. Give them one earnings reference and separate operation IDs:
+Hypothetical example: a campaign credits 20 USDT, a withdrawal request for 20 USDT sends 18 USDT after the default 10% fee, and you later exchange it for local currency. These are linked events, rather than three equal work payments. Give them one earnings reference and separate operation IDs:
 
 | Event | Evidence to keep | Amount |
 |---|---|---:|
-| Work credit | Task, clip URL, date and cabinet entry | 20 USDT |
+| Work credit | Campaign, clip URL, date and cabinet entry | 20 USDT |
 | Withdrawal | Request ID, fee, wallet address and transaction hash | 20 requested, 2 fee, 18 USDT received |
 | Exchange | Trade document, date, actual rate and exchange charge | Local currency received |
 
@@ -112,4 +112,4 @@ Yes: DareBay needs no status to pay you, but the duty to pay tax does not wait: 
 
 ### Does DareBay issue an income statement for my tax office?
 
-No. It issues no statements in a tax office's format and withholds no tax; your evidence is the history of credits and withdrawals in the cabinet, the TON wallet statement and the task terms.
+No. It issues no statements in a tax office's format and withholds no tax; your evidence is the history of credits and withdrawals in the cabinet, the TON wallet statement and the campaign terms.

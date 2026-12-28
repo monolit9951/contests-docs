@@ -21,8 +21,8 @@ method:
   - "Average pay comes from our own count of the live campaigns on Content Rewards on December 25, 2026. The numbers of live campaigns were counted on December 28. Platform rules come from each platform's own pages, with the date we read them."
   - "Upwork and Fiverr rules were read on September 20, 2026."
 cta:
-  title: "Pick a task for your first video"
-  lede: "Every DareBay task shows its rate, the views it starts from, the cap per video and the end date before you begin. You need no followers and no portfolio."
+  title: "Pick a campaign for your first video"
+  lede: "Every DareBay campaign shows its rate, the views it starts from, the cap per video and the end date before you begin. You need no followers and no portfolio."
 ---
 
 ## What a clipper does

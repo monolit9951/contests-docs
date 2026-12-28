@@ -14,9 +14,9 @@ You withdraw from 10 USDT, minus a 10% default fee, in USDT on TON or Telegram S
 
 ## The way from a video to money
 
-1. **The budget is locked.** In a wallet-backed contest the organizer pays the budget in before anybody sees the task and can't take it back. All three open campaigns work this way: $50,000 on [Texting Stories](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) and $25,000 each on [Shoot Your Shot](https://darebay.com/en/tasks/brolivo-shoot-your-shot) and [The Mentalist](https://darebay.com/en/tasks/brolivo-the-mentalist).
+1. **The budget is locked.** In a wallet-backed contest the organizer pays the budget in before anybody sees the campaign and can't take it back. All three open campaigns work this way: $50,000 on [Texting Stories](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) and $25,000 each on [Shoot Your Shot](https://darebay.com/en/tasks/brolivo-shoot-your-shot) and [The Mentalist](https://darebay.com/en/tasks/brolivo-the-mentalist).
 2. **You post the video and send the link.** The link is what puts the video into the contest, so send one for every video you want counted.
-3. **The video is checked and approved.** A moderator looks at whether it follows the task.
+3. **The video is checked and approved.** A moderator looks at whether it follows the campaign's terms.
 4. **The platform reads the views.** Its own counter reads the public view counter of your video several times a day. Neither you nor the organizer can type the number in.
 5. **The formula works out the sum.** Views divided by 1,000, times the rate, up to the cap per video. The open campaigns pay $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video.
 6. **You take the money.** Press Claim now on an approved video, or wait: when a wallet-backed contest ends, the rest is credited to your balance automatically.
@@ -34,7 +34,7 @@ Four things set the limits:
 
 - **The minimum.** Below 3,000 views a video on the open campaigns earns nothing.
 - **The cap per video.** $500 on the open campaigns. Each new video has its own cap.
-- **The money left in the campaign.** When the budget is used up, new views stop earning, and the task shows it. What a video earned before that stays recorded.
+- **The money left in the campaign.** When the budget is used up, new views stop earning, and the campaign shows it. What a video earned before that stays recorded.
 - **The check for fake views.** Bought views aren't paid.
 
 The rest is in [how pay per view works](/en/earnings/how-pay-per-view-works).
@@ -51,11 +51,11 @@ The rest is in [how pay per view works](/en/earnings/how-pay-per-view-works).
 
 **Your video is put on hold.** Views that grow in a suspicious way pause the pay until the video is checked. It can be released and paid in full, stay on hold with a payout still possible later, or be rejected.
 
-**Your video is rejected.** The rejection comes with a reason. If you disagree, write to the organizer from the task, then to support@darebay.com. Add the task link, the video link and a screenshot of your statistics. A person reads every dispute. A corrected video goes in as a new one while the task is open. The usual reasons are in [why clips get rejected](/en/earnings/why-clips-get-rejected).
+**Your video is rejected.** The rejection comes with a reason. If you disagree, write to the organizer from the campaign, then to support@darebay.com. Add the campaign link, the video link and a screenshot of your statistics. A person reads every dispute. A corrected video goes in as a new one while the campaign is open. The usual reasons are in [why clips get rejected](/en/earnings/why-clips-get-rejected).
 
 **Your video disappears.** If it's deleted, hidden or blocked before the contest ends, there is no counter to read, so nothing can be confirmed for it. Keep it public until you're paid.
 
-In a contest without a locked budget the organizer pays you directly. DareBay records what you're owed and its status. The task page says which kind of contest it is.
+In a contest without a locked budget the organizer pays you directly. DareBay records what you're owed and its status. The campaign page says which kind of contest it is.
 
 ## If the money isn't where you expect it
 
@@ -66,7 +66,7 @@ In a contest without a locked budget the organizer pays you directly. DareBay re
 | Earned, but not on your balance | Claim now, or the end date of the contest |
 | On your balance, but not in your wallet | [The withdrawal request](/en/help/darebay-withdrawals) and its status |
 
-Write to support@darebay.com with the task link, the video link and the request number. Don't send a second request for the same money, and don't pay anyone a "fee" to speed it up: the real fee is taken out of the amount you request.
+Write to support@darebay.com with the campaign link, the video link and the request number. Don't send a second request for the same money, and don't pay anyone a "fee" to speed it up: the real fee is taken out of the amount you request.
 
 ## Frequently asked questions
 
@@ -84,7 +84,7 @@ In a wallet-backed contest it goes to your balance, and nobody has to send it. I
 
 ### Can the organizer refuse to pay after my clip has done well?
 
-In a wallet-backed contest the budget has already left their account, and the rate can't go down after the start. A video can still be rejected if it breaks the task's rules, and you can dispute that. In a contest without a locked budget the organizer pays you directly, so look at who pays before you start.
+In a wallet-backed contest the budget has already left their account, and the rate can't go down after the start. A video can still be rejected if it breaks the campaign's rules, and you can dispute that. In a contest without a locked budget the organizer pays you directly, so look at who pays before you start.
 
 ## Where to next
 

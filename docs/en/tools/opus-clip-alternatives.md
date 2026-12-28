@@ -21,10 +21,10 @@ hero:
     - "<b>Compare cost per hour of footage.</b> Most AI clippers bill minutes of uploaded video, not finished clips."
     - "<b>Cheapest hours: 2short.ai and Vizard.</b> 2short.ai Pro is $1.33 per hour of footage; Vizard billed yearly, $1.45."
     - "<b>Free plans are for testing.</b> Expect 30 to 75 minutes of footage a month, usually with a watermark."
-    - "<b>The tool cuts; DareBay pays.</b> DareBay tasks pay per counted view, whichever tool you cut the clip with."
+    - "<b>The tool cuts; DareBay pays.</b> DareBay campaigns pay per counted view, whichever tool you cut the clip with."
 cta:
   title: "Cut the clips, get paid for the views"
-  lede: "DareBay tasks pay per counted view on TikTok, Reels, Shorts and Facebook Reels, and offer tasks come with ready clips in a separate version for every account. Withdraw to your wallet from 10 USDT."
+  lede: "DareBay campaigns pay per counted view on TikTok, Reels, Shorts and Facebook Reels, and offer campaigns come with ready clips in a separate version for every account. Withdraw to your wallet from 10 USDT."
 ---
 
 The main OpusClip alternatives for clippers are Vizard, Klap, 2short.ai, Choppity, quso.ai and Spikes Studio, and what separates them most is the cost of an hour of footage: from about $1 on 2short.ai's Premium plan<!-- source: https://2short.ai/pricing 2026-09-29 --> to $17.40 on quso.ai's smallest plan billed monthly<!-- source: https://quso.ai/pricing 2026-09-29 -->. Like OpusClip, each one is an AI clipper: a tool that finds the strongest moments in a long recording, reframes them to vertical 9:16 and adds captions.
@@ -86,11 +86,11 @@ Cutting by hand costs nothing: the clip buttons of Twitch and Kick, the layout a
 
 ## The tool cuts, DareBay pays per view
 
-An AI clipper saves editing hours but pays nothing for views; [clipping platforms that pay per view](/en/earnings/best-clipping-platforms) do. DareBay tasks pay per counted view on TikTok, Reels, Shorts and Facebook Reels: at the rate, view threshold and per-clip limit stated on each task card. The platform counts the views: real views count, and inflated views aren't paid.
+An AI clipper saves editing hours but pays nothing for views; [clipping platforms that pay per view](/en/earnings/best-clipping-platforms) do. DareBay campaigns pay per counted view on TikTok, Reels, Shorts and Facebook Reels: at the rate, view threshold and per-clip limit stated on each campaign card. The platform counts the views: real views count, and inflated views aren't paid.
 
-- **Ready clips.** In offer tasks, DareBay hands out ready clips in a separate version for every account, so those need no clipping subscription.
-- **Up to 20 accounts in one task.** Connect TikTok, Instagram, YouTube and Facebook accounts together; new videos are pulled in automatically, and each counts on its own.
-- **Withdraw to your wallet from 10 USDT.** Wallet-backed tasks credit earnings to the DareBay balance; organizer-direct payments follow the task’s stated procedure.
+- **Ready clips.** In offer campaigns, DareBay hands out ready clips in a separate version for every account, so those need no clipping subscription.
+- **Up to 20 accounts in one campaign.** Connect TikTok, Instagram, YouTube and Facebook accounts together; new videos are pulled in automatically, and each counts on its own.
+- **Withdraw to your wallet from 10 USDT.** Wallet-backed campaigns credit earnings to the DareBay balance; organizer-direct payments follow the campaign’s stated procedure.
 
 Clip only footage you have the right to use; [where to get source footage](/en/earnings/where-to-find-clipping-work) lists the options, and the [clipping earnings calculator](/en/earnings/clipping-earnings-calculator) shows whether a paid plan pays for itself. Running several accounts or a team? See [how to start a clipping agency](/en/content-farm/how-to-start-a-clipping-agency), [message Ruslan on Telegram](https://t.me/ruslanbwork) and we'll help you set it up, or ask in the [DareBay Discord](https://discord.gg/unCNzuhcHP).
 
@@ -118,4 +118,4 @@ Partly: its plans count short videos, 15 of up to 2 minutes on the $19 Starter p
 
 ### Will DareBay pay for clips cut with an AI tool?
 
-Yes, if the clip meets the task's terms and collects counted views: DareBay, which publishes this page, pays for the result, whichever editor you used. Inflated views are not paid, and the footage must be something you have the right to clip.
+Yes, if the clip meets the campaign's terms and collects counted views: DareBay, which publishes this page, pays for the result, whichever editor you used. Inflated views are not paid, and the footage must be something you have the right to clip.

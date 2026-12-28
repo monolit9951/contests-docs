@@ -22,8 +22,8 @@ method:
   - "Wusul serves the whole application's interface strings inside every public page, including screens that live behind /dashboard, a path its robots.txt disallows. None of those strings is quoted here, even where they contradict the marketing; where a published equivalent exists, the published one is used instead."
   - "\"Not published\" means no statement on the subject appears anywhere on those pages. It is not a refusal, and this page does not turn one into the other. DareBay's figures come from its own public pages."
 cta:
-  title: "Task rate and cap printed before you start"
-  lede: "DareBay tasks pay a rate set by each task per 1,000 eligible views, and the per-task cap, when used; there is no country list, no follower minimum and no application. Nothing is taken out of a task payout, and the only fee is 10% (default) of what you withdraw: request a withdrawal from 10 USDT and the platform does the rest. A balance leaves as USDT on the TON network, or you receive the payout in Telegram Stars; where the law closes crypto, as in Egypt, Algeria and Iraq, check the local rules before cashing out USDT."
+  title: "Campaign rate and cap printed before you start"
+  lede: "DareBay campaigns pay a rate set by each campaign per 1,000 eligible views, and the per-campaign cap, when used; there is no country list, no follower minimum and no application. Nothing is taken out of a campaign payout, and the only fee is 10% (default) of what you withdraw: request a withdrawal from 10 USDT and the platform does the rest. A balance leaves as USDT on the TON network, or you receive the payout in Telegram Stars; where the law closes crypto, as in Egypt, Algeria and Iraq, check the local rules before cashing out USDT."
 ---
 ## Campaigns on 25 December 2026: none
 
@@ -75,7 +75,7 @@ The clipper terms leave it to you: "Choose whichever method works where you bank
 
 ## Wusul or DareBay: which one to pick
 
-DareBay's side: its tasks pay a rate set by each task per 1,000 eligible views, and the per-task cap, when used <!-- source: https://darebay.com/en/earnings/how-much-clipping-pays 2026-09-24 -->. It takes nothing out of a task payout, the only fee is 10% (default) of what you withdraw, and you are paid in USDT on the TON network or in Telegram Stars. Your earnings reach your balance automatically when a wallet-backed task ends, and a withdrawal is one request from 10 USDT: the platform does the rest — [how withdrawals work](/en/help/darebay-withdrawals), [the fees](/en/help/what-commission).
+DareBay's side: its campaigns pay a rate set by each campaign per 1,000 eligible views, and the per-campaign cap, when used <!-- source: https://darebay.com/en/earnings/how-much-clipping-pays 2026-09-24 -->. It takes nothing out of a campaign payout, the only fee is 10% (default) of what you withdraw, and you are paid in USDT on the TON network or in Telegram Stars. Your earnings reach your balance automatically when a wallet-backed campaign ends, and a withdrawal is one request from 10 USDT: the platform does the rest — [how withdrawals work](/en/help/darebay-withdrawals), [the fees](/en/help/what-commission).
 
 Wusul fits better when:
 
@@ -84,7 +84,7 @@ Wusul fits better when:
 - **Your wallet is not on TON.** Its payout block names USDT on Tron (TRC-20), USDT and USDC on Ethereum (ERC-20) <!-- source: https://www.wusulclips.com/en 2026-09-19 -->; a DareBay balance leaves in USDT on TON, or you receive the payout in Telegram Stars.
 - **You want no platform cut on the way out.** "Wusul takes its cut from the brand's campaign budget, not from your earnings" <!-- source: https://www.wusulclips.com/en/for-clippers 2026-09-19 -->, and it publishes no fee of its own on the way out, though its clipper terms leave you "any fees charged by your payout provider" <!-- source: https://www.wusulclips.com/en/clipper-terms 2026-09-19 -->; DareBay's 10% comes out inside the request.
 
-It is the worse choice if the money matters this week: no campaign is open, the leaderboard is empty, the rules an undated template with a stand-in contact, nobody named as holding a budget — where a wallet-backed DareBay task locks its budget before it starts. Neither publishes a country list or asks for followers or an application, so those are not advantages either <!-- source: https://www.wusulclips.com/en/compare/wusul-vs-clipping-net 2026-09-19 -->.
+It is the worse choice if the money matters this week: no campaign is open, the leaderboard is empty, the rules an undated template with a stand-in contact, nobody named as holding a budget — where a wallet-backed DareBay campaign locks its budget before it starts. Neither publishes a country list or asks for followers or an application, so those are not advantages either <!-- source: https://www.wusulclips.com/en/compare/wusul-vs-clipping-net 2026-09-19 -->.
 
 <LMethod />
 
@@ -112,4 +112,4 @@ One thousand views on a clip: clips that miss it "earn nothing for that submissi
 
 ### What are the alternatives if Wusul has nothing open?
 
-[The Egypt and Arab countries page](/en/earnings/clipping-platforms-that-pay-in-egypt-and-arab-countries) sorts the boards by the rail that reaches your country. DareBay keeps no country list: only people on sanctions lists are barred<!-- source: https://darebay.com/en/legal/terms 2026-09-24 -->. Its tasks pay a rate set by each task per 1,000 eligible views, with no followers or application needed<!-- source: https://darebay.com/en/earnings/how-much-clipping-pays 2026-09-24 -->. A balance leaves as USDT on TON, or you receive the payout in Telegram Stars; in Egypt, Algeria and Iraq, where the law closes crypto, check the local rules before cashing out USDT.
+[The Egypt and Arab countries page](/en/earnings/clipping-platforms-that-pay-in-egypt-and-arab-countries) sorts the boards by the rail that reaches your country. DareBay keeps no country list: only people on sanctions lists are barred<!-- source: https://darebay.com/en/legal/terms 2026-09-24 -->. Its campaigns pay a rate set by each campaign per 1,000 eligible views, with no followers or application needed<!-- source: https://darebay.com/en/earnings/how-much-clipping-pays 2026-09-24 -->. A balance leaves as USDT on TON, or you receive the payout in Telegram Stars; in Egypt, Algeria and Iraq, where the law closes crypto, check the local rules before cashing out USDT.

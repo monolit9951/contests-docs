@@ -27,7 +27,7 @@ method:
   - "The comparison table dates each field separately. USDC and USDT are different assets."
 cta:
   title: "Know who is paying before you post"
-  lede: "On DareBay a wallet-backed task has its budget locked on the platform before it opens, and the task card says which kind of task it is. Task payouts carry a 0% fee, and you pay 10% only when you withdraw: request a withdrawal from 10 USDT and the platform does the rest. You receive the money in USDT on TON or in Telegram Stars."
+  lede: "On DareBay a wallet-backed campaign has its budget locked on the platform before it opens, and the campaign card says which kind of campaign it is. Campaign payouts carry a 0% fee, and you pay 10% only when you withdraw: request a withdrawal from 10 USDT and the platform does the rest. You receive the money in USDT on TON or in Telegram Stars."
 ---
 ## Who owes you the money
 
@@ -76,7 +76,7 @@ Keep proof that you may use the footage: the creator's permission, the supplied 
 
 Vues is worth a look if you're fine with its brands, your country works with its bank or USDC setup, and you like sending clips from an iPhone.
 
-On DareBay, wallet-backed tasks lock the budget on the platform before opening; manual-payout tasks, where the organizer pays directly, are labelled on the card. Task earnings carry 0% commission, and withdrawal requests start at 10 USDT with 10% deducted at withdrawal. Payouts are USDT on TON or Telegram Stars. <!-- source: https://darebay.com/en/about/payout-guarantee 2026-09-24 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 --> <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->
+On DareBay, wallet-backed campaigns lock the budget on the platform before opening; manual-payout campaigns, where the organizer pays directly, are labelled on the card. Campaign earnings carry 0% commission, and withdrawal requests start at 10 USDT with 10% deducted at withdrawal. Payouts are USDT on TON or Telegram Stars. <!-- source: https://darebay.com/en/about/payout-guarantee 2026-09-24 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 --> <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->
 
 Compare the actual terms in [the best clipping platforms](/en/earnings/best-clipping-platforms), and check [platforms that pay without PayPal or Stripe](/en/earnings/clipping-platforms-that-pay-without-paypal-or-stripe) if payment-provider eligibility is your constraint.
 

@@ -17,7 +17,7 @@ hero:
     - "<b>Plan for a $25 cash-out minimum.</b> Vyro's help center says $10, while its December terms say $25."
 cta:
   title: "Compare the next offer before you edit"
-  lede: "Open a DareBay task and check the view minimum, reward and deadline against the results of your last few clips."
+  lede: "Open a DareBay campaign and check the view minimum, reward and deadline against the results of your last few clips."
 ---
 
 ## What the public campaigns tell you

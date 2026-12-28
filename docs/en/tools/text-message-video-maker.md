@@ -145,7 +145,7 @@ Apps and brands pay per 1,000 views instead, and followers don't matter. Compare
 
 <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://contentrewards.com/articles/what-is-content-rewards 2026-12-25 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
 
-Three campaigns run until January 31, 2027. [Texting Stories](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.75. [Shoot Your Shot](https://darebay.com/en/tasks/brolivo-shoot-your-shot), a chat cut with basketball highlights, and [The Mentalist](https://darebay.com/en/tasks/brolivo-the-mentalist), a chat with a mentalist's reaction, pay $1. The video has to be in English and on TikTok or Instagram Reels, and the Brolivo reply should show up in the first half. On TikTok the caption starts with @brolivo_app. On Instagram your personal link from the task goes in your bio. Payment starts at 3,000 views and covers all of them. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
+Three campaigns run until January 31, 2027. [Texting Stories](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.75. [Shoot Your Shot](https://darebay.com/en/tasks/brolivo-shoot-your-shot), a chat cut with basketball highlights, and [The Mentalist](https://darebay.com/en/tasks/brolivo-the-mentalist), a chat with a mentalist's reaction, pay $1. The video has to be in English and on TikTok or Instagram Reels, and the Brolivo reply should show up in the first half. On TikTok the caption starts with @brolivo_app. On Instagram your personal link from the campaign goes in your bio. Payment starts at 3,000 views and covers all of them. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
 
 More campaigns are in our [comparison of clipping platforms](/en/earnings/best-clipping-platforms).
 
@@ -171,9 +171,9 @@ An invented chat between invented people is fine as humor or fiction. Trouble st
 
 No. It's a common habit, but we found no proof that it keeps people watching. The one experiment we found saw no memory benefit from split-screen video. <!-- source: https://sciety.org/articles/activity/10.31234/osf.io/wumxc_v1 2026-12-25 -->
 
-### Why did my texting video get rejected in a paid task?
+### Why did my texting video get rejected in a paid campaign?
 
-Usually because of a detail in the brief or low quality. Read the task once more right before you post. <!-- source: https://vyro.com/creators 2026-12-25 -->
+Usually because of a detail in the brief or low quality. Read the campaign once more right before you post. <!-- source: https://vyro.com/creators 2026-12-25 -->
 
 ## How we checked
 

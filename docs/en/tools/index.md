@@ -21,7 +21,7 @@ hero:
   kicker: "Prices and plan limits, with source dates"
   lede: "Editing, AI clipping, captions, voice and scheduling tools sorted by stage, with free plans, prices and phone apps marked."
   actions:
-    - { label: "View all tasks →", to: "tasks" }
+    - { label: "View all campaigns →", to: "tasks" }
     - { label: "Browse tools ↓", href: "#tools" }
   note: "Sign-up on DareBay is free: email, Google, Discord or Telegram."
   proof:
@@ -34,17 +34,17 @@ hero:
     - "<b>Sorted by stage.</b> Editing, AI clipping, captions, voiceover, AI video, scheduling and trend tools, A to Z."
     - "<b>Start at $0.</b> Free plans cover editing, captions, voiceover and an hour of AI clipping a month."
     - "<b>Phone first.</b> VN and Edits edit on a phone; Vizard and OpusClip have phone apps too."
-    - "<b>DareBay pays for eligible work.</b> Ready clips and version tools are available where the task enables them."
+    - "<b>DareBay pays for eligible work.</b> Ready clips and version tools are available where the campaign enables them."
 tools:
   title: "The catalog, stage by stage"
   lede: "Stages follow a clip from raw footage to stats. Within each stage, tools are listed A to Z, and every price links to the page it came from, with the date it was checked."
   ownTitle: "DareBay's own tools"
   ownLede: "Tools from DareBay, the publisher of this catalog. Each card says where the tool works; they're not part of the stage-by-stage comparison."
-  cta: { text: "Editing sorted? DareBay tasks pay per counted view on TikTok, Reels and Shorts.", to: "tasks" }
+  cta: { text: "Editing sorted? DareBay campaigns pay per counted view on TikTok, Reels and Shorts.", to: "tasks" }
 cta:
   title: "Add the stage that pays you"
-  lede: "Sign-up is free. DareBay pays per counted view on TikTok, Reels, Shorts and Facebook Reels, and in offer tasks it hands out ready clips, a separate version for every account. New tasks and answers are on our Discord."
-  primary: { label: "View all tasks →", to: "tasks" }
+  lede: "Sign-up is free. DareBay pays per counted view on TikTok, Reels, Shorts and Facebook Reels, and in offer campaigns it hands out ready clips, a separate version for every account. New campaigns and answers are on our Discord."
+  primary: { label: "View all campaigns →", to: "tasks" }
   secondary: { label: "Join our Discord", to: "community" }
 ---
 
@@ -63,7 +63,7 @@ Tools for Reels, Shorts and TikTok are the apps and web services that handle eac
 
 DareBay, a platform that pays clippers per counted view on TikTok, Instagram Reels, YouTube Shorts and Facebook Reels, publishes this catalog. Its own tools sit in a separate, labeled group, and [how we pick tools](#how-we-pick) explains what gets listed.
 
-A subscription buys you editing, clipping and a voice, but not the part that matters most: someone who pays for the views. DareBay covers that part of the stack: its tasks pay for the views, and offer tasks come with ready clips, a separate version for every account, and a setup for each platform.
+A subscription buys you editing, clipping and a voice, but not the part that matters most: someone who pays for the views. DareBay covers that part of the stack: its campaigns pay for the views, and offer campaigns come with ready clips, a separate version for every account, and a setup for each platform.
 
 ## Build your stack {#stack}
 
@@ -97,12 +97,12 @@ For clippers who run a few real, on-topic accounts and post a different version 
 
 | Job | Tool | Price as of September 29, 2026 | Where it runs |
 |---|---|---|---|
-| A separate version for every account | DareBay, in offer tasks | free for task participants | browser and Telegram |
-| New videos pulled into the task | DareBay, up to 20 accounts per task | free for task participants | browser and Telegram |
+| A separate version for every account | DareBay, in offer campaigns | free for campaign participants | browser and Telegram |
+| New videos pulled into the campaign | DareBay, up to 20 accounts per campaign | free for campaign participants | browser and Telegram |
 | Scheduling on TikTok | TikTok Studio on the web | free, up to 30 days ahead<!-- source: https://www.tiktok.com/creator-academy/article/tool-web-creation-intro 2026-09-29 --> | browser |
 | Scheduling across platforms | Metricool | free for 1 brand and up to 20 scheduled posts a month; Starter $20 a month billed yearly for up to 5 brands<!-- source: https://metricool.com/pricing/ 2026-09-29 --> | browser |
 
-**Total: $0 on free plans, or $20 a month with Metricool Starter billed yearly.** Every video on every account counts on its own, with its own views and its own payout. Keep each account real and on-topic, with its own version of each clip: a grid of empty or bot accounts doesn't get paid. If you run many accounts, [message Ruslan on Telegram](https://t.me/ruslanbwork) with how many and on which platforms, and we'll suggest a task and a launch order. Working as a team? See [terms for teams](/en/earn/teams); the whole farm setup is on the [content farm](/en/content-farm/) page.
+**Total: $0 on free plans, or $20 a month with Metricool Starter billed yearly.** Every video on every account counts on its own, with its own views and its own payout. Keep each account real and on-topic, with its own version of each clip: a grid of empty or bot accounts doesn't get paid. If you run many accounts, [message Ruslan on Telegram](https://t.me/ruslanbwork) with how many and on which platforms, and we'll suggest a campaign and a launch order. Working as a team? See [terms for teams](/en/earn/teams); the whole farm setup is on the [content farm](/en/content-farm/) page.
 
 ### Faceless clips with an AI voice
 
@@ -114,7 +114,7 @@ For clips with no face on camera, where AI makes the footage and the voice and y
 | Voiceover | TTSMaker | free up to 20,000 characters a week, commercial use allowed<!-- source: https://ttsmaker.com/ 2026-09-29 --> | browser |
 | Voice with a commercial license | ElevenLabs Starter | $6 a month; the free plan gives 10,000 credits a month, and the commercial license starts with Starter<!-- source: https://elevenlabs.io/pricing 2026-09-29 --> | browser |
 
-**Total: $6.99 for the first month and $8.80 a month after that with a free TTSMaker voice; ElevenLabs Starter adds $6.** Label realistic AI footage when you post: YouTube requires creators to disclose photorealistic content made or meaningfully altered with AI and says the label won't limit a video's audience or its eligibility to earn<!-- source: https://support.google.com/youtube/answer/14328491 2026-09-29 -->, and TikTok requires a label on AI-generated or significantly edited content that shows realistic-looking scenes or people<!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity 2026-09-29 -->. AI-made clips are fine in DareBay tasks unless a task says otherwise; more on labels in [YouTube Shorts automation after July 2026](/en/content-farm/youtube-shorts-automation). Voice, avatar and footage picks for faceless clips, job by job, are in [AI tools for faceless Reels](/en/tools/best-ai-tools-for-reels).
+**Total: $6.99 for the first month and $8.80 a month after that with a free TTSMaker voice; ElevenLabs Starter adds $6.** Label realistic AI footage when you post: YouTube requires creators to disclose photorealistic content made or meaningfully altered with AI and says the label won't limit a video's audience or its eligibility to earn<!-- source: https://support.google.com/youtube/answer/14328491 2026-09-29 -->, and TikTok requires a label on AI-generated or significantly edited content that shows realistic-looking scenes or people<!-- source: https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity 2026-09-29 -->. AI-made clips are fine in DareBay campaigns unless a campaign says otherwise; more on labels in [YouTube Shorts automation after July 2026](/en/content-farm/youtube-shorts-automation). Voice, avatar and footage picks for faceless clips, job by job, are in [AI tools for faceless Reels](/en/tools/best-ai-tools-for-reels).
 
 <LTools :data="tools" />
 
@@ -157,4 +157,4 @@ DareBay publishes this page and picks the tools: it's a platform that pays clipp
 
 ### What does DareBay itself add to these tools?
 
-DareBay publishes this catalog. Where enabled in the task, it provides ready clips, a version builder for task originals and platform setup instructions. One person can connect up to 20 accounts to a task, new videos are pulled in for you, and DareBay pays per counted view. Sign-up is free with email, Google, Discord or Telegram.
+DareBay publishes this catalog. Where enabled in the campaign, it provides ready clips, a version builder for campaign originals and platform setup instructions. One person can connect up to 20 accounts to a campaign, new videos are pulled in for you, and DareBay pays per counted view. Sign-up is free with email, Google, Discord or Telegram.

@@ -22,15 +22,15 @@ hero:
     - "<b>Free with no watermark: Edits or Adobe Premiere.</b> Both caption speech automatically and export 4K at no cost."
     - "<b>CapCut's auto captions can hit a paywall.</b> Its help center says exporting their Pro-only features requires Pro."
     - "<b>Check your language first.</b> YouTube's auto captions skip Urdu and Hausa; the Captions app lists both, plus Hinglish."
-    - "<b>DareBay's offer tasks include caption layouts.</b> Its version builder burns big captions into a separate version per account."
+    - "<b>DareBay's offer campaigns include caption layouts.</b> Its version builder burns big captions into a separate version per account."
 cta:
   title: "Captioned the clip? Get paid for its views"
-  lede: "DareBay tasks pay per counted view on TikTok, Reels, Shorts and Facebook Reels, whichever app captioned the clip. In offer tasks, DareBay's version builder makes a separate captioned version for every account. Withdraw to your wallet from 10 USDT."
+  lede: "DareBay campaigns pay per counted view on TikTok, Reels, Shorts and Facebook Reels, whichever app captioned the clip. In offer campaigns, DareBay's version builder makes a separate captioned version for every account. Withdraw to your wallet from 10 USDT."
 ---
 
 The best free auto caption apps for Reels and Shorts in 2026 are Edits and Adobe Premiere on a phone<!-- source: https://apps.apple.com/us/app/edits-video-editor/id6738967378 2026-09-29 --><!-- source: https://apps.apple.com/us/app/adobe-premiere-ai-video-editor/id6742757464 2026-09-29 -->, while Captions, Kapwing, Submagic and VEED charge for animated caption styles at volume<!-- source: https://captions.ai/pricing 2026-09-29 --><!-- source: https://www.kapwing.com/pricing 2026-09-29 --><!-- source: https://www.submagic.co/pricing 2026-09-29 --><!-- source: https://www.veed.io/pricing 2026-09-29 -->. Auto captions are subtitles an app generates from the speech in a video and times to it; burned-in captions become part of the picture, while closed captions can be switched off by the viewer.
 
-DareBay, a platform that pays clippers per counted view, put this comparison together. Prices come from each tool's own pages and store listings on September 29, 2026; there are no affiliate links, tables run A to Z, and DareBay's caption layouts, which live inside its tasks, get their own section at the end. Other tools are in the [tools catalog for Reels, Shorts and TikTok](/en/tools/).
+DareBay, a platform that pays clippers per counted view, put this comparison together. Prices come from each tool's own pages and store listings on September 29, 2026; there are no affiliate links, tables run A to Z, and DareBay's caption layouts, which live inside its campaigns, get their own section at the end. Other tools are in the [tools catalog for Reels, Shorts and TikTok](/en/tools/).
 
 Submagic now displays Starter as 45 credits, equivalent to 15 short videos; generative features also consume that budget. Compare the credits required by your workflow, not just the video count.<!-- source: https://www.submagic.co/pricing 2026-10-12 -->
 
@@ -95,16 +95,16 @@ Accuracy claims are language-blind (VEED says up to 99.9%<!-- source: https://ww
 
 Submagic flags words its AI is unsure of in orange<!-- source: https://www.submagic.co/auto-subtitle-generator/russian 2026-09-29 -->, though its custom dictionary for names and slang needs Business at $69 a month<!-- source: https://www.submagic.co/pricing 2026-09-29 -->. Either way, run a minute of your own audio, with names and numbers, through two free options and count the fixes.
 
-## Captions inside DareBay tasks
+## Captions inside DareBay campaigns
 
-DareBay's offer tasks come with a version builder, or video uniquifier, that makes versions of the task's original for each account, up to 20 of one original at a time; you pick the layout, edit strength and mirror. Two layouts are built around text: the "Big captions" layout lays a large caption block over the frame, and "Split + captions" stacks the captioned task clip over a second video. The text comes from the task's materials, so those versions need no caption app.
+DareBay's offer campaigns come with a version builder, or video uniquifier, that makes versions of the campaign's original for each account, up to 20 of one original at a time; you pick the layout, edit strength and mirror. Two layouts are built around text: the "Big captions" layout lays a large caption block over the frame, and "Split + captions" stacks the captioned campaign clip over a second video. The text comes from the campaign's materials, so those versions need no caption app.
 
 Layout matters more than font. DareBay tested it on September 2, 2026 with SSCD, Facebook Research's open copy-detection model, which treats pairs above 0.75 as copies with 90% precision<!-- source: https://github.com/facebookresearch/sscd-copy-detection 2026-09-29 -->. Big captions over a quarter of the frame, plus mirror and crop, cut similarity to the original to between 0.60 and 0.64, while two versions that differed only in caption text scored 0.90: one video to the detector.
 
 - **Paid per counted view** on TikTok, Reels, Shorts and Facebook Reels, whichever app captioned the clip. Real views count; inflated views aren't paid.
-- **Ready clips, up to 20 accounts.** Some offer tasks hand out ready clips, a separate version per account, and one task takes up to 20 accounts, pulling in new videos automatically.
+- **Ready clips, up to 20 accounts.** Some offer campaigns hand out ready clips, a separate version per account, and one campaign takes up to 20 accounts, pulling in new videos automatically.
 
-The same file on two accounts is still a duplicate; [account warm-up and shadowbans](/en/earnings/account-warm-up-and-shadowban) covers running several accounts. For a steady flow of clips, see the [content farm guide](/en/content-farm/) or [message Ruslan on Telegram](https://t.me/ruslanbwork) and we'll help you set it up; new tasks and answers are posted in the [DareBay Discord](https://discord.gg/unCNzuhcHP).
+The same file on two accounts is still a duplicate; [account warm-up and shadowbans](/en/earnings/account-warm-up-and-shadowban) covers running several accounts. For a steady flow of clips, see the [content farm guide](/en/content-farm/) or [message Ruslan on Telegram](https://t.me/ruslanbwork) and we'll help you set it up; new campaigns and answers are posted in the [DareBay Discord](https://discord.gg/unCNzuhcHP).
 
 ## Frequently asked questions
 
@@ -130,4 +130,4 @@ Captions lists both among its caption languages<!-- source: https://captions.ai/
 
 ### Do captions make a reposted clip original?
 
-No. Instagram says re-uploading someone else's work with only a border, watermark, subtitles or a credit added doesn't qualify as original<!-- source: https://creators.instagram.com/blog/rewarding-original-creators-on-instagram 2026-09-29 -->. Captions make a clip watchable on mute; the right to post the footage comes from the task or the owner.
+No. Instagram says re-uploading someone else's work with only a border, watermark, subtitles or a credit added doesn't qualify as original<!-- source: https://creators.instagram.com/blog/rewarding-original-creators-on-instagram 2026-09-29 -->. Captions make a clip watchable on mute; the right to post the footage comes from the campaign or the owner.

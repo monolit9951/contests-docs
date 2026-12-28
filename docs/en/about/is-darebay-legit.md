@@ -8,9 +8,9 @@ seo: true
 
 # Is DareBay legit?
 
-Yes, and you can check it without an account. The [task board](https://darebay.com/en/tasks) shows every rate, minimum, cap, budget and end date before you start. Joining is free, nobody asks for a deposit, and the budgets of the open campaigns were locked on the platform before the start.
+Yes, and you can check it without an account. The [campaign board](https://darebay.com/en/tasks) shows every rate, minimum, cap, budget and end date before you start. Joining is free, nobody asks for a deposit, and the budgets of the open campaigns were locked on the platform before the start.
 
-DareBay is a marketplace for paid short videos. A brand posts a task, you publish a video on your own account, and you're paid for its views. DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for.
+DareBay is a marketplace for paid short videos. A brand posts a campaign, you publish a video on your own account, and you're paid for its views. DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for.
 
 ## What is open today, in numbers
 
@@ -28,13 +28,13 @@ You're paid in full when your video meets the campaign's terms. They open after 
 
 ## What you can read before you start
 
-| On the task page | Why it matters |
+| On the campaign page | Why it matters |
 |---|---|
 | Rate per 1,000 views | What your views are worth. The organizer sets it and can't lower it after the start |
 | Minimum views | Below it a video earns nothing. Past it, the whole public counter is paid, including the views from before you sent the link |
 | Cap per video | The most one video can bring |
 | Budget and end date | How much money there is and until when |
-| Who pays | A wallet-backed budget is held by the platform. In a manual-payout task the organizer pays you directly |
+| Who pays | A wallet-backed budget is held by the platform. In a manual-payout campaign the organizer pays you directly |
 
 After the start the organizer can change the cap per video, but never below what a video has already earned. They can also move the end date or add money to the budget. They can't lower the rate or raise the minimum.
 
@@ -46,7 +46,7 @@ Nobody from DareBay will ask you to send money first. If somebody does, it's a s
 
 ## What if something goes wrong
 
-- **Your video is rejected.** You see the reason. If you disagree, write to the organizer from the task, then to support@darebay.com with the task and video links. A person reads every dispute: [how to argue your case](/en/earnings/why-clips-get-rejected).
+- **Your video is rejected.** You see the reason. If you disagree, write to the organizer from the campaign, then to support@darebay.com with the campaign and video links. A person reads every dispute: [how to argue your case](/en/earnings/why-clips-get-rejected).
 - **Your views look suspicious to the system.** The video is put on hold until it's checked. It can be released and paid in full. More: [protection from fake views](/en/help/protection-from-view-fraud).
 - **The budget runs out.** New views stop earning. What a video earned before that stays recorded.
 - **A contest dispute.** Both sides send evidence, and the platform decides: it leaves the result, picks again, refunds or bans. The rules are in [section 4.5 of the terms](/en/legal/terms#_4-5-disputes).
@@ -61,7 +61,7 @@ The same account works on darebay.com and inside Telegram.
 
 ### Does it cost anything to take part?
 
-No. Registration, browsing tasks and sending videos are free, and you need no followers. You're paid for the views of each video, so the size of your channel doesn't matter.
+No. Registration, browsing campaigns and sending videos are free, and you need no followers. You're paid for the views of each video, so the size of your channel doesn't matter.
 
 ### Can the terms change after I have made the clip?
 
@@ -69,7 +69,7 @@ The rate can't go down and the minimum can't go up. The cap per video can change
 
 ### Which sites can a clip be published on?
 
-The task names them. The three open campaigns take TikTok and Instagram Reels. Views can be counted on TikTok, YouTube, Instagram and other sites named in a task. On Instagram it has to be a video, because a photo post has no view counter.
+The campaign names them. The three open campaigns take TikTok and Instagram Reels. Views can be counted on TikTok, YouTube, Instagram and other sites named in a campaign. On Instagram it has to be a video, because a photo post has no view counter.
 
 ### How old do I have to be?
 

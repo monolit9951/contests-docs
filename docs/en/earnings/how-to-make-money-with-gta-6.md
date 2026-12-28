@@ -13,7 +13,7 @@ hero:
   secondary: "See who pays now"
   secondaryHref: "#gta-6-clipping-campaigns-open-now"
   takeaways:
-    - "<b>Clips are the fastest start.</b> You can post the first one today. The money usually comes about two weeks later."
+    - "<b>Clips are the fastest start.</b> You can post the first one today. The money comes about two weeks after the clip is approved."
     - "<b>Check the minimum before the rate.</b> That's how many views a clip needs before it pays. A typical GTA 6 Short gets about 1,300, and 18 of 23 campaigns pay nothing for that."
     - "<b>Skip cutscenes, the ending and leaks.</b> Rockstar takes those down. It can remove any paid clip, but we haven't found a report of an ordinary gameplay clip being removed."
     - "<b>You can earn without the game, too.</b> <a href='#no-gta'>Three DareBay campaigns</a> pay $0.75 or $1 per 1,000 views for texting videos about Brolivo, an app our team makes. They pay from 3,000 views, up to $500 a video."
@@ -73,14 +73,14 @@ One more campaign pays per video. Sam Wolfe gives $10 for each approved TikTok w
 
 Looking for the Tokyo Girl campaign? It's still open under another name, "GTA 6 Music Clipping Campaign", but it pays little: $0.50 per 1,000 views, from 4,000 views, up to $36 a clip. <!-- source: https://contentrewards.com/c/campaigns/40046522-56d9-45ad-9198-faea8eca90c6 2026-12-28 -->
 
-Clipster has four more song campaigns that accept GTA edits, all at $1 per 1,000 TikTok views. BNYX x Jack Harlow has no minimum and a $600 cap per clip, but bans text on the screen. MONTAGEM KALI opened on December 28 and pays from 1,500 views, but turns down accounts from South-East Asia. Both want clips in English and 3% engagement, which means at least 3 likes, comments, shares or saves for every 100 views. <!-- source: https://www.clipster.com/discover 2026-12-28 --> Clipster also rejects clips made for South Asian audiences. <!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-28 -->
+Clipster has four more song campaigns that accept GTA edits, all at $1 per 1,000 TikTok views. BNYX x Jack Harlow has no minimum and a $600 cap per clip, but bans text on the screen. MONTAGEM KALI opened on December 28 and pays from 1,500 views, but turns down accounts from South-East Asia. Both want clips in English and 3% engagement, which means at least 3 likes, comments, shares or saves for every 100 views. <!-- source: https://www.clipster.com/discover 2026-12-28 --> Clipster also rejects clips made for South Asian audiences <!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-28 --> and takes only people who are 18 or older. <!-- source: https://www.clipster.com/creator-tou 2026-12-28 --> It can pay you in any country in USDT, a cryptocurrency worth about a dollar. The smallest withdrawal is $50, and the fee is 5%. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-28 -->
 
 What we noticed while counting:
 
 - **Streamers pay far more per clip.** By December 28 the three streamers had paid $2,912 for 38 clips. RexxLife Raj, Dany Ome and YOGEV together had paid $28 for 65, because those clips got few views.
 - **A high minimum can leave you with nothing.** One song campaign has approved 436 clips but paid out only $15 in total, because a clip has to reach 10,000 views first.
 - **Prize pools pay pennies.** In a prize pool, everyone shares one fixed sum. A $10,000 pool for clips from Kai Cenat's GTA 6 streams drew 6,014 clippers and about 114 million views, which works out to less than 9 cents per 1,000. And you needed 750,000 views to get any share at all. <!-- source: https://contentrewards.com/articles/kai-cenat-clipping-campaign 2026-12-28 -->
-- **The number of GTA 6 campaigns is falling.** We counted 30 on December 25 and 24 on December 28. Six song campaigns simply took "GTA VI" out of their names.
+- **Fewer campaigns mention GTA 6.** We counted 30 on December 25 and 24 on December 28. Seven dropped off our list and a new one joined it, but those seven are still open: six song campaigns just took "GTA VI" out of their names, and one is now hidden from the public list.
 
 Budgets change every hour, so open the campaign page before you edit. Other boards are in the [comparison of clipping platforms](/en/earnings/best-clipping-platforms), and streamers outside GTA are in [which streamers pay for clips](/en/earnings/streamer-clip-rates).
 
@@ -104,11 +104,11 @@ That's the sum on your Content Rewards balance. The cash-out goes through Whop, 
   <figure><img src="../../.vitepress/images/gta-6-campaigns-that-pay-en.webp" width="1280" height="880" loading="lazy" alt="Out of 23 open GTA campaigns, 5 pay for a clip with 1,300 views, 13 for 3,000 views, 20 for 10,000 views and all 23 for 100,000 views"><figcaption>Content Rewards, December 28, 2026, 17:09 UTC. One dot is one campaign.</figcaption></figure>
 </div>
 
-A clip with 1,300 views earns nothing in 18 of the 23 campaigns, one with 3,000 views in 10 of them, and one with 10,000 in 3. A million views earn you only $45 more than 100,000. Ten clips with 100,000 views each beat one viral clip.
+A clip with 1,300 views earns nothing in 18 of the 23 campaigns, one with 3,000 views in 10 of them, and one with 10,000 in 3. Look at the app, too: 22 of the 23 take TikTok, 19 take Instagram and only six take YouTube Shorts. A million views earn you only $45 more than 100,000. Ten clips with 100,000 views each beat one viral clip.
 
 ### How much do people really earn from GTA 6 clips?
 
-The most honest number we found comes from Clipster: 1,172 creators have posted clips for its GTA 6 campaigns, and the top one has earned $753 so far. <!-- source: https://www.clipster.com/gta6 2026-12-28 --> Influencers promise up to $5,000 for a million views. One YouTuber did the math for a real campaign: a million views would pay $31.50. The cap was $35 a clip, minus a 10% fee. What clippers make outside GTA is in [how much clipping pays](/en/earnings/how-much-clipping-pays). <!-- source: https://finance.yahoo.com/media-advertising/articles/influencers-5k-clipping-gta-6-160351642.html 2026-12-28 -->
+The most honest number we found comes from Clipster: 1,172 creators have posted clips for its GTA 6 campaigns, and the top one has earned $753 so far. <!-- source: https://www.clipster.com/gta6 2026-12-28 --> Influencers promise up to $5,000 for a million views. One YouTuber did the math for a real campaign: a million views would pay $31.50. The cap was $35 a clip, minus a 10% fee. What clippers make outside GTA is in [how much clipping pays](/en/earnings/how-much-clipping-pays), and what to do about tax is in [taxes for clippers](/en/earnings/taxes-for-clippers). <!-- source: https://finance.yahoo.com/media-advertising/articles/influencers-5k-clipping-gta-6-160351642.html 2026-12-28 -->
 
 ## How many views does a GTA 6 clip get?
 
@@ -124,7 +124,7 @@ Now compare this with the campaigns. If you're starting from zero, you'll almost
 
 What else we saw:
 
-- **A typical clip lives for about two days.** It gets about three quarters of its views by then, and only the best ones keep growing. If it's quiet after that, make the next one.
+- **A typical clip lives for about two days.** Shorts that were one or two days old already had about three quarters of the views that week-old ones had. If yours is quiet after two days, make the next one.
 - **Clips of streamers are crowded.** 6,014 people clipped the same Kai Cenat streams. We had 44 streamer clips in the sample, and half of them got 838 views or less. To stand out, add your own opening line and a caption that explains the moment.
 - **Videos that rank moments did better.** Of 45 titled like "Ranking the funniest GTA 6 moments", 25 reached 10,000 views. Among all the other Shorts it was 15%. That's a small group, so treat it as a hint.
 - **Small channels do break through.** Of the Shorts with 100,000 views or more that YouTube search showed us, over a third came from channels with fewer than 10,000 subscribers.
@@ -157,7 +157,7 @@ DareBay publishes this guide, and its team makes Brolivo. Don't put GTA 6 gamepl
 
 ## What Rockstar allows, and what it takes down
 
-Rockstar's policy says it generally doesn't object when fans post footage for non-commercial use. It also says what that means: you don't make money from the footage and don't use it to promote a product. <!-- source: https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material 2026-12-28 --> That permission doesn't cover paid clips. Song campaigns are the riskier kind, because the policy leaves out music videos and ads. Campaigns still run openly, but Rockstar can remove any clip, and you don't get paid for a removed one. So far Rockstar has gone after leaks and PC versions. We haven't found a single report of an ordinary gameplay clip being removed.
+Rockstar's policy says it generally doesn't object when fans post footage for non-commercial use. It also says what that means: you don't make money from the footage and don't use it to promote a product. <!-- source: https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material 2026-12-28 --> That permission doesn't cover paid clips. Song campaigns are the riskier kind, because the policy leaves out music videos and ads. Campaigns still run openly, but Rockstar can remove any clip, and a removed clip stops earning. Content Rewards can still pay for the views it had already counted. <!-- source: https://contentrewards.com/terms 2026-12-28 --> Clipster rejects a clip if it's offline when the review happens. <!-- source: https://www.clipster.com/help-centre/submissions-and-views/what-happens-if-my-post-is-deleted-removed-or-goes-offline 2026-12-28 --> So far Rockstar has gone after leaks and PC versions. We haven't found a single report of an ordinary gameplay clip being removed.
 
 | What you post | What happens |
 |---|---|
@@ -184,8 +184,8 @@ More about permissions is in [is clipping legal](/en/earnings/is-clipping-legal)
 3. **Cut it to 15 to 40 seconds.** Start one second before the action. No greeting, no loading screen.
 4. **Make it vertical.** For a stream, put the face on top and the game below. For your own footage, keep the car or the character in the frame.
 5. **Add one line of text at the start.** Say what's at stake: "One wanted star left."
-6. **Mark it as an ad.** On TikTok, turn on the "Disclose commercial content" setting. TikTok says this doesn't cut your reach. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service 2026-12-25 -->
-7. **Send the link right away.** Content Rewards wants it within 30 minutes of posting. <!-- source: https://contentrewards.com/terms 2026-12-25 -->
+6. **Mark it as an ad.** On TikTok, turn on "Disclose commercial content". TikTok says this doesn't change how widely the video is shown in its feeds. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service 2026-12-28 --> Content Rewards also wants an ad notice at the start of the video and at the top of the caption, for example #ad. Without it the clip can be rejected with no pay. <!-- source: https://contentrewards.com/terms 2026-12-28 --> <!-- source: https://contentrewards.com/ftc-compliance 2026-12-28 -->
+7. **Send the link right away.** Content Rewards wants it within 30 minutes of posting. <!-- source: https://contentrewards.com/terms 2026-12-25 --> Clipster counts only the views you get after you send it. <!-- source: https://www.clipster.com/help-centre/getting-started/how-does-clipster-work 2026-12-28 -->
 
 Most rejections come from small things: a missing tag, the wrong streamer, somebody else's edit. The full list is in [why clips get rejected](/en/earnings/why-clips-get-rejected).
 
@@ -213,7 +213,7 @@ Almost never. Rockstar doesn't pay players. Before the release a few companies r
 
 ### Can you monetize GTA 6 videos on YouTube?
 
-Sometimes. YouTube says game footage can earn when the publisher's license allows it, or when your commentary explains what's happening step by step. Long stretches of gameplay with no commentary may be refused. <!-- source: https://support.google.com/youtube/answer/138161?hl=en 2026-12-28 --> Clips of somebody else's stream with minimal changes don't earn, even with permission. <!-- source: https://support.google.com/youtube/answer/1311392?hl=en 2026-12-28 --> You also need 1,000 subscribers, plus either 10 million Shorts views in 90 days or 4,000 watch hours in a year. From February 1, 2027 it goes up to 20 million views or 8,000 hours. <!-- source: https://support.google.com/youtube/answer/12843009?hl=en 2026-12-28 -->
+Sometimes. YouTube says game footage can earn when the publisher's license allows it, or when your commentary explains what's happening step by step. Long stretches of gameplay with no commentary may be refused. <!-- source: https://support.google.com/youtube/answer/138161?hl=en 2026-12-28 --> Clips of somebody else's stream with minimal changes don't earn, even with permission. <!-- source: https://support.google.com/youtube/answer/1311392?hl=en 2026-12-28 --> You also need 1,000 subscribers, plus either 10 million Shorts views in 90 days or 4,000 watch hours in a year. From February 1, 2027 it goes up to 20 million views or 8,000 hours. <!-- source: https://support.google.com/youtube/answer/12843009?hl=en 2026-12-28 --> That's only to get in. After that date, Shorts will pay you only in months when your channel has at least 10 million Shorts views in the last 90 days. <!-- source: https://support.google.com/youtube/answer/12504220?hl=en 2026-12-28 --> And they pay little: in a study of 274 channels, a Shorts view earned 3 to 14% of what a view of a long video did. <!-- source: https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026 2026-12-28 -->
 
 ### Do you need a console to make GTA 6 clips?
 
@@ -221,7 +221,7 @@ No. On a phone you can clip a streamer or cut an official trailer to a song. You
 
 ### Can you earn real money on a GTA 6 RP server?
 
-Not now. GTA 6 has no online mode and no roleplay servers yet. Rockstar's rules for such servers also ban selling in-game money for real money, so don't pay anyone for access or a "job" on one. <!-- source: https://heistatlas.com/en/rp/ 2026-12-28 -->
+Not now. GTA 6 has no online mode and no roleplay servers yet. <!-- source: https://heistatlas.com/en/rp/ 2026-12-28 --> Rockstar's rules also ban selling in-game money for real money, <!-- source: https://www.rockstargames.com/community-resources/mod-guidelines 2026-12-28 --> so don't pay anyone for access or a "job" on such a server.
 
 ### Can AI cut GTA 6 clips for me?
 

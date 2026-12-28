@@ -111,7 +111,7 @@ In the Publicis and TikTok study, two kinds of trends lived longer than two week
 GTA 6 came out on November 19, 2026. People didn't lose interest all at once. They moved from one question to the next.
 
 <div class="lp-bleed lp-shots" style="grid-template-columns: minmax(0, 1fr); max-width: 640px">
-  <figure><img src="../../.vitepress/images/gta-6-search-waves-en.webp" width="1280" height="1080" loading="lazy" alt="Line chart of Google searches: gta 6 clips peaked on November 19 and is at 6 percent now, gta 6 glitch peaked on November 29 and is at 40 percent, gta 6 mods peaked on December 20 and is at 90 percent"><figcaption>Google Trends, worldwide, November 12 to December 27, 2026. Each line is measured against its own peak.</figcaption></figure>
+  <figure><img src="../../.vitepress/images/gta-6-search-waves-en.webp" width="1280" height="1080" loading="lazy" alt="Line chart of Google searches: gta 6 clips peaked on November 19, gta 6 glitch on November 29, gta 6 mods on December 20. On December 27 they stood at 6, 40 and 90 percent of their peaks"><figcaption>Google Trends, worldwide, November 12 to December 27, 2026. Each line is measured against its own peak.</figcaption></figure>
 </div>
 
 - **Release day:** people wanted clips. A week later that search was at 28% of its peak, now it's at 6%.
@@ -156,7 +156,7 @@ So go in this order. First open the list of [paid campaigns](https://darebay.com
 
 New to this? Start with Texting Stories. The [free generator](/en/tools/text-message-video-maker) makes the whole video on your phone, so all you add is the trend: a fresh joke, a new opening line or a sound from the Commercial Music Library. For the two $1 campaigns it gives you pictures of the chat, and you cut them together with the other footage yourself.
 
-You post on TikTok or Instagram Reels, and the video has to show the Brolivo app in the first half. Brolivo suggests what to reply in a chat. The full terms open after a free sign-up, so read them before you make the video. On TikTok, turn on "Disclose commercial content" before you post: TikTok can remove ads without this label and says it doesn't cut your reach. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service 2026-12-28 -->
+You post on TikTok or Instagram Reels, and the video has to show the Brolivo app in the first half. Brolivo suggests what to reply in a chat. The full terms open after a free sign-up, so read them before you make the video. On TikTok, turn on "Disclose commercial content" before you post: TikTok can take down an ad that doesn't have this label. It says the label doesn't change how widely the video is shown in its feeds. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service 2026-12-28 -->
 
 These campaigns are wallet-backed, so the budget was locked on the platform before the start. Once your video is approved, you can take the money without waiting for the campaign to end. You get it in USDT, a cryptocurrency worth about a dollar, or in Telegram Stars. The smallest withdrawal is 10 USDT, the fee is 10%, and you have to be of legal age in your country: [how payouts work](/en/about/does-darebay-really-pay). DareBay publishes this guide, and its team makes Brolivo.
 

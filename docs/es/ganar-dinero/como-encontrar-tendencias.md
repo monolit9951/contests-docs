@@ -111,7 +111,7 @@ En el estudio de Publicis y TikTok, dos tipos de tendencias vivieron más de dos
 GTA 6 salió el 19 de noviembre de 2026. El interés no cayó de golpe: la gente fue cambiando lo que buscaba.
 
 <div class="lp-bleed lp-shots" style="grid-template-columns: minmax(0, 1fr); max-width: 640px">
-  <figure><img src="../../.vitepress/images/gta-6-search-waves-es.webp" width="1280" height="1080" loading="lazy" alt="Gráfica de búsquedas en Google: gta 6 clips llegó a su pico el 19 de noviembre y ahora está al 6 por ciento; gta 6 glitch, el 29 de noviembre y ahora al 40 por ciento; gta 6 mods, el 20 de diciembre y ahora al 90 por ciento"><figcaption>Google Trends, todo el mundo, del 12 de noviembre al 27 de diciembre de 2026. Cada línea se compara con su propio pico.</figcaption></figure>
+  <figure><img src="../../.vitepress/images/gta-6-search-waves-es.webp" width="1280" height="1080" loading="lazy" alt="Gráfica de búsquedas en Google: gta 6 clips llegó a su pico el 19 de noviembre, gta 6 glitch el 29 de noviembre y gta 6 mods el 20 de diciembre. El 27 de diciembre estaban al 6, 40 y 90 por ciento de su pico"><figcaption>Google Trends, todo el mundo, del 12 de noviembre al 27 de diciembre de 2026. Cada línea se compara con su propio pico.</figcaption></figure>
 </div>
 
 - **El día del lanzamiento** la gente quería clips. Una semana después esa búsqueda estaba al 28% de su pico y ahora está al 6%.
@@ -156,7 +156,7 @@ Así que hazlo en este orden: primero abre la lista de tareas pagadas y después
 
 ¿Es tu primera vez? Empieza por Historias de chat. El [generador gratis](/en/tools/text-message-video-maker) (en inglés) hace el video completo en el celular y trae chats de ejemplo en inglés. Tú le pones la tendencia: el chiste del momento, otra frase inicial o un sonido de la Biblioteca de música comercial. En las dos tareas de US$1 solo te da las imágenes del chat, y el montaje con las otras escenas lo haces tú.
 
-Los videos se publican en TikTok o Instagram Reels, y en la primera mitad tiene que verse Brolivo, una app que te sugiere qué responder en un chat. Las condiciones completas las ves después de registrarte, que es gratis: léelas antes de hacer el video. En TikTok, activa la opción de contenido comercial antes de publicar: si no lo haces, pueden retirar el video. TikTok dice que activarla no reduce el alcance. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service 2026-12-28 -->
+Los videos se publican en TikTok o Instagram Reels, y en la primera mitad tiene que verse Brolivo, una app que te sugiere qué responder en un chat. Las condiciones completas las ves después de registrarte, que es gratis: léelas antes de hacer el video. En TikTok, activa la opción de contenido comercial antes de publicar: si no lo haces, pueden retirar el video. TikTok dice que activarla no cambia cuánto se muestra el video en sus feeds. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service 2026-12-28 -->
 
 El dinero ya está reservado en la plataforma, y cuando aprueban tu video puedes retirar lo que ganaste sin esperar a que termine la tarea. Cobras en USDT, una criptomoneda que vale alrededor de un dólar, o en Estrellas de Telegram. El retiro mínimo es de 10 USDT, la comisión es del 10% y tienes que ser mayor de edad en tu país: [cómo retirar tu dinero](/es/ayuda/retirar-dinero). DareBay publica esta guía y su equipo hace Brolivo.
 

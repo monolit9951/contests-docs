@@ -69,6 +69,7 @@ The video has to be original and at least one minute long. These don't earn: <!-
 - Duets and Stitches;
 - other people's videos with small changes, such as a filter, a sticker or a higher speed;
 - looped clips, photo slideshows and videos with only text;
+- split-screen videos, which TikTok lists as low quality; <!-- source: https://www.tiktok.com/creator-academy/en/article/creator-rewards-program 2026-12-28 -->
 - ads, paid promotions and sponsored videos.
 
 ## When the money arrives

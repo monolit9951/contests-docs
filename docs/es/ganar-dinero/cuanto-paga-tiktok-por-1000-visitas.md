@@ -7,7 +7,7 @@ seo: true
 landing: true
 sources: visible
 hero:
-  updated: "2026-12-25"
+  updated: "2026-12-28"
   kicker: "Pagos de TikTok · revisado el 25 de diciembre de 2026"
   lede: "TikTok no publica una tarifa. Las guías suelen hablar de US$0,40 a US$1 por cada 1000 visitas válidas, y hay creadores que contaron desde US$0,04 hasta casi US$10. El programa solo admite a residentes de ocho países y, de habla hispana, el único es México. Si vives en otro lugar, una marca sí puede pagarte por las vistas de un video."
   takeaways:
@@ -60,7 +60,7 @@ La cuenta necesita todo esto: <!-- source: https://support.tiktok.com/en/busines
 - 18 años cumplidos;
 - cuenta personal, no de empresa, y sin infracciones graves.
 
-El video tiene que ser tuyo, durar un minuto o más y publicarse después de que te acepten. Empieza a sumar a partir de 1000 visitas válidas. No cuentan los dúos, los «pegar», las fotos, los videos ajenos con pequeños cambios ni las promociones pagadas. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program 2026-12-25 -->
+El video tiene que ser tuyo, durar un minuto o más y publicarse después de que te acepten. Empieza a sumar a partir de 1000 visitas válidas. No cuentan los dúos, los «pegar», las fotos, los videos ajenos con pequeños cambios ni las promociones pagadas. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program 2026-12-25 --> Tampoco entran los videos con la pantalla dividida: TikTok los considera de baja calidad. <!-- source: https://www.tiktok.com/creator-academy/en/article/creator-rewards-program 2026-12-28 -->
 
 La solicitud se envía desde la app: **Perfil → Menú → TikTok Studio → Programa de recompensas para creadores**. La respuesta llega en unos 3 días.
 

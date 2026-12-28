@@ -13,7 +13,7 @@ hero:
   secondary: "Quién paga ahora"
   secondaryHref: "#quien-paga"
   takeaways:
-    - "<b>Lo más rápido es hacer clips.</b> Puedes subir el primero hoy. El dinero suele llegar unas dos semanas después."
+    - "<b>Lo más rápido es hacer clips.</b> Puedes subir el primero hoy. El dinero llega unas dos semanas después de que aprueben el clip."
     - "<b>Hay campañas en español.</b> Son dos: pagan US$1 por cada 1000 vistas en TikTok si usas su canción en escenas de GTA 6."
     - "<b>Mira el mínimo de vistas antes que la tarifa.</b> Un Short normal de GTA 6 llega a unas 1300 vistas, y con eso 18 de las 23 campañas no pagan nada."
     - "<b>También puedes ganar dinero sin el juego.</b> <a href='#sin-gta'>Tres tareas de DareBay</a> pagan US$0,75 o US$1 por cada 1000 vistas. Son videos de chats en inglés donde aparece Brolivo, la app de nuestro equipo. Pagan desde 3000 vistas, hasta US$500 por video."
@@ -85,9 +85,9 @@ Lo que notamos al contarlas:
 - **Los streamers pagan mucho más por clip.** Hasta el 28 de diciembre, los tres de la tabla habían pagado US$2912 por 38 clips. En las campañas de Sammer y Dany Ome fueron US$211 por 171 clips, porque esos videos tuvieron muchas menos vistas.
 - **Con un mínimo alto casi nadie cobra.** La campaña de una canción aprobó 436 clips y pagó US$15 en total, porque un clip no gana nada hasta llegar a 10.000 vistas.
 - **Un premio repartido entre miles deja centavos.** Una campaña ofrecía US$10.000 a repartir por clips de los streams de Kai Cenat, y participaron 6014 personas. Sus clips sumaron unos 114 millones de vistas: menos de 9 centavos por cada 1000. Y con menos de 750.000 vistas no te tocaba nada. <!-- source: https://contentrewards.com/articles/kai-cenat-clipping-campaign 2026-12-28 -->
-- **Cada vez hay menos campañas.** El 25 de diciembre contamos 30 con GTA, y el 28 de diciembre, 24. Seis campañas de canciones quitaron «GTA VI» de su nombre.
+- **Menos campañas mencionan GTA.** El 25 de diciembre contamos 30, y el 28 de diciembre, 24. Siete salieron de nuestro conteo y entró una nueva, pero las siete siguen abiertas: seis campañas de canciones solo quitaron «GTA VI» de su nombre y la otra ya no se muestra en la lista pública.
 
-El dinero que le queda a cada campaña cambia cada hora, así que abre su página antes de editar. Mira también si la plataforma paga en tu país: Content Rewards, por ejemplo, no paga en Venezuela ni en Cuba. <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> Tenemos guías para [México](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-mexico) y [Venezuela](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-venezuela), y una [comparativa general](/es/ganar-dinero/mejores-plataformas-de-clipping).
+El dinero que le queda a cada campaña cambia cada hora, así que abre su página antes de editar. Mira también si la plataforma paga en tu país: Content Rewards, por ejemplo, no paga en Venezuela ni en Cuba. <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> Clipster, otra plataforma de clipping, paga en cualquier país en USDT, una criptomoneda que vale alrededor de un dólar. El retiro mínimo es de US$50 y la comisión es del 5%. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-28 --> Eso sí, hay que tener 18 años <!-- source: https://www.clipster.com/creator-tou 2026-12-28 --> y los clips tienen que ser en inglés. Tenemos guías para [México](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-mexico) y [Venezuela](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-venezuela), y una [comparativa general](/es/ganar-dinero/mejores-plataformas-de-clipping).
 
 ## Cuánto paga un clip de GTA 6
 
@@ -107,11 +107,11 @@ Eso es lo que queda en tu saldo de Content Rewards. El retiro pasa por Whop, que
   <figure><img src="../../.vitepress/images/gta-6-campaigns-that-pay-es.webp" width="1280" height="880" loading="lazy" alt="De 23 campañas abiertas con GTA, 5 pagan por un clip de 1300 vistas, 13 por uno de 3000, 20 por uno de 10.000 y las 23 por uno de 100.000"><figcaption>Content Rewards, 28 de diciembre de 2026, 17:09 UTC. Cada punto es una campaña.</figcaption></figure>
 </div>
 
-Muchas no pagan nada: con un clip de 1300 vistas no cobras en 18 de las 23, con uno de 3000 en 10 y con uno de 10.000 en 3. Y un millón de vistas solo deja US$45 más que 100.000, así que diez clips de 100.000 vistas ganan mucho más que uno viral. Los números de todas las campañas, no solo las de GTA, están en [cuánto se gana haciendo clips](/es/ganar-dinero/cuanto-se-gana-haciendo-clips).
+Muchas no pagan nada: con un clip de 1300 vistas no cobras en 18 de las 23, con uno de 3000 en 10 y con uno de 10.000 en 3. Fíjate también en la red social: 22 de las 23 aceptan TikTok, 19 aceptan Instagram y solo seis aceptan YouTube Shorts. Y un millón de vistas solo deja US$45 más que 100.000, así que diez clips de 100.000 vistas ganan mucho más que uno viral. Los números de todas las campañas, no solo las de GTA, están en [cuánto se gana haciendo clips](/es/ganar-dinero/cuanto-se-gana-haciendo-clips).
 
 ### ¿Cuánto gana de verdad la gente con clips de GTA 6?
 
-El mejor dato público es de Clipster, otra plataforma de clipping: 1172 creadores subieron clips a sus campañas de GTA 6, y el que más ganó lleva US$753. <!-- source: https://www.clipster.com/gta6 2026-12-28 --> Hay influencers que prometen hasta US$5000 por un millón de vistas. Un youtuber hizo la cuenta con una campaña real y le salieron US$31,50: el tope era de US$35 por clip, menos la comisión del 10%. <!-- source: https://finance.yahoo.com/media-advertising/articles/influencers-5k-clipping-gta-6-160351642.html 2026-12-28 -->
+El mejor dato público es de Clipster: 1172 creadores subieron clips a sus campañas de GTA 6, y el que más ganó lleva US$753. <!-- source: https://www.clipster.com/gta6 2026-12-28 --> Hay influencers que prometen hasta US$5000 por un millón de vistas. Un youtuber hizo la cuenta con una campaña real y le salieron US$31,50: el tope era de US$35 por clip, menos la comisión del 10%. <!-- source: https://finance.yahoo.com/media-advertising/articles/influencers-5k-clipping-gta-6-160351642.html 2026-12-28 -->
 
 ## Cuántas vistas tiene un clip de GTA 6
 
@@ -125,7 +125,7 @@ Menos de las que imaginas: tu feed te muestra sobre todo los videos que despegar
 
 Si empiezas de cero, una campaña que paga desde 20.000 vistas casi nunca te va a pagar. Elige una que empiece a pagar entre las 1000 y las 3000 vistas, aunque la tarifa sea menor.
 
-- **Un clip normal vive unos dos días.** En ese tiempo suma unas tres cuartas partes de sus vistas, y después solo crecen los mejores. Si no pasa nada, haz el siguiente.
+- **Un clip normal vive unos dos días.** Los Shorts de uno o dos días ya tenían unas tres cuartas partes de las vistas de los que llevaban una semana. Si a los dos días el tuyo casi no tiene vistas, haz el siguiente.
 - **Los clips de streamers tienen mucha competencia.** 6014 personas hicieron clips de los mismos streams de Kai Cenat. En nuestra muestra había 44 clips de streamers, y la mitad no pasó de 838 vistas. Empieza con una frase tuya y pon un texto que explique el momento.
 - **A los videos con un ranking de momentos les fue mejor.** De 45 con títulos como «Ranking the funniest GTA 6 moments» (los momentos más graciosos, en orden), 25 llegaron a 10.000 vistas. De los demás Shorts lo logró el 15%. Son solo 45 videos, así que tómalo como una pista.
 
@@ -157,7 +157,7 @@ DareBay publica esta guía y su equipo hace Brolivo. No pongas escenas de GTA 6 
 
 ## Qué permite Rockstar y qué retira
 
-Rockstar dice que en general no le molesta que los fans suban escenas del juego, siempre que no ganen dinero con ellas ni las usen para promocionar un producto. <!-- source: https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material 2026-12-28 --> Un clip pagado queda fuera de ese permiso. Los clips con una canción tienen más riesgo, porque el permiso tampoco incluye videos musicales ni anuncios. Las campañas funcionan a la vista de todos, pero Rockstar puede retirar cualquier clip, y un clip retirado no se paga. Por ahora persigue filtraciones y versiones para PC: no encontramos ningún caso de un clip normal retirado.
+Rockstar dice que en general no le molesta que los fans suban escenas del juego, siempre que no ganen dinero con ellas ni las usen para promocionar un producto. <!-- source: https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material 2026-12-28 --> Un clip pagado queda fuera de ese permiso. Los clips con una canción tienen más riesgo, porque el permiso tampoco incluye videos musicales ni anuncios. Las campañas funcionan a la vista de todos, pero Rockstar puede retirar cualquier clip, y un clip retirado deja de sumar vistas. Content Rewards todavía puede pagarte las vistas que ya había contado. <!-- source: https://contentrewards.com/terms 2026-12-28 --> Clipster rechaza el clip si no está disponible cuando lo revisa. <!-- source: https://www.clipster.com/help-centre/submissions-and-views/what-happens-if-my-post-is-deleted-removed-or-goes-offline 2026-12-28 --> Por ahora Rockstar persigue filtraciones y versiones para PC: no encontramos ningún caso de un clip normal retirado.
 
 | Qué subes | Qué pasa |
 |---|---|
@@ -182,8 +182,8 @@ También tus propias partidas pueden recibir un reclamo por error. En noviembre,
 3. **Que dure entre 15 y 40 segundos.** Empieza un segundo antes de la acción. Sin saludo ni pantalla de carga.
 4. **Ponlo en vertical.** Si es de un stream, la cara va arriba y el juego abajo. Si es tu partida, que siempre se vea el auto o el personaje.
 5. **Pon una frase en pantalla al principio.** Que se entienda qué se puede ganar o perder: «Solo le falta perder una estrella».
-6. **Márcalo como publicidad.** En TikTok, activa la opción de contenido comercial. TikTok dice que eso no reduce el alcance. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service 2026-12-25 -->
-7. **Envía el enlace enseguida.** Content Rewards lo pide en los 30 minutos siguientes a la publicación. <!-- source: https://contentrewards.com/terms 2026-12-25 -->
+6. **Márcalo como publicidad.** En TikTok, activa la opción de contenido comercial. TikTok dice que eso no cambia cuánto se muestra el video en sus feeds. <!-- source: https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service 2026-12-28 --> Content Rewards pide además que digas que es publicidad al principio del video y al comienzo de la descripción, por ejemplo con #ad. Si no lo haces, pueden rechazar el clip y no pagarte. <!-- source: https://contentrewards.com/terms 2026-12-28 --> <!-- source: https://contentrewards.com/ftc-compliance 2026-12-28 -->
+7. **Envía el enlace enseguida.** Content Rewards lo pide en los 30 minutos siguientes a la publicación. <!-- source: https://contentrewards.com/terms 2026-12-25 --> Clipster solo cuenta las vistas que llegan después de enviarlo. <!-- source: https://www.clipster.com/help-centre/getting-started/how-does-clipster-work 2026-12-28 -->
 
 Para pasar tus grabaciones de la consola al celular:
 
@@ -209,7 +209,7 @@ Casi nunca. Rockstar no paga a los jugadores. Antes del lanzamiento hubo ofertas
 
 ### ¿Se pueden monetizar videos de GTA 6 en YouTube?
 
-A veces. YouTube te deja ganar dinero con videos de juegos si lo permite la licencia de la empresa que publica el juego, o si explicas con tu voz, paso a paso, lo que ocurre. <!-- source: https://support.google.com/youtube/answer/138161?hl=en 2026-12-28 --> Si subes clips del stream de otra persona casi sin cambios, YouTube no te paga, aunque tengas permiso. <!-- source: https://support.google.com/youtube/answer/1311392?hl=en 2026-12-28 --> Además necesitas 1000 suscriptores y 10 millones de vistas de Shorts en 90 días, o 4000 horas de reproducción en un año. Desde el 1 de febrero de 2027 serán 20 millones de vistas u 8000 horas. <!-- source: https://support.google.com/youtube/answer/12843009?hl=en 2026-12-28 -->
+A veces. YouTube te deja ganar dinero con videos de juegos si lo permite la licencia de la empresa que publica el juego, o si explicas con tu voz, paso a paso, lo que ocurre. <!-- source: https://support.google.com/youtube/answer/138161?hl=en 2026-12-28 --> Si subes clips del stream de otra persona casi sin cambios, YouTube no te paga, aunque tengas permiso. <!-- source: https://support.google.com/youtube/answer/1311392?hl=en 2026-12-28 --> Además necesitas 1000 suscriptores y una de estas dos cosas: 10 millones de vistas de Shorts en 90 días o 4000 horas de reproducción en un año. Desde el 1 de febrero de 2027 serán 20 millones de vistas u 8000 horas. <!-- source: https://support.google.com/youtube/answer/12843009?hl=en 2026-12-28 --> Eso es solo para entrar. Desde esa misma fecha, los Shorts te pagarán solo en los meses en que tu canal tenga al menos 10 millones de vistas de Shorts en los últimos 90 días. <!-- source: https://support.google.com/youtube/answer/12504220?hl=en 2026-12-28 --> Y pagan poco: en un estudio de 274 canales, la vista de un Short dejaba entre el 3% y el 14% de lo que dejaba la de un video largo. <!-- source: https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026 2026-12-28 -->
 
 ### ¿Necesito una consola?
 
@@ -217,7 +217,7 @@ No. Con un celular puedes hacer clips de un streamer o editar un tráiler oficia
 
 ### ¿Se puede ganar dinero real en un servidor de rol de GTA 6?
 
-Todavía no: GTA 6 no tiene modo online ni servidores de rol. Las reglas de Rockstar para esos servidores prohíben vender dinero del juego por dinero real, así que no pagues por entrar ni por un «trabajo» en uno. <!-- source: https://heistatlas.com/en/rp/ 2026-12-28 -->
+Todavía no: GTA 6 no tiene modo online ni servidores de rol. <!-- source: https://heistatlas.com/en/rp/ 2026-12-28 --> Las reglas de Rockstar también prohíben vender dinero del juego por dinero real, <!-- source: https://www.rockstargames.com/community-resources/mod-guidelines 2026-12-28 --> así que no pagues por entrar a un servidor de rol ni por un «trabajo» en él.
 
 ### ¿Puedo hacer clips de GTA 6 con IA?
 

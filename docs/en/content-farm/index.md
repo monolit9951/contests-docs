@@ -27,7 +27,7 @@ flow:
   steps:
     - title: "The task and its rate"
       text: "A brand or advertiser pays for results, and the task card names the platform, the rate for views or sales and the view threshold."
-      darebay: "the terms are on the card before you start, and the rate and threshold stay fixed after launch."
+      darebay: "the terms are on the card before you start, and after launch the rate can't go down."
       to: "tasks"
       label: "Open the tasks →"
     - title: "Material from the task"

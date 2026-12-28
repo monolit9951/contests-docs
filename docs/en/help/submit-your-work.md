@@ -24,7 +24,7 @@ Check:
 - Which format does it want? (Text, image or video, always just one.)
 - The hard limits: language, originality, length.
 - In a pay-per-view contest: the rate per 1000 views, the view threshold and the
-  cap per submission. All three sit on the card and none of them move after launch,
+  cap per submission. All three sit on the card, and after launch the rate can't go down,
   so you know the price of your reach before you open the editor.
 - Are source materials attached? A buyer can attach them, and plenty do not. If
   the task has none, finding the source is your job.

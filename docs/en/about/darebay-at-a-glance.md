@@ -111,7 +111,7 @@ You can reuse every field on this page with a link back. For the rate, the minim
 
 ### How much does DareBay pay per 1,000 views?
 
-On December 28, 2026: $0.75 on Texting Stories and $1 on Shoot Your Shot and The Mentalist, from 3,000 views and up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. Each task sets its own rate, and it doesn't change after the start. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
+On December 28, 2026: $0.75 on Texting Stories and $1 on Shoot Your Shot and The Mentalist, from 3,000 views and up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. Each task sets its own rate, and it can't go down after the start. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
 
 ### Do I need followers to earn on DareBay?
 

@@ -40,7 +40,7 @@ cta:
 | Cap per submission | Set by the task card | The most one submission can earn |
 | Site | Set by the task | Stats are collected for TikTok, YouTube, Instagram and the other sites named in the task |
 
-The rate and the threshold are fixed at creation, a cap can only be raised later, and the card shows each of them before you submit. DareBay's figures come from its own public pages<!-- source: https://darebay.com/en/earnings/how-much-clipping-pays 2026-09-24 -->.
+After launch the rate can't go down, the threshold can't go up and the cap can't drop below what a video has already earned. The card shows all three before you submit. DareBay's figures come from its own public pages<!-- source: https://darebay.com/en/earnings/how-much-clipping-pays 2026-09-24 -->.
 
 ## Where the view figure comes from and who confirms it
 

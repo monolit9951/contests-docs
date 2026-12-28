@@ -69,7 +69,7 @@ The figure of 50 rubles per 1,000 views sits on Klipni's home page inside a mock
 - **Ready clips and version tools**, where enabled in the task; review the material against the brief.
 - **No tax status:** any account can take a brief; self-employed or sole-trader status is not needed.
 - **Payout in USDT on TON to your own wallet,** or you receive the payout in Telegram Stars: no Russian bank account is needed.
-- **Terms on the card:** rate, threshold and any cap are printed before you submit, the rate and the threshold do not change after launch and the cap per clip can only be raised; in wallet-backed contests the budget is locked on the platform, and manual-payout contests are labelled.
+- **Terms on the card:** rate, threshold and any cap are printed before you submit, after launch the rate can't go down, the threshold can't go up and the cap can't drop below what a clip has already earned; in wallet-backed contests the budget is locked on the platform, and manual-payout contests are labelled.
 
 ## What reaches your hands
 

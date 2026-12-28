@@ -11,7 +11,7 @@ hero:
   takeaways:
     - "<b>DareBay is discussed live in its Telegram channel,</b> not on review sites, and the founder answers questions in person."
     - "<b>A useful review identifies the contest and payout stage.</b> Check the task terms before publishing and submitting the clip."
-    - "<b>Nothing moves once a contest is live:</b> the rate and threshold stay fixed; the cap can only be raised."
+    - "<b>After launch the rate can't go down and the threshold can't go up.</b> The cap can't drop below what a video has already earned."
     - "<b>The last step is plain too:</b> withdrawal from 10 USDT, with 10% (default) taken inside the request and the amount to receive shown before you confirm."
 cta:
   title: "Skip the reviews and check for yourself"

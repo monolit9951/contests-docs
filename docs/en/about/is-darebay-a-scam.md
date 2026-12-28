@@ -54,7 +54,7 @@ No. Registering, browsing the contest feed and submitting work cost nothing, and
 
 ### How can I tell whether a platform can be trusted?
 
-By the signals you can check: a funding mode you can read before you work, a rate and threshold that cannot change afterwards, a count neither side supplies, and a named operator who answers. DareBay passes all four, and each one is on this page.
+By the signals you can check: a funding mode you can read before you work, a rate that can't go down and a threshold that can't go up afterwards, a count neither side supplies, and a named operator who answers. DareBay passes all four, and each one is on this page.
 
 ### Does the platform decide who wins by hand?
 

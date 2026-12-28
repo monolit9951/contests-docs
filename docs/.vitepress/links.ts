@@ -76,6 +76,24 @@ export const TELEGRAM_CHAT = 'https://t.me/darebaycreatorschat'
 export const COMMUNITY_PLATFORM: Record<Locale, CommunityPlatform> = { ru: 'telegram', uk: 'telegram', en: 'discord', ar: 'discord', es: 'discord', id: 'discord' }
 /** The room the `community` key opens, per platform: the Telegram chat or the Discord server. */
 export const COMMUNITY_ROOM: Record<CommunityPlatform, string> = { telegram: TELEGRAM_CHAT, discord: DISCORD }
+
+/** A room as the footer prints it: the platform's name, the same word in every language, and its door. */
+export interface FooterRoom {
+  readonly name: string
+  readonly url: string
+}
+
+/**
+ * Both rooms, the one of the page's language first. The footer prints the pair on every page in
+ * every language (founder, 2026-12-28), with the same doors as the application's footer; a button
+ * still names the one room of the page's language.
+ */
+export const footerRooms = (locale: Locale): readonly FooterRoom[] => {
+  const telegram = { name: 'Telegram', url: COMMUNITY_ROOM.telegram }
+  const discord = { name: 'Discord', url: COMMUNITY_ROOM.discord }
+  return COMMUNITY_PLATFORM[locale] === 'telegram' ? [telegram, discord] : [discord, telegram]
+}
+
 /** The query that opens the application's registration dialog over the page it names. */
 export const SIGNUP_QUERY = '?auth=signup'
 

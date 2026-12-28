@@ -15,8 +15,6 @@ export interface DareBayCtaConfig {
   /** The community room of the page's language: the Telegram channel or the Discord server. */
   readonly communityLabel: string
   readonly communityUrl: string
-  /** The room's platform as a short name, for a footer. */
-  readonly communityName: string
   /** Business page in the page's language: the primary CTA target of the brands section. */
   readonly businessUrl: string
 }
@@ -56,8 +54,6 @@ interface ChromeCopy {
     readonly platform: CommunityPlatform
     /** Accessible name of the header icon. */
     readonly ariaLabel: string
-    /** Visible name in the footer. */
-    readonly footerLabel: string
   }
   readonly navLabel: string
   readonly languageLabel: string
@@ -91,7 +87,7 @@ export const CHROME_COPY: Record<Locale, ChromeCopy> = {
     outlineLabel: 'На этой странице',
     previousPage: 'Предыдущая страница',
     nextPage: 'Следующая страница',
-    community: { platform: 'telegram', ariaLabel: 'Telegram-канал DareBay', footerLabel: 'Telegram' },
+    community: { platform: 'telegram', ariaLabel: 'Telegram-канал DareBay' },
     navLabel: 'Разделы',
     languageLabel: 'Язык',
     cta: { communityLabel: 'Telegram-канал' },
@@ -115,7 +111,7 @@ export const CHROME_COPY: Record<Locale, ChromeCopy> = {
     outlineLabel: 'На цій сторінці',
     previousPage: 'Попередня сторінка',
     nextPage: 'Наступна сторінка',
-    community: { platform: 'telegram', ariaLabel: 'Telegram-канал DareBay', footerLabel: 'Telegram' },
+    community: { platform: 'telegram', ariaLabel: 'Telegram-канал DareBay' },
     navLabel: 'Розділи',
     languageLabel: 'Мова',
     cta: { communityLabel: 'Telegram-канал' },
@@ -139,7 +135,7 @@ export const CHROME_COPY: Record<Locale, ChromeCopy> = {
     outlineLabel: 'On this page',
     previousPage: 'Previous page',
     nextPage: 'Next page',
-    community: { platform: 'discord', ariaLabel: 'DareBay Discord server', footerLabel: 'Discord' },
+    community: { platform: 'discord', ariaLabel: 'DareBay Discord server' },
     navLabel: 'Sections',
     languageLabel: 'Language',
     cta: { communityLabel: 'Join our Discord' },
@@ -166,7 +162,7 @@ export const CHROME_COPY: Record<Locale, ChromeCopy> = {
     outlineLabel: 'في هذه الصفحة',
     previousPage: 'الصفحة السابقة',
     nextPage: 'الصفحة التالية',
-    community: { platform: 'discord', ariaLabel: 'خادم DareBay على Discord', footerLabel: 'Discord' },
+    community: { platform: 'discord', ariaLabel: 'خادم DareBay على Discord' },
     navLabel: 'الأقسام',
     languageLabel: 'اللغة',
     cta: { communityLabel: 'انضم إلى Discord' },
@@ -195,7 +191,7 @@ export const CHROME_COPY: Record<Locale, ChromeCopy> = {
     outlineLabel: 'En esta página',
     previousPage: 'Página anterior',
     nextPage: 'Página siguiente',
-    community: { platform: 'discord', ariaLabel: 'Servidor de DareBay en Discord', footerLabel: 'Discord' },
+    community: { platform: 'discord', ariaLabel: 'Servidor de DareBay en Discord' },
     navLabel: 'Secciones',
     languageLabel: 'Idioma',
     cta: { communityLabel: 'Únete a nuestro Discord' },
@@ -222,7 +218,7 @@ export const CHROME_COPY: Record<Locale, ChromeCopy> = {
     outlineLabel: 'Di halaman ini',
     previousPage: 'Halaman sebelumnya',
     nextPage: 'Halaman berikutnya',
-    community: { platform: 'discord', ariaLabel: 'Server Discord DareBay', footerLabel: 'Discord' },
+    community: { platform: 'discord', ariaLabel: 'Server Discord DareBay' },
     navLabel: 'Bagian',
     languageLabel: 'Bahasa',
     cta: { communityLabel: 'Gabung Discord kami' },

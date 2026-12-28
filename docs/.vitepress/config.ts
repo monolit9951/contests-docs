@@ -7,6 +7,7 @@ import {
   COMMUNITY_URL,
   type CommunityPlatform,
   DISCORD,
+  footerRooms,
   FOUNDER_TELEGRAM,
   productUrlForLocale,
   tasksUrlForLocale,
@@ -268,7 +269,10 @@ export const themeForLocale = (lang: Locale): DareBayThemeConfig => {
       },
     ],
     footer: {
-      message: `<a href="${productUrl}">darebay.com</a> · <a href="${communityUrl}" target="_blank" rel="noreferrer">${copy.community.footerLabel}</a>`,
+      message: [
+        `<a href="${productUrl}">darebay.com</a>`,
+        ...footerRooms(lang).map(({ name, url }) => `<a href="${url}" target="_blank" rel="noreferrer">${name}</a>`),
+      ].join(' · '),
       copyright: '© DareBay',
     },
     darebayCta: {
@@ -276,7 +280,6 @@ export const themeForLocale = (lang: Locale): DareBayThemeConfig => {
       productUrl,
       tasksUrl: tasksUrlForLocale(lang),
       communityUrl,
-      communityName: copy.community.footerLabel,
       businessUrl: businessUrlForLocale(lang),
     },
     authorLink: authorLinkForLocale(lang),

@@ -2,7 +2,7 @@ import { existsSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import liveManifest from '../content-pages.json' with { type: 'json' }
 import siteConfig, { HUB_TITLES, NAV_HUBS, navSections, themeForLocale } from './config'
-import { productUrlForLocale } from './links'
+import { footerRooms, productUrlForLocale } from './links'
 import { HUBS, LOCALES, PAGES, createRegistry, hubIndexPath, localeAxis, pagePath, sourceFile, type Locale } from './registry'
 
 const CASES: {
@@ -66,6 +66,7 @@ describe.each(CASES)('$locale shared chrome', (expected) => {
     expect(productUrlForLocale(expected.locale)).toBe(expected.productUrl)
     expect(theme.nav?.at(-1)).toMatchObject({ link: expected.productUrl })
     expect(theme.footer?.message).toContain(`href="${expected.productUrl}"`)
+    for (const room of footerRooms(expected.locale)) expect(theme.footer?.message).toContain(`href="${room.url}"`)
     expect(theme.darebayCta.productUrl).toBe(expected.productUrl)
     expect(theme.darebayCta.tasksUrl).toBe(expected.tasksUrl)
     expect(theme.authorLink).toEqual({ name: expected.authorName, path: expected.authorPath })
@@ -86,7 +87,7 @@ describe.each(CASES)('$locale shared chrome', (expected) => {
   // of them (2026-09-30); the old CTA box's copy was read by no component either.
   it('ships only what the shell reads: no sidebar, no copy of the retired CTA box', () => {
     expect(theme).not.toHaveProperty('sidebar')
-    expect(Object.keys(theme.darebayCta).sort()).toEqual(['businessUrl', 'communityLabel', 'communityName', 'communityUrl', 'productUrl', 'tasksUrl'])
+    expect(Object.keys(theme.darebayCta).sort()).toEqual(['businessUrl', 'communityLabel', 'communityUrl', 'productUrl', 'tasksUrl'])
   })
 })
 

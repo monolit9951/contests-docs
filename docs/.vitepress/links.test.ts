@@ -10,6 +10,7 @@ import {
   TELEGRAM_CHAT,
   ctaAnchor,
   ctaHref,
+  footerRooms,
   isCtaKey,
   localizedSitePath,
   sitePathOf,
@@ -145,6 +146,16 @@ describe('CTA keys', () => {
     for (const language of KNOWN_LOCALES) {
       expect(ctaHref('community', language)).not.toBe(TELEGRAM)
       expect(ctaHref('community', language)).not.toMatch(/\/community\b/)
+    }
+  })
+
+  it('lists both rooms in the footer of every language, the reader’s own first', () => {
+    const telegram = { name: 'Telegram', url: TELEGRAM_CHAT }
+    const discord = { name: 'Discord', url: DISCORD }
+    for (const language of KNOWN_LOCALES) {
+      const rooms = footerRooms(language)
+      expect(rooms, language).toEqual(['ru', 'uk'].includes(language) ? [telegram, discord] : [discord, telegram])
+      expect(rooms[0].url, language).toBe(ctaHref('community', language))
     }
   })
 

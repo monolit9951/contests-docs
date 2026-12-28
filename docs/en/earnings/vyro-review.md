@@ -1,17 +1,17 @@
 ---
 title: "Is Vyro legit? MrBeast clipping rates and payout rules"
-description: "6 of Vyro's 18 campaigns were open on 25 December 2026. See what MrBeast clips pay, whether you can join from India and why Vyro lists two cash-out minimums."
-provenance: { snapshot_date: "2026-12-25", source: "Vyro campaign board, Creator Terms, help center and Whop documentation" }
+description: "6 of Vyro's 16 campaigns were open on 28 December 2026. See what MrBeast clips pay, whether you can join from India and why Vyro lists two cash-out minimums."
+provenance: { snapshot_date: "2026-12-28", source: "Vyro campaign board, Creator Terms, help center and Whop documentation" }
 numbers_used: []
 seo: true
 landing: true
 sources: visible
 hero:
-  updated: "2026-12-25"
+  updated: "2026-12-28"
   kicker: "Platform review · Vyro"
   lede: "Vyro is a real clipping marketplace. Its terms name Beast GCP, LLC as the operator. We checked the public campaigns and payout rules, but we did not cash out. A real campaign can still leave you with no earnings if your post misses its minimum or the budget runs out."
   takeaways:
-    - "<b>Only 6 of 18 campaigns were open on 25 December 2026.</b> They paid $1 to $2.10 per 1,000 views. Both MrBeast listings paid $1 and were closed to new posts."
+    - "<b>Only 6 of 16 campaigns were open on 28 December 2026.</b> They paid $1.05 to $2.10 per 1,000 views. Both MrBeast listings paid $1 on 25 December, were closed to new posts and have since left the board."
     - "<b>Every campaign asked for 5,000 views per post.</b> A post below that earns nothing."
     - "<b>India is on Whop's payout list.</b> Vyro still checks your location and each campaign can limit who joins."
     - "<b>Plan for a $25 cash-out minimum.</b> Vyro's help center says $10, while its December terms say $25."
@@ -24,20 +24,20 @@ cta:
 
 Vyro describes itself as a MrBeast company built by Beast Industries. <!-- source: https://vyro.com/about 2026-12-25 --> Its creator agreement names Beast GCP, LLC. <!-- source: https://vyro.com/creator-terms 2026-12-25 -->
 
-On 25 December 2026 we counted all 18 campaigns on Vyro's public board. **Six were open and 12 were locked for new posts.** All 18 asked for 5,000 views per post. <!-- source: https://vyro.com/campaigns 2026-12-25 -->
+On 28 December 2026 we counted all 16 campaigns on Vyro's public board. **Six were open and 10 were locked for new posts.** All 16 asked for 5,000 views per post. <!-- source: https://vyro.com/campaigns 2026-12-28 -->
 
 | Listings on the board | Rate per million views | Equivalent per 1,000 |
 |---|---|---|
-| All 18 campaigns | $750 to $2,100 | $0.75 to $2.10 |
-| Six open campaigns | $1,000 to $2,100 | $1 to $2.10 |
-| Both MrBeast campaigns, locked | $1,000 | $1 |
+| All 16 campaigns | $750 to $2,100 | $0.75 to $2.10 |
+| Six open campaigns | $1,050 to $2,100 | $1.05 to $2.10 |
+| Both MrBeast campaigns, on 25 December | $1,000 | $1 |
 | Five Beast Games campaigns, locked | $750 | $0.75 |
 
-<!-- source: https://vyro.com/campaigns 2026-12-25 -->
+<!-- source: https://vyro.com/campaigns 2026-12-28 -->
 
-The six open campaigns had about $22,100 left between them, and the largest had $9,494. <!-- source: https://vyro.com/campaigns 2026-12-25 --> Check the money left before you edit.
+The six open campaigns had about $12,300 left between them, and the largest had $7,147. <!-- source: https://vyro.com/campaigns 2026-12-28 --> Check the money left before you edit.
 
-A public listing can't tell you whether your account can join. Check the audience requirement and the rate for your social network inside the campaign. One open campaign paid $2 per 1,000 views on TikTok and YouTube and $1.25 on Instagram. <!-- source: https://vyro.com/campaigns 2026-12-25 --> <!-- source: https://vyro.com/help/campaigns/why-am-i-not-seeing-any-campaigns 2026-12-25 -->
+A public listing can't tell you whether your account can join. Check the audience requirement and the rate for your social network inside the campaign. One open campaign paid $2 per 1,000 views on TikTok and YouTube and $1.25 on Instagram. <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://vyro.com/help/campaigns/why-am-i-not-seeing-any-campaigns 2026-12-25 -->
 
 ## Is Vyro clipping available in India?
 
@@ -54,7 +54,7 @@ If you need UPI, compare [clipping platforms in India](/en/earnings/clipping-pla
 
 ## How much would a 20,000-view clip earn?
 
-The brief gives a minimum for each post, and it was 5,000 views on all 18 campaigns on 25 December. <!-- source: https://vyro.com/campaigns 2026-12-25 --> Two clips with 4,000 views each would both earn zero under that rule, even though together they reached 8,000. A flat-fee Collab invitation has different terms and no view minimum. <!-- source: https://vyro.com/help/earnings-and-payments/how-many-views-do-i-need-before-i-can-start-earning 2026-12-25 --> <!-- source: https://vyro.com/creator-terms 2026-12-25 -->
+The brief gives a minimum for each post, and it was 5,000 views on all 16 campaigns on 28 December. <!-- source: https://vyro.com/campaigns 2026-12-28 --> Two clips with 4,000 views each would both earn zero under that rule, even though together they reached 8,000. A flat-fee Collab invitation has different terms and no view minimum. <!-- source: https://vyro.com/help/earnings-and-payments/how-many-views-do-i-need-before-i-can-start-earning 2026-12-25 --> <!-- source: https://vyro.com/creator-terms 2026-12-25 -->
 
 Take a hypothetical post with 20,000 eligible views, a 5,000-view minimum and a $1 rate per thousand. The December creator agreement says view payments apply above the minimum. Under that wording, **(20,000 − 5,000) ÷ 1,000 × $1 = $15** before any other adjustment. Check how your campaign credits the first 5,000 views. The public rate by itself doesn't establish that the full 20,000 will earn money. <!-- source: https://vyro.com/creator-terms 2026-12-25 -->
 

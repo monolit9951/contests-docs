@@ -1,50 +1,66 @@
 ---
 title: "Clipping platforms that pay in Indonesia and the Philippines"
 description: "Which clipping platforms pay in Indonesia and the Philippines, how rupiah and pesos reach DANA or GCash, and what Bank Indonesia and BSP say about USDT."
-provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
-numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high]
+provenance: { snapshot_date: "2026-12-28", source: "darebay-prod" }
+numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_max_per_work_band_high]
 seo: true
 landing: true
 sources: visible
 hero:
-  updated: "2026-12-25"
+  updated: "2026-12-28"
   kicker: "Payouts by country"
-  lede: "Clipster pays into bank accounts in both countries, in rupiah and in pesos. Indonesia also has ten clipping boards of its own that pay into DANA, GoPay or a local bank. The Philippines has one board with readable terms, and it had no open campaign when we checked, so from Manila you work for global platforms. Here is what each board states, what each payment company publishes about the two countries, and what Bank Indonesia, OJK, the BSP and the SEC say about being paid in USDT."
+  lede: "In Indonesia and the Philippines, DareBay pays clippers in USDT on TON, Clipster in rupiah or pesos to your bank account, Try Shoot in USDT on Ethereum, and Vyro and Content Rewards through Whop. On 28 December 2026 their middle campaigns could pay $450, $285, $186, $183 and $135 for one TikTok clip with a million views, after fees and caps. DareBay wants at least 35% of the views from the US, the UK or Canada and can cut the payout if your videos bring few app installs. For Indonesian viewers there are ten rupiah boards."
   secondary: "The two-country table"
   secondaryHref: "#indonesia-and-the-philippines-in-one-table"
   takeaways:
-    - "<b>Indonesia pays itself in rupiah.</b> Ten local boards publish terms and none names a rail outside Indonesia's wallets and banks; three of the ten print no rate at all."
+    - "<b>For a hit with viewers abroad, DareBay pays the most.</b> $450 for a million TikTok views, in USDT on TON. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs."
     - "<b>Clipster sends rupiah and pesos to local bank accounts.</b> You need a $50 balance, and it takes 5%. Its music campaigns want English text and voice unless the brief allows another language."
-    - "<b>DareBay is open in both countries, with no country list.</b> It pays in USDT on the TON network: a withdrawal request starts at 10 USDT and 10% is taken inside it, and only people on sanctions lists are barred."
+    - "<b>Indonesia also pays in rupiah.</b> Ten local boards publish terms and none names a rail outside Indonesia's wallets and banks; three of the ten print no rate at all. The one Philippine board with terms had nothing open yet."
+    - "<b>DareBay is open in both countries, with no country list.</b> A withdrawal request starts at 10 USDT and 10% is taken inside it, and only people on sanctions lists are barred."
     - "<b>The two countries' regulators answer differently.</b> Bank Indonesia says virtual currency is not a legal means of payment; the Philippine SEC says its crypto rules do not prohibit trading, while the BSP keeps new licences frozen."
 compare:
-  ids: [ternak-klip, clippo, trybuzzer, konten-com, ayoklip, whop, vyro, clipping-net, vues, darebay]
-  columns: [indonesia, philippines, rate, payoutMethods, minPayout]
+  ids: [darebay, clipster, try-shoot, vyro, whop, ternak-klip, clippo, trybuzzer, konten-com, ayoklip, clipping-net, vues]
+  columns: [hit, indonesia, philippines, payoutMethods, minPayout]
   highlight: darebay
-  title: "Rupiah boards and global boards: what each says about the two countries"
+  title: "Global boards and rupiah boards: what each says about the two countries"
 method:
-  - "Platform facts come from each platform's own terms, FAQ, payment page or public campaign list, with the date we read them. Clipster, Content Rewards, Whop, Vyro, Vues, MetaClip, Konten.com, Clippo and Ternak Klip were read on 25 December 2026, and the other local boards on 18 or 19 September 2026. The Indonesian boards publish in Indonesian; quotes are kept in the original with the meaning given in English, and where a board's home page and its terms disagree, both are quoted."
+  - "What a clip pays follows one rule, the same for every platform: every live TikTok campaign that shows its rate, minimum, cap and budget, read on 28 December 2026, and what one clip can earn there after the platform's fee and the money left. The middle campaign is the platform's score. Scored platforms stand first, best paid first. The rupiah boards, Clipping.net and Vues have no score, because their public pages don't show all of that."
+  - "DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for."
+  - "Platform facts come from each platform's own terms, FAQ, payment page or public campaign list, with the date we read them. Clipster, Try Shoot, Content Rewards, Whop, Vyro, Vues, MetaClip, Konten.com, Clippo and Ternak Klip were read on 25 December 2026, and the other local boards on 18 or 19 September 2026. The Indonesian boards publish in Indonesian; quotes are kept in the original with the meaning given in English, and where a board's home page and its terms disagree, both are quoted."
   - "Payment facts come from the payment companies' own pages: PayPal's payout-country table and its Indonesian and Philippine fee schedules, Stripe's availability, Connect and Global Payouts documentation, Wise's country lists, Payoneer's coverage data, and the help and product pages of DANA, GoPay, BCA, GCash and Maya. Regulators are quoted from their own publications: Bank Indonesia, OJK through its joint release with Bank Indonesia, the Directorate General of Taxes, the BSP, the SEC and the BIR."
   - "\"Not published\" means a platform or a payment company says nothing on the point anywhere public. Nothing here is legal or tax advice, and no route around a rule is described: where a rule and a payout rail meet, the page quotes the rule and stops."
 cta:
   title: "Open in both countries, on one rail"
-  lede: "DareBay keeps no country list: only people on sanctions lists are barred, so a clipper in Surabaya or Cebu takes a task on the same terms as anyone else. It pays in USDT on the TON network. If your wallet is ready and you have read what your regulator says above, pick a task, post the clip and let the platform count the views."
+  lede: "A clipper in Surabaya or Cebu works on the same terms as anyone else. Three campaigns are open with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. DareBay pays in USDT on the TON network, so read first what your regulator says above."
 ---
 
 ## Which global platforms pay in Indonesia and the Philippines
 
-| Platform | How the money reaches you | Minimum and fee |
-|---|---|---|
-| **[Clipster](/en/earnings/clipster-review)** | bank transfer in IDR or PHP; you enter your name, bank and account number <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> | from $50, 5% <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> |
-| **[Content Rewards](/en/earnings/whop-content-rewards-review)** | through Whop, which lists both countries <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> and shows your methods when you withdraw <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 --> | 10% <!-- source: https://contentrewards.com/terms 2026-12-25 -->; Whop has a $10 minimum where it applies <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> |
-| **[Vyro](/en/earnings/vyro-review)** | through a Whop wallet; neither country is on its list of 28 it doesn't pay <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> | $10 in its help center <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 -->, $25 in its terms <!-- source: https://vyro.com/creator-terms 2026-12-25 --> |
-| **[Vues](/en/earnings/vues-review)** | bank or USDC through Stripe, depending on your country <!-- source: https://vues.app/ios 2026-12-25 --> | 10% <!-- source: https://vues.app/affiliate 2026-12-25 -->; minimum not published |
-| **MetaClip**, mostly for Roblox clips | through Wise: IDR to a bank account or e-wallet, PHP to a bank account or GCash <!-- source: https://metaclip.app/payouts 2026-12-25 --> | from $10 <!-- source: https://metaclip.app/payouts 2026-12-25 -->, 15% <!-- source: https://metaclip.app/tos 2026-12-25 --> |
-| **DareBay** | USDT on the TON network, or the payout received in Telegram Stars | from 10 USDT, 10% taken inside the request |
+DareBay, Clipster, Try Shoot, Vyro and Content Rewards pay in both countries. Whop pays out for the last two and lists Indonesia and the Philippines. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> Neither is among the 28 countries Vyro doesn't pay <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> or the 26 Try Shoot bars. <!-- source: https://tryshoot.com/terms 2026-12-25 --> Before you take USDT, read [what Bank Indonesia and OJK say](#what-bank-indonesia-and-ojk-say-before-you-take-usdt).
 
-MetaClip is the only one of them that names GCash. With Whop, you see whether a mobile wallet is offered when you withdraw.
+### What one TikTok clip pays, on platforms that pay in Indonesia and the Philippines
 
-**Check the audience rules before you edit.** Clipster's music campaigns want on-screen text and voice in English, and Indonesian is accepted only if the brief says so. <!-- source: https://www.clipster.com/general-campaign-rules 2026-12-25 --> Its own three campaigns take accounts with at most 30% of their audience in the Philippines. <!-- source: https://www.clipster.com/discover 2026-12-25 --> On Content Rewards, 20 of the 766 campaigns live on 25 December 2026 paid $0 for views from outside the countries they listed. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
+We ran one clip through every live TikTok campaign of each platform on 28 December 2026, with its fee, its cap and the money left. The table shows what the middle campaign could pay.
+
+| Platform | 1 million views | 100,000 views | 10,000 views | How the money reaches you there |
+|---|---|---|---|---|
+| 1. [DareBay](https://darebay.com/en/tasks) | **$450** | $90 | $9 | USDT on the TON network from 10 USDT, or Telegram Stars to spend inside Telegram |
+| 2. [Clipster](/en/earnings/clipster-review) | **$285** | $95 | $9.50 | Bank transfer in rupiah or pesos, from $50; you enter your name, bank and account number <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> |
+| 3. Try Shoot | **$186** | $139.50 | $13.95 | USDT on Ethereum, or a bank account in USD, GBP or EUR through Wise, from $10. No rupiah and no pesos <!-- source: https://tryshoot.com/help/what-currencies-can-i-withdraw-in 2026-12-25 --> |
+| 4. [Vyro](/en/earnings/vyro-review) | **$183** | $105 | $17.50 | A Whop wallet, then a method Whop offers in your country. From $10 in its help center <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 -->, $25 in its terms <!-- source: https://vyro.com/creator-terms 2026-12-25 --> |
+| 5. [Content Rewards](/en/earnings/whop-content-rewards-review) | **$135** | $90 | $11.25 | A Whop balance; you see your methods when you withdraw <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 -->. Whop has a $10 minimum where it applies <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> |
+
+<!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
+
+**DareBay is at the top** because its three open campaigns have $25,000 to $50,000 each and let one video earn up to $500. At least 35% of your views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You can live in Jakarta or Manila, but the viewers have to be in those three countries. DareBay publishes this guide.
+
+**If your viewers are in Indonesia,** take a [rupiah board](#rupiah-boards-built-in-indonesia-and-who-they-are-open-to): on 25 December 2026 Konten.com had 70 open clipping campaigns <!-- source: https://konten.com/campaigns 2026-12-25 --> and Clippo 40. <!-- source: https://app.clippo.id/campaigns 2026-12-25 --> **If they are in the Philippines,** start with Content Rewards. On 28 December 2026 one music campaign there, for Slayyyter, wanted at least 40% of the audience in the Philippines or Indonesia and paid $1 per 1,000 views. <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
+
+**By clip size,** Vyro pays the most at 10,000 views, Try Shoot at 100,000 to 150,000, Clipster at 200,000 to 300,000 and DareBay from about 320,000.
+
+Two more boards work differently. MetaClip, mostly for Roblox clips, is the only one here that names GCash. It pays through Wise, pesos to a bank account or GCash and rupiah to a bank account or e-wallet, from $10 <!-- source: https://metaclip.app/payouts 2026-12-25 -->, and keeps 15%. <!-- source: https://metaclip.app/tos 2026-12-25 --> [Vues](/en/earnings/vues-review) pays to a bank account or in USDC through Stripe, depending on your country <!-- source: https://vues.app/ios 2026-12-25 -->, takes 10% <!-- source: https://vues.app/affiliate 2026-12-25 --> and doesn't publish a minimum.
+
+**Check the audience rules before you edit.** Clipster's music campaigns want on-screen text and voice in English, and Indonesian is accepted only if the brief says so. <!-- source: https://www.clipster.com/general-campaign-rules 2026-12-25 --> Its own three campaigns take accounts with at most 30% of their audience in the Philippines. <!-- source: https://www.clipster.com/discover 2026-12-25 --> One Try Shoot campaign wants less than 30% of the audience in India and the Philippines. <!-- source: https://tryshoot.com/discover 2026-12-28 --> On Content Rewards, 20 of the 766 campaigns live on 25 December 2026 paid $0 for views from outside the countries they listed. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
 
 For a ranking without countries see [the best clipping platforms](/en/earnings/best-clipping-platforms); for what a thousand views is worth, [how much clipping pays](/en/earnings/how-much-clipping-pays).
 
@@ -86,7 +102,7 @@ At Bank Indonesia's rate of Rp17,745 to the dollar on 18 September 2026, Rp4,000
 
 Vouched, the Manila board in the table above, charges its 8% fee to the brand, not the clipper <!-- source: https://www.vouched.ph/pricing 2026-09-19 -->, but it is pre-launch: "No campaigns are open yet" <!-- source: https://www.vouched.ph/campaigns 2026-09-19 -->, under terms marked "Draft for the pre-launch build" <!-- source: https://www.vouched.ph/terms 2026-09-19 -->. ClipFarm did not load on 18 or 19 September 2026: Cloudflare answered 522 on every path tried <!-- source: https://clipfarm.ph/economy 2026-09-19 -->. ClipBayani is a Filipino community hosted on Whop, "still building, preparing, and reaching out to potential clients". <!-- source: https://whop.com/clipbayani/ 2026-09-18 -->
 
-So until a brief is funded there, you work for global platforms from Manila or Cebu. Clipster pays pesos into a bank account. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> Whop lists the Philippines among its payout countries. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> Reach.cat, which used to pay clippers there in crypto, closed on 1 November 2026. <!-- source: https://reach.cat/ 2026-12-25 -->
+So until a brief is funded there, you work for global platforms from Manila or Cebu. DareBay pays in USDT on TON. Clipster pays pesos into a bank account. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> Whop lists the Philippines among its payout countries. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> Reach.cat, which used to pay clippers there in crypto, closed on 1 November 2026. <!-- source: https://reach.cat/ 2026-12-25 -->
 
 <LCompare />
 
@@ -124,13 +140,17 @@ The Philippine BIR requires anyone earning through electronic platforms to regis
 
 ## A rupiah board, a GCash route or DareBay: which fits you
 
-DareBay keeps no country list: only people on sanctions lists are barred <!-- source: https://darebay.com/en/legal/terms 2026-09-24 -->, so both countries are in, and it pays in USDT on the TON network. You can also receive the payout in Telegram Stars, but Stars are not cash: "You may not sell, withdraw, transfer or use Stars in your personal balance" beyond what Telegram's terms allow. <!-- source: https://telegram.org/tos/stars 2026-09-18 --> Nothing is taken from a task budget; the one charge a clipper meets is 10% of the amount withdrawn, withdrawals start at 10 USDT, and you see the amount to receive before you confirm. Each task sets its rate per 1,000 counted views and prints it on its card. You need no followers and no application: a brand-new account can take a task. The interface is in English, Russian, Ukrainian, Polish and Spanish.
+DareBay keeps no country list: only people on sanctions lists are barred <!-- source: https://darebay.com/en/legal/terms 2026-09-24 -->, so both countries are in, and it pays in USDT on the TON network. You can also receive the payout in Telegram Stars, but Stars are not cash: "You may not sell, withdraw, transfer or use Stars in your personal balance" beyond what Telegram's terms allow. <!-- source: https://telegram.org/tos/stars 2026-09-18 --> Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You need no followers and no application: a brand-new account can take a campaign. Nothing is taken from a task budget; the one charge a clipper meets is 10% of the amount withdrawn, withdrawals start at 10 USDT, and you see the amount to receive before you confirm. The interface is in English, Russian, Ukrainian, Polish and Spanish.
 
 So a rupiah board is the better answer for an Indonesian resident who wants rupiah in DANA or GoPay with no crypto in the chain; Clippo even withholds the income tax, though it takes a conversion fee first, 13% for a new clipper. <!-- source: https://app.clippo.id/terms-and-conditions 2026-12-25 --> If you want pesos or rupiah in a bank account from a global board, choose Clipster, as long as your clips are for an English-speaking audience. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> If you want the money in GCash, MetaClip pays there, mostly for Roblox clips. <!-- source: https://metaclip.app/payouts 2026-12-25 --> With other boards you need a payout to PayPal or Payoneer first. DareBay fits you if you already hold a TON wallet, fall outside the rupiah boards' residency rules and have read the regulators above. The rails, platform by platform, are in [clipping platforms that pay without PayPal or Stripe](/en/earnings/clipping-platforms-that-pay-without-paypal-or-stripe).
 
 <LMethod />
 
 ## Frequently asked questions
+
+### What does a million views pay in Indonesia or the Philippines?
+
+On 28 December 2026 DareBay's middle campaign could pay $450 for a million TikTok views, Clipster's $285, Try Shoot's $186, Vyro's $183 and Content Rewards' $135, after fees and caps. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> DareBay needs at least 35% of the views from the US, the UK or Canada, and it can cut the payout if your videos bring few app installs.
 
 ### Which clipping platform pays into a Philippine or Indonesian bank account?
 

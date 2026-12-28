@@ -1,13 +1,13 @@
 ---
 title: "How much do clippers make? Numbers from 209,000 paid clips"
 description: "We added up 747 live clipping campaigns. An approved clip brought $5.65 on average. See pay by views and topic, and how to work out your own month."
-provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
+provenance: { snapshot_date: "2026-12-28", source: "darebay-prod" }
 numbers_used: [ppv_default_min_views_threshold]
 seo: true
 landing: true
 sources: visible
 hero:
-  updated: "2026-12-25"
+  updated: "2026-12-28"
   kicker: "Clipping pay · counted December 25, 2026"
   lede: "Most guides multiply views by a rate and promise hundreds of dollars. We looked at what campaigns really paid. On December 25, 2026, 747 live campaigns on Content Rewards had paid for 209,272 approved clips. The average clip brought $5.65."
   takeaways:
@@ -107,7 +107,7 @@ Before you take a task, write down four things from its page:
 3. **The money left.** A great rate with $200 left won't last the day.
 4. **Whose views count.** Some campaigns pay only for viewers in the US, the UK or Canada.
 
-On DareBay the rate, the minimum and any cap are on the task page. The minimum is 1,000 views unless the task sets another one. You don't need followers or an application, and a new account is fine. The 10% fee is taken only when you withdraw. For example, the current [Brolivo task](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.75 per 1,000 views after 3,000 views, up to $500 per video. It can pay less if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
+On DareBay the rate, the minimum, the cap and the budget are on the campaign page. You don't need followers or an application, and a new account is fine. The 10% fee is taken only when you withdraw. On December 28, 2026 [three campaigns](https://darebay.com/en/tasks) were open at $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
 
 ## Common questions
 
@@ -117,7 +117,7 @@ Campaigns usually offer $1 to $1.50. After minimums, caps and spent budgets, 1,0
 
 ### How much do clippers make per 1 million views?
 
-About $135 after the fee on the middle TikTok campaign, because most caps are $100 to $300 per clip. Campaigns with a $500 or $1,000 cap pay more, so look for them if your clips go viral. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
+About $135 after the fee on the middle TikTok campaign, because most caps are $100 to $300 per clip. Campaigns with a $500 or $1,000 cap pay more, so look for them if your clips go viral. <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> On DareBay, for example, the middle campaign could pay $450 on December 28, 2026, if at least 35% of the views come from the US, the UK or Canada. The payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
 
 ### Can you make a living from clipping?
 
@@ -129,11 +129,11 @@ Usually not. You're paid for the views of the clip. Some campaigns still ask for
 
 ### Why did I earn less than the campaign page says?
 
-The three usual reasons: the clip stopped at the cap, part of the views came before you sent the link, or the budget was almost gone and the site split what was left.
+The three usual reasons: the clip stopped at the cap, the budget was almost gone and the site split what was left, or part of the views came before you sent the link. Vyro and Clipster don't pay for those early views, according to their help pages. <!-- source: https://vyro.com/help/earnings-and-payments/why-arent-my-earnings-matching-the-cpm-on-the-campaign 2026-12-25 --> <!-- source: https://www.clipster.com/help-centre/getting-started/how-does-clipster-work 2026-12-25 --> DareBay does: it counts the video's whole public view counter.
 
 ## How we counted
 
-We loaded the full public list on Content Rewards on December 25, 2026 at 18:57 UTC and counted each campaign once. We divided the money spent by approved clips, views and creators. Totals grow every day, and 181 of the 747 campaigns hadn't spent anything yet. The totals include every kind of clip, also videos people filmed themselves. We didn't submit clips for this guide. DareBay publishes it and is a clipping platform too. You can use these numbers in your own article with a link to this page.
+We loaded the full public list on Content Rewards on December 25, 2026 at 18:57 UTC and counted each campaign once. We divided the money spent by approved clips, views and creators. Totals grow every day, and 181 of the 747 campaigns hadn't spent anything yet. The totals include every kind of clip, also videos people filmed themselves. We didn't submit any clips. DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for. You can use these numbers in your own article with a link to this page.
 
 ## Where to next
 

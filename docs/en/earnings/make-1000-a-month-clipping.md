@@ -1,13 +1,13 @@
 ---
 title: "How to make $1,000 a month clipping: how many clips it takes"
 description: "$1,000 a month takes about 197 average clips, 89 clips with 10,000 views or 12 with 100,000. Counted on live campaigns, plus a weekly plan."
-provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
+provenance: { snapshot_date: "2026-12-28", source: "darebay-prod" }
 numbers_used: [ppv_default_min_views_threshold]
 seo: true
 landing: true
 sources: visible
 hero:
-  updated: "2026-12-25"
+  updated: "2026-12-28"
   kicker: "Clipping income · counted December 25, 2026"
   lede: "Can you make $1,000 a month clipping? Some people do, but few. We used the results of 747 live campaigns to count how many clips it takes, and what has to change if your clips get 5,000 views instead of 100,000."
   takeaways:
@@ -48,7 +48,7 @@ These are approved clips. If a third of your clips get rejected or stay under th
 
 1. **Pick a topic that pays.** An average streamer or finance clip brings $16 to $19. An average gaming clip brings $2.43. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
 2. **Post the clip on two networks when the brief allows it.** Many campaigns pay for TikTok and Instagram separately. Each post has to pass the minimum alone. <!-- source: https://vyro.com/help/clips-and-content/can-i-post-the-same-clip-on-multiple-accounts 2026-12-25 -->
-3. **Take a task with a high cap.** The current [Brolivo task on DareBay](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.75 per 1,000 views from 3,000 views, but up to $500 per video. A video with 400,000 views brings $270 after the fee. The payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
+3. **Take a task with a high cap.** The [three open campaigns on DareBay](https://darebay.com/en/tasks) pay $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. At $1, a video with 400,000 views brings $360 after the fee. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
 4. **Make videos that don't need footage.** A [texting story](/en/tools/text-message-video-maker) takes a script and a few taps, so it's easier to make every day.
 
 Don't upload the same file from several accounts to one campaign. Moderators reject copies, and some platforms ban the account.

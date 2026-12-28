@@ -6,7 +6,7 @@ import type { Locale } from '../../registry'
 export const NAVIGATION_COPY: Record<Locale, { site: string; tasks: string; contents: string }> = {
   ru: { site: 'На сайт', tasks: 'Все задания', contents: 'В статье' },
   uk: { site: 'На сайт', tasks: 'Усі завдання', contents: 'У статті' },
-  en: { site: 'Open site', tasks: 'All tasks', contents: 'In this article' },
+  en: { site: 'Open site', tasks: 'Campaigns', contents: 'In this article' },
   ar: { site: 'إلى الموقع', tasks: 'كل المهام', contents: 'في هذا المقال' },
   es: { site: 'Ir al sitio', tasks: 'Todas las tareas', contents: 'En este artículo' },
   id: { site: 'Buka situs', tasks: 'Semua tugas', contents: 'Isi artikel' },

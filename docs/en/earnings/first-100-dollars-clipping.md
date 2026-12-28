@@ -1,7 +1,7 @@
 ---
 title: 'Your first $100 from clipping: a 30-day plan'
 description: 'Plan your first $100 from clipping: choose a task, track payable attempts and distinguish gross earnings from money received.'
-provenance: { snapshot_date: "2026-08-23", source: "darebay-prod" }
+provenance: { snapshot_date: "2026-12-28", source: "darebay-prod" }
 numbers_used:
 - ppv_cpm_band_low
 - ppv_cpm_band_high
@@ -26,11 +26,11 @@ The terms used below - rate, threshold, cap, counted views - are collected in th
 
 ## What $100 looks like in views
 
-The first hundred is not one lucky clip but the sum of counted views across every submission that cleared the threshold. The platform runs one formula: views / 1,000 × rate, never above the cap per clip. Each task sets its rate between $1 and $10 per 1,000 views, so a hundred is 100,000 counted views at $1 or 10,000 at $10.
+The first hundred is not one lucky clip but the sum of counted views across every submission that cleared the threshold. The platform runs one formula: views / 1,000 × rate, never above the cap per clip. Each task sets its own rate, so a hundred is 100,000 counted views at $1 per 1,000 or 50,000 at $2.
 
 The cap is a parameter of the task, applied separately to each eligible submission. Check the card for a stated cap or the absence of one; a limit used in an example is only an assumption.
 
-Twelve clips averaging 8,000–9,000 views close the hundred at $1, two at $10; that average is a hypothesis you learn after ten submissions. Put your own numbers into the [clipping earnings calculator](/en/earnings/clipping-earnings-calculator).
+Twelve clips averaging 8,000–9,000 views close the hundred at $1, six at $2; that average is a hypothesis you learn after ten submissions. Put your own numbers into the [clipping earnings calculator](/en/earnings/clipping-earnings-calculator).
 
 ## The 30-day plan, week by week
 
@@ -86,7 +86,7 @@ Review the batch once its statuses have settled: which openings held attention, 
 
 ### How many clips go into the first $100?
 
-As many as it takes to reach 100,000 counted views at $1 or 10,000 at $10: twenty clips at an average of 5,000 views, ten at 10,000, and a single clip at 100,000 closes the hundred on its own. Arithmetic, not a forecast.
+As many as it takes to reach 100,000 counted views at $1 or 50,000 at $2: twenty clips at an average of 5,000 views, ten at 10,000, and a single clip at 100,000 closes the hundred on its own. Arithmetic, not a forecast.
 
 ### What if my first clips fall short of the threshold?
 

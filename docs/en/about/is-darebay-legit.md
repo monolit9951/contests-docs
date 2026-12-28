@@ -1,73 +1,90 @@
 ---
 title: Is DareBay legit? The terms, the fees and who runs it
-description: "Is DareBay legit? Terms sit on the task card before you edit, no contest fee, withdrawals to your wallet from 10 USDT, and a named operator answers."
-provenance: { snapshot_date: "2026-10-12", source: "darebay-prod-config" }
+description: "Is DareBay legit? Three campaigns with $100,000 locked before the start, terms you can read without an account, no entry fee and a founder who answers you."
+provenance: { snapshot_date: "2026-12-28", source: "darebay-prod-config" }
 numbers_used: []
 seo: true
 ---
 
 # Is DareBay legit?
 
-Yes, and you can check it yourself in a minute: every term you are asked to work under is printed before you touch the work, and none of them can be rewritten behind your back afterwards. DareBay is a marketplace where brands and individual buyers post content tasks, and clippers get paid for the reach their own clips earn. Nothing is sold to you to get started, and no deposit opens the door.
+Yes, and you can check it without an account. The [task board](https://darebay.com/en/tasks) shows every rate, minimum, cap, budget and end date before you start. Joining is free, nobody asks for a deposit, and the budgets of the open campaigns were locked on the platform before the start.
 
-Legitimacy on a money platform is a list of specifics, so here is the list.
+DareBay is a marketplace for paid short videos. A brand posts a task, you publish a video on your own account, and you're paid for its views. DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for.
 
-## What you can read before you touch the work
+## What is open today, in numbers
 
-Every pay-per-view contest card carries its own terms, and they are the whole deal:
+On December 28, 2026 three campaigns were open: <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
 
-| On the card | Why it decides whether the task is worth taking |
+| Campaign | Rate per 1,000 views | Budget |
+|---|---|---|
+| [Texting Stories](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) | $0.75 | $50,000 |
+| [Shoot Your Shot](https://darebay.com/en/tasks/brolivo-shoot-your-shot) | $1 | $25,000 |
+| [The Mentalist](https://darebay.com/en/tasks/brolivo-the-mentalist) | $1 | $25,000 |
+
+All three take English videos for TikTok or Instagram Reels until January 31, 2027. A video starts to earn at 3,000 views, is then paid for every view from the first, and can bring up to $500. Once it's approved, you can [take the money](/en/help/darebay-withdrawals) without waiting for the end. After that this video stops earning.
+
+Two conditions decide whether you'll be paid in full:
+
+- At least 35% of the views have to come from the US, the UK or Canada. You can live anywhere.
+- The payout can be cut if your videos bring few app installs.
+
+## What you can read before you start
+
+| On the task page | Why it matters |
 |---|---|
-| Rate per 1000 views | The price of your reach, set by the buyer, not by DareBay |
-| View threshold | The minimum a clip needs before it joins the budget split |
-| Cap per submission | The most any single clip can be paid |
-| Total budget | What the whole contest has to give away |
-| Funding mode | Whether this is a wallet-backed contest held by the platform, or one the organizer settles directly |
-| Platform and task terms | Where to publish and what the clip has to contain |
+| Rate per 1,000 views | What your views are worth. The organizer sets it and can't lower it after the start |
+| Minimum views | Below it a video earns nothing. Past it, the whole public counter is paid, including the views from before you sent the link |
+| Cap per video | The most one video can bring |
+| Budget and end date | How much money there is and until when |
+| Who pays | A wallet-backed budget is held by the platform. In a manual-payout task the organizer pays you directly |
 
-The rate and the threshold are fixed at creation. After launch a buyer can adjust the cap per submission (never below what a clip has already earned), move the deadline or top up the budget. The price per view does not move, which is the point: you agree to it before you spend an evening editing.
-
-One detail worth knowing because it works in your favour: clearing the threshold does not cost you the first views. Once a clip is over the line, the whole counter goes into the calculation, not the remainder above the threshold.
+After the start the organizer can change the cap per video, but never below what a video has already earned. They can also move the end date or add money to the budget. They can't lower the rate or raise the minimum.
 
 ## What the platform charges
 
-Creating a contest and topping up its budget currently carry no fee, entering a contest is free for creators, and the budget split reaches your balance untouched. Withdrawing a credited balance costs **10% (default) of the requested amount**, deducted inside the request, with a **10 USDT minimum request**: that is the platform's only earning on contests, and the form shows the amount to receive before you confirm.
+One fee: **10% (default) of the amount you withdraw**, taken inside the request, from **10 USDT**. The form shows what you'll receive before you confirm. Joining, sending videos and creating a contest are free, and nothing is taken from what you earn.
 
-Nothing is ever a separate transfer, and nothing is ever sent in advance. The full breakdown by operation is on the [DareBay fees page](/en/help/what-commission).
+Nobody from DareBay will ask you to send money first. If somebody does, it's a scam. The full list is on the [DareBay fees page](/en/help/what-commission).
 
-## Who answers when something breaks
+## What if something goes wrong
 
-The product is built and run by **Ruslan**, who writes the code and answers in public at [@ruslanbwork](https://t.me/ruslanbwork). Corrections to these pages go to the [DareBay Telegram channel](https://t.me/darebay_app) and reach the people who edit them.
+- **Your video is rejected.** You see the reason. If you disagree, write to the organizer from the task, then to support@darebay.com with the task and video links. A person reads every dispute: [how to argue your case](/en/earnings/why-clips-get-rejected).
+- **Your views look suspicious to the system.** The video is put on hold until it's checked. It can be released and paid in full. More: [protection from fake views](/en/help/protection-from-view-fraud).
+- **The budget runs out.** New views stop earning. What a video earned before that stays recorded.
+- **A contest dispute.** Both sides send evidence, and the platform decides: it leaves the result, picks again, refunds or bans. The rules are in [section 4.5 of the terms](/en/legal/terms#_4-5-disputes).
 
-The same account works on darebay.com and inside Telegram. They are two doors into one product, not a website plus a lookalike app.
+## Who runs it
 
-## Separate platform terms from task terms
+The product is built and run by **Ruslan**, who writes the code and answers in public at [@ruslanbwork](https://t.me/ruslanbwork). The [terms](/en/legal/terms) name him as the operator, with the governing law and the contacts for legal questions. Corrections to these pages go to the [DareBay Telegram channel](https://t.me/darebay_app) and reach the people who edit them.
 
-Withdrawal fees and the minimum request concern an available balance. Publication network, authorized footage, rate and deadline belong to the selected task. Organizer-direct payment has its own details and does not mean the platform holds the organizer's money.
-
-Before your first clip, save the task link and terms you relied on. For a money question, identify the stage: acceptance, calculation, credit or withdrawal. This lets you check a specific obligation rather than relying on a general label about the platform.
+The same account works on darebay.com and inside Telegram.
 
 ## Frequently asked questions
 
 ### Does it cost anything to take part?
 
-No. Registration, browsing tasks and submitting a clip are free, and no minimum audience is required. You are paid for the reach of one specific clip, not for the size of your channel.
+No. Registration, browsing tasks and sending videos are free, and you need no followers. You're paid for the views of each video, so the size of your channel doesn't matter.
 
 ### Can the terms change after I have made the clip?
 
-The rate, the threshold and the budget cannot. They are written into the contest at creation and the payout is always calculated from those recorded values. The cap per submission can be adjusted by the buyer after launch, so it is worth re-reading the card before you submit.
+The rate can't go down and the minimum can't go up. The cap per video can change, but never below what a video has already earned. The end date can move, and money can be added to the budget. Read the page once more before you post.
 
 ### Which sites can a clip be published on?
 
-The contest names the site. View statistics are collected for TikTok, YouTube, Instagram and the other sites named in the task. For Instagram it has to be a video with a view count, because a photo post does not produce that metric.
+The task names them. The three open campaigns take TikTok and Instagram Reels. Views can be counted on TikTok, YouTube, Instagram and other sites named in a task. On Instagram it has to be a video, because a photo post has no view counter.
+
+### How old do I have to be?
+
+13 to open an account. To withdraw money you must be of legal age in your country. People on UK, EU or UN sanctions lists can't use DareBay. <!-- source: https://darebay.com/en/legal/terms 2026-09-29 -->
 
 ### Do I need a crypto wallet to use DareBay?
 
-Not to take part. A contest defines its own reward method, which can be USDT on TON, a card, a bank transfer, Telegram Stars, a gift or a physical item. Withdrawing a credited balance is a narrower list: the wizard offers USDT to an external TON wallet and Telegram Stars. More on that: [paying with crypto](/en/help/paying-with-crypto).
+Not to take part. To withdraw your balance you choose USDT to a TON wallet or Telegram Stars. A single contest can also name a card, a bank transfer or a gift as its own reward. More: [paying with crypto](/en/help/paying-with-crypto).
 
 ## Where to next
 
-- [Is DareBay a scam?](/en/about/is-darebay-a-scam) - the platform checked against the standard fraud patterns
-- [Does DareBay really pay?](/en/about/does-darebay-really-pay) - the chain from clip to money, step by step
-- [The payout guarantee](/en/about/payout-guarantee) - what is actually guaranteed
-- [DareBay withdrawals](/en/help/darebay-withdrawals) - the request, the fee and the available methods
+- [Is DareBay a scam?](/en/about/is-darebay-a-scam): the platform checked against the usual fraud patterns
+- [Does DareBay really pay?](/en/about/does-darebay-really-pay): the way from a video to money, step by step
+- [The payout guarantee](/en/about/payout-guarantee): what is guaranteed and what isn't
+- [DareBay withdrawals](/en/help/darebay-withdrawals): the request, the fee and the methods

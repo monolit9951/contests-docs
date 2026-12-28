@@ -63,9 +63,16 @@ export const REGION_FIELDS: readonly string[] = ['india', 'pakistan', 'banglades
  * other comparison page prints that column, and its source would otherwise be a row in their "how
  * this comparison was built" for a claim they never make.
  *
+ * `hit` — what the platform's middle live TikTok campaign can pay for one clip with a million views,
+ * after the platform's fee, the cap and the money left in the campaign — exists only on the
+ * platforms whose public pages show all four numbers. A page that ranks by it lists the scored
+ * platforms first, best paid first (`platforms.test.ts` holds the order to `value`), and the
+ * reading behind it is dated in `source.date` like any other field. Our own row is scored by the
+ * same rule as everybody else's; when our open campaigns change, so must the number.
+ *
  * Keep this in sync with the `columns` labels in `copy.ts`, as for REGION_FIELDS.
  */
-export const PAGE_ONLY_FIELDS: readonly string[] = ['payoutSpeed']
+export const PAGE_ONLY_FIELDS: readonly string[] = ['payoutSpeed', 'hit']
 
 /** A column whose source is cited only by a page that renders it: a regional or a page-only one. */
 export const optIn = (key: string): boolean => REGION_FIELDS.includes(key) || PAGE_ONLY_FIELDS.includes(key)

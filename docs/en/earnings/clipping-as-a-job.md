@@ -1,13 +1,13 @@
 ---
 title: "How to become a clipper: start clipping and get paid"
 description: "Clippers cut streams and podcasts into short videos and get paid per view. What you need, where to find campaigns and what a first month can bring."
-provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
+provenance: { snapshot_date: "2026-12-28", source: "darebay-prod" }
 numbers_used: [commission_crypto]
 seo: true
 landing: true
 sources: visible
 hero:
-  updated: "2026-12-25"
+  updated: "2026-12-28"
   kicker: "Clipping for beginners · checked December 25, 2026"
   lede: "A clipper takes a long video, such as a stream or a podcast, cuts out the best moment and posts it on TikTok, Reels or Shorts. A brand or a streamer pays for the views. You can start with a phone and no followers. Expect small money first: an approved clip brings $5.65 on average."
   secondary: "See the steps"
@@ -18,7 +18,7 @@ hero:
     - "<b>Never pay to join.</b> Real campaigns are free and show the rate before you edit."
     - "<b>Finish one clip first.</b> Post it, get it approved and withdraw the money. Then make ten more."
 method:
-  - "Campaign counts and pay come from our own count of the live campaigns on Content Rewards on December 25, 2026. Platform rules come from each platform's own pages, with the date we read them."
+  - "Average pay comes from our own count of the live campaigns on Content Rewards on December 25, 2026. The numbers of live campaigns were counted on December 28. Platform rules come from each platform's own pages, with the date we read them."
   - "Upwork and Fiverr rules were read on September 20, 2026."
 cta:
   title: "Pick a task for your first video"
@@ -53,11 +53,11 @@ Campaigns are the easiest start, because nobody asks for a portfolio. Client wor
 
 | Place | Why start here | Check first |
 |---|---|---|
-| [Content Rewards](/en/earnings/whop-content-rewards-review) | The widest choice: 766 live campaigns. 668 of the 747 that pay per view need no application <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> | It takes 10%, and it doesn't pay people in Russia and Belarus <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> |
-| [Clipster](/en/earnings/clipster-review) | 101 live campaigns, most of them music <!-- source: https://www.clipster.com/discover 2026-12-25 --> | You need $50 before you can withdraw <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> |
-| [DareBay](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) | One open task: texting videos for TikTok or Instagram at $0.75 per 1,000 views, from 3,000 views, up to $500 per video. You make the video in a free tool, with no stream to watch <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> | At least 35% of the views must come from the US, the UK or Canada. The payout can be cut if your videos bring few app installs |
+| [Content Rewards](/en/earnings/whop-content-rewards-review) | The widest choice: 742 live campaigns. 647 of the 724 that pay per view need no application <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> | It takes 10%, and it doesn't pay people in Russia and Belarus <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> |
+| [Clipster](/en/earnings/clipster-review) | 82 live campaigns, most of them music <!-- source: https://www.clipster.com/discover 2026-12-28 --> | You need $50 before you can withdraw <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> |
+| [DareBay](https://darebay.com/en/tasks) | Three open campaigns: texting videos for TikTok or Instagram at $0.75 to $1 per 1,000 views, from 3,000 views, up to $500 per video. You make the video in a free tool, with no stream to watch <!-- source: https://darebay.com/en/tasks 2026-12-28 --> | At least 35% of the views must come from the US, the UK or Canada. The payout can be cut if your videos bring few app installs |
 
-DareBay publishes this guide, and its team makes Brolivo, the app in that task. All the boards we checked are in the [comparison of clipping platforms](/en/earnings/best-clipping-platforms).
+DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for. All the boards we checked are in the [comparison of clipping platforms](/en/earnings/best-clipping-platforms).
 
 Is your country the problem? Start from the page about [India](/en/earnings/clipping-platforms-that-pay-in-india), [Pakistan](/en/earnings/clipping-platforms-that-pay-in-pakistan), [Nigeria and Kenya](/en/earnings/clipping-platforms-that-pay-in-nigeria-and-kenya) or [Indonesia and the Philippines](/en/earnings/clipping-platforms-that-pay-in-indonesia-and-the-philippines).
 
@@ -72,7 +72,7 @@ Is your country the problem? Start from the page about [India](/en/earnings/clip
 
 ## What a first month can bring
 
-We added up 747 live campaigns. An approved clip brought $5.65 on average, before the fee. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
+On December 25 we added up 747 live campaigns. An approved clip brought $5.65 on average, before the fee. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
 
 | Approved clips in a month | Earned | After a 10% fee |
 |---|---|---|

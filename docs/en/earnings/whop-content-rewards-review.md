@@ -1,17 +1,17 @@
 ---
 title: "Is Whop Content Rewards legit? Fees, rejections and payouts"
 description: "Three real campaigns show what a clip can earn after fees, when views pay zero and how to move settled earnings from Content Rewards through Whop."
-provenance: { snapshot_date: "2026-12-25", source: "Content Rewards creator agreement, public campaign briefs, help center and Whop documentation" }
+provenance: { snapshot_date: "2026-12-28", source: "Content Rewards creator agreement, public campaign briefs, help center and Whop documentation" }
 numbers_used: []
 seo: true
 landing: true
 sources: visible
 hero:
-  updated: "2026-12-25"
+  updated: "2026-12-28"
   kicker: "Platform review · Content Rewards"
   lede: "Yes, Content Rewards is a real marketplace run by Content Rewards Inc. Whop handles withdrawals and identity checks. We reviewed three public campaigns and the payout terms. We did not test a withdrawal, so we can't verify a particular payment or an offer sent by direct message."
   takeaways:
-    - "<b>There's plenty of work.</b> The public board had 766 live campaigns on 25 December 2026. The median rate was $1.50 per 1,000 views, and the median cap was $150 per clip."
+    - "<b>There's plenty of work.</b> The public board had 742 live campaigns on 28 December 2026. The median rate was $1.50 per 1,000 views, and the median cap was $150 per clip."
     - "<b>Check which views earn money.</b> One live campaign pays $2.40 per 1,000 TikTok views from the US and Canada, and $0 for views from anywhere else."
     - "<b>Allow time for review.</b> A typical pay-per-view round takes about ten days after both approval and the minimum payout. Withdrawing through Whop takes a separate step."
     - "<b>Check the amount after fees.</b> On a standard pay-per-view campaign, $30 in gross earnings leaves $27 before withdrawal costs."
@@ -28,7 +28,7 @@ If someone sends you an earnings screenshot, ask for the campaign page. Open it 
 
 ## What live campaigns pay
 
-On 25 December 2026 we counted every campaign on the public board. There were 766, and 668 of the 747 per-view campaigns needed no application. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
+On 28 December 2026 we counted every campaign on the public board. There were 742, and 647 of the 724 per-view campaigns needed no application. <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
 | What we counted | Middle value | Middle half |
 |---|---|---|
@@ -36,9 +36,9 @@ On 25 December 2026 we counted every campaign on the public board. There were 76
 | Most one clip can earn | $150 | $100 to $300 |
 | Views a clip needs before it earns anything | 2,000 | 1,000 to 5,000 |
 
-<!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
+<!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
-The cap matters more than the rate once a clip takes off. We ran three view counts through every live TikTok campaign, with its own rate, minimum and cap. After the 10% fee, the middle campaign pays $11.25 for 10,000 views, $90 for 100,000 and $135 for a million. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
+The cap matters more than the rate once a clip takes off. We ran three view counts through every live TikTok campaign, with its own rate, minimum and cap. After the 10% fee, the middle campaign pays $11.25 for 10,000 views, $90 for 100,000 and $135 for a million. <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
 ## Three campaigns and what the headline leaves out
 
@@ -64,7 +64,7 @@ Say your YouTube clip gets 10,000 views, and 3,000 of them come from the US and 
 
 Instagram worked differently. It paid $1.80, and the country was taken from your followers instead of the viewers. With fewer than 100 followers, every view earned the lowest rate. <!-- source: https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738 2026-12-25 -->
 
-These campaigns are a small part of the board: 26 of the 766 set prices by country, and 20 of those paid $0 outside the listed countries. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
+These campaigns are a small part of the board: 23 of the 742 set prices by country, and 19 of those paid $0 outside the listed countries. <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
 ### An $8,000 pool shared by creators
 

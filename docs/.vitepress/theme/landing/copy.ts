@@ -75,6 +75,7 @@ export interface LandingCopy {
 
 const columns = {
   en: {
+    hit: 'A 1M-view clip pays',
     cpm: '$ per 1,000 views',
     rate: 'Rate per 1,000 views',
     threshold: 'View threshold',
@@ -98,6 +99,7 @@ const columns = {
     philippines: 'Pays in the Philippines',
   },
   ru: {
+    hit: 'Ролик на 1 млн просмотров',
     cpm: '$ за 1000 просмотров',
     rate: 'Ставка за 1000',
     threshold: 'Порог просмотров',
@@ -121,6 +123,7 @@ const columns = {
     philippines: 'Платит на Филиппины',
   },
   uk: {
+    hit: 'Ролик на 1 млн переглядів',
     cpm: '$ за 1000 переглядів',
     rate: 'Ставка за 1000',
     threshold: 'Поріг переглядів',
@@ -145,6 +148,7 @@ const columns = {
   },
   // The platform is the grammatical subject (المنصة, feminine), hence تدفع.
   ar: {
+    hit: 'مقطع بمليون مشاهدة',
     cpm: 'بالدولار لكل 1,000 مشاهدة',
     rate: 'السعر لكل 1,000 مشاهدة',
     threshold: 'حد المشاهدات',
@@ -170,6 +174,7 @@ const columns = {
   // Figures in Spanish style (1000, 10.000), as the application's Spanish tree prints them, and
   // dollars as US$: a bare `$` reads as the local peso in Mexico, Argentina, Colombia or Chile.
   es: {
+    hit: 'Un clip con 1 millón de vistas',
     cpm: 'US$ por cada 1000 vistas',
     rate: 'Tarifa por cada 1000 vistas',
     threshold: 'Umbral de vistas',
@@ -194,6 +199,7 @@ const columns = {
   },
   // Figures in Indonesian style (1.000 and 0,70), as local clipping boards print them.
   id: {
+    hit: 'Clip dengan 1 juta views',
     cpm: '$ per 1.000 views',
     rate: 'Tarif per 1.000 views',
     threshold: 'Minimal views',
@@ -244,9 +250,9 @@ export const LANDING_COPY: Record<Locale, LandingCopy> = {
     calcCap: 'Cap per clip',
     calcOut: 'Example amount before withdrawal fees',
     calcNote: 'Formula: rate × views ÷ 1,000, never above the cap. Each task sets its own rate and, if it has one, its cap.',
-    ctaTitle: 'Take a brief and get paid per view',
-    ctaLede: 'No followers, no application. In a wallet-backed task the budget is locked on the platform before you start; views are counted independently.',
-    ctaPrimary: 'View all tasks →',
+    ctaTitle: 'Pick a campaign and get paid per view',
+    ctaLede: 'No followers and no application. When a campaign is funded on DareBay, its budget is locked before it opens, and we count the views, not the brand.',
+    ctaPrimary: 'See open campaigns →',
     bizCtaTitle: 'Creators make the clips and you pay per view',
     bizCtaLede: 'You set the rate, threshold and cap before launch, and the budget goes only to views on clips that cleared the threshold. Questions before you launch? Ask the founder on Telegram.',
     bizCtaPrimary: 'Discuss a launch →',

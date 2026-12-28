@@ -1,13 +1,13 @@
 ---
 title: "How much does TikTok pay per 1,000 views, and who gets paid"
 description: "TikTok publishes no rate and pays in 8 countries, from 10,000 followers. What creators report, and what 661 clip campaigns pay for 10,000 to 1M views."
-provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
+provenance: { snapshot_date: "2026-12-28", source: "darebay-prod" }
 numbers_used: [commission_crypto]
 seo: true
 landing: true
 sources: visible
 hero:
-  updated: "2026-12-25"
+  updated: "2026-12-28"
   kicker: "TikTok pay · checked December 25, 2026"
   lede: "TikTok doesn't publish a rate. Guides usually say $0.40 to $1.00 per 1,000 qualified views, and creators have reported anything from $0.04 to almost $10. You need 10,000 followers and an account in one of 8 countries. Below that, brands can still pay you for views on a single video."
   takeaways:
@@ -86,7 +86,7 @@ Take a paid campaign. A brand sets a price per 1,000 views, you make a video for
 3. **Send the link right after posting.** Many boards count views only from that moment.
 4. **Wait for approval.** A rejected clip isn't paid, whatever its views.
 
-Here's one you can open now. DareBay's task for [Brolivo texting videos](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.75 per 1,000 views on TikTok or Instagram from 3,000 views, up to $500 per video. That's $7.50 for 10,000 views and $75 for 100,000. At least 35% of the views must come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. DareBay publishes this guide, and its team makes Brolivo. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
+Here are three you can open now. DareBay's [campaigns for Brolivo](https://darebay.com/en/tasks) pay $0.75 to $1 per 1,000 views on TikTok or Instagram from 3,000 views, up to $500 per video. At $1 that's $100 for 100,000 views and $500 for a million, or $90 and $450 after the 10% withdrawal fee. At least 35% of the views must come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
 
 Other boards are in our [comparison of clipping platforms](/en/earnings/best-clipping-platforms). For pay by topic, see [clipping rates by niche](/en/earnings/clipping-rates-by-niche).
 

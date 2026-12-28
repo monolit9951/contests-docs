@@ -1,40 +1,57 @@
 ---
 title: "DareBay supported countries, task eligibility and payouts"
-description: "Can you use DareBay in your country? Check who can get paid, when a task requires viewers in a specific country and how to withdraw your earnings."
-provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
+description: "DareBay has no country list. Check who can join and withdraw, why the open campaigns need viewers in the US, the UK or Canada, and how you get the money."
+provenance: { snapshot_date: "2026-12-28", source: "darebay-prod" }
 numbers_used: []
 seo: true
 ---
 
 # DareBay supported countries and payouts
 
-**DareBay has no list of approved countries for creators.** The [Terms of Use](/en/legal/terms) set the rules for opening an account and receiving money. The [task catalogue](/en/tasks) can vary by region. A country named in a task may describe the audience the organizer wants to reach.
+**DareBay has no country list: only people on UK, EU or UN sanctions lists are barred.** You can take part and get paid wherever you live, if your local law allows it. The open campaigns do set a rule for your viewers: at least 35% of the views have to come from the US, the UK or Canada.
+
+You're paid in USDT on TON or Telegram Stars, from 10 USDT. The full rules are in the [Terms of Use](/en/legal/terms).
 
 ## Can I join and get paid where I live?
 
-You can open an account at **13**. To receive a prize or withdraw money, you must have reached **the age of majority in your country**. Anyone on a UK, EU or UN sanctions list is ineligible to use DareBay.
+You can open an account at **13**. To receive a prize or withdraw money, you must have reached **the age of majority in your country**. Anyone on a UK, EU or UN sanctions list is ineligible to use DareBay. ID is checked where the law requires it.
 
-Before you start work, check that local rules allow you to take part and receive the reward. A payment service may have its own country and identity requirements. If you need the money in a local bank account, check how you would get it there before you post a clip.
+You need no followers and no application. Before you start, check that local rules allow you to take part and receive the reward. If you need the money in a local bank account, find out how you would get it there before you post a video.
 
 ## Does a US audience mean I have to live in the US?
 
-**“US viewers” describes where people watch the video.** A requirement for the creator to live in the US would need to say so separately.
+**No. “US viewers” describes where people watch the video, and you can live anywhere.** You can be in Lagos, Karachi, Dhaka or Almaty. The viewers are what the campaign checks.
 
-Take a real case. The [Brolivo texting-video task](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok), open until January 31, 2027, pays $0.75 per 1,000 views for TikTok or Instagram videos in English and asks that at least 35% of the views come from the US, the UK or Canada. You don't need a VPN or a proxy: videos in English usually get recommended in these countries anyway. The task sets no country of residence for the creator, so you can live in Lagos, Dhaka or Almaty and take it.
+On December 28, 2026 three campaigns were open on DareBay: <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
 
-What decides is the list of viewer countries in your own video analytics. An English voice or caption alone tells you nothing about that share. Check it on your last few videos before you start, and keep the screen: the organizer may ask for a screenshot.
+| Campaign | Rate per 1,000 views | Budget |
+|---|---|---|
+| [Texting Stories](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) | $0.75 | $50,000 |
+| [Shoot Your Shot](https://darebay.com/en/tasks/brolivo-shoot-your-shot) | $1 | $25,000 |
+| [The Mentalist](https://darebay.com/en/tasks/brolivo-the-mentalist) | $1 | $25,000 |
 
-Here is how to check a real task before you record anything.
+The payment rules are the same for all three:
 
-1. Open a task in the [catalogue](/en/tasks) and check whether it still accepts submissions.
-2. Read the requirements for the account, language and platform. The Brolivo task, for example, takes only TikTok videos and Instagram Reels. On TikTok the caption has to start with @brolivo_app, on Instagram your personal link has to be in your bio.
-3. For a task that pays per view, check which views count, when earnings start and whether there is a cap per video. In the same task a video starts earning at 3,000 views, is then paid from the first view, and can earn up to $500. Then follow the [submission steps](/en/help/submit-your-work).
+- Videos in English for TikTok or Instagram Reels, until January 31, 2027.
+- At least 35% of the views have to come from the US, the UK or Canada. The other 65% can come from anywhere.
+- A video starts earning at 3,000 views, is then paid from the first view, and can earn up to $500. The budgets are wallet-backed, so they were locked on the platform before the start.
+- The payout can be cut if your videos bring few app installs.
+
+You don't need a VPN or a proxy: videos in English usually get recommended in these three countries anyway. Check the share before you start. Open the statistics of your last few videos on TikTok or Instagram and look at the list of viewer countries. An English voice or caption alone tells you nothing about it. Keep the screen, because the organizer may ask for a screenshot.
+
+If your share is below 35%, start with another board. The country guides below show which ones work where you live.
+
+Before you record anything, open the campaign page and check that it still accepts videos. On TikTok the caption has to start with @brolivo_app, on Instagram your personal link has to be in your bio. Then follow the [submission steps](/en/help/submit-your-work).
+
+DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for.
 
 ## How do I receive the money?
 
-**If earnings go to your DareBay balance**, open the withdrawal form. The [Terms](/en/legal/terms) describe USDT to an external wallet on TON and Telegram Stars. Check the options in your form. For USDT, the receiving wallet must support the network you select. Stars are for use in Telegram.
+**The three open campaigns pay to your DareBay balance.** You can take what a video earned once it's approved, without waiting for the campaign to end. That video then stops earning.
 
-The minimum request is **10 USDT**. The default fee is **10%** of the amount you request. DareBay deducts it from that amount. Your account may have a different rate, so check the fee and the amount you will receive before confirming. The team reviews requests manually. See [how to withdraw](/en/help/darebay-withdrawals) and [how fees work](/en/help/what-commission).
+From the balance you open the withdrawal form and choose USDT to your own wallet on TON, or Telegram Stars. The wallet has to support the TON network. Stars are for use in Telegram.
+
+The minimum request is **10 USDT**. The default fee is **10%** of the amount you request, and DareBay takes it out of that amount: 100 USDT requested means 90 USDT received. Your account may have a different rate, so check the form before confirming. The team reviews requests manually. See [how to withdraw](/en/help/darebay-withdrawals) and [how fees work](/en/help/what-commission).
 
 **If the task says “Organizer pays”**, the organizer sends the reward directly. Check the method and payment status on the task page. The [prizes and payouts guide](/en/help/prizes-and-payouts) explains how this works.
 

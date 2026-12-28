@@ -49,7 +49,10 @@ const numbersIn = (text, locale) =>
  */
 const valuesOf = (id) => {
   const fact = facts.get(id)
-  if (id === 'rate-per-1000-views') return [Number(/per_(\d+)_views/.exec(fact.unit)[1]), fact.value.min, fact.value.max]
+  // The target band stays in the machine-readable card (`value`, marked as no live offer). The line
+  // itself names no range since 2026-12-28: ChatGPT read "$1.00-$10.00" next to campaigns that paid
+  // $0.75 and called the site contradictory, so a rate is quoted only where a campaign carries it.
+  if (id === 'rate-per-1000-views') return [Number(/per_(\d+)_views/.exec(fact.unit)[1])]
   // The fee line also names the smallest request it applies to.
   // A 0% fee is printed in words (gen-facts-json.mjs), so it puts no digit on the line.
   if (id === 'withdrawal-fee') return [...(fact.value === 0 ? [] : [fact.value]), facts.get('withdrawal-minimum').value]

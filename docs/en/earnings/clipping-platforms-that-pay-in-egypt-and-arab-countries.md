@@ -1,52 +1,82 @@
 ---
 title: "Clipping platforms that pay in Egypt, Saudi Arabia and the UAE"
 description: "Who pays clippers in Egypt, Saudi Arabia, the UAE, Morocco, Algeria, Tunisia, Jordan, Lebanon and Iraq, and how the money arrives: bank, card or USDT."
-provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
+provenance: { snapshot_date: "2026-12-28", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_max_per_work_typical, ppv_max_per_work_band_high]
 seo: true
 landing: true
 sources: visible
 hero:
-  updated: "2026-12-25"
+  updated: "2026-12-28"
   kicker: "Payouts by country · Arab countries"
-  lede: "You can get paid for clipping in most Arab countries. Content Rewards pays through Whop, and Whop lists Egypt, Saudi Arabia, the UAE, Morocco, Algeria, Tunisia, Jordan and Lebanon. MetaClip sends local currency to bank accounts in Egypt, Morocco and the UAE. Iraq is the hard case, because Whop and Vyro don't pay there."
+  lede: "In Egypt take Clipster, which pays to a prepaid Visa card, or Vyro and Content Rewards, which pay through Whop: the central bank there calls dealing in crypto criminalized. In Saudi Arabia and the UAE DareBay pays the most for a hit, in USDT on TON or Telegram Stars. On 28 December 2026 the middle campaigns could pay $450 for a million TikTok views on DareBay, $285 on Clipster, $186 on Try Shoot, $183 on Vyro and $135 on Content Rewards. DareBay wants at least 35% of the views from the US, the UK or Canada and can cut the payout if your videos bring few app installs."
   secondary: "Find your country"
   secondaryHref: "#who-can-pay-you-in-your-country"
   takeaways:
+    - "<b>DareBay pays the most for a hit where your law lets you receive USDT.</b> At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. Check the law first: Algeria prohibits holding crypto, and Egypt's central bank calls dealing in it criminalized."
     - "<b>Egypt.</b> Content Rewards and Vyro pay through Whop, which offers no crypto payouts there. MetaClip sends Egyptian pounds to a bank account."
     - "<b>Saudi Arabia and the UAE.</b> Whop lists both. They're also on PayPal's payout list, so a board that pays by PayPal can reach you."
     - "<b>Lebanon and Iraq.</b> Whop lists Lebanon, but Vyro excludes it. Both of them exclude Iraq."
     - "<b>There is work in Arabic.</b> On 25 December 2026 we counted eight Arabic campaigns on Content Rewards, at $0.40 to $1 per 1,000 views."
-    - "<b>Check the law before you choose USDT.</b> Algeria prohibits holding it, and Egypt's central bank calls dealing in crypto criminalized."
 compare:
-  ids: [whop, vyro, clipster, clipping-net, vues, prime-oracles, darebay]
-  columns: [mena, payoutMethods, minPayout, fee]
+  ids: [darebay, clipster, try-shoot, vyro, whop, prime-oracles, ssemble-clip-rewards, clipping-net, vues]
+  columns: [hit, mena, payoutMethods, minPayout]
   highlight: darebay
-  title: "What seven platforms state about Egypt and the Arab world"
+  title: "What nine platforms state about Egypt and the Arab world"
 method:
-  - "On 25 December 2026 we read the pages of Whop, Content Rewards, Vyro, MetaClip, Clipster, Vues, Prime Oracles, Ssemble, Nashr, MenaFly, Clip2Earn and Wusul, PayPal's payout-country table, Stripe's country list and two Wise help pages. The Arabic campaigns were counted on Content Rewards' public board the same day. No account was opened and no payout was tested."
+  - "The sums follow one rule, the same for every platform. On 28 December 2026 we read the public campaign lists, took each live TikTok campaign that shows its rate, minimum, cap and budget, and worked out what one clip can earn after the platform's fee and the money left. The middle campaign gives the sum, and the best paid platform stands first. Clipping.net and Vues have no score, because their public pages don't show all of that."
+  - "Prime Oracles has a score but isn't in the first table: its agreement shuts out places where crypto services are restricted or prohibited."
+  - "DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for."
+  - "On 25 December 2026 we read the pages of Whop, Content Rewards, Vyro, MetaClip, Clipster, Try Shoot, Vues, Prime Oracles, Ssemble, Nashr, MenaFly, Clip2Earn and Wusul, PayPal's payout-country table, Stripe's country list and two Wise help pages. The Arabic campaigns were counted on Content Rewards' public board the same day. No account was opened and no payout was tested."
   - "Statements about the law come from each regulator's own publication, read on 18 September 2026, with the number and the date it carries. For Tunisia, Jordan and Lebanon we could not open an official text, so this page quotes none."
   - "\"Not listed\" means the platform's public page doesn't name the country. Nothing here is legal or tax advice."
 cta:
   title: "If your country allows USDT, take a DareBay task"
-  lede: "DareBay keeps no country list (only people on sanctions lists are barred) and asks for no application: you pick a task, post the clip and the platform counts the views. It pays in USDT on the TON network, so it fits wherever receiving USDT sits within your local law."
+  lede: "Three campaigns are open with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video, with no application. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. DareBay pays in USDT on the TON network, so it fits wherever receiving USDT sits within your local law."
 ---
+
+## What pays best in Egypt, Saudi Arabia and the UAE
+
+DareBay, Clipster, Try Shoot, Vyro and Content Rewards can pay clippers in all three countries, and Ssemble pays in Egypt and the UAE. Whop, which pays out for Vyro and Content Rewards, lists all three. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> None of them is among the 28 countries Vyro doesn't pay <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> or the 26 Try Shoot bars. <!-- source: https://tryshoot.com/terms 2026-12-25 --> For Morocco, Algeria, Tunisia, Jordan, Lebanon and Iraq, see the [country table](#who-can-pay-you-in-your-country) below.
+
+### What one TikTok clip pays, on platforms that pay in Egypt, Saudi Arabia and the UAE
+
+The sums are what each platform's middle live TikTok campaign could pay on 28 December 2026, after its fee, its cap and the money left.
+
+| Platform | 1 million views | 100,000 views | 10,000 views | How the money reaches you there |
+|---|---|---|---|---|
+| 1. [DareBay](https://darebay.com/en/tasks), for Saudi Arabia and the UAE | **$450** | $90 | $9 | USDT on TON, or Telegram Stars to spend inside Telegram. The UAE allows crypto on licensed platforms <!-- source: https://www.uaecma.gov.ae/assets/e2284abc/26-2023-e.aspx 2026-09-18 -->, but Egypt's central bank calls dealing in it criminalized <!-- source: https://www.cbe.org.eg/en/news-publications/news/2023/03/08/warning-statement 2026-09-18 --> |
+| 2. [Clipster](/en/earnings/clipster-review) | **$285** | $95 | $9.50 | A prepaid Visa card <!-- source: https://www.tremendous.com/catalog/?name=visa 2026-12-25 --> or an Amazon gift card <!-- source: https://www.tremendous.com/catalog/?name=Amazon 2026-12-25 --> in all three, and PayPal in Saudi Arabia and the UAE <!-- source: https://www.tremendous.com/catalog/?name=paypal 2026-12-25 -->, from $50 <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> |
+| 3. Try Shoot | **$186** | $139.50 | $13.95 | A bank account in USD, GBP or EUR through Wise, or USDT on Ethereum, from $10 <!-- source: https://tryshoot.com/help/what-currencies-can-i-withdraw-in 2026-12-25 --> |
+| 4. [Vyro](/en/earnings/vyro-review) | **$183** | $105 | $17.50 | A Whop wallet, then a method Whop offers in your country <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 --> |
+| 5. [Content Rewards](/en/earnings/whop-content-rewards-review) | **$135** | $90 | $11.25 | A Whop balance, then a method Whop offers in your country. No crypto payouts in Egypt <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> |
+| 6. Ssemble, its own campaigns | **$100** | $100 | $10 | Stripe to a bank account, in Egypt and the UAE only <!-- source: https://www.ssemble.com/clip-rewards 2026-12-25 --> |
+
+<!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> <!-- source: https://www.ssemble.com/clip-rewards 2026-12-28 -->
+
+**DareBay has the highest sum** because its three open campaigns have $25,000 to $50,000 each and pay up to $500 per video. At least 35% of your views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You can live in Riyadh or Dubai, but the viewers have to be in those three countries. DareBay publishes this guide.
+
+**In Egypt, and anywhere else you can't take crypto,** Clipster pays the most. Its captions must be in English. <!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-25 -->
+
+**If your viewers speak Arabic,** go to the [Arabic campaigns](#clipping-campaigns-in-arabic) on Content Rewards. We found eight on 25 December 2026, at $0.40 to $1 per 1,000 views. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
+
+**By clip size,** Vyro pays the most at 10,000 views, Try Shoot at 100,000 to 150,000, Clipster at 200,000 to 300,000 and DareBay from about 320,000.
 
 ## Who can pay you in your country
 
-| Country | Content Rewards, through Whop | Vyro, through Whop | MetaClip, through Wise | Clipster, without crypto |
-|---|---|---|---|---|
-| **Egypt** | yes, but not in crypto | yes | pounds to a bank account | Visa card or Amazon.eg gift card |
-| **Saudi Arabia** | yes | yes | no | PayPal, Visa card or Amazon.sa gift card |
-| **UAE** | yes | yes | dirhams to a bank account | PayPal, Visa card or Amazon.ae gift card |
-| **Morocco** | yes | yes | dirhams to a bank account | PayPal or Visa card |
-| **Algeria** | yes | yes | no | Visa card |
-| **Tunisia** | yes | yes | no | Visa card |
-| **Jordan** | yes | yes | no | PayPal or Visa card |
-| **Lebanon** | yes | no | no | nothing listed |
-| **Iraq** | no | no | no | nothing listed |
+| Country | DareBay, in USDT or Telegram Stars | Clipster, without crypto | Vyro, through Whop | Content Rewards, through Whop | MetaClip, through Wise |
+|---|---|---|---|---|---|
+| **Egypt** | yes, but dealing in crypto is criminalized | Visa card or Amazon.eg gift card | yes | yes, but not in crypto | pounds to a bank account |
+| **Saudi Arabia** | yes; crypto is outside the regulatory framework | PayPal, Visa card or Amazon.sa gift card | yes | yes | no |
+| **UAE** | yes; crypto may be traded only on a licensed platform | PayPal, Visa card or Amazon.ae gift card | yes | yes | dirhams to a bank account |
+| **Morocco** | yes, but crypto breaks the exchange rules | PayPal or Visa card | yes | yes | dirhams to a bank account |
+| **Algeria** | no bar from DareBay, but the law prohibits holding crypto | Visa card | yes | yes | no |
+| **Tunisia** | yes; ask your central bank about crypto | Visa card | yes | yes | no |
+| **Jordan** | yes; ask your central bank about crypto | PayPal or Visa card | yes | yes | no |
+| **Lebanon** | yes; ask your central bank about crypto | nothing listed | no | yes | no |
+| **Iraq** | yes, but the central bank has licensed no cryptocurrency | nothing listed | no | no | no |
 
-<!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> <!-- source: https://metaclip.app/payouts 2026-12-25 --> <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> <!-- source: https://www.tremendous.com/catalog/?name=visa 2026-12-25 --> <!-- source: https://www.tremendous.com/catalog/?name=Amazon 2026-12-25 --> <!-- source: https://www.tremendous.com/catalog/?name=paypal 2026-12-25 -->
+<!-- source: https://darebay.com/en/legal/terms 2026-09-24 --> <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> <!-- source: https://www.tremendous.com/catalog/?name=visa 2026-12-25 --> <!-- source: https://www.tremendous.com/catalog/?name=Amazon 2026-12-25 --> <!-- source: https://www.tremendous.com/catalog/?name=paypal 2026-12-25 --> <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> <!-- source: https://metaclip.app/payouts 2026-12-25 --> <!-- source: https://www.cbe.org.eg/en/news-publications/news/2023/03/08/warning-statement 2026-09-18 --> <!-- source: https://www.mof.gov.sa/en/MediaCenter/news/Pages/News_20082019.aspx 2026-09-18 --> <!-- source: https://www.uaecma.gov.ae/assets/e2284abc/26-2023-e.aspx 2026-09-18 --> <!-- source: https://www.oc.gov.ma/sites/default/files/2018-05/communique%CC%81%20monnaies%20virtuelles%20fr.pdf 2026-09-18 --> <!-- source: https://www.joradp.dz/FTP/jo-francais/2025/F2025048.pdf 2026-09-18 --> <!-- source: https://cbi.iq/news/view/1866 2026-09-18 -->
 
 "Yes" means the platform's own page allows your country. You still have to pass an ID check, and a campaign can set its own rules. On Content Rewards, 20 of the 766 campaigns live on 25 December 2026 paid $0 for views from outside the countries they listed. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
 
@@ -54,13 +84,15 @@ Kuwait, Qatar, Bahrain and Oman are on Whop's payout list too. <!-- source: http
 
 ## How each platform sends the money
 
-- **[Content Rewards](/en/earnings/whop-content-rewards-review)** has the most work, and it takes 10%. <!-- source: https://contentrewards.com/terms 2026-12-25 --> You move your earnings to a Whop balance from $1. <!-- source: https://contentrewards.com/pricing/creators 2026-12-25 --> Whop then shows the payout methods for your country and can ask for a $10 minimum. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 -->
-- **[Vyro](/en/earnings/vyro-review)** pays into a Whop balance as well. Whop checks your ID and wants a bank account in your country. <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> On 25 December 2026 Vyro had 6 open campaigns, and each post needed 5,000 views before it earned anything. <!-- source: https://vyro.com/campaigns 2026-12-25 -->
-- **MetaClip** pays mostly for clips of Roblox games, from $10 <!-- source: https://metaclip.app/payouts 2026-12-25 -->, and it keeps 15%. <!-- source: https://metaclip.app/tos 2026-12-25 --> In Egypt you give the IBAN of your bank account, because it can't pay to InstaPay or Vodafone Cash. Its open Roblox campaigns all wanted clips in English. <!-- source: https://metaclip.app/payouts/egypt 2026-12-25 --> In Morocco you give your 24-digit RIB. <!-- source: https://metaclip.app/payouts/morocco 2026-12-25 -->
+- **DareBay** pays in USDT on the TON network or in Telegram Stars, on a request from 10 USDT with 10% (default) taken inside it. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->
 - **[Clipster](/en/earnings/clipster-review)** pays from a $50 balance and takes 5%. It has no bank transfer to Arab countries. PayPal, Visa and Amazon payouts go through a partner, and the table shows what that partner lists. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> Captions must be in English <!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-25 -->, and music campaigns refuse Arabic unless the brief allows it. <!-- source: https://www.clipster.com/general-campaign-rules 2026-12-25 -->
-- **[Vues](/en/earnings/vues-review)** pays to a bank account or a USDC wallet through Stripe, depending on your country. <!-- source: https://vues.app/ios 2026-12-25 --> Of the nine countries here, Stripe lists only the UAE. <!-- source: https://stripe.com/global 2026-12-25 -->
+- **Try Shoot** pays through Wise to a bank account in USD, GBP or EUR, or in USDT on Ethereum, from $10. <!-- source: https://tryshoot.com/help/what-currencies-can-i-withdraw-in 2026-12-25 --> It takes 7% plus the transfer cost. <!-- source: https://tryshoot.com/help/shoot-fees-explained 2026-12-25 --> Its terms bar Iraq and Lebanon, and none of the other seven countries here. <!-- source: https://tryshoot.com/terms 2026-12-25 -->
+- **[Vyro](/en/earnings/vyro-review)** pays into a Whop balance as well. Whop checks your ID and wants a bank account in your country. <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> On 28 December 2026 Vyro had 6 open campaigns, and each post needed 5,000 views before it earned anything. <!-- source: https://vyro.com/campaigns 2026-12-28 -->
+- **[Content Rewards](/en/earnings/whop-content-rewards-review)** has the most work, and it takes 10%. <!-- source: https://contentrewards.com/terms 2026-12-25 --> You move your earnings to a Whop balance from $1. <!-- source: https://contentrewards.com/pricing/creators 2026-12-25 --> Whop then shows the payout methods for your country and can ask for a $10 minimum. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 -->
 - **[Prime Oracles](/en/earnings/prime-oracles-review)** pays in USDT, USDC or TON. Its agreement shuts out "any jurisdiction in which the use of cryptocurrency services is restricted or prohibited under applicable law". <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> Compare that with the crypto rules below.
-- **Ssemble** names Egypt and the UAE on its Stripe payout list. Its own board is tiny: 6 campaigns at $1 per 1,000 views. <!-- source: https://www.ssemble.com/clip-rewards 2026-12-25 -->
+- **Ssemble** names Egypt and the UAE on its Stripe payout list. <!-- source: https://www.ssemble.com/clip-rewards 2026-12-25 --> Its own board is tiny: 6 campaigns at $1 per 1,000 views on 28 December 2026. <!-- source: https://www.ssemble.com/clip-rewards 2026-12-28 -->
+- **MetaClip** pays mostly for clips of Roblox games, from $10 <!-- source: https://metaclip.app/payouts 2026-12-25 -->, and it keeps 15%. <!-- source: https://metaclip.app/tos 2026-12-25 --> In Egypt you give the IBAN of your bank account, because it can't pay to InstaPay or Vodafone Cash. Its open Roblox campaigns all wanted clips in English. <!-- source: https://metaclip.app/payouts/egypt 2026-12-25 --> In Morocco you give your 24-digit RIB. <!-- source: https://metaclip.app/payouts/morocco 2026-12-25 -->
+- **[Vues](/en/earnings/vues-review)** pays to a bank account or a USDC wallet through Stripe, depending on your country. <!-- source: https://vues.app/ios 2026-12-25 --> Of the nine countries here, Stripe lists only the UAE. <!-- source: https://stripe.com/global 2026-12-25 -->
 
 Clipster's partner also lists PayPal for Egypt and Algeria. <!-- source: https://www.tremendous.com/catalog/?name=paypal 2026-12-25 --> PayPal's own payout table doesn't have them <!-- source: https://developer.paypal.com/payouts/supported-features 2026-12-25 -->, so choose the card there.
 
@@ -79,6 +111,8 @@ On 25 December 2026 we found eight campaigns in Arabic on Content Rewards, with 
 | WKWK, a Kuwaiti burger brand | $0.50 | $50 | $1,971 |
 
 <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
+
+By 28 December 2026 Ahmed Al-Qahtani's campaign was no longer on the board. <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
 Read the account rule on each one. The Sakoudo song campaign, for example, takes only accounts in Morocco and Algeria. <!-- source: https://contentrewards.com/articles/arabic-clipping-campaigns 2026-12-25 -->
 
@@ -126,7 +160,9 @@ On tax, Law 6 of 2025 charges 0.4% to 1.5% of turnover for small businesses with
 
 ## DareBay in Arab countries
 
-DareBay publishes this page. It keeps no country list, and only people on sanctions lists are barred. <!-- source: https://darebay.com/en/legal/terms 2026-09-24 --> The task card states the rate per 1,000 counted views, the view threshold and any cap per clip. You need no followers and no application. Entering is free and the contest fee is 0%; the only charge is 10% (default) on a withdrawal, deducted inside a request of at least 10 USDT, and you see the amount to receive before you confirm. The steps are on [how DareBay withdrawals work](/en/help/darebay-withdrawals).
+DareBay keeps no country list, and only people on sanctions lists are barred. <!-- source: https://darebay.com/en/legal/terms 2026-09-24 --> Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You need no followers and no application.
+
+You can take the money once a video is approved, without waiting for the campaign to end; that video then stops earning. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 --> Entering is free and the contest fee is 0%; the only charge is 10% (default) on a withdrawal, deducted inside a request of at least 10 USDT, and you see the amount to receive before you confirm. The steps are on [how DareBay withdrawals work](/en/help/darebay-withdrawals).
 
 The money leaves in USDT on the TON network. You can also receive it in Telegram Stars, which you can spend only inside Telegram. In Egypt, Algeria and Iraq, read the crypto rules above first. A task can also name a card or a bank transfer as its reward, if its organizer sets one. The interface is in English, Russian, Ukrainian, Polish and Spanish.
 
@@ -138,7 +174,9 @@ For rates, see [how much clipping pays](/en/earnings/how-much-clipping-pays). Fo
 
 ### Can I get paid for clipping in Egypt?
 
-Yes. Content Rewards and Vyro pay through Whop, and Whop lists Egypt. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> MetaClip sends Egyptian pounds to a bank account, mostly for Roblox clips. <!-- source: https://metaclip.app/payouts/egypt 2026-12-25 --> Clipster can send a prepaid Visa card. <!-- source: https://www.tremendous.com/catalog/?name=visa 2026-12-25 -->
+Yes. Without crypto, Clipster pays to a prepaid Visa card and Vyro and Content Rewards through Whop: $285, $183 and $135 for a million TikTok views on 28 December 2026. <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> DareBay's sum is higher, $450, but it pays in USDT or Telegram Stars, and Egypt's central bank calls dealing in crypto criminalized. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.cbe.org.eg/en/news-publications/news/2023/03/08/warning-statement 2026-09-18 --> At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs.
+
+Without crypto, Clipster could pay $285 by prepaid Visa card <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://www.tremendous.com/catalog/?name=visa 2026-12-25 -->, Try Shoot $186 to a bank account in USD, GBP or EUR <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/help/what-currencies-can-i-withdraw-in 2026-12-25 -->, and Vyro $183 and Content Rewards $135 through Whop, which lists Egypt. <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> MetaClip sends Egyptian pounds to a bank account, mostly for Roblox clips. <!-- source: https://metaclip.app/payouts/egypt 2026-12-25 -->
 
 ### Will a USDT payout get me in trouble in Egypt?
 
@@ -146,8 +184,8 @@ That's a question for a local lawyer. The central bank calls dealing in cryptocu
 
 ### Why do so few platforms pay in Iraq?
 
-Whop has Iraq on its list of sanctioned countries, so you can't open an account there. <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> Vyro excludes it too. <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> Clipster says its USDT payouts work in every country <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 -->, but Iraq's central bank has licensed no cryptocurrency. <!-- source: https://cbi.iq/news/view/1866 2026-09-18 -->
+Whop has Iraq on its list of sanctioned countries, so you can't open an account there. <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> Vyro excludes it too. <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> Clipster says its USDT payouts work in every country <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 -->, and DareBay has no country list <!-- source: https://darebay.com/en/legal/terms 2026-09-24 -->, but Iraq's central bank has licensed no cryptocurrency. <!-- source: https://cbi.iq/news/view/1866 2026-09-18 -->
 
 ### Do I need English to clip?
 
-Not always. Content Rewards has campaigns in Arabic, and Nashr, MenaFly, Clip2Earn and Wusul are all available in Arabic. Clipster and MetaClip's Roblox campaigns want English. <!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-25 --> <!-- source: https://metaclip.app/payouts/egypt 2026-12-25 -->
+Not always. Content Rewards has campaigns in Arabic, and Nashr, MenaFly, Clip2Earn and Wusul are all available in Arabic. Clipster, MetaClip's Roblox campaigns and DareBay's open campaigns want English. <!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-25 --> <!-- source: https://metaclip.app/payouts/egypt 2026-12-25 -->

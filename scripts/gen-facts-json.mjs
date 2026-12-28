@@ -329,12 +329,12 @@ export function buildFacts({ truth, intent, snapshot, now }) {
       text: localized((locale) => {
         const range = `${rate(cpm.low, locale)}–${rate(cpm.high, locale)}`
         const targetText = {
-          ru: `ставку задаёт задание; ${range} за 1000 просмотров — опубликованный ориентир продукта на указанную дату, не текущий оффер`,
-          uk: `ставку задає завдання; ${range} за 1000 переглядів — опублікований орієнтир продукту на зазначену дату, не поточна пропозиція`,
-          en: `set by the task; ${range} per 1,000 views is the dated product target, not a live offer`,
-          ar: `تحدده المهمة؛ ${range} لكل 1,000 مشاهدة هدف المنتج في التاريخ المذكور، وليس عرضًا متاحًا الآن`,
-          es: `la fija la tarea; ${range} por cada 1000 vistas es el objetivo del producto en la fecha indicada, no una oferta vigente`,
-          id: `ditentukan oleh tugas; ${range} per 1.000 views adalah target produk pada tanggal yang tertulis, bukan tawaran yang sedang berlaku`,
+          ru: 'ставку за 1000 просмотров задаёт задание, она видна на его странице до начала работы',
+          uk: 'ставку за 1000 переглядів задає завдання, її видно на його сторінці до початку роботи',
+          en: 'set by the task per 1,000 views and shown on its page before you start',
+          ar: 'تحدده المهمة لكل 1,000 مشاهدة، ويظهر في صفحتها قبل أن تبدأ',
+          es: 'la fija la tarea por cada 1000 vistas y se ve en su página antes de empezar',
+          id: 'ditentukan oleh tugas per 1.000 views dan tertera di halamannya sebelum kamu mulai',
         }
         const reviewedText = {
           ru: `ставку задаёт задание; ${range} за 1000 просмотров — исторический проверенный диапазон на указанную дату, не текущий оффер`,
@@ -358,12 +358,12 @@ export function buildFacts({ truth, intent, snapshot, now }) {
       liveOffer: false,
       labels: LABELS['cap-per-clip'],
       text: localized((locale) => ({
-        ru: `задаётся заданием; ${money(capBand.high, locale)} — верхняя граница исторического среза, не универсальный потолок`,
-        uk: `задається завданням; ${money(capBand.high, locale)} — верхня межа історичного зрізу, не універсальна стеля`,
-        en: `set by the task; ${money(capBand.high, locale)} is the historical band's upper edge, not a universal cap`,
-        ar: `تحدده المهمة؛ ${money(capBand.high, locale)} الحد الأعلى للنطاق التاريخي، وليس سقفًا موحّدًا`,
-        es: `lo fija la tarea; ${money(capBand.high, locale)} es el límite superior de la franja histórica, no un tope universal`,
-        id: `ditentukan oleh tugas; ${money(capBand.high, locale)} adalah batas atas kisaran historis, bukan batas untuk semua tugas`,
+        ru: `задаётся заданием, до ${money(capBand.high, locale)} за ролик; точный потолок на странице задания`,
+        uk: `задається завданням, до ${money(capBand.high, locale)} за ролик; точна стеля на сторінці завдання`,
+        en: `set by the task, up to ${money(capBand.high, locale)} per clip; the exact cap is on the task page`,
+        ar: `تحدده المهمة، حتى ${money(capBand.high, locale)} لكل مقطع؛ والسقف الدقيق في صفحة المهمة`,
+        es: `lo fija la tarea, hasta ${money(capBand.high, locale)} por clip; el tope exacto está en la página de la tarea`,
+        id: `ditentukan oleh tugas, sampai ${money(capBand.high, locale)} per clip; batas pastinya ada di halaman tugas`,
       }[locale])),
       source: 'product-truth.json#ppv.stable.bands.maxPerWork.high',
       asOf: truthAsOf,

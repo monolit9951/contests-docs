@@ -294,7 +294,7 @@ describe('every declared fact card prints exactly what the JSON publishes', () =
     const table = renderTable(document, 'es')
     expect(table.split('\n')[0]).toBe('| Dato | Valor | Fuente | Fecha |')
     expect(table).toContain('| Umbral de vistas | lo fija cada tarea (valor predeterminado del sistema: 1000 vistas) |')
-    expect(table).toMatch(/US\$1,00–US\$\d+,00 por cada 1000 vistas/)
+    expect(table).toContain('la fija la tarea por cada 1000 vistas y se ve en su página')
     expect(table).toContain('US$500 ')
     expect(table).toContain('| 10 USDT |')
     expect(table).not.toMatch(/1,000|\$\d+\.\d/)

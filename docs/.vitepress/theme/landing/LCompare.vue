@@ -102,7 +102,7 @@ const stateClass = (s?: string, c?: string) => {
                 <span v-if="p.fields[c]?.state && !text(p, c, loc)" :class="stateClass(p.fields[c].state, c)">{{ copy.cis[p.fields[c].state!] }}</span>
                 <template v-else-if="text(p, c, loc)">
                   <template v-if="p.fields[c]?.state"><span :class="stateClass(p.fields[c].state, c)" style="margin-inline-end:2px">{{ copy.cis[p.fields[c].state!] }}</span>{{ ' ' }}</template>
-                  <span v-bind="bidiAttrs(textLang(p, c, loc), loc)" :class="{ 'lp-money': c === 'cpm' || c === 'rate' || c === 'cap' || c === 'minPayout' }">{{ text(p, c, loc) }}</span>
+                  <span v-bind="bidiAttrs(textLang(p, c, loc), loc)" :class="{ 'lp-money': c === 'hit' || c === 'cpm' || c === 'rate' || c === 'cap' || c === 'minPayout' }">{{ text(p, c, loc) }}</span>
                 </template>
                 <span v-else class="lp-na">{{ copy.notPublished }}</span>
                 <sup v-if="p.fields[c]?.source?.url" class="lp-ref">&#8202;<a class="lp-src" v-bind="sourceAnchor(p.fields[c].source!.url, loc)" :title="`${sourceLabel(p.fields[c].source!.url, loc)} · ${p.fields[c].source!.date}`">[{{ sourceIndex(p, p.fields[c].source!.url, columns, loc) }}]</a></sup>

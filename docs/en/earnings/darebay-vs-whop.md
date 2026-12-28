@@ -1,65 +1,80 @@
 ---
 title: "DareBay vs Whop Content Rewards: which pays you and how much"
-description: DareBay has no country list and pays in Russia and Belarus, which Whop blocks; Whop is the bigger marketplace. Rate, threshold, cap, fees, budget compared.
-provenance: { snapshot_date: "2026-08-23", source: "darebay-prod" }
+description: "DareBay pays more for a clip that takes off: $450 against $135 for a million TikTok views. Content Rewards has 742 campaigns to choose from. Fees and countries."
+provenance: { snapshot_date: "2026-12-28", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_min_views_threshold_live, ppv_max_per_work_typical, ppv_max_per_work_band_high]
 seo: true
 landing: true
 hero:
-  kicker: "Head to head · 2026"
-  updated: "2026-09-25"
-  lede: "If Whop Content Rewards cannot pay you because you are in Russia or Belarus, the choice is already made for you: DareBay, our platform, pays clippers there and keeps no country list. If Whop is open to you, there is a real trade-off: more campaigns on that side, no followers and no application on this one. Below is every field where the two differ, with the source for each number."
+  kicker: "Head to head · counted December 28, 2026"
+  updated: "2026-12-28"
+  lede: "For a clip that takes off, DareBay pays more: $450 for a million TikTok views in its middle campaign on December 28, 2026, against $135 on Content Rewards. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. For small clips and for choice, Content Rewards wins, with 742 live campaigns against three. DareBay is our platform."
   secondary: "See the table"
   takeaways:
-    - "<b>DareBay has no country list at all:</b> it pays in Russia and Belarus, where Whop cannot."
-    - "<b>DareBay wins on access, Whop on choice:</b> DareBay needs no followers and no application; Whop has more campaigns."
-    - "<b>DareBay takes 0% from contest payouts, Whop 10% of CPM payouts:</b> DareBay's only fee is 10% of what you withdraw, and withdrawals start at 10 USDT; Whop adds its own withdrawal fee."
-    - "<b>Both hold the money in their main mode:</b> a wallet-backed DareBay contest locks its budget before the start; Whop holds each brand's budget against the campaign."
+    - "<b>100,000 views pay the same on both:</b> $90 after the fee. Above about 150,000 DareBay pays more."
+    - "<b>DareBay is easier to join.</b> No country list, no followers, no application. Whop doesn't pay in Russia and Belarus."
+    - "<b>Both take 10%.</b> Content Rewards takes it from every payout, DareBay by default when you withdraw, from 10 USDT. Whop can add its own withdrawal fee."
+    - "<b>You don't wait for a round on DareBay.</b> On its open campaigns you can take the money once your video is approved. Content Rewards pays about 12 days after you submit."
 compare:
   ids: [darebay, whop]
   columns: [rate, threshold, cap, fee, minPayout, payoutMethods, cis, followers, escrow, networks, verification]
   highlight: darebay
   title: "DareBay vs Whop Content Rewards, field by field"
 method:
-  - "Both columns use the same eleven fields. Whop's figures come from contentrewards.com and docs.whop.com on the date shown next to each; DareBay's come from its own public pages, dated the same way."
-  - "Where Whop's own pages disagree with each other (the creator fee, the minimum payout, the networks and PayPal), the table prints both sides, the terms first where they speak. Where a figure is not published, the cell says so."
+  - "The payout of a clip follows one rule on both sides. We took each live TikTok campaign with its own rate, minimum, cap and budget on December 28, 2026, and worked out what it can pay for one clip after the platform's fee and the money left. The middle campaign gives the number: three campaigns on DareBay, 648 TikTok offers on Content Rewards."
+  - "In the table both columns use the same eleven fields. Whop's figures come from contentrewards.com and docs.whop.com on the date shown next to each; DareBay's come from its own public pages, dated the same way. Where a figure is not published, the cell says so."
+  - "DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for."
 cta:
-  title: "Whop cannot pay you? Take a DareBay task"
-  lede: "DareBay keeps no list of closed countries, so clippers in Russia, Belarus and the rest of CIS are paid too. No followers and no application: open the catalogue, check what a card promises for 1,000 views, and send your first clip as a link."
+  title: "Whop can't pay you? Take a DareBay campaign"
+  lede: "Three campaigns are open with $100,000 in budgets, locked on the platform before the start. There is no country list, no follower minimum and no application. You're paid in USDT on TON or Telegram Stars. Check that taking part and receiving payments are allowed where you live."
 ---
-
-## Compare two briefs you are eligible to take
-
-Write down the actual model, rate, threshold, cap, remaining budget and tracking period from one Content Rewards campaign and one DareBay task. Do not compare a marketplace's largest advertised number with another platform's typical example. Confirm the payout route first and include time spent making corrections after review.
-
-In a hypothetical CPM example, 50,000 eligible views at $2 per 1,000 produce $100 before caps or budget limits. A 10% Content Rewards fee leaves $90 before Whop's separate withdrawal charges. An equivalent wallet-backed DareBay task credits $100 before a standard 10% withdrawal, leaving $90; an individual fee can differ. The example assumes acceptance on both platforms and does not forecast a real campaign's result. Track the pending amount and the amount received separately.
 
 ## The short answer
 
-If you are in Russia or Belarus, Whop is not available to you at all: its sanctioned-country list blocks registration and payouts, and of Ukraine it names six regions (Crimea, Sevastopol, Donetsk, Luhansk, Zaporizhzhia and Kherson)<!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-09-24 -->. The rest of Ukraine, Kazakhstan and the other CIS countries are on Whop's payout list, so there the choice comes down to the fields below. DareBay, which publishes this page, has no country list: only people on sanctions lists are barred, so clippers in Russia, Belarus, Ukraine, Kazakhstan and the rest of CIS are paid the same way as everyone else, and its community is largest there. Each DareBay task states its own rate per 1,000 eligible views<!-- source: https://darebay.com/en/earnings/how-much-clipping-pays 2026-09-24 -->, the threshold and any cap are printed on the task card, no followers or application are needed, and in wallet-backed contests the organizer's budget is locked on the platform before the start. Nothing is taken from contest payouts; the only fee is 10% of what you withdraw, withdrawals start at 10 USDT, and you can withdraw USDT on TON or receive the payout in Telegram Stars<!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->.
+| | DareBay | Whop Content Rewards |
+|---|---|---|
+| One TikTok clip with 1 million views | **$450** | $135 |
+| With 100,000 views | $90 | $90 |
+| With 10,000 views | $9 | **$11.25** |
+| Live campaigns | 3 | **742** |
+| Typical campaign budget | **$25,000** | $1,000 |
+| Rate per 1,000 views | $0.75 to $1 | $0.05 to $21, $1.50 in the middle |
+| Views before a clip earns | 3,000 | **about 2,000** |
+| Most one clip can earn | **$500** | $150 in the middle campaign |
 
-If you are in the US, the EU or most of the world and want more clipping campaigns to choose from, Whop Content Rewards is the bigger platform, with payouts in more than 200 countries<!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-09-24 -->. The first 50 campaigns on its Discover board on 14 November 2026 included 47 fixed-rate cards at $0.40–$6 per 1,000 views, 17 of them at $1<!-- source: https://contentrewards.com/discover 2026-11-14 -->. Its terms take 10% from CPM payouts, plus Whop's own withdrawal fee<!-- source: https://contentrewards.com/terms 2026-09-24 -->, and the payout schedule depends on the campaign model and its applicable rules<!-- source: https://contentrewards.com/terms 2026-09-24 -->.
+<!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
-<LCompare />
+The first three rows are what the middle live campaign could pay on December 28, 2026, after the platform's fee, the cap and the money left.
 
-## Where Whop Content Rewards is stronger
+**Pick DareBay** if your clips can pass 150,000 views, or if Whop doesn't pay where you live. You make a short video in English built around a text chat for TikTok or Instagram. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
 
-- **Supply.** Whop is the bigger clipping marketplace: its Discover board lists dozens of live campaigns with their rates<!-- source: https://contentrewards.com/discover 2026-09-24 -->; DareBay is young, with fewer campaigns so far.
-- **Payout rails.** Whop pays to bank accounts, mobile wallets and crypto in 200+ countries<!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-09-24 -->, with a $1 minimum to move earnings to your Whop balance per its pricing page<!-- source: https://contentrewards.com/pricing/creators 2026-11-14 --> and its help article on withdrawals<!-- source: https://help.contentrewards.com/en/articles/16817239-withdraw-your-earnings 2026-11-14 -->, and a $10 minimum "if applicable" in Whop's own payout guide<!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-09-24 -->; DareBay pays out in USDT on TON, or you can receive the payout in Telegram Stars; requests start at 10 USDT<!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 --> and are handled by the team.
-- **Per-clip ceiling.** On Whop the cap is set per campaign and per network: its help centre calls $200 the usual cap, and campaign pages checked on 24 September 2026 ran from $80 to $1,500 per clip<!-- source: https://help.contentrewards.com/en/articles/15319800-which-pricing-model-should-i-use 2026-09-24 -->; a DareBay contest can set a cap on one submission, as stated on the task card<!-- source: https://darebay.com/en/earnings/how-much-clipping-pays 2026-09-24 -->.
+**Pick Content Rewards** if your clips usually stay under 100,000 views, if you want to choose the topic, or if you need the money in a local bank account.
 
 ## Where DareBay is stronger
 
-- **No country list.** Our platform keeps no exclusion list, so it pays clippers in Russia and Belarus, which Whop's sanctioned list excludes, and in Ukraine; only people on sanctions lists are barred.
-- **More than a per-view rate.** An offer task pays the rate per view and can add a fixed fee per accepted clip and a share of the orders your promo code brings, all on one card.
-- **Ready-made unique videos.** Where enabled in a task, ready clips and version tools help prepare account versions; check them against the brief.
-- **Fee on the payout itself.** DareBay takes 0% of contest payouts<!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->; Whop's terms take 10% of CPM payouts<!-- source: https://contentrewards.com/terms 2026-09-24 -->.
-- **Entry.** No follower requirement and no application before your first brief on DareBay, and identity verification applies where the law requires it; Whop requires identity verification before payouts and some campaigns require an application.
-- **Terms on the card.** Rate, threshold and any cap are on every DareBay task card before you submit; the rate and the threshold do not change after launch, and the cap per clip can only be raised.
+- **A hit is paid in full.** Each open campaign has $25,000 to $50,000, and one video can earn up to $500. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> On Content Rewards only 32 of 648 TikTok offers would pay more than $450 for a million views. <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
+- **No country list.** Only people on sanctions lists are barred, so clippers in Russia and Belarus are paid too. <!-- source: https://darebay.com/en/legal/terms 2026-09-29 --> Your viewers still have to meet the 35% rule.
+- **Counting starts from the first view.** Past 3,000 views a video is paid for its whole public counter, including the views from before you sent the link. The $500 cap and the check for fake views still apply. More: [how pay per view works](/en/earnings/how-pay-per-view-works).
+- **Your money doesn't wait for the end.** On the open campaigns you can take what a video earned once it's approved. That video then stops earning. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->
+- **You can start with an empty account.** There is no follower minimum and no application, and you can join from 13. You withdraw as an adult under your country's law. <!-- source: https://darebay.com/en/legal/terms 2026-09-29 --> Content Rewards is for people over 18. <!-- source: https://contentrewards.com/terms 2026-12-25 -->
+- **The terms hold.** After launch the rate can't go down and the minimum can't go up. The cap per video can change, but never below what a video has already earned. <!-- source: https://darebay.com/en/about/payout-guarantee 2026-09-24 -->
+
+## Where Whop Content Rewards is stronger
+
+- **Choice.** 742 live campaigns, and 647 of the 724 that pay per view need no application. <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
+- **Small clips.** 10,000 views bring $11.25 in the middle campaign, against $9 on DareBay.
+- **Ways to get paid.** Whop pays to bank accounts, mobile wallets and crypto wallets in 170+ countries and territories. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 --> You can move money to your Whop balance from $1 <!-- source: https://contentrewards.com/pricing/creators 2026-12-25 -->, and Whop asks for $10 to send it on where a minimum applies. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> DareBay pays in USDT on TON or Telegram Stars, from 10 USDT. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->
+
+<LCompare />
 
 ## Fees and what actually reaches you
 
-Take one clip with 50,000 counted views. On a Whop campaign at $2 per 1,000 views the clip earns $100 gross, the terms deduct 10% at payout, and Whop's own withdrawal fee comes off when you cash out<!-- source: https://contentrewards.com/terms 2026-09-24 -->. On a DareBay contest at $2 per 1,000 views the same clip earns $100, the contest fee is 0%, so the full $100 lands on your balance; a withdrawal to your wallet then takes 10% of what you withdraw, withdrawals start at 10 USDT, and a $100 request pays out $90. On both platforms the payout for one clip stops at the ceiling the campaign or contest printed, if it set one.
+Say you earned $100 on each platform.
+
+- **Content Rewards** takes 10% when it pays you, so $90 reaches your Whop balance. Whop can charge its own fee to send it to your bank. <!-- source: https://contentrewards.com/terms 2026-12-25 -->
+- **DareBay** takes nothing from what a campaign pays you, so the full $100 lands on your balance. A withdrawal takes 10% by default, and 90 USDT reaches your wallet. Your account may have another rate, and the form shows it before you confirm. <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
+
+Then compare the waiting time. Content Rewards pays in rounds of 7 earning days and a 3-day hold, so the first money lands about 12 days after you submit, if the brand approves within 2 days. <!-- source: https://contentrewards.com/articles/clipping-payouts-explained 2026-12-25 --> On DareBay you ask for a withdrawal yourself, and the team checks each request before it sends the money.
 
 <LCalc />
 
@@ -69,27 +84,27 @@ Take one clip with 50,000 counted views. On a Whop campaign at $2 per 1,000 view
 
 ### Which pays more per 1,000 views, DareBay or Whop?
 
-Compare the specific eligible task cards: each task states its own rate per 1,000 views<!-- source: https://darebay.com/en/earnings/how-much-clipping-pays 2026-09-24 -->. It takes 0% from contest payouts, and the only fee is 10% of what you withdraw; withdrawals start at 10 USDT<!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->. The first 50 campaigns on Whop's Discover board on 14 November 2026 included 47 fixed-rate cards at $0.40–$6 per 1,000 views, most often $1<!-- source: https://contentrewards.com/discover 2026-11-14 -->, and Whop's terms take 10% of CPM payouts, plus Whop's own withdrawal fee<!-- source: https://contentrewards.com/terms 2026-09-24 -->. The net difference depends on the campaign you can actually take, and on whether Whop can pay you at all.
+Content Rewards prints higher rates: $1.50 in the middle and up to $21, against $0.75 to $1 on DareBay. For a whole clip DareBay pays more from about 150,000 views, because its cap is $500 per video and the middle Content Rewards campaign stops at $150. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
 
 ### Does Whop pay clippers in Russia or Ukraine?
 
-Not in Russia or Belarus: Whop's sanctioned-country list blocks registration and payouts there. In Ukraine it does, except the six regions the same list names: Crimea, Sevastopol, Donetsk, Luhansk, Zaporizhzhia and Kherson. DareBay keeps no country list, so it pays clippers in Russia, Belarus and Ukraine; only people on sanctions lists are barred.
+Not in Russia or Belarus: Whop's sanctioned-country list blocks registration and payouts there. In Ukraine it does, except the six regions the same list names: Crimea, Sevastopol, Donetsk, Luhansk, Zaporizhzhia and Kherson. <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> DareBay has no country list, so it pays clippers in Russia, Belarus and Ukraine. Only people on sanctions lists are barred. <!-- source: https://darebay.com/en/legal/terms 2026-09-29 -->
 
 ### Do I need followers on either platform?
 
-No. DareBay, our platform, asks for no followers and no application, so a brand-new account can take a task<!-- source: https://darebay.com/en/earnings/how-much-clipping-pays 2026-09-24 -->. Whop Content Rewards publishes no follower minimum, but some of its campaigns require an application first<!-- source: https://contentrewards.com/terms 2026-09-24 -->.
+No. DareBay asks for no followers and no application, so a brand-new account can start. Content Rewards publishes no follower minimum, but 77 of its 724 per-view campaigns take people only by application. <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
 ### Which platform holds the budget before I clip?
 
-Both do in their main mode: DareBay locks the organizer's budget in wallet-backed contests, and Whop holds the brand's budget against the campaign. DareBay also runs manual-payout contests where the organizer pays directly; the card says which kind a contest is.
+Both. DareBay's three open campaigns are wallet-backed: the full $100,000 was locked on the platform before the start. <!-- source: https://darebay.com/en/about/payout-guarantee 2026-09-24 --> On Content Rewards the brand funds a campaign before it runs. <!-- source: https://contentrewards.com/brands-terms 2026-12-25 --> DareBay also has a mode where the organizer pays you directly, and the campaign page says so.
 
 ### Can I be on both?
 
-Yes, if Whop can register you. Campaign budgets run out on every platform, so most clippers keep briefs from two or three sources.
+Yes, if Whop can register you. Budgets run out on every platform, so it helps to have work in two or three places.
 
 ## Where to next
 
-- [Whop Content Rewards review](/en/earnings/whop-content-rewards-review) - the platform on its own terms: campaigns, fees, payout timing
-- [Whop Content Rewards alternatives](/en/earnings/whop-content-rewards-alternatives) - ten platforms to run alongside or instead of Whop
-- [Clipping platforms that pay in Russia and CIS](/en/earnings/clipping-platforms-that-pay-in-russia-and-cis) - the country question answered for the whole region
-- [Clipping earnings calculator](/en/earnings/clipping-earnings-calculator) - what a rate turns into after threshold and cap, down to the sum on hand
+- [Whop Content Rewards review](/en/earnings/whop-content-rewards-review): the platform on its own terms, with campaigns, fees and payout timing
+- [Whop Content Rewards alternatives](/en/earnings/whop-content-rewards-alternatives): ten platforms to use with Whop or instead of it
+- [Clipping platforms that pay in Russia and CIS](/en/earnings/clipping-platforms-that-pay-in-russia-and-cis): the country question answered for the whole region
+- [Clipping earnings calculator](/en/earnings/clipping-earnings-calculator): what a rate turns into after the minimum and the cap

@@ -1,3 +1,5 @@
+import { existsSync, readFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
 import { LANDING_COPY, reviewLabel } from './copy'
 import { DATA, DEFAULT_COLUMNS, OWN_ID, REGION_FIELDS, bidiAttrs, byId, comparisonSnapshot, competitorSources, optIn, reviewPath, sourceIndex, sourcesOf, text, textLang } from './platforms'
@@ -230,6 +232,51 @@ describe('the compact dollars-per-1,000-views column', () => {
 
   it('is opt-in, not one of the columns a page gets by default', () => {
     expect(DEFAULT_COLUMNS).not.toContain('cpm')
+  })
+})
+
+describe('the payout-of-a-hit column', () => {
+  // `hit` is a score we work out from public boards: what the middle live TikTok campaign can pay for
+  // one clip with a million views. It decides who stands first, our own row included, so the order of
+  // a page that shows it has to follow the numbers and nothing else.
+  const pages = PAGES.flatMap((entry) => LOCALES.filter((locale) => entry.slugs[locale] !== undefined).map((locale) => sourceFile(entry, locale)!))
+    .map((file) => ({ file, path: fileURLToPath(new URL(`../../../${file}`, import.meta.url)) }))
+    .filter(({ path }) => existsSync(path))
+    .map(({ file, path }) => ({ file, body: readFileSync(path, 'utf8') }))
+    .map(({ file, body }) => ({ file, body, ids: /^compare:[\s\S]*?^  ids: \[([^\]]+)\]/m.exec(body)?.[1].split(',').map((id) => id.trim()) ?? [], hit: /^compare:[\s\S]*?^  columns: \[hit,/m.test(body) }))
+    .filter((page) => page.hit)
+
+  it('has a heading in every interface locale and is opt-in', () => {
+    for (const locale of LOCALES) expect(LANDING_COPY[locale].columns.hit, locale).toBeTruthy()
+    expect(optIn('hit')).toBe(true)
+    expect(DEFAULT_COLUMNS).not.toContain('hit')
+  })
+
+  it('states the number it sorts by, with the board and the day it was read', () => {
+    for (const platform of DATA.platforms) {
+      const field = platform.fields.hit
+      if (!field) continue
+      expect(typeof field.value, platform.id).toBe('number')
+      for (const written of Object.values(field.text)) expect(written, platform.id).toContain(`$${field.value}`)
+      expect(field.source?.url, platform.id).toMatch(/^https:\/\//)
+      expect(field.source?.date, platform.id).toMatch(/^\d{4}-\d{2}-\d{2}$/)
+    }
+  })
+
+  it('puts scored platforms first, best paid first, on every page that shows it', () => {
+    expect(pages.length).toBeGreaterThan(0)
+    for (const { file, ids } of pages) {
+      const scores = ids.map((id) => byId(id)?.fields.hit?.value ?? null)
+      const scored = scores.filter((score): score is number => score !== null)
+      expect(scores.slice(0, scored.length), file).toEqual(scored)
+      expect([...scored].sort((a, b) => b - a), file).toEqual(scored)
+    }
+  })
+
+  it('agrees with the ranking table written in the English roundup', () => {
+    const roundup = pages.find((page) => page.file === 'en/earnings/best-clipping-platforms.md')!
+    const written = [...roundup.body.matchAll(/^\| \d+\. [^|]*\| \*\*\$(\d+)\*\* \|/gm)].map((match) => Number(match[1]))
+    expect(written).toEqual(roundup.ids.map((id) => byId(id)?.fields.hit?.value).filter((score) => score !== undefined))
   })
 })
 

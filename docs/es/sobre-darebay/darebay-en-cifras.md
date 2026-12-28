@@ -32,8 +32,8 @@ Hay dos tipos de concurso. En un **concurso con fondo en la plataforma**, el pre
 
 | Dato | Valor | Fuente | Fecha |
 | --- | --- | --- | --- |
-| Tarifa por cada 1000 vistas | la fija la tarea; US$1,00–US$10,00 por cada 1000 vistas es el objetivo del producto en la fecha indicada, no una oferta vigente | decisión de producto | 2026-09-20 |
-| Tope por clip | lo fija la tarea; US$500 es el límite superior de la franja histórica, no un tope universal | reglas de la plataforma | 2026-08-23 |
+| Tarifa por cada 1000 vistas | la fija la tarea por cada 1000 vistas y se ve en su página antes de empezar | decisión de producto | 2026-09-20 |
+| Tope por clip | lo fija la tarea, hasta US$500 por clip; el tope exacto está en la página de la tarea | reglas de la plataforma | 2026-08-23 |
 | Umbral de vistas | lo fija cada tarea (valor predeterminado del sistema: 1000 vistas) | reglas de la plataforma | 2026-08-23 |
 | Comisión por crear un concurso | 0% | reglas de la plataforma | 2026-08-23 |
 | Comisión por recargar el presupuesto de un concurso | 0% | reglas de la plataforma | 2026-08-23 |

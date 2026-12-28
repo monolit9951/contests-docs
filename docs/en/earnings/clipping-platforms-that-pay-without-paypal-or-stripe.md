@@ -1,34 +1,62 @@
 ---
 title: "Clipping platforms that pay without PayPal or Stripe"
 description: "Compare bank, mobile wallet, USDT and Telegram Stars payouts for clipping work. Check network, minimum, fees and country rules before you post."
-provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
-numbers_used: []
+provenance: { snapshot_date: "2026-12-28", source: "darebay-prod" }
+numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_max_per_work_band_high]
 seo: true
 landing: true
 sources: visible
 hero:
-  updated: "2026-12-25"
+  updated: "2026-12-28"
   kicker: "Payout rails"
-  lede: "Start with the account or wallet you can receive money in. Check whether the campaign pays through a provider you can use, which network it sends on and how much you need to earn before withdrawal."
+  lede: "These platforms pay clippers without PayPal or Stripe: DareBay (USDT on TON), Clipster (bank transfer in seven places or USDT on Ethereum), Try Shoot (Wise transfer or USDT on Ethereum), and Vyro and Content Rewards (a Whop balance, then your bank or a wallet). On 28 December 2026 their middle campaigns could pay $450, $285, $186, $183 and $135 for one TikTok clip with a million views, after fees and caps. DareBay wants at least 35% of the views from the US, the UK or Canada and can cut the payout if your videos bring few app installs."
   secondary: "Rail matrix"
   takeaways:
+    - "<b>DareBay pays the most for a hit, in USDT on TON.</b> It has no country list. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs."
     - "<b>Clipster pays straight into a bank account in seven places.</b> Europe, the UK, India, Pakistan, Nepal, the Philippines and Indonesia, from a $50 balance and for a 5% fee. It says USDT (ERC20) works in every country."
     - "<b>Check two country lists.</b> Whop supports payouts to Nigeria. Vyro pays through Whop and excludes Nigeria."
-    - "<b>Each platform sends crypto on its own network.</b> Clipping.net sends USDT and USDC on Ethereum mainnet and nothing else; DareBay sends USDT on TON; Prime Oracles names six token/network pairs on five chains."
+    - "<b>Each platform sends crypto on its own network.</b> DareBay sends USDT on TON; Clipster and Try Shoot send it on Ethereum; Clipping.net sends USDT and USDC on Ethereum mainnet and nothing else; Prime Oracles names six token/network pairs on five chains."
     - "<b>Telegram Stars are not cash.</b> Telegram's own terms say Stars in a personal balance cannot be sold, withdrawn or transferred - they are spent inside Telegram."
 compare:
-  ids: [darebay, prime-oracles, klipni, clipping-net, vues, whop, vyro]
+  ids: [darebay, clipster, try-shoot, vyro, whop, prime-oracles, klipni, clipping-net, vues]
   columns: [payoutMethods, minPayout, fee]
   highlight: darebay
   title: "Payout methods, minimums and fees as each platform publishes them"
 method:
+  - "The sums follow one rule, the same for every platform. On 28 December 2026 we took each live TikTok campaign that shows its rate, minimum, cap and budget, worked out what one clip can earn after the platform's fee and the money left, and used the middle campaign. The tables start with the scored platforms, best paid first. Klipni, Clipping.net and Vues have no score, because their public pages don't show all of that."
+  - "DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for."
   - "Every rail, network, minimum and fee comes from the platform's own help page, documentation or terms, with the date we read it. Clipster, Content Rewards, Whop, Vyro, Vues, Prime Oracles, Wondeed, MetaClip, Elev8or and Try Shoot were read on 25 December 2026. The pages of PayPal, Stripe, Tether, TON and Telegram were read on 18 September 2026. Numbered references at the end of the article name the page and the day."
   - "\"Not published\" means the platform states the figure nowhere on its public pages. It is not a zero and not a no: it is a question for that platform's support before you cut the first clip, and on a payout rail it is the most expensive kind of blank."
   - "DareBay's own figures come from its own public pages, its terms and help pages, not from marketing copy. Where a platform's marketing page and its terms disagree, the terms are quoted and the disagreement is named."
 cta:
   title: "One rail, printed before you start"
-  lede: "DareBay pays a credited balance out in USDT on the TON network, or you receive the payout in Telegram Stars, and it publishes no country list at all. A request starts at 10 USDT, the form shows the fee and the amount to receive before you confirm, and the team checks every request by hand. Take a task off the board - there is no application and nobody counts your followers."
+  lede: "Three campaigns are open on DareBay with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. A credited balance goes out in USDT on the TON network or in Telegram Stars, from 10 USDT, and the form shows the fee and the amount to receive before you confirm."
 ---
+
+## Who pays without PayPal or Stripe, and how much
+
+DareBay, Clipster, Try Shoot and Prime Oracles don't need PayPal or Stripe at all. Vyro and Content Rewards pay into a Whop balance. From there Whop offers a bank account, a mobile wallet or crypto, depending on your country. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 -->
+
+### What one TikTok clip pays, on platforms that pay without PayPal or Stripe
+
+Each sum is what the platform's middle live TikTok campaign could pay for one clip on 28 December 2026, after the fee, the cap and the money left.
+
+| Platform | 1 million views | 100,000 views | 10,000 views | How the money reaches you |
+|---|---|---|---|---|
+| 1. [DareBay](https://darebay.com/en/tasks) | **$450** | $90 | $9 | USDT on TON or Telegram Stars, from 10 USDT. No country list <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 --> |
+| 2. [Clipster](/en/earnings/clipster-review) | **$285** | $95 | $9.50 | Bank transfer in Europe, the UK, India, Pakistan, Nepal, the Philippines and Indonesia, or USDT on Ethereum in every country, from $50 <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> |
+| 3. Try Shoot | **$186** | $139.50 | $13.95 | Bank transfer through Wise to a USD, GBP or EUR account, or USDT on Ethereum, from $10 <!-- source: https://tryshoot.com/help/what-currencies-can-i-withdraw-in 2026-12-25 -->. Not in 26 countries, Russia and Ukraine among them <!-- source: https://tryshoot.com/terms 2026-12-25 --> |
+| 4. [Vyro](/en/earnings/vyro-review) | **$183** | $105 | $17.50 | A Whop wallet, then a bank account, a mobile wallet or crypto, by country <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 -->. Not in 28 countries, Nigeria among them <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> |
+| 5. [Content Rewards](/en/earnings/whop-content-rewards-review) | **$135** | $90 | $11.25 | A Whop balance, then a bank account, a mobile wallet or crypto, by country <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 -->. Not in Russia or Belarus <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> |
+| 6. [Prime Oracles](/en/earnings/prime-oracles-review), English board | **$135** | $112.50 | $18 | USDT, USDC or TON on five chains, from $5 to $12 <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> |
+
+<!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> <!-- source: https://www.primeoracles.com/rewards 2026-12-28 -->
+
+**DareBay is first** because its three open campaigns have $25,000 to $50,000 each and pay up to $500 per video, so there's money left when a clip takes off. At least 35% of your views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You can live anywhere and be paid to a TON wallet, but the viewers have to be in those three countries. DareBay publishes this guide.
+
+**If your viewers are elsewhere,** start with Content Rewards: on 25 December 2026 only 20 of its 766 campaigns paid $0 for views from outside the countries they listed. <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> **For money in your own bank account,** take Clipster in its seven places and Content Rewards elsewhere.
+
+**By clip size,** Prime Oracles and Vyro pay the most at 10,000 views, Try Shoot at 100,000 to 150,000, Clipster at 200,000 to 300,000 and DareBay from about 320,000.
 
 ## Check the entire payout path before making clips
 
@@ -56,18 +84,19 @@ Stripe publishes a comparable list: "Stripe is currently supported in the follow
 
 Being paid *through* somebody else's Stripe integration is governed by another page: "Platforms based in the United States, United Kingdom, EEA, Canada, and Switzerland can transfer funds to connected accounts located in any of these same regions", and "Stripe doesn't support self-serve cross-border payouts to countries outside the listed regions". <!-- source: https://docs.stripe.com/connect/cross-border-payouts 2026-09-18 --> Ghana and Nigeria are on stripe.com and still sit outside that shorter set. [Clipping platforms that pay in Indonesia and the Philippines](/en/earnings/clipping-platforms-that-pay-in-indonesia-and-the-philippines) sets Connect beside Stripe's separate Global Payouts product and reads both for those two countries.
 
-## Eight platforms by payout rail
+## Nine platforms by payout rail
 
 | Platform | PayPal | Stripe | Bank or card | Crypto: coin and network | ID check before payout |
 |---|---|---|---|---|---|
 | DareBay | no | no | per-contest reward only | USDT on TON | where the law requires it, per its terms<!-- source: https://darebay.com/en/legal/terms 2026-09-24 --> |
 | Clipster | yes, through a partner, but not in every country <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> | no | bank transfer in Europe, the UK, India, Pakistan, Nepal, the Philippines and Indonesia; a Visa prepaid card in some countries <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> | USDT on Ethereum (ERC20), in every country <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> | not published |
+| Try Shoot | no | no | bank transfer through Wise to a USD, GBP or EUR account <!-- source: https://tryshoot.com/help/what-currencies-can-i-withdraw-in 2026-12-25 --> | USDT on Ethereum <!-- source: https://tryshoot.com/help/what-currencies-can-i-withdraw-in 2026-12-25 --> | yes, a government ID before the first withdrawal <!-- source: https://tryshoot.com/terms 2026-12-25 --> |
+| Vyro | from the Whop wallet, by country <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 --> | no <!-- source: https://vyro.com/changelog/more-ways-to-get-paid-with-whop 2026-12-25 --> | bank account or mobile wallet, from the Whop wallet <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 --> | crypto from the Whop wallet, coin and network not published <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 --> | yes, by Whop, before you can join a campaign <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> |
+| Whop Content Rewards | Content Rewards' help center names it <!-- source: https://help.contentrewards.com/en/articles/16817239-withdraw-your-earnings 2026-12-25 -->, while Whop's docs tie it to sales paid through PayPal <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 --> | not published | bank account or mobile wallet, by country <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 --> | crypto wallet, by country; coin and network not published <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 --> | yes, including a document upload <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> |
 | Prime Oracles | no | no | USD through Garna (Cyprus) to a verified Garna account, described in its agreement <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> | USDT on Tron, BNB Smart Chain or Solana; USDC on Ethereum or Solana; TON <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> | Garna's own KYC, to a verified Garna account; terms require consent to verification <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> |
 | Klipni | no | no | bank details, Russian tax status required <!-- source: https://klipni.com/legal/terms 2026-09-18 --> | no | tax status, verified in-app |
 | Clipping.net | yes | no | no | USDC and USDT, Ethereum mainnet only <!-- source: https://clipping.net/docs/clippers/payments 2026-09-18 --> | not published |
 | Vues | only if a brand offers it <!-- source: https://vues.app/terms 2026-12-25 --> | yes, payouts are set up through it <!-- source: https://vues.app/ios 2026-12-25 --> | bank account, by country <!-- source: https://vues.app/ios 2026-12-25 --> | USDC, by country; the network isn't named <!-- source: https://vues.app/ios 2026-12-25 --> | may be required <!-- source: https://vues.app/terms 2026-12-25 --> |
-| Whop Content Rewards | Content Rewards' help center names it <!-- source: https://help.contentrewards.com/en/articles/16817239-withdraw-your-earnings 2026-12-25 -->, while Whop's docs tie it to sales paid through PayPal <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 --> | not published | bank account or mobile wallet, by country <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 --> | crypto wallet, by country; coin and network not published <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 --> | yes, including a document upload <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> |
-| Vyro | from the Whop wallet, by country <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 --> | no <!-- source: https://vyro.com/changelog/more-ways-to-get-paid-with-whop 2026-12-25 --> | bank account or mobile wallet, from the Whop wallet <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 --> | crypto from the Whop wallet, coin and network not published <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 --> | yes, by Whop, before you can join a campaign <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> |
 
 <LCompare />
 
@@ -75,9 +104,9 @@ Being paid *through* somebody else's Stripe integration is governed by another p
 
 **Whop** lists Pakistan, Bangladesh, Egypt, Ghana, Nepal, India and Nigeria among its payout destinations. The methods vary by country. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> [Content Rewards](/en/earnings/whop-content-rewards-review) has a separate creator fee of 10% on CPM and Pool earnings. <!-- source: https://contentrewards.com/terms 2026-12-25 --> Check the withdrawal fees in Whop too.
 
-**Vues** pays to a bank account or a USDC wallet through Stripe. <!-- source: https://vues.app/ios 2026-12-25 --> Its terms also allow what a brand switches on, "which may include cryptocurrency (such as USDT), PayPal, or Zelle". <!-- source: https://vues.app/terms 2026-12-25 --> They make the brand responsible for paying you. The [Vues review](/en/earnings/vues-review) explains what that means.
-
 **[Prime Oracles](/en/earnings/prime-oracles-review)** pays in crypto and takes 10% when you withdraw, from $5 to $12 depending on the network. <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 --> If you live in the EU, the UK or the US, its own documents disagree. The agreement lets you join as a creator only <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 -->, while its AML policy lists you among the people it doesn't serve. <!-- source: https://www.primeoracles.com/aml-policy 2026-12-25 -->
+
+**Vues** pays to a bank account or a USDC wallet through Stripe. <!-- source: https://vues.app/ios 2026-12-25 --> Its terms also allow what a brand switches on, "which may include cryptocurrency (such as USDT), PayPal, or Zelle". <!-- source: https://vues.app/terms 2026-12-25 --> They make the brand responsible for paying you. The [Vues review](/en/earnings/vues-review) explains what that means.
 
 **Local boards** pay into local accounts. Klipni needs a Russian tax status and takes 5%. In India, [ClipGrow](/en/earnings/clipgrow-review) and [INDclipping](/en/earnings/indclipping-review) pay by UPI. [Wondeed](/en/earnings/is-wondeed-legit) pays by UPI, PayPal or USDC/USDT, and had 1 live campaign on 25 December 2026. <!-- source: https://www.wondeed.com/docs/payouts 2026-12-25 --> <!-- source: https://www.wondeed.com/campaigns 2026-12-25 -->
 
@@ -99,7 +128,7 @@ A channel or a bot has its own Star balance, and that one can be withdrawn after
 
 ## Payoneer, Wise and plain bank transfer
 
-The eight platforms above don't pay to Payoneer or Wise by name. Three smaller boards do. MetaClip, mostly for Roblox clips, pays local accounts through Wise in 40 countries, including India, Pakistan, Nigeria, Kenya and the Philippines, from $10. <!-- source: https://metaclip.app/payouts 2026-12-25 --> It keeps 15%. <!-- source: https://metaclip.app/tos 2026-12-25 --> Try Shoot sends bank transfers through Wise to a USD, GBP or EUR account, takes 7% plus the transfer cost and pays from $10. <!-- source: https://tryshoot.com/help/shoot-fees-explained 2026-12-25 --> <!-- source: https://tryshoot.com/help/what-currencies-can-i-withdraw-in 2026-12-25 --> It holds your earnings for 10 days first. <!-- source: https://tryshoot.com/help/when-do-you-get-paid 2026-12-25 --> Elev8or accepts a payment link from Payoneer, Wise, PayPal and other services, or a UPI ID in India. <!-- source: https://www.elev8or.io/help/payments/creator-payouts 2026-12-25 -->
+Of the nine platforms above only Try Shoot names Wise, and none names Payoneer. MetaClip, mostly for Roblox clips, pays local accounts through Wise in 40 countries, including India, Pakistan, Nigeria, Kenya and the Philippines, from $10. <!-- source: https://metaclip.app/payouts 2026-12-25 --> It keeps 15%. <!-- source: https://metaclip.app/tos 2026-12-25 --> Try Shoot sends its Wise transfers to a USD, GBP or EUR account, takes 7% plus the transfer cost and pays from $10. <!-- source: https://tryshoot.com/help/shoot-fees-explained 2026-12-25 --> <!-- source: https://tryshoot.com/help/what-currencies-can-i-withdraw-in 2026-12-25 --> It holds your earnings for 10 days first. <!-- source: https://tryshoot.com/help/when-do-you-get-paid 2026-12-25 --> Elev8or accepts a payment link from Payoneer, Wise, PayPal and other services, or a UPI ID in India. <!-- source: https://www.elev8or.io/help/payments/creator-payouts 2026-12-25 -->
 
 A plain bank transfer always comes with a condition. Clipster covers seven places. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> Whop checks your identity first. <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> Klipni needs a Russian tax status.
 
@@ -118,14 +147,16 @@ PayPal lists among its Restricted Activities "Provide false, inaccurate or misle
 
 ## When another platform suits you better than DareBay
 
-DareBay pays a credited balance out in USDT on the TON network, or you receive the payout in Telegram Stars; it publishes no country list and asks for no followers, application or tax status. Entering is free and nothing is taken from a task budget; withdrawing a credited balance carries 10% (default), deducted inside a request that starts at 10 USDT, and the team checks every request by hand with no promised settlement time. Detail: [withdrawals](/en/help/darebay-withdrawals), [fees](/en/help/what-commission), [the wallet page](/en/help/paying-with-crypto).
+DareBay pays a credited balance out in USDT on the TON network, or you receive the payout in Telegram Stars; it publishes no country list and asks for no followers, application or tax status. Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
+
+Entering is free and nothing is taken from a task budget; withdrawing a credited balance carries 10% (default), deducted inside a request that starts at 10 USDT, and the team checks every request by hand with no promised settlement time. Detail: [withdrawals](/en/help/darebay-withdrawals), [fees](/en/help/what-commission), [the wallet page](/en/help/paying-with-crypto).
 
 So others fit better in four situations:
 
 - **You need money in a bank account or on PayPal.** DareBay's wizard offers neither. Clipster reaches bank accounts in seven places and PayPal in some countries. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> Whop reaches a bank account, a mobile wallet or crypto <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/payout-methods 2026-12-25 -->; Clipping.net pays by PayPal, and Vyro sends cash-outs to a Whop wallet, where it lists a bank account and PayPal among the ways out, depending on your country. <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 -->
-- **You need a chain other than TON.** Prime Oracles names Tron, BNB Smart Chain, Solana and Ethereum; Clipster and Clipping.net use Ethereum.
+- **You need a chain other than TON.** Prime Oracles names Tron, BNB Smart Chain, Solana and Ethereum; Clipster, Try Shoot and Clipping.net use Ethereum.
 - **You want a smaller floor or a machine-handled release.** DareBay's floor is 10 USDT and a person reviews every request; Prime Oracles' floor runs from $5 to $12 depending on the network <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 -->, so it undercuts 10 USDT only on some of them.
-- **You want more live campaigns at once.** On 25 December 2026 Content Rewards had 766 <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> and Clipster 101. <!-- source: https://www.clipster.com/discover 2026-12-25 --> A clipper tied to one board waits when its budgets drain.
+- **You want more live campaigns at once.** On 28 December 2026 Content Rewards had 742 <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> and Clipster 82. <!-- source: https://www.clipster.com/discover 2026-12-28 --> A clipper tied to one board waits when its budgets drain.
 
 Those options come with a country list, an identity check or both. Whop asks for a document before paying out, and Vyro keeps a list of 28 countries it does not pay<!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 -->. DareBay's comes with one chain, a manual review and, per its terms, identity verification where the law requires it<!-- source: https://darebay.com/en/legal/terms 2026-09-24 -->.
 
@@ -135,10 +166,11 @@ Those options come with a country list, an identity check or both. Whop asks for
 
 ### Which clipping platforms pay without PayPal or Stripe?
 
-Four of the eight here can pay you without either:
+Five of the nine here can pay you without either:
 
-- Clipster: a bank transfer in seven places, or USDT on Ethereum in every country. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 -->
 - DareBay: USDT on TON, or the payout received in Telegram Stars.
+- Clipster: a bank transfer in seven places, or USDT on Ethereum in every country. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 -->
+- Try Shoot: a Wise transfer to a USD, GBP or EUR account, or USDT on Ethereum. <!-- source: https://tryshoot.com/help/what-currencies-can-i-withdraw-in 2026-12-25 -->
 - Prime Oracles: USDT, USDC or TON on five chains. <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 -->
 - Klipni: Russian bank details and a Russian tax status.
 

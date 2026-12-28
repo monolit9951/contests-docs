@@ -1,15 +1,15 @@
 ---
 title: "Is Clipster legit? Review: 5% fee, $50 minimum, payouts"
 description: "Clipster (clipster.com, ex clipster.gg) pays after a campaign ends: withdrawals start at a $50 balance and cost 5%. What its terms and help centre say, dated."
-provenance: { snapshot_date: "2026-12-25", source: "darebay-prod" }
+provenance: { snapshot_date: "2026-12-28", source: "darebay-prod" }
 numbers_used: [ppv_cpm_band_low, ppv_cpm_band_high, ppv_max_per_work_band_high, commission_crypto, commission_fiat]
 seo: true
 landing: true
 sources: visible
 hero:
-  updated: "2026-12-25"
+  updated: "2026-12-28"
   kicker: "Platform review"
-  lede: "Clipster is a real, working campaign board run by Saikyo LLC, a Wyoming company. On 25 December 2026 it listed 101 campaigns, and nearly half of them paid $1 per 1,000 views. You can withdraw from a $50 balance, and each withdrawal costs 5%. Bank transfers reach seven places, and USDT works in every country. The money comes only after a campaign ends. Clipster's own pages disagree on three points, so read those before your first post."
+  lede: "Clipster is a real, working campaign board run by Saikyo LLC, a Wyoming company. On 28 December 2026 it listed 82 campaigns, and 35 of them paid $1 per 1,000 views. You can withdraw from a $50 balance, and each withdrawal costs 5%. Bank transfers reach seven places, and USDT works in every country. The money comes only after a campaign ends. Clipster's own pages disagree on three points, so read those before your first post."
   secondary: "Comparison table"
   takeaways:
     - "<b>A named US company is your counterparty.</b> The Creator Terms are with Saikyo LLC of Sheridan, Wyoming, under Wyoming law, with individual arbitration and a $500 cap on its liability to you."
@@ -17,17 +17,17 @@ hero:
     - "<b>The money comes after the campaign ends.</b> Clipster's pages then give three different waits, from 24 hours to 5 business days. The terms pay only for posts the brand approves."
     - "<b>Your audience matters more than your country.</b> Content aimed mainly at a South Asian audience is rejected, and captions must be in English."
 compare:
-  ids: [clipster, clipping-net, vyro, whop, darebay]
-  columns: [fee, minPayout, payoutMethods, threshold, cap, escrow]
+  ids: [darebay, clipster, vyro, whop, clipping-net]
+  columns: [hit, fee, minPayout, payoutMethods, threshold, cap]
   highlight: darebay
-  title: "Clipster and four other platforms on fee, minimum payout, payout methods, view threshold, cap and budget"
+  title: "Clipster and four other platforms on what a hit pays, fee, minimum payout, payout methods, view threshold and cap"
 method:
-  - "On 25 December 2026 we read Clipster's home page, its help articles on set-up, clip rules, payment and withdrawals, its General Campaign Rules, its Creator and Brand Terms, its reviews page and its app store pages. We counted the 101 campaigns in the public list that the Discover page loads for a visitor who is not signed in. No account was opened and no payout was made."
+  - "On 25 December 2026 we read Clipster's home page, its help articles on set-up, clip rules, payment and withdrawals, its General Campaign Rules, its Creator and Brand Terms, its reviews page and its app store pages. On 28 December we counted the 82 campaigns in the public list that the Discover page loads for a visitor who is not signed in. No account was opened and no payout was made."
   - "Clipster's Creator and Brand Terms carry no date, so they are quoted as they stood on the day we read them. Payout totals come from Clipster's own pages and were not checked independently. Campaigns that run only in Discord are outside the public board and were not counted."
-  - "Where a Clipster page and the Creator Terms disagree, both are quoted with their source. The other platforms in the table keep the date shown next to each of their sources. DareBay's figures come from its own public pages."
+  - "Where a Clipster page and the Creator Terms disagree, both are quoted with their source. The other platforms in the table keep the date shown next to each of their sources. The table is in the order of its first column: what the middle live TikTok campaign can pay for one clip with a million views after the platform's fee, the cap and the money left. DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for."
 cta:
   title: "Read the rate, the threshold and the cap before you post"
-  lede: "On DareBay each task sets its rate per 1,000 counted views, its view threshold and its cap per clip and prints them on the card: $1–$10 per 1,000 views depending on the task, up to $500 per clip. There is no application and no follower minimum. Task earnings carry a 0% fee, 10% by default is deducted when you withdraw, and a withdrawal request starts at 10 USDT; the team checks the request before sending. The payout is USDT on the TON network, or Telegram Stars."
+  lede: "On DareBay every campaign page shows its rate, its minimum and its cap. On December 28, 2026 three campaigns were open at $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. There is no application and no follower minimum. Task earnings carry a 0% fee, 10% by default is deducted when you withdraw, and a withdrawal request starts at 10 USDT; the team checks the request before sending. The payout is USDT on the TON network, or Telegram Stars."
 ---
 ## Who runs Clipster
 
@@ -41,17 +41,17 @@ There are apps for Android and iPhone. On 25 December 2026 Google Play showed 4.
 
 ## What a Clipster campaign pays, and what is left after the fee
 
-The public board listed 101 campaigns on 25 December 2026: 65 music, 16 clipping, 13 logo and 7 UGC. <!-- source: https://www.clipster.com/discover 2026-12-25 --> A card shows the rate per 1 million views, so divide it by 1,000. A card with $1,000 per 1M pays $1 per 1,000 views.
+The public board listed 82 campaigns on 28 December 2026: 47 music, 15 clipping, 13 logo and 7 UGC. <!-- source: https://www.clipster.com/discover 2026-12-28 --> A card shows the rate per 1 million views, so divide it by 1,000. A card with $1,000 per 1M pays $1 per 1,000 views.
 
-| On the 101 campaigns | Range | Typical |
+| On the 82 campaigns | Range | Typical |
 |---|---|---|
-| Rate per 1,000 views | $0.10 to $6 | $1.00, on 49 of them |
-| Rate on clipping briefs only | $0.25 to $4 | $1.75 |
-| Minimum views per post | 400 to 5,000 | 2,000, on 43 of them |
+| Rate per 1,000 views | $0.10 to $6 | $1.00, on 35 of them |
+| Rate on clipping briefs only | $0.25 to $4 | $2.00 |
+| Minimum views per post | none to 5,000 | 2,000, on 30 of them |
 | Most one post can earn | $50 to $2,000 | $350 |
 | Most one profile can earn | $100 to $5,000 | $800 |
 
-<!-- source: https://www.clipster.com/discover 2026-12-25 -->
+<!-- source: https://www.clipster.com/discover 2026-12-28 -->
 
 Three rules decide what one post earns:
 
@@ -99,7 +99,7 @@ The filter is your audience. Campaigns target countries such as the US, the UK, 
 - Captions must be in English. <!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-25 -->
 - Music campaigns also want on-screen text and voice in English. Russian, Arabic, Hindi or Indonesian is accepted only if the brief says so. <!-- source: https://www.clipster.com/general-campaign-rules 2026-12-25 -->
 
-Some campaigns ask for more. On 25 December, 22 of the 101 set a follower minimum of 100 to 20,000, 12 took applications only, and 16 had a rule about where your audience lives. Two examples: at least 20% in the US, or at most 15% in India. <!-- source: https://www.clipster.com/discover 2026-12-25 -->
+Some campaigns ask for more. On 28 December, 23 of the 82 set a follower minimum of 100 to 20,000, 14 took applications only, and 17 had a rule about where your audience lives. Two examples: at least 20% in the US, or at most 15% in India. <!-- source: https://www.clipster.com/discover 2026-12-28 -->
 
 So Clipster can pay you in Indian, Pakistani or Nepali rupees and still reject your cricket clips.
 
@@ -122,7 +122,7 @@ Know four more rules before your first post:
 
 ## Who Clipster suits
 
-- **You make music edits for TikTok.** Music campaigns were 65 of the 101 on the board. <!-- source: https://www.clipster.com/discover 2026-12-25 -->
+- **You make music edits for TikTok.** Music campaigns were 47 of the 82 on the board. <!-- source: https://www.clipster.com/discover 2026-12-28 -->
 - **You want money in a bank account** in Europe, the UK, India, Pakistan, Nepal, the Philippines or Indonesia.
 - **You have an Ethereum wallet.** Clipster says its USDT (ERC20) payouts work in every country.
 - **Your posts already reach English-speaking viewers,** and you expect to earn more than $50.
@@ -131,16 +131,19 @@ It's the weaker choice if you post for a South Asian, African or Southeast Asian
 
 ## Clipster or DareBay: the floor, the audience rule and the budget
 
-Both pay per counted view on your own account, and both show the rate, the view threshold and the cap before you post. They differ in four places.
+Both pay per counted view on your own account, and both show the rate, the view threshold and the cap before you post. For a hit DareBay pays more: a TikTok clip with a million views could bring $450 in its middle campaign on December 28, 2026, against $285 on Clipster. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 -->
+
+DareBay's three open campaigns pay $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
+
+They differ in five more places.
 
 - **The payout floor and the fee.** Clipster: a $50 balance, then 5% of each withdrawal. DareBay: task earnings carry a 0% fee, 10% by default is deducted when you withdraw, and a withdrawal request starts at 10 USDT; the team checks the request before sending. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-11-14 -->
 - **The rail.** Clipster: PayPal, prepaid card, gift card, USDT on ERC20, or a bank transfer in the seven places above. DareBay: USDT on the TON network, or Telegram Stars. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-11-14 -->
 - **Who may take part.** Clipster rejects content for several audiences and languages, and some campaigns ask for followers or an application. DareBay keeps no country list, and there is no application and no follower minimum. <!-- source: https://darebay.com/en/about/darebay-at-a-glance 2026-11-14 -->
-- **The budget.** On Clipster the home page and the Brand Terms describe the brand's payment differently, as quoted above. On DareBay a wallet-backed task locks its budget on the platform before it starts, and a manual-payout task, where the organizer pays directly, is labelled on the card. <!-- source: https://darebay.com/en/about/payout-guarantee 2026-11-14 -->
+- **The budget.** On Clipster the home page and the Brand Terms describe the brand's payment differently, as quoted above. On DareBay a wallet-backed task locks its budget on the platform before it starts, and all three open campaigns work this way. <!-- source: https://darebay.com/en/about/payout-guarantee 2026-11-14 -->
+- **Which views count.** Clipster counts only the views after you submit. <!-- source: https://www.clipster.com/help-centre/getting-started/how-does-clipster-work 2026-12-25 --> DareBay counts the video's whole public view counter, including the views from before you sent the link.
 
-On DareBay the rate per 1,000 counted views, the view threshold and the cap per clip are set by each task and printed on its card: $1–$10 per 1,000 views depending on the task, up to $500 per clip. <!-- source: https://darebay.com/en/about/darebay-at-a-glance 2026-11-14 -->
-
-Start from the thing you can't change. If you need a bank transfer or PayPal, choose Clipster. If you can only use a TON wallet, choose DareBay. If your first payouts will be small, compare the floors: $50 against 10 USDT. Nothing stops you from using both.
+Start from the thing you can't change. If you need a bank transfer or PayPal, choose Clipster. If you can only use a TON wallet, or your videos can take off with viewers in those three countries, choose DareBay. If your first payouts will be small, compare the floors: $50 against 10 USDT. Nothing stops you from using both.
 
 For the wider field, see [the best clipping platforms](/en/earnings/best-clipping-platforms) and [Clipping.net alternatives](/en/earnings/clipping-net-alternatives). [Nine questions before choosing a platform](/en/earnings/how-to-choose-a-clipping-platform) is the checklist behind this review.
 

@@ -86,7 +86,7 @@ Take a paid campaign. A brand sets a price per 1,000 views, you make a video for
 3. **Send the link right after posting.** Many boards count views only from that moment.
 4. **Wait for approval.** A rejected clip isn't paid, whatever its views.
 
-Here are three you can open now. DareBay's [campaigns for Brolivo](https://darebay.com/en/tasks) pay $0.75 to $1 per 1,000 views on TikTok or Instagram from 3,000 views, up to $500 per video. At $1 that's $100 for 100,000 views and $500 for a million, or $90 and $450 after the 10% withdrawal fee. At least 35% of the views must come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
+Here are three you can open now. DareBay's [campaigns for Brolivo](https://darebay.com/en/tasks) pay $0.75 to $1 per 1,000 views on TikTok or Instagram from 3,000 views, up to $500 per video. At $1 that's $100 for 100,000 views and $500 for a million, or $90 and $450 after the 10% withdrawal fee. The full terms open after a free sign-up. DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
 
 Other boards are in our [comparison of clipping platforms](/en/earnings/best-clipping-platforms). For pay by topic, see [clipping rates by niche](/en/earnings/clipping-rates-by-niche).
 

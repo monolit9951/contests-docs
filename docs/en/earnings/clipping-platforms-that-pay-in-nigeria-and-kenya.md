@@ -9,10 +9,10 @@ sources: visible
 hero:
   updated: "2026-12-28"
   kicker: "Payout access · Nigeria, Kenya, Ghana"
-  lede: "In Nigeria, DareBay pays clippers in USDT on TON, Clipster and Try Shoot in USDT on Ethereum, and Content Rewards through Whop. On 28 December 2026 their middle campaigns could pay $450, $285, $186 and $135 for one TikTok clip with a million views, after fees and caps. Vyro ($183) pays Kenya and Ghana but not Nigeria. DareBay wants at least 35% of the views from the US, the UK or Canada and can cut the payout if your videos bring few app installs. For viewers at home, start with Content Rewards."
+  lede: "In Nigeria, DareBay pays clippers in USDT on TON, Clipster and Try Shoot in USDT on Ethereum, and Content Rewards through Whop. On 28 December 2026 their middle campaigns could pay $450, $285, $186 and $135 for one TikTok clip with a million views, after fees and caps. Vyro ($183) pays Kenya and Ghana but not Nigeria. For viewers at home, start with Content Rewards."
   secondary: "Country table"
   takeaways:
-    - "<b>DareBay pays the most for a clip that takes off.</b> The cap is $500 per video, and each open campaign has at least $25,000. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs."
+    - "<b>DareBay pays the most for a clip that takes off.</b> The cap is $500 per video, and each open campaign has at least $25,000."
     - "<b>DareBay has no country list.</b> The balance leaves as USDT on the TON network, on a request from 10 USDT with a 10% fee taken inside it."
     - "<b>Clipster says USDT (ERC20) works in every country.</b> You need a $50 balance, and it takes 5%. It may reject clips aimed mainly at an African audience."
     - "<b>Whop lists all three countries for payouts.</b> That's how Content Rewards pays. There are no crypto payouts in Kenya and Ghana. Vyro pays through Whop too, but excludes Nigeria."
@@ -31,7 +31,7 @@ method:
   - "Payment-service availability comes from PayPal's, Stripe's and Wise's own reference pages, and the regulatory lines from the CBN, SEC Nigeria, the Nigeria Revenue Service, the CBK, the KRA and the Bank of Ghana. DareBay's own figures come from its own public pages."
 cta:
   title: "Paid the same way in Lagos, Nairobi and Accra"
-  lede: "Three campaigns are open on DareBay with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. You're paid in USDT on the TON network, from 10 USDT, with no country list and no application."
+  lede: "Three campaigns are open on DareBay with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video. The full terms open after a free sign-up. You're paid in USDT on the TON network, from 10 USDT, with no country list and no application."
 ---
 
 ## Who pays clippers in Nigeria, Kenya and Ghana
@@ -52,7 +52,7 @@ Each sum is what the middle live TikTok campaign on that platform could pay on 2
 
 <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
-**DareBay is first** because its three open campaigns have $25,000 to $50,000 each and pay up to $500 per video, so there's money left when a clip takes off. At least 35% of your views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> Living in Lagos, Nairobi or Accra is fine, but the viewers have to be in those three countries. DareBay publishes this guide.
+**DareBay is first** because its three open campaigns have $25,000 to $50,000 each and pay up to $500 per video, so there's money left when a clip takes off. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> DareBay publishes this guide.
 
 **If your viewers are at home,** start with Content Rewards. On 25 December 2026 only 20 of its 766 campaigns paid $0 for views from outside the countries they listed. <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> In Kenya and Ghana add Vyro, which counts views wherever the viewers are. <!-- source: https://vyro.com/help/earnings-and-payments/what-are-eligible-views 2026-12-25 --> Clipster may reject clips aimed mainly at an African audience <!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-25 -->, and Try Shoot asks for proof of where your viewers are. <!-- source: https://tryshoot.com/discover 2026-12-28 -->
 
@@ -110,7 +110,7 @@ Three boards name Nigeria first among the markets they are built for. The first 
 
 | Platform | How it pays | Rails | Minimum | What it does not publish |
 |---|---|---|---|---|
-| **DareBay** | $0.75 to $1 per 1,000 views on its three open campaigns, up to $500 per video; at least 35% of the views from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs <!-- source: https://darebay.com/en/tasks 2026-12-28 -->. Nothing is taken from the task budget, then 10% (default) is deducted inside the withdrawal request | USDT on the TON network, or the payout received in Telegram Stars; no country list | request from 10 USDT | nothing from this table: its rate, rails, minimum and fee are all published |
+| **DareBay** | $0.75 to $1 per 1,000 views on its three open campaigns, up to $500 per video <!-- source: https://darebay.com/en/tasks 2026-12-28 -->. Nothing is taken from the task budget, then 10% (default) is deducted inside the withdrawal request | USDT on the TON network, or the payout received in Telegram Stars; no country list | request from 10 USDT | nothing from this table: its rate, rails, minimum and fee are all published |
 | **ClipperFC**, Lagos | "(Total Views ÷ 1,000) × Rate per 1k views", with the brand setting the rate, ₦500 per 1,000 marked an "Example rate", and a 15% platform fee off creator earnings; views are self-reported with screenshots an admin verifies <!-- source: https://clipperfc.com/how-it-works/clipping 2026-09-19 --> <!-- source: https://clipperfc.com/ 2026-09-19 --> | bank (NUBAN), PayPal or a BTC wallet, 1–3 business days after review, creator payout fee "None" <!-- source: https://app.clipperfc.com/legal/terms 2026-09-19 --> <!-- source: https://clipperfc.com/for-brands 2026-09-19 --> | Not published | how a PayPal payout reaches creators it places "across all 36 Nigerian states", a view threshold, a per-clip cap, a follower minimum, an ID check, or an operator name behind "based in Lagos, Nigeria" <!-- source: https://clipperfc.com/guides 2026-09-19 --> <!-- source: https://app.clipperfc.com/legal/privacy 2026-09-19 --> |
 | **ClippaPay**, Abuja | pays for views checked by AI scanning and human review, on content "reviewed daily" <!-- source: https://clippapay.com/ 2026-09-19 --> | bank transfer or a USDT wallet | wallet balance above ₦1,000 <!-- source: https://clippapay.com/ 2026-09-19 --> | any rate per 1,000, and terms outside the dashboard login; its Play listing is filed under the developer name UleinsonTech Solutions <!-- source: https://play.google.com/store/apps/details?id=com.clippadigitalhubltd.clippapayapp 2026-09-19 --> |
 | **ClipToCash** | not paying yet: "We're onboarding in waves", with $0.50–$2.00 per 1,000 flagged "Illustrative rates" <!-- source: https://cliptocash.io/ 2026-12-25 --> | promises a local bank account or a stablecoin wallet | Not published | a launch date, a fee, an operator name or a terms page <!-- source: https://cliptocash.io/ 2026-09-19 --> |
@@ -139,7 +139,7 @@ For tax in detail, see [taxes for clippers](/en/earnings/taxes-for-clippers). Th
 
 ## A DareBay payout in Lagos, Nairobi and Accra, and when another platform fits better
 
-DareBay has no country list: only people on sanctions lists are barred, and every clipper is paid the same way. <!-- source: https://darebay.com/en/legal/terms 2026-09-24 --> Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video. You make short videos in English built around a text chat and post them on TikTok or Instagram Reels, so there's no stream to cut. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You need no followers, no portfolio and no application.
+DareBay has no country list: only people on sanctions lists are barred, and every clipper is paid the same way. <!-- source: https://darebay.com/en/legal/terms 2026-09-24 --> Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video. You make short videos in English built around a text chat and post them on TikTok or Instagram Reels, so there's no stream to cut. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You need no followers, no portfolio and no application.
 
 You can take the money once your video is approved, without waiting for the campaign to end. That video then stops earning. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 --> It leaves as USDT on the TON network, on a request from 10 USDT. A 10% (default) fee is deducted inside the request, and you see the amount to receive before you confirm. That's the only charge a clipper pays. The steps are on the [withdrawals page](/en/help/darebay-withdrawals), and rates across the market are in [how much clipping pays](/en/earnings/how-much-clipping-pays).
 
@@ -158,7 +158,7 @@ For the wider field, see [the best clipping platforms](/en/earnings/best-clippin
 
 ### Which clipping platform pays the most in Nigeria?
 
-DareBay, for a clip that takes off. On 28 December 2026 its middle campaign could pay $450 for a million TikTok views, against $285 on Clipster, $186 on Try Shoot and $135 on Content Rewards. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. If your viewers are in Nigeria, start with Content Rewards. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
+DareBay, for a clip that takes off. On 28 December 2026 its middle campaign could pay $450 for a million TikTok views, against $285 on Clipster, $186 on Try Shoot and $135 on Content Rewards. If your viewers are in Nigeria, start with Content Rewards. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
 ### Does Whop pay Nigerians?
 

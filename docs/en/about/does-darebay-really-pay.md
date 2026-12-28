@@ -22,7 +22,7 @@ You withdraw from 10 USDT, minus a 10% default fee, in USDT on TON or Telegram S
 6. **You take the money.** Press Claim now on an approved video, or wait: when a wallet-backed contest ends, the rest is credited to your balance automatically.
 7. **You withdraw it.** Request 10 USDT or more. The form shows the fee and the amount you'll receive, and the team checks the request before sending it.
 
-Two conditions on the open campaigns decide whether you're paid in full: at least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for.
+You're paid in full when your video meets the campaign's terms. They open after a free sign-up, so read them before you make the video. DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for.
 
 ## Which views are paid
 

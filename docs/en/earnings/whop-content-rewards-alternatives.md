@@ -8,7 +8,7 @@ landing: true
 hero:
   updated: "2026-12-28"
   kicker: "Whop alternatives · counted December 28, 2026"
-  lede: "If your clips can take off, go to DareBay, our platform. On December 28, 2026 its middle campaign could pay $450 for one TikTok clip with a million views, against $135 on Content Rewards. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. If your clips usually get 100,000 views or fewer, go to Try Shoot or Vyro."
+  lede: "If your clips can take off, go to DareBay, our platform. On December 28, 2026 its middle campaign could pay $450 for one TikTok clip with a million views, against $135 on Content Rewards. If your clips usually get 100,000 views or fewer, go to Try Shoot or Vyro."
   secondary: "Compare the alternatives"
   takeaways:
     - "<b>The cap and the money left decide what a hit earns.</b> The middle Content Rewards campaign stops at $150 per clip and has a $1,000 budget."
@@ -35,9 +35,9 @@ cta:
 
 **Pick DareBay if a clip of yours can reach a few hundred thousand views.** Its three open campaigns pay $0.75 to $1 per 1,000 views, up to $500 per video, and each has $25,000 to $50,000, so a hit can be paid in full. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> On Content Rewards, only 32 of 648 TikTok offers would pay more than $450 for a million views. <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
-Two conditions apply on DareBay: at least 35% of your views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. The work is a short video in English built around a text chat, made in a free generator or your own editor, so there's no stream to cut. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
+The work is a short video in English built around a text chat, made in a free generator or your own editor, so there's no stream to cut. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
 
-This is what the middle live TikTok campaign on each site could pay for one clip on December 28, 2026, after the site's fee, the cap and the money left:
+This is what the middle live TikTok campaign on each site could pay on December 28, 2026 for one clip that meets its terms, after the site's fee, the cap and the money left:
 
 | Platform | 1 million views | 100,000 views | 10,000 views | Typical campaign budget |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ This is what the middle live TikTok campaign on each site could pay for one clip
 
 | Your situation | Go to | Know before you start |
 |---|---|---|
-| Your clips can pass 320,000 views | [DareBay](https://darebay.com/en/tasks) | Videos in English, at least 35% of the views from the US, the UK or Canada. A video earns from 3,000 views, and then every view is paid |
+| Your clips can pass 320,000 views | [DareBay](https://darebay.com/en/tasks) | Videos in English. A video earns from 3,000 views, and then every view is paid |
 | Your clips get 5,000 to 100,000 views | Try Shoot or [Vyro](/en/earnings/vyro-review) | Budgets are small, $1,000 and $1,225 in the middle campaign. Vyro pays nothing below 5,000 views |
 | You want a long list of campaigns | [Clipster](/en/earnings/clipster-review) | 82 live campaigns, 47 of them music. You need $50 to withdraw |
 | Whop doesn't pay in your country | [DareBay](/en/help/darebay-supported-countries) or [Clipster](/en/earnings/clipster-review) | Both send USDT: DareBay on TON, Clipster on Ethereum |
@@ -69,7 +69,7 @@ This is what the middle live TikTok campaign on each site could pay for one clip
 
 ### You are in a country Whop excludes
 
-- **DareBay** has no country list: only people on sanctions lists are barred. <!-- source: https://darebay.com/en/legal/terms 2026-09-29 --> Clippers in Russia, Belarus, Ukraine and Kazakhstan are paid like everyone else, in USDT on TON or Telegram Stars. You can live anywhere, but at least 35% of the viewers have to be in the US, the UK or Canada. Check that you can receive USDT where you live. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->
+- **DareBay** has no country list: only people on sanctions lists are barred. <!-- source: https://darebay.com/en/legal/terms 2026-09-29 --> Clippers in Russia, Belarus, Ukraine and Kazakhstan are paid like everyone else, in USDT on TON or Telegram Stars. Check that you can receive USDT where you live. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->
 - **Clipster** says it doesn't block countries and that USDT (ERC20) works in every country. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> The filter is your content. It rejects clips aimed mainly at a South Asian audience and wants captions in English. <!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-25 --> Music campaigns take Russian text or voice only if the brief allows it. <!-- source: https://www.clipster.com/general-campaign-rules 2026-12-25 -->
 - **Prime Oracles** names Russia, Belarus and Kazakhstan among ten CIS states in its agreement's tax clause. It publishes no list of served countries, and it pays in USDT or USDC from $5. <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 -->
 - **Klipni** pays in rubles and needs Russian self-employed or sole-trader status. <!-- source: https://klipni.com/legal/terms 2026-12-25 -->
@@ -125,11 +125,11 @@ Four of them have a full review here: [Clipster](/en/earnings/clipster-review), 
 
 ### What is the best alternative to Whop Content Rewards?
 
-DareBay, our platform, for a clip that takes off: $450 for a million TikTok views on December 28, 2026, against $135 on Content Rewards. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. For clips of up to 100,000 views, Try Shoot or Vyro. For the longest list of campaigns, Clipster. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 -->
+DareBay, our platform, for a clip that takes off: $450 for a million TikTok views on December 28, 2026, against $135 on Content Rewards. For clips of up to 100,000 views, Try Shoot or Vyro. For the longest list of campaigns, Clipster. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 -->
 
 ### Is there a Whop alternative that pays clippers in Russia?
 
-Yes. DareBay pays clippers in Russia, Belarus, Ukraine, Kazakhstan and the rest of CIS in USDT on TON or Telegram Stars. Its open campaigns want videos in English, with at least 35% of the views from the US, the UK or Canada. Klipni pays in rubles to Russian self-employed clippers. Clipster says USDT (ERC20) works in every country. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> Whop, Vyro and Try Shoot all exclude Russia. <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> <!-- source: https://tryshoot.com/terms 2026-12-25 -->
+Yes. DareBay pays clippers in Russia, Belarus, Ukraine, Kazakhstan and the rest of CIS in USDT on TON or Telegram Stars. Its open campaigns want videos in English. Klipni pays in rubles to Russian self-employed clippers. Clipster says USDT (ERC20) works in every country. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> Whop, Vyro and Try Shoot all exclude Russia. <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> <!-- source: https://tryshoot.com/terms 2026-12-25 -->
 
 ### Which Whop alternative has the lowest fee?
 
@@ -141,7 +141,7 @@ Yes. Nothing on Whop's pages forbids clipping for other marketplaces, and budget
 
 ### Is DareBay a Whop alternative?
 
-Yes. It also pays per view, and it works where Whop doesn't pay. On December 28, 2026 its three open campaigns paid $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video, until January 31, 2027. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. You need no followers and no application. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> The three budgets are wallet-backed, so they are locked on the platform before the start. <!-- source: https://darebay.com/en/about/payout-guarantee 2026-09-24 -->
+Yes. It also pays per view, and it works where Whop doesn't pay. On December 28, 2026 its three open campaigns paid $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video, until January 31, 2027. You need no followers and no application. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> The three budgets are wallet-backed, so they are locked on the platform before the start. <!-- source: https://darebay.com/en/about/payout-guarantee 2026-09-24 -->
 
 ### What happened to ClipAffiliates?
 

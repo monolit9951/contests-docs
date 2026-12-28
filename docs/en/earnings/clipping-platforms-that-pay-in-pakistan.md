@@ -9,10 +9,10 @@ sources: visible
 hero:
   updated: "2026-12-28"
   kicker: "Payouts into Pakistan"
-  lede: "In Pakistan, DareBay pays clippers in USDT on TON, Clipster in rupees to your bank account, Try Shoot in USDT on Ethereum, and Vyro and Content Rewards through Whop. On 28 December 2026 their middle campaigns could pay $450, $285, $186, $183 and $135 for one TikTok clip with a million views, after fees and caps. None of them needs PayPal or Stripe, which don't work in Pakistan. DareBay wants at least 35% of the views from the US, the UK or Canada and can cut the payout if your videos bring few app installs."
+  lede: "In Pakistan, DareBay pays clippers in USDT on TON, Clipster in rupees to your bank account, Try Shoot in USDT on Ethereum, and Vyro and Content Rewards through Whop. On 28 December 2026 their middle campaigns could pay $450, $285, $186, $183 and $135 for one TikTok clip with a million views, after fees and caps. None of them needs PayPal or Stripe, which don't work in Pakistan."
   secondary: "Platform table"
   takeaways:
-    - "<b>A clip that takes off earns the most on DareBay.</b> $450 for a million TikTok views, sent as USDT on TON. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs."
+    - "<b>A clip that takes off earns the most on DareBay.</b> $450 for a million TikTok views, sent as USDT on TON."
     - "<b>Clipster pays into Pakistani bank accounts in PKR.</b> You need an IBAN and a $50 balance, and it takes 5%. It rejects clips aimed mainly at a South Asian audience."
     - "<b>Content Rewards and Vyro pay through Whop.</b> Whop lists Pakistan for payouts, and Pakistan is not among the 28 countries Vyro doesn't pay."
     - "<b>DareBay has no country list and asks for no followers.</b> Only people on sanctions lists are barred. You withdraw from 10 USDT, with 10% (default) deducted inside the request."
@@ -31,7 +31,7 @@ method:
   - "DareBay's own figures come from its own public pages, not from this comparison."
 cta:
   title: "No country list means Pakistan is not on one"
-  lede: "Three campaigns are open on DareBay with $100,000 in budgets: $0.75 to $1 per 1,000 views and up to $500 per video, for TikTok or Instagram Reels in English. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. You need no followers and no application, and the money leaves as USDT on the TON network to a wallet you control."
+  lede: "Three campaigns are open on DareBay with $100,000 in budgets: $0.75 to $1 per 1,000 views and up to $500 per video, for TikTok or Instagram Reels in English. The full terms open after a free sign-up. You need no followers and no application, and the money leaves as USDT on the TON network to a wallet you control."
 ---
 
 ## Which clipping platforms can pay you in Pakistan
@@ -40,7 +40,7 @@ DareBay, Clipster, Try Shoot, Vyro and Content Rewards can all pay a clipper in 
 
 ### What one TikTok clip pays, on platforms that pay in Pakistan
 
-We worked out what each live TikTok campaign could pay for one clip on 28 December 2026, after the fee, the cap and the money left. The table shows the middle campaign of each platform.
+We worked out what each live TikTok campaign could pay on 28 December 2026 for one clip that meets its terms, after the fee, the cap and the money left. The table shows the middle campaign of each platform.
 
 | Platform | 1 million views | 100,000 views | 10,000 views | How the money reaches you there |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ We worked out what each live TikTok campaign could pay for one clip on 28 Decemb
 
 <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
-**Why DareBay is first.** Its three open campaigns have $25,000 to $50,000 each and a $500 cap per video, so one hit doesn't empty the budget. Two conditions apply: at least 35% of your views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You can live in Karachi or Lahore, but the viewers have to be in those three countries. DareBay publishes this guide.
+**Why DareBay is first.** Its three open campaigns have $25,000 to $50,000 each and a $500 cap per video, so one hit doesn't empty the budget. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> DareBay publishes this guide.
 
 **If your viewers are in Pakistan,** go to Content Rewards. One campaign there, Clipclops, takes only accounts with reach in Pakistan; it's described below. <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> Vyro also counts views wherever the viewers are. <!-- source: https://vyro.com/help/earnings-and-payments/what-are-eligible-views 2026-12-25 --> Clipster rejects clips aimed mainly at a South Asian audience, for example cricket or Urdu content <!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-25 -->, and Try Shoot asks for proof of where your viewers are. <!-- source: https://tryshoot.com/discover 2026-12-28 -->
 
@@ -126,7 +126,7 @@ PVARA licenses businesses: "all Virtual Asset Service Providers must obtain a fo
 
 ## DareBay in Pakistan, and when another platform fits better
 
-DareBay keeps no country list, so no account is turned away for being in Pakistan; only people on sanctions lists are barred <!-- source: https://darebay.com/en/legal/terms 2026-09-24 -->. You need no followers, portfolio or application. Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You can take the money once a video is approved, without waiting for the campaign to end; that video then stops earning. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 --> The one charge is 10% (default) on a withdrawal, deducted inside a request of at least 10 USDT, and you see the amount to receive before you confirm. See [DareBay withdrawals](/en/help/darebay-withdrawals) and [what fees DareBay charges](/en/help/what-commission).
+DareBay keeps no country list, so no account is turned away for being in Pakistan; only people on sanctions lists are barred <!-- source: https://darebay.com/en/legal/terms 2026-09-24 -->. You need no followers, portfolio or application. Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You can take the money once a video is approved, without waiting for the campaign to end; that video then stops earning. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 --> The one charge is 10% (default) on a withdrawal, deducted inside a request of at least 10 USDT, and you see the amount to receive before you confirm. See [DareBay withdrawals](/en/help/darebay-withdrawals) and [what fees DareBay charges](/en/help/what-commission).
 
 The balance leaves as USDT on TON, or you receive the payout in Telegram Stars. Stars don't turn into money: Telegram's own terms call them virtual items and say you "may not sell, withdraw, transfer or use Stars in your personal balance for any other purpose than those explicitly outlined in these Terms" <!-- source: https://telegram.org/tos/stars 2026-09-18 -->. As the USDT section above shows, check the local rules before you cash out USDT. The interface is in English, Russian, Ukrainian, Polish and Spanish.
 
@@ -140,7 +140,7 @@ If you want a crypto wallet on a network other than TON, Prime Oracles pays USDT
 
 ### How much can a clip with a million views bring in Pakistan?
 
-Up to $450 on DareBay's middle campaign, $285 on Clipster, $186 on Try Shoot, $183 on Vyro and $135 on Content Rewards, counted on 28 December 2026 after fees and caps. DareBay pays that sum only if at least 35% of the views come from the US, the UK or Canada, and it can cut the payout if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
+Up to $450 on DareBay's middle campaign, $285 on Clipster, $186 on Try Shoot, $183 on Vyro and $135 on Content Rewards, counted on 28 December 2026 after fees and caps. Each sum is for a clip that meets the campaign's terms. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
 ### Is Whop Content Rewards available in Pakistan?
 

@@ -43,7 +43,7 @@ hero:
   takeaways:
     - "<b>Real, but anonymous.</b> The rules and the campaigns are public. The company behind them, its country and your payout date are not."
     - "<b>The minimums add up.</b> A post needs 1,000 views and a campaign usually 25,000 in total. Some campaign pages ask for 100,000."
-    - "<b>For a hit, DareBay pays the most of the five:</b> $450 for a million TikTok views. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs."
+    - "<b>For a hit, DareBay pays the most of the five:</b> $450 for a million TikTok views."
     - "<b>For 100,000 views, Try Shoot pays the most:</b> $139.50. Vyro pays $105."
 compare:
   ids: [darebay, clipster, try-shoot, vyro, whop, clipping-net]
@@ -63,7 +63,7 @@ cta:
 
 ## Five alternatives to Clipping.net, best paid first
 
-This is what the middle live TikTok campaign on each site could pay for one clip on December 28, 2026, after the site's fee, the cap and the money left:
+This is what the middle live TikTok campaign on each site could pay on December 28, 2026 for one clip that meets its terms, after the site's fee, the cap and the money left:
 
 | Platform | 1 million views | 100,000 views | 10,000 views | Live campaigns |
 |---|---|---|---|---|
@@ -77,7 +77,7 @@ This is what the middle live TikTok campaign on each site could pay for one clip
 
 Clipping.net's own FAQ says 100,000 views often pay $20 to $75+. <!-- source: https://web.archive.org/web/20260917191233/https://clipping.net/clip 2026-09-17 -->
 
-**1. DareBay, for a clip that takes off.** Three open campaigns pay $0.75 to $1 per 1,000 views, up to $500 per video, until January 31, 2027. The minimum sits on the video: 3,000 views, and then every view is paid from the first. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. You don't wait for a sponsor to close a cycle: once a video is approved you can take the money, and you withdraw from 10 USDT with a 10% default fee. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 --> Every field is in the [DareBay fact sheet](/en/about/darebay-at-a-glance).
+**1. DareBay, for a clip that takes off.** Three open campaigns pay $0.75 to $1 per 1,000 views, up to $500 per video, until January 31, 2027. The minimum sits on the video: 3,000 views, and then every view is paid from the first. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> The full terms open after a free sign-up. You don't wait for a sponsor to close a cycle: once a video is approved you can take the money, and you withdraw from 10 USDT with a 10% default fee. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 --> Every field is in the [DareBay fact sheet](/en/about/darebay-at-a-glance).
 
 **2. Clipster, for music edits.** 47 of its 82 campaigns are music. <!-- source: https://www.clipster.com/discover 2026-12-28 --> It pays after a campaign ends <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/when-do-i-get-paid 2026-12-25 -->, from a $50 balance, and takes 5%. USDT works in every country. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> More: [Clipster review](/en/earnings/clipster-review).
 
@@ -95,7 +95,7 @@ Two names from older lists are missing. Reach.cat closed on 1 November 2026 <!--
 
 **You're a beginner with no audience.** Take a site where the minimum sits on one clip. Content Rewards has the most campaigns, and in the middle one a clip earns from about 2,000 views. <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> DareBay takes brand-new accounts too, from 3,000 views on one video, and you ask for the money yourself. On Clipping.net the real gate is usually 25,000 views across a campaign. Our [nine questions before choosing a platform](/en/earnings/how-to-choose-a-clipping-platform) help you check any other site.
 
-**You live in Russia, Ukraine or another CIS country.** Go to DareBay: it has no country list, only people on sanctions lists are barred, and it pays in USDT on TON or Telegram Stars. <!-- source: https://darebay.com/en/legal/terms 2026-09-29 --> On its open campaigns at least 35% of the viewers still have to be in the US, the UK or Canada. Clipping.net names no countries, so ask its support in writing before your first clip. Prime Oracles' terms name ten CIS states in a tax clause, Ukraine not among them. <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 -->
+**You live in Russia, Ukraine or another CIS country.** Go to DareBay: it has no country list, only people on sanctions lists are barred, and it pays in USDT on TON or Telegram Stars. <!-- source: https://darebay.com/en/legal/terms 2026-09-29 --> Its open campaigns want videos in English. Clipping.net names no countries, so ask its support in writing before your first clip. Prime Oracles' terms name ten CIS states in a tax clause, Ukraine not among them. <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 -->
 
 **You post a lot.** If you bring hundreds of thousands of views a week across many posts, Clipping.net's minimums are within reach. On Vyro, watch the budget: its six open campaigns had about $12,300 left between them on December 28. <!-- source: https://vyro.com/campaigns 2026-12-28 --> On DareBay the $500 cap is per video, and you can send as many videos as you want. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
 
@@ -143,4 +143,4 @@ It publishes no country list: the terms require legal residence where it operate
 
 ### How is DareBay different from Clipping.net for a clipper?
 
-On DareBay the minimum sits on one video, and the rate, the cap and the budget are on the campaign page. On December 28, 2026 the three open campaigns paid $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> You ask for the money yourself, from 10 USDT with a 10% default fee, and you don't wait for a cycle to close. On Clipping.net you choose from streamer and celebrity campaigns, and the sponsor decides when a cycle ends.
+On DareBay the minimum sits on one video, and the rate, the cap and the budget are on the campaign page. On December 28, 2026 the three open campaigns paid $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> You ask for the money yourself, from 10 USDT with a 10% default fee, and you don't wait for a cycle to close. On Clipping.net you choose from streamer and celebrity campaigns, and the sponsor decides when a cycle ends.

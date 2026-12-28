@@ -24,10 +24,7 @@ On December 28, 2026 three campaigns were open: <!-- source: https://darebay.com
 
 All three take English videos for TikTok or Instagram Reels until January 31, 2027. A video starts to earn at 3,000 views, is then paid for every view from the first, and can bring up to $500. Once it's approved, you can [take the money](/en/help/darebay-withdrawals) without waiting for the end. After that this video stops earning.
 
-Two conditions decide whether you'll be paid in full:
-
-- At least 35% of the views have to come from the US, the UK or Canada. You can live anywhere.
-- The payout can be cut if your videos bring few app installs.
+You're paid in full when your video meets the campaign's terms. They open after a free sign-up, so read them before you make the video. You can live anywhere.
 
 ## What you can read before you start
 

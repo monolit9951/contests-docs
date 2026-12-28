@@ -27,7 +27,7 @@ method:
   - "Where a Clipster page and the Creator Terms disagree, both are quoted with their source. The other platforms in the table keep the date shown next to each of their sources. The table is in the order of its first column: what the middle live TikTok campaign can pay for one clip with a million views after the platform's fee, the cap and the money left. DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for."
 cta:
   title: "Read the rate, the threshold and the cap before you post"
-  lede: "On DareBay every campaign page shows its rate, its minimum and its cap. On December 28, 2026 three campaigns were open at $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. There is no application and no follower minimum. Task earnings carry a 0% fee, 10% by default is deducted when you withdraw, and a withdrawal request starts at 10 USDT; the team checks the request before sending. The payout is USDT on the TON network, or Telegram Stars."
+  lede: "On DareBay every campaign page shows its rate, its minimum and its cap. On December 28, 2026 three campaigns were open at $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. The full terms open after a free sign-up. There is no application and no follower minimum. Task earnings carry a 0% fee, 10% by default is deducted when you withdraw, and a withdrawal request starts at 10 USDT; the team checks the request before sending. The payout is USDT on the TON network, or Telegram Stars."
 ---
 ## Who runs Clipster
 
@@ -133,7 +133,7 @@ It's the weaker choice if you post for a South Asian, African or Southeast Asian
 
 Both pay per counted view on your own account, and both show the rate, the view threshold and the cap before you post. For a hit DareBay pays more: a TikTok clip with a million views could bring $450 in its middle campaign on December 28, 2026, against $285 on Clipster. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 -->
 
-DareBay's three open campaigns pay $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
+DareBay's three open campaigns pay $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
 
 They differ in five more places.
 
@@ -143,7 +143,7 @@ They differ in five more places.
 - **The budget.** On Clipster the home page and the Brand Terms describe the brand's payment differently, as quoted above. On DareBay a wallet-backed task locks its budget on the platform before it starts, and all three open campaigns work this way. <!-- source: https://darebay.com/en/about/payout-guarantee 2026-11-14 -->
 - **Which views count.** Clipster counts only the views after you submit. <!-- source: https://www.clipster.com/help-centre/getting-started/how-does-clipster-work 2026-12-25 --> DareBay counts the video's whole public view counter, including the views from before you sent the link.
 
-Start from the thing you can't change. If you need a bank transfer or PayPal, choose Clipster. If you can only use a TON wallet, or your videos can take off with viewers in those three countries, choose DareBay. If your first payouts will be small, compare the floors: $50 against 10 USDT. Nothing stops you from using both.
+Start from the thing you can't change. If you need a bank transfer or PayPal, choose Clipster. If you can only use a TON wallet, or your videos can take off, choose DareBay. If your first payouts will be small, compare the floors: $50 against 10 USDT. Nothing stops you from using both.
 
 For the wider field, see [the best clipping platforms](/en/earnings/best-clipping-platforms) and [Clipping.net alternatives](/en/earnings/clipping-net-alternatives). [Nine questions before choosing a platform](/en/earnings/how-to-choose-a-clipping-platform) is the checklist behind this review.
 

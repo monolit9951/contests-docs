@@ -9,7 +9,7 @@ sources: visible
 hero:
   updated: "2026-12-28"
   kicker: "Payouts into Bangladesh and Nepal"
-  lede: "In Nepal take Clipster, which pays into a bank account in rupees. In Bangladesh take Vyro or Content Rewards, which pay through Whop. On 28 December 2026 their middle campaigns could pay $285, $183 and $135 for one TikTok clip with a million views, after fees and caps. DareBay pays more, $450, but in USDT on TON or Telegram Stars, and Nepal calls crypto transactions illegal, while Bangladesh Bank doesn't permit them. Its campaigns also want at least 35% of the views from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs."
+  lede: "In Nepal take Clipster, which pays into a bank account in rupees. In Bangladesh take Vyro or Content Rewards, which pay through Whop. On 28 December 2026 their middle campaigns could pay $285, $183 and $135 for one TikTok clip with a million views, after fees and caps. DareBay pays more, $450, but in USDT on TON or Telegram Stars, and Nepal calls crypto transactions illegal, while Bangladesh Bank doesn't permit them."
   secondary: "The two-country table"
   secondaryHref: "#two-central-banks-four-rails-one-table"
   takeaways:
@@ -17,7 +17,7 @@ hero:
     - "<b>Clipster pays Nepali bank accounts in NPR.</b> You need a $50 balance, and it takes 5%. It rejects clips aimed mainly at a South Asian audience."
     - "<b>PayPal and Stripe reach neither country.</b> Neither is on PayPal's payout table or Stripe's country list, and Nepal's PayPal site is built for sending and paying only."
     - "<b>Payoneer into bKash is the route Bangladesh publishes.</b> bKash lists BDT 1,000 to 250,000 per transfer and Payoneer's 3% plus $1, with no 2.5% remittance bonus on top."
-    - "<b>DareBay pays the most for a hit, but in USDT on TON or Telegram Stars.</b> At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. A withdrawal starts at 10 USDT with 10% (default) taken inside the request."
+    - "<b>DareBay pays the most for a hit, but in USDT on TON or Telegram Stars.</b> A withdrawal starts at 10 USDT with 10% (default) taken inside the request."
 compare:
   ids: [clipster, try-shoot, vyro, whop, darebay, prime-oracles, clipping-net, vues]
   columns: [bangladesh, payoutMethods, minPayout, fee]
@@ -32,7 +32,7 @@ method:
   - "A platform row repeats what that platform publishes about these two countries. Clipster, Try Shoot, Content Rewards, Whop, Vyro, Vues, MetaClip and Prime Oracles were read on 25 December 2026. \"Not stated\" means its public pages say nothing, which is not the same as a refusal. DareBay's own terms come from its help pages, not from this comparison."
 cta:
   title: "Take a task and receive your earnings in USDT"
-  lede: "Three campaigns are open on DareBay with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video, with no followers and no application. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. You can receive your earnings in USDT on the TON network. Local restrictions, cryptocurrency risks and any tax declarations or payments are your responsibility."
+  lede: "Three campaigns are open on DareBay with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video, with no followers and no application. The full terms open after a free sign-up. You can receive your earnings in USDT on the TON network. Local restrictions, cryptocurrency risks and any tax declarations or payments are your responsibility."
 ---
 
 ## Which platforms can pay you in Bangladesh or Nepal
@@ -41,7 +41,7 @@ DareBay, Clipster, Try Shoot, Vyro and Content Rewards can pay in both countries
 
 ### What one TikTok clip pays, on platforms that pay in Bangladesh and Nepal
 
-Each sum is what the platform's middle live TikTok campaign could pay for one clip on 28 December 2026, once the fee, the cap and the money left are counted in.
+Each sum is what the platform's middle live TikTok campaign could pay on 28 December 2026 for one clip that meets its terms, once the fee, the cap and the money left are counted in.
 
 | Platform | 1 million views | 100,000 views | 10,000 views | How the money reaches you there |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ Each sum is what the platform's middle live TikTok campaign could pay for one cl
 
 <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
-**Why DareBay isn't first here.** It pays the most: each of its three open campaigns has $25,000 to $50,000 and pays up to $500 per video. But the money comes in USDT or Telegram Stars, and neither central bank allows crypto. Its campaigns also want at least 35% of the views from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You can live in Dhaka or Kathmandu, but the viewers have to be in those three countries. DareBay publishes this guide.
+**Why DareBay isn't first here.** It pays the most: each of its three open campaigns has $25,000 to $50,000 and pays up to $500 per video. But the money comes in USDT or Telegram Stars, and neither central bank allows crypto. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> DareBay publishes this guide.
 
 **Without crypto,** the best paid choice is Clipster in Nepal, by bank transfer, and Vyro in Bangladesh, through Whop. Try Shoot can pay without crypto too, if you have a bank account in USD, GBP or EUR.
 
@@ -128,7 +128,7 @@ Reach.cat closed on 1 November 2026. <!-- source: https://reach.cat/ 2026-12-25 
 
 ## DareBay payouts in Bangladesh and Nepal: USDT on TON
 
-DareBay keeps no country list (only people on sanctions lists are barred) and asks for no followers or application. <!-- source: https://darebay.com/en/legal/terms 2026-09-24 --> Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
+DareBay keeps no country list (only people on sanctions lists are barred) and asks for no followers or application. <!-- source: https://darebay.com/en/legal/terms 2026-09-24 --> Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
 
 You can take the money once a video is approved, without waiting for the campaign to end; that video then stops earning. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 --> DareBay takes 0% from a task budget and nothing from what a clip earns. The one charge on a clipper is 10% (default) of a withdrawal, deducted inside a request of at least 10 USDT, with the amount to receive shown before you confirm ([DareBay withdrawals](/en/help/darebay-withdrawals), [DareBay fees](/en/help/what-commission)).
 
@@ -142,7 +142,7 @@ You can receive your DareBay earnings in cryptocurrency. You are responsible for
 
 ### Who pays clippers in Bangladesh, and how much?
 
-Without crypto, Vyro and Content Rewards pay through Whop: $183 and $135 for a million TikTok views on 28 December 2026. DareBay ($450, USDT on TON or Telegram Stars), Clipster ($285) and Try Shoot ($186, both USDT on Ethereum) pay more, but Bangladesh Bank says transactions to obtain virtual assets aren't permitted. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> DareBay needs at least 35% of the views from the US, the UK or Canada, and it can cut the payout if your videos bring few app installs. Check the law before you pick USDT. <!-- source: https://www.bb.org.bd/mediaroom/circulars/fepd/sep152022fepd24e.pdf 2026-09-18 -->
+Without crypto, Vyro and Content Rewards pay through Whop: $183 and $135 for a million TikTok views on 28 December 2026. DareBay ($450, USDT on TON or Telegram Stars), Clipster ($285) and Try Shoot ($186, both USDT on Ethereum) pay more, but Bangladesh Bank says transactions to obtain virtual assets aren't permitted. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> Check the law before you pick USDT. <!-- source: https://www.bb.org.bd/mediaroom/circulars/fepd/sep152022fepd24e.pdf 2026-09-18 -->
 
 ### Which clipping platform pays into a Nepali bank account?
 

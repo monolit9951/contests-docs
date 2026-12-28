@@ -76,7 +76,7 @@ La fórmula del pago por vistas es siempre la misma: **vistas ÷ 1000 × tarifa*
 
 Con la comisión estándar del 10%, de US$70 te llegan US$63. El mínimo no se descuenta: al pasarlo cuentan todas las vistas, desde la primera.
 
-Esa tarea también pide el video en inglés y que al menos el 35% de las vistas venga de Estados Unidos, Reino Unido o Canadá, y avisa que puede reducir el pago si tus videos traen pocas descargas y suscripciones. Revisa de dónde es tu público antes de fijarte en la tarifa.
+Esa tarea también pide el video en inglés. Las condiciones completas se abren al registrarte gratis. Revisa de dónde es tu público antes de fijarte en la tarifa.
 
 Los ingresos suben y bajan. Un clip consigue 3000 vistas y el siguiente, en la misma cuenta, 200.000. Por eso conviene mirar el resultado de un mes entero. El cálculo con varios clips y lo que la gente ganó de verdad está en [cuánto se gana haciendo clips](/es/ganar-dinero/cuanto-se-gana-haciendo-clips).
 

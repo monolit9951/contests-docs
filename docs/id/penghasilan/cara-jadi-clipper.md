@@ -53,12 +53,12 @@ Rumusnya sama di hampir semua campaign: **views ÷ 1.000 × tarif**. Yang berbed
 | Minimal views | 10.000 untuk tarif penuh di 47 dari 70 campaign; sebagian besar membayar tarif lebih rendah sejak 1.000 <!-- source: https://konten.com/campaigns 2026-12-25 --> | 3.000 |
 | Potongan | 20% dari penghasilan, ditambah Rp10.000 tiap pencairan <!-- source: https://konten.com/terms 2026-12-25 --> | 0% dari bayaran tugas, 10% saat saldo ditarik <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-29 --> |
 | Hasil 100.000 views setelah potongan platform | Rp320.000 sebelum biaya pencairan | $67,50, sekitar Rp1.240.000, belum termasuk biaya menukar USDT ke rupiah |
-| Syarat utama | kreator di Indonesia <!-- source: https://konten.com/terms 2026-12-25 --> | video berbahasa Inggris, minimal 35% views dari Amerika, Inggris, atau Kanada <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> |
+| Syarat utama | kreator di Indonesia <!-- source: https://konten.com/terms 2026-12-25 --> | video berbahasa Inggris <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 --> |
 | Dibayar dalam | Rupiah | USDT di jaringan TON |
 
 Rupiah di tabel ini memakai kurs silang Bank Sentral Eropa 24 Desember 2026, Rp18.429 per dollar<!-- source: https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml 2026-12-25 -->.
 
-Jangan memilih dari tarif saja. Tugas DareBay di atas minta minimal 35% views dari Amerika, Inggris, atau Kanada. Di Content Rewards, 513 dari 523 campaign clipping membayar satu tarif untuk semua negara pada 30 November 2026<!-- source: https://contentrewards.com/articles/clipping-campaigns-india 2026-12-25 -->.
+Jangan memilih dari tarif saja. Cek juga views dari negara mana yang dibayar. Di Content Rewards, 513 dari 523 campaign clipping membayar satu tarif untuk semua negara pada 30 November 2026<!-- source: https://contentrewards.com/articles/clipping-campaigns-india 2026-12-25 -->.
 
 Penghasilannya juga naik turun. Satu clip bisa berhenti di 3.000 views, clip berikutnya dari akun yang sama tembus 200.000. Hitung hasil sebulan, bukan hasil satu clip.
 
@@ -74,16 +74,16 @@ Jangan campur dua bahasa di satu akun. Syarat bahasa dan negara jadi sulit dipen
 
 ## Contoh tugas yang sedang dibuka: video percakapan chat untuk TikTok dan Instagram
 
-Tugas ini mudah dikerjakan: kamu tidak perlu merekam apa pun dan tidak perlu menampilkan wajah. Yang sulit adalah syarat penontonnya, jadi jangan mulai dari sini kalau penontonmu hampir semuanya dari Indonesia. Kamu membuat video TikTok atau Instagram berisi percakapan chat berbahasa Inggris antara cowok dan cewek, dan di momen sulit aplikasi Brolivo menyarankan balasan yang membuat si cewek tertarik. Brolivo dibuat oleh tim DareBay.
+Tugas ini mudah dikerjakan: kamu tidak perlu merekam apa pun dan tidak perlu menampilkan wajah. Kamu membuat video TikTok atau Instagram berisi percakapan chat berbahasa Inggris antara cowok dan cewek, dan di momen sulit aplikasi Brolivo menyarankan balasan yang membuat si cewek tertarik. Brolivo dibuat oleh tim DareBay. Kalau penontonmu hampir semuanya dari Indonesia, mulai dari campaign lokal.
 
 - **Bayaran:** $0,75 per 1.000 views, mulai dari 3.000 views, sampai $500 per video.
-- **Bayaran bisa dikurangi:** kalau videomu membawa sedikit unduhan dan langganan, penyelenggara boleh menurunkan bayaran. Views palsu atau beli membatalkan bayaran.
+- **Views palsu:** views palsu atau beli membatalkan bayaran.
 - **Budget campaign:** $50.000, dibuka sampai 31 Januari 2027.
 - **Kapan masuk ke saldo:** setelah tugas berakhir, dijadwalkan 31 Januari 2027.
 - **Alatnya gratis:** [pembuat video di situs Brolivo](https://brolivo.com/app/creator), tanpa instal. Percakapannya bisa kamu susun dengan bantuan ChatGPT.
-- **Syarat utama:** video berbahasa Inggris dan minimal 35% views dari Amerika, Inggris, atau Kanada. Di TikTok caption diawali @brolivo_app, di Instagram link pribadimu dipasang di bio.
+- **Syarat utama:** video berbahasa Inggris. Di TikTok caption diawali @brolivo_app, di Instagram link pribadimu dipasang di bio.
 
-Semua syarat ada di [halaman tugasnya](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok)<!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->. Langkah membuat videonya ada di [panduan video percakapan chat](/en/tools/text-message-video-maker) (bahasa Inggris).
+Semua syarat ada di [halaman tugasnya](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) dan terbuka setelah kamu daftar gratis<!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->. Langkah membuat videonya ada di [panduan video percakapan chat](/en/tools/text-message-video-maker) (bahasa Inggris).
 
 ## Kesalahan yang bikin clip ditolak
 

@@ -91,7 +91,7 @@ The platform counts the views: each member's dashboard shows clips, statuses, co
 
 ## Running the agency on DareBay
 
-- Tasks pay per counted view on TikTok, Reels, Shorts and Facebook Reels, with the rate and the cap set by each task. The three campaigns open on December 28, 2026 pay $0.75 to $1 per 1,000 views and up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> Some tasks pay for every confirmed sale through a personal link.
+- Tasks pay per counted view on TikTok, Reels, Shorts and Facebook Reels, with the rate and the cap set by each task. The three campaigns open on December 28, 2026 pay $0.75 to $1 per 1,000 views and up to $500 per video. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> Some tasks pay for every confirmed sale through a personal link.
 - Offer tasks include a setup per account: footage, an avatar, a video guide and platform instructions.
 - Each member connects up to 20 of their own accounts to a task, all platforms combined, and new clips are picked up automatically.
 - Wallet-backed tasks credit earnings to the recipient’s balance. A balance withdrawal starts at 10 USDT before fees; organizer-direct payment follows the task’s own procedure.

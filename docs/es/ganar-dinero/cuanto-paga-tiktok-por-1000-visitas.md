@@ -77,7 +77,7 @@ Busca una campaña que pague por vistas. La marca pone un precio por cada 1000, 
 3. **Envía el enlace apenas publiques.** Muchas plataformas cuentan las vistas desde ese momento.
 4. **Espera la aprobación.** Un clip rechazado no cobra, tenga las vistas que tenga.
 
-Una tarea abierta ahora: los [videos de chats con Brolivo](https://darebay.com/es/tasks/brolivo-texting-videos-tiktok) en DareBay pagan US$0,75 por cada 1000 vistas en TikTok o Instagram desde las 3000, hasta US$500 por video. Son US$7,50 por 10.000 vistas y US$75 por 100.000. El video va en inglés, al menos el 35% de las vistas debe venir de Estados Unidos, Reino Unido o Canadá, y el pago puede bajar si tus videos traen pocas descargas. DareBay publica esta guía y su equipo hace Brolivo. <!-- source: https://darebay.com/es/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
+Una tarea abierta ahora: los [videos de chats con Brolivo](https://darebay.com/es/tasks/brolivo-texting-videos-tiktok) en DareBay pagan US$0,75 por cada 1000 vistas en TikTok o Instagram desde las 3000, hasta US$500 por video. Son US$7,50 por 10.000 vistas y US$75 por 100.000. El video va en inglés. Las condiciones completas se abren al registrarte gratis. DareBay publica esta guía y su equipo hace Brolivo. <!-- source: https://darebay.com/es/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
 
 Más opciones: [plataformas de clipping comparadas](/es/ganar-dinero/mejores-plataformas-de-clipping), [las que pagan en México](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-mexico) y [las que pagan en Venezuela](/es/ganar-dinero/plataformas-de-clipping-que-pagan-en-venezuela). Cuánto deja cada clip está en [cuánto se gana haciendo clips](/es/ganar-dinero/cuanto-se-gana-haciendo-clips).
 

@@ -9,18 +9,18 @@ sources: visible
 hero:
   updated: "2026-12-28"
   kicker: "Peringkat dihitung 28 Desember 2026"
-  lede: "Kalau clip-mu viral, DareBay membayar paling besar dari tujuh platform yang bisa kami hitung: $450 untuk satu clip TikTok dengan 1 juta views. Clipster membayar $285 dan Try Shoot $186. Angka itu dari campaign yang ada di tengah daftar pada 28 Desember 2026, setelah potongan platform. Tapi DareBay minta minimal 35% views dari Amerika, Inggris, atau Kanada. Kalau penontonmu hampir semuanya di Indonesia, mulai dari Content Rewards. DareBay menerbitkan halaman ini."
+  lede: "Kalau clip-mu viral, DareBay membayar paling besar dari tujuh platform yang bisa kami hitung: $450 untuk satu clip TikTok dengan 1 juta views. Clipster membayar $285 dan Try Shoot $186. Angka itu dari campaign yang ada di tengah daftar pada 28 Desember 2026, setelah potongan platform. Kalau penontonmu hampir semuanya di Indonesia, mulai dari Content Rewards. DareBay menerbitkan halaman ini."
   secondary: "Lihat tabel platform"
   secondaryHref: "#tabel"
   takeaways:
-    - "<b>Tugas DareBay punya dua syarat.</b> Minimal 35% views harus dari Amerika, Inggris, atau Kanada, dan bayaran bisa dikurangi kalau videomu membawa sedikit unduhan aplikasi."
+    - "<b>Berapa bayaran DareBay.</b> $0,75 sampai $1 per 1.000 views, mulai dari 3.000 views, sampai $500 per video. Syarat lengkapnya terbuka setelah kamu daftar gratis."
     - "<b>Tarif yang umum sekitar $1 sampai $2 per 1.000 views.</b> Di Content Rewards, median khusus clipping $1,10. Tiga tugas DareBay yang sedang dibuka membayar $0,75 sampai $1."
     - "<b>Cek syarat bahasa dan negara di tiap campaign.</b> Di Content Rewards, hampir semua campaign clipping membayar tarif yang sama untuk semua negara. Vyro dan Clipster minta bahasa Inggris."
     - "<b>Perhatikan minimal penarikan.</b> Content Rewards mulai dari $1 ke saldo Whop, Clipster baru bisa ditarik setelah $50."
     - "<b>Lihat dulu jalurnya.</b> Clipster bisa mengirim rupiah langsung ke rekening bank. Whop, PayPal, dan USDT punya aturan dan biaya sendiri di Indonesia."
 cta:
   title: "Lihat tiga tugas yang sedang dibuka di DareBay"
-  lede: "$0,75 sampai $1 per 1.000 views, mulai dari 3.000 views, sampai $500 per video, dibayar dalam USDT. Tanpa syarat followers, tapi videonya harus berbahasa Inggris dan minimal 35% views dari Amerika, Inggris, atau Kanada. Bayaran bisa dikurangi kalau videomu membawa sedikit unduhan aplikasi. Situsnya berbahasa Inggris."
+  lede: "$0,75 sampai $1 per 1.000 views, mulai dari 3.000 views, sampai $500 per video, dibayar dalam USDT. Tanpa syarat followers, tapi videonya harus berbahasa Inggris. Syarat lengkapnya terbuka setelah kamu daftar gratis. Situsnya berbahasa Inggris."
 ---
 
 ## Peringkat: bayaran satu clip dengan 1 juta views
@@ -39,11 +39,11 @@ Tarif saja belum menjawab berapa yang kamu terima. Minimal views, batas per clip
 
 <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> <!-- source: https://www.primeoracles.com/rewards 2026-12-28 --> <!-- source: https://www.ssemble.com/clip-rewards 2026-12-28 -->
 
-Ini bayaran untuk satu clip, setelah potongan platform dan sebelum biaya menukar ke rupiah.
+Ini bayaran untuk satu clip yang memenuhi semua syarat campaign, setelah potongan platform dan sebelum biaya menukar ke rupiah.
 
 **Kenapa DareBay di urutan pertama.** Tiga tugasnya yang sedang dibuka punya budget $25.000 sampai $50.000 dan batas $500 per video, jadi uangnya cukup juga untuk clip dengan 1 juta views. Di Content Rewards, hanya 32 dari 648 penawaran TikTok yang akan membayar lebih dari $450 untuk views sebanyak itu. Kamu juga tidak perlu memotong rekaman live yang panjang. Videonya dibangun dari percakapan chat, yang kamu buat dengan alat gratis atau di editormu sendiri. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
-**Dua syaratnya.** Video harus berbahasa Inggris dan minimal 35% views dari Amerika, Inggris, atau Kanada. Kamu boleh tinggal di Indonesia, karena yang dihitung negara penontonnya. Bayaran juga bisa dikurangi kalau videomu membawa sedikit unduhan aplikasi. Ketiga tugas itu untuk Brolivo, aplikasi buatan tim DareBay. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
+**Yang dibutuhkan.** Video berbahasa Inggris untuk TikTok atau Instagram. Kamu boleh tinggal di Indonesia. Syarat lengkapnya terbuka setelah kamu daftar gratis. Ketiga tugas itu untuk Brolivo, aplikasi buatan tim DareBay. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
 
 **Try Shoot dan Prime Oracles tidak ada di tabel berikutnya.** Try Shoot tidak memasukkan Indonesia ke daftar negara yang ditolak, tapi uangnya dikirim sebagai USDT di Ethereum atau ke rekening dollar, euro, atau pound, bukan rupiah. <!-- source: https://tryshoot.com/terms 2026-12-25 --> Perjanjian Prime Oracles tidak menyebut Indonesia, jadi tanya dulu sebelum mulai. <!-- source: https://www.primeoracles.com/terms-agreement 2026-12-25 -->
 
@@ -53,7 +53,7 @@ Platform lokal yang membayar rupiah tidak kami peringkat dengan cara ini. Contoh
 
 | Platform | Tarif per 1.000 views | Potongan | Minimal tarik | Cara terima di Indonesia |
 |---|---|---|---|---|
-| **DareBay** | $0,75 sampai $1 di tiga tugas yang terbuka, mulai dari 3.000 views, sampai $500 per video. Minimal 35% views dari Amerika, Inggris, atau Kanada; bisa dikurangi kalau unduhannya sedikit <!-- source: https://darebay.com/en/tasks 2026-12-28 --> | 0% dari bayaran, 10% saat saldo ditarik <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-29 --> | 10 USDT | USDT di jaringan TON atau Telegram Stars <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-29 --> |
+| **DareBay** | $0,75 sampai $1 di tiga tugas yang terbuka, mulai dari 3.000 views, sampai $500 per video <!-- source: https://darebay.com/en/tasks 2026-12-28 --> | 0% dari bayaran, 10% saat saldo ditarik <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-29 --> | 10 USDT | USDT di jaringan TON atau Telegram Stars <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-29 --> |
 | **Clipster** | $1 di hampir separuh campaign; kategori clipping $0,25 sampai $4 <!-- source: https://www.clipster.com/discover 2026-12-25 --> | 5% tiap penarikan <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> | $50 | transfer bank langsung dalam rupiah, atau USDT (ERC20); PayPal tergantung negara <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> |
 | **Vyro** (platform milik perusahaan MrBeast) | $1,05 sampai $2,10 di 6 campaign yang masih terbuka; 10 lainnya terkunci, termasuk semua campaign Beast Games <!-- source: https://vyro.com/campaigns 2026-12-28 --> | kirim ke Whop gratis; biaya Whop berlaku <!-- source: https://vyro.com/help/earnings-and-payments/payouts 2026-12-25 --> | $10 menurut pusat bantuannya, $25 menurut syaratnya <!-- source: https://vyro.com/creator-terms 2026-12-25 --> | lewat Whop; Indonesia tidak ada di daftar negara yang ditolak <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> |
 | **Content Rewards** (dulu Whop Clips) | median $1,40 di 716 campaign per views; clipping saja $1,10 <!-- source: https://contentrewards.com/articles/clipping-pay-rate-index 2026-12-25 --> | 10% di campaign per views <!-- source: https://contentrewards.com/terms 2026-12-25 --> | $1 ke saldo Whop; dari Whop ke rekening bisa berlaku batas $10 <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> | lewat Whop, yang mencantumkan Indonesia di daftar negaranya <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> |
@@ -64,7 +64,7 @@ Data Clipping.net berasal dari 24 September 2026: pada 25 Desember situsnya memb
 
 ## Mana yang cocok untukmu?
 
-- **Clip-mu bisa tembus ratusan ribu views:** DareBay. Mulai sekitar 320.000 views bayarannya paling besar. Tugasnya [video percakapan chat](/en/tools/text-message-video-maker) berbahasa Inggris, dan minimal 35% views harus dari Amerika, Inggris, atau Kanada. Bayaran bisa dikurangi kalau unduhan aplikasinya sedikit.
+- **Clip-mu bisa tembus ratusan ribu views:** DareBay. Mulai sekitar 320.000 views bayarannya paling besar. Tugasnya [video percakapan chat](/en/tools/text-message-video-maker) berbahasa Inggris.
 - **Clip-mu biasanya berhenti di 150.000 views atau kurang:** Try Shoot atau Vyro membayar lebih besar per clip. Antara 200.000 dan 300.000 views, Clipster yang paling besar. Di semua campaign Vyro, satu post mulai menghasilkan setelah mencapai 5.000 views<!-- source: https://vyro.com/help/earnings-and-payments/how-many-views-do-i-need-before-i-can-start-earning 2026-12-25 -->.
 - **Mau pilihan campaign paling banyak:** Content Rewards, 742 campaign pada 28 Desember<!-- source: https://contentrewards.com/c/discover 2026-12-28 -->. Tarifnya terlihat sebelum kamu memosting, dan saldo mulai $1 sudah bisa dipindahkan ke Whop.
 - **Suka bikin video edit pakai lagu:** Clipster. Sebagian besar campaign-nya promosi lagu. Teks dan suaranya harus berbahasa Inggris: video berbahasa Indonesia ditolak kecuali brief-nya mengizinkan, begitu juga konten Mobile Legends<!-- source: https://www.clipster.com/general-campaign-rules 2026-12-25 -->.
@@ -77,7 +77,7 @@ Tergantung platformnya:
 - **Content Rewards:** umumnya ya. Pada 30 November 2026, 513 dari 523 campaign clipping membayar satu tarif untuk semua negara<!-- source: https://contentrewards.com/articles/clipping-campaigns-india 2026-12-25 -->. Pada 3 Desember ada dua campaign yang menyasar kreator Indonesia, masing-masing $1 per 1.000 views<!-- source: https://contentrewards.com/articles/indonesia-clipping-campaigns 2026-12-25 -->.
 - **Vyro:** ya, views dihitung dari negara mana pun<!-- source: https://vyro.com/help/earnings-and-payments/what-are-eligible-views 2026-12-25 -->, tapi clip yang bukan berbahasa Inggris biasanya ditolak<!-- source: https://vyro.com/help/clips-and-content 2026-12-25 -->.
 - **Clipster:** campaign-nya menyasar penonton di Amerika, Inggris, Kanada, atau Australia, dan caption wajib berbahasa Inggris<!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-25 -->.
-- **DareBay:** ketiga tugas yang sedang dibuka minta minimal 35% views dari Amerika, Inggris, atau Kanada<!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->. Tempat tinggal kreatornya bebas.
+- **DareBay:** videonya harus berbahasa Inggris, dan syarat lengkapnya terbuka setelah kamu daftar gratis<!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->. Tempat tinggal kreatornya bebas.
 
 Sebelum ikut campaign dollar:
 

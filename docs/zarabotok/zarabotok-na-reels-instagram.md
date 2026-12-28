@@ -65,7 +65,7 @@ cta:
 
 Первые три карточки принимают только рилсы, ни Shorts, ни TikTok там нет. Клипни переводит деньги на счёт самозанятого и берёт 5%. <!-- source: https://klipni.com/legal/terms 2026-12-25 --> Про Мелстроя сначала прочитай, [где его нарезки опасны](/zarabotok/kto-iz-strimerov-platit-za-narezki#gde-opasno).
 
-Задание DareBay, [ролики с перепиской](https://darebay.com/tasks/brolivo-texting-videos-tiktok), принимает рилсы и TikTok. От 35% просмотров должны прийти из США, Великобритании или Канады. Если ролики приводят мало скачиваний, выплату могут уменьшить. Комиссия 10% при выводе. Эту страницу ведёт DareBay, а Brolivo делает наша команда. <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
+Задание DareBay, [ролики с перепиской](https://darebay.com/tasks/brolivo-texting-videos-tiktok), принимает рилсы и TikTok. Ролик нужен на английском. Полные условия открываются после бесплатной регистрации. Комиссия 10% при выводе. Эту страницу ведёт DareBay, а Brolivo делает наша команда. <!-- source: https://darebay.com/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
 
 ## Если ты в России: реклама в рилсах запрещена
 

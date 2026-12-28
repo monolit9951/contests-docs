@@ -9,10 +9,10 @@ sources: visible
 hero:
   kicker: "Payouts by country · 2026"
   updated: "2026-12-28"
-  lede: "In Russia and Belarus, DareBay pays clippers in USDT on TON or Telegram Stars, and Clipster says its USDT on Ethereum works in every country. On 28 December 2026 the middle campaign could pay $450 for a million TikTok views on DareBay and $285 on Clipster, after fees and caps. Vyro, Content Rewards and Try Shoot don't pay there. DareBay wants at least 35% of the views from the US, the UK or Canada and can cut the payout if your videos bring few app installs. For Russian viewers and payouts in rubles there's Klipni, if you're self-employed in Russia."
+  lede: "In Russia and Belarus, DareBay pays clippers in USDT on TON or Telegram Stars, and Clipster says its USDT on Ethereum works in every country. On 28 December 2026 the middle campaign could pay $450 for a million TikTok views on DareBay and $285 on Clipster, after fees and caps. Vyro, Content Rewards and Try Shoot don't pay there. For Russian viewers and payouts in rubles there's Klipni, if you're self-employed in Russia."
   secondary: "Country table"
   takeaways:
-    - "<b>DareBay pays the most for a hit, in every country here.</b> It has no country list. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs."
+    - "<b>DareBay pays the most for a hit, in every country here.</b> It has no country list."
     - "<b>Vyro, Whop and Try Shoot block Russia and Belarus.</b> In Ukraine, Vyro and Try Shoot block the whole country and Whop six regions."
     - "<b>Klipni pays rubles, in Russia only.</b> You need self-employed or sole-trader status. Prime Oracles names Russia and nine more CIS states in its agreement, but doesn't promise that withdrawals work there."
     - "<b>Kazakhstan is on no exclusion list.</b> Whop names it among its payout countries, and Vyro's list of 28 countries leaves it off, as it now does Uzbekistan, Armenia, Georgia and Moldova."
@@ -30,7 +30,7 @@ method:
   - "Payout rails and minimums come from the same pages. DareBay's figures come from its own public pages."
 cta:
   title: "Your country is not on any list here"
-  lede: "Three campaigns are open on DareBay with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. Clippers in Russia, Belarus, Ukraine, Kazakhstan and the rest of the CIS are paid the same way: in USDT on TON or Telegram Stars. Check that you can receive USDT where you live."
+  lede: "Three campaigns are open on DareBay with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video. The full terms open after a free sign-up. Clippers in Russia, Belarus, Ukraine, Kazakhstan and the rest of the CIS are paid the same way: in USDT on TON or Telegram Stars. Check that you can receive USDT where you live."
 ---
 
 ## Who pays clippers in Russia, Belarus, Ukraine and Kazakhstan
@@ -51,7 +51,7 @@ Each sum is what the platform's middle live TikTok campaign could pay on 28 Dece
 
 **In Ukraine** you can add Content Rewards, outside six regions: $135 for a million views, $90 for 100,000 and $11.25 for 10,000, through Whop. <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> **In Kazakhstan** you can add it too, and neither Vyro nor Try Shoot excludes the country. Vyro could pay $183, $105 and $17.50, also through Whop <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 -->, and Try Shoot $186, $139.50 and $13.95, in USDT on Ethereum or to a bank account in USD, GBP or EUR. <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/terms 2026-12-25 -->
 
-**Why DareBay is first.** Its three open campaigns have $25,000 to $50,000 each and pay up to $500 per video, so there's money left when a clip takes off. At least 35% of your views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You can live in Moscow, Minsk or Almaty, but the viewers have to be in those three countries. DareBay publishes this guide.
+**Why DareBay is first.** Its three open campaigns have $25,000 to $50,000 each and pay up to $500 per video, so there's money left when a clip takes off. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> DareBay publishes this guide.
 
 **If your viewers are in Russia,** take Klipni for rubles, with self-employed or sole-trader status <!-- source: https://klipni.com/legal/terms 2026-12-25 -->, or the Russian board of Prime Oracles, which had 32 open tasks at $0.05 to $8 per 1,000 views on 25 December 2026. <!-- source: https://www.primeoracles.com/rewards 2026-12-25 --> By clip size, Prime Oracles pays the most of the three at 10,000 and 100,000 views, Clipster at 200,000 to 300,000 and DareBay from about 320,000.
 
@@ -83,7 +83,7 @@ Klipbait is a Russian- and Ukrainian-language front end for Western campaigns. I
 
 **DareBay** credits a clip's earnings to your balance when a wallet-backed task ends, or earlier with Claim now where the task shows it, after which that clip stops earning <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->. It pays withdrawals in USDT on the TON network, or you can receive the payout in Telegram Stars. A withdrawal request is at least 10 USDT and carries a 10% (default) fee, deducted inside it, and you see the amount to receive before you confirm. Individual contests can add a card, a bank transfer or a gift as the reward. No tax status, follower count or application is needed to take a brief.
 
-Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> On these three you can claim the money once a video is approved.
+Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> On these three you can claim the money once a video is approved.
 
 **[Clipster](/en/earnings/clipster-review)** sends USDT on Ethereum from a $50 balance and takes 5%. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> Captions have to be in English <!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-25 -->, and music campaigns take Russian text or voice only if the brief allows it. <!-- source: https://www.clipster.com/general-campaign-rules 2026-12-25 -->
 
@@ -112,7 +112,7 @@ Other regions have their own version of this page: there is one for [India](/en/
 
 ### Which clipping platforms pay in Russia?
 
-DareBay, in USDT on TON or Telegram Stars. On 28 December 2026 its middle campaign could pay $450 for a million TikTok views. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. Clipster says its USDT payouts work in every country <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 -->, and its middle campaign could pay $285. <!-- source: https://www.clipster.com/discover 2026-12-28 --> Klipni pays in rubles if you have self-employed or sole-trader status in Russia. <!-- source: https://klipni.com/legal/terms 2026-12-25 --> Vyro, Content Rewards and Try Shoot don't pay there. <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> <!-- source: https://tryshoot.com/terms 2026-12-25 -->
+DareBay, in USDT on TON or Telegram Stars. On 28 December 2026 its middle campaign could pay $450 for a million TikTok views. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> Clipster says its USDT payouts work in every country <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 -->, and its middle campaign could pay $285. <!-- source: https://www.clipster.com/discover 2026-12-28 --> Klipni pays in rubles if you have self-employed or sole-trader status in Russia. <!-- source: https://klipni.com/legal/terms 2026-12-25 --> Vyro, Content Rewards and Try Shoot don't pay there. <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 --> <!-- source: https://tryshoot.com/terms 2026-12-25 -->
 
 ### Does Whop pay clippers in Russia, Belarus or Ukraine?
 

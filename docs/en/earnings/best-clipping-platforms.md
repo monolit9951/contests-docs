@@ -38,7 +38,7 @@ cta:
 
 ## Top clipping platforms that pay per view, ranked
 
-Every site prints a rate. What a good clip really brings depends on three more things: the minimum, the cap and the money left in the campaign. So we counted all four for every live TikTok campaign and compared the middle one on each site.
+Every site prints a rate. What a good clip really brings depends on three more things: the minimum, the cap and the money left in the campaign. So we counted all four for every live TikTok campaign and compared the middle one on each site. Each sum is for a clip that meets the campaign's terms.
 
 | Platform | 1 million views pay | 100,000 views pay | 10,000 views pay | Typical campaign budget |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ Every site prints a rate. What a good clip really brings depends on three more t
 
 <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> <!-- source: https://www.primeoracles.com/rewards 2026-12-28 --> <!-- source: https://www.ssemble.com/clip-rewards 2026-12-28 -->
 
-**Why DareBay is first.** Its three open campaigns have $25,000 to $50,000 each and a $500 cap per video, so a hit can be paid in full. On Content Rewards, only 32 of 648 TikTok offers would pay more than $450 for a million views. The work is simple too: you make a short video built around a text chat, in a free generator or your own editor, so there's no long stream to cut. Two conditions apply: at least 35% of your views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
+**Why DareBay is first.** Its three open campaigns have $25,000 to $50,000 each and a $500 cap per video, so a hit can be paid in full. On Content Rewards, only 32 of 648 TikTok offers would pay more than $450 for a million views. The work is simple too: you make a short video built around a text chat, in a free generator or your own editor, so there's no long stream to cut. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
 **When another site is the better pick.** At 10,000 views Prime Oracles and Vyro pay the most, at 100,000 Try Shoot, at 200,000 Clipster. From about 320,000 views it's DareBay. If you want to choose from hundreds of briefs, go to Content Rewards.
 
@@ -62,7 +62,7 @@ Promote.fun, Clip Farm, Vues, FindClout, Elev8or and Clipping.net have no score.
 
 | Your situation | Start with | Check first |
 |---|---|---|
-| Your videos can reach hundreds of thousands of views | [DareBay](https://darebay.com/en/tasks) | $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per TikTok or Instagram video, in English. 35% of views from the US, the UK or Canada; the payout can be cut if your videos bring few app installs <!-- source: https://darebay.com/en/tasks 2026-12-28 --> |
+| Your videos can reach hundreds of thousands of views | [DareBay](https://darebay.com/en/tasks) | $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per TikTok or Instagram video, in English. The full terms open after a free sign-up <!-- source: https://darebay.com/en/tasks 2026-12-28 --> |
 | You want the widest choice of campaigns | [Content Rewards](/en/earnings/whop-content-rewards-review) | 647 of its 724 per-view campaigns need no application. Send the link within 30 minutes of posting <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> <!-- source: https://contentrewards.com/terms 2026-12-25 --> |
 | PayPal, Stripe and Whop don't work for you | [DareBay](/en/help/darebay-withdrawals) or [Clipster](/en/earnings/clipster-review) | Both pay in USDT, on different networks <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> |
 | You want MrBeast or Beast Games footage | [Vyro](/en/earnings/vyro-review) | All five Beast Games campaigns were closed to new posts on December 28. Each post needs 5,000 views before it pays <!-- source: https://vyro.com/campaigns 2026-12-28 --> |

@@ -9,11 +9,11 @@ sources: visible
 hero:
   updated: "2026-12-28"
   kicker: "Payouts by country"
-  lede: "In Indonesia and the Philippines, DareBay pays clippers in USDT on TON, Clipster in rupiah or pesos to your bank account, Try Shoot in USDT on Ethereum, and Vyro and Content Rewards through Whop. On 28 December 2026 their middle campaigns could pay $450, $285, $186, $183 and $135 for one TikTok clip with a million views, after fees and caps. DareBay wants at least 35% of the views from the US, the UK or Canada and can cut the payout if your videos bring few app installs. For Indonesian viewers there are ten rupiah boards."
+  lede: "In Indonesia and the Philippines, DareBay pays clippers in USDT on TON, Clipster in rupiah or pesos to your bank account, Try Shoot in USDT on Ethereum, and Vyro and Content Rewards through Whop. On 28 December 2026 their middle campaigns could pay $450, $285, $186, $183 and $135 for one TikTok clip with a million views, after fees and caps. For Indonesian viewers there are ten rupiah boards."
   secondary: "The two-country table"
   secondaryHref: "#indonesia-and-the-philippines-in-one-table"
   takeaways:
-    - "<b>For a hit with viewers abroad, DareBay pays the most.</b> $450 for a million TikTok views, in USDT on TON. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs."
+    - "<b>For a hit with viewers abroad, DareBay pays the most.</b> $450 for a million TikTok views, in USDT on TON."
     - "<b>Clipster sends rupiah and pesos to local bank accounts.</b> You need a $50 balance, and it takes 5%. Its music campaigns want English text and voice unless the brief allows another language."
     - "<b>Indonesia also pays in rupiah.</b> Ten local boards publish terms and none names a rail outside Indonesia's wallets and banks; three of the ten print no rate at all. The one Philippine board with terms had nothing open yet."
     - "<b>DareBay is open in both countries, with no country list.</b> A withdrawal request starts at 10 USDT and 10% is taken inside it, and only people on sanctions lists are barred."
@@ -31,7 +31,7 @@ method:
   - "\"Not published\" means a platform or a payment company says nothing on the point anywhere public. Nothing here is legal or tax advice, and no route around a rule is described: where a rule and a payout rail meet, the page quotes the rule and stops."
 cta:
   title: "Open in both countries, on one rail"
-  lede: "A clipper in Surabaya or Cebu works on the same terms as anyone else. Three campaigns are open with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. DareBay pays in USDT on the TON network, so read first what your regulator says above."
+  lede: "A clipper in Surabaya or Cebu works on the same terms as anyone else. Three campaigns are open with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video. The full terms open after a free sign-up. DareBay pays in USDT on the TON network, so read first what your regulator says above."
 ---
 
 ## Which global platforms pay in Indonesia and the Philippines
@@ -52,7 +52,7 @@ We ran one clip through every live TikTok campaign of each platform on 28 Decemb
 
 <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
-**DareBay is at the top** because its three open campaigns have $25,000 to $50,000 each and let one video earn up to $500. At least 35% of your views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You can live in Jakarta or Manila, but the viewers have to be in those three countries. DareBay publishes this guide.
+**DareBay is at the top** because its three open campaigns have $25,000 to $50,000 each and let one video earn up to $500. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> DareBay publishes this guide.
 
 **If your viewers are in Indonesia,** take a [rupiah board](#rupiah-boards-built-in-indonesia-and-who-they-are-open-to): on 25 December 2026 Konten.com had 70 open clipping campaigns <!-- source: https://konten.com/campaigns 2026-12-25 --> and Clippo 40. <!-- source: https://app.clippo.id/campaigns 2026-12-25 --> **If they are in the Philippines,** start with Content Rewards. On 28 December 2026 one music campaign there, for Slayyyter, wanted at least 40% of the audience in the Philippines or Indonesia and paid $1 per 1,000 views. <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
@@ -140,7 +140,7 @@ The Philippine BIR requires anyone earning through electronic platforms to regis
 
 ## A rupiah board, a GCash route or DareBay: which fits you
 
-DareBay keeps no country list: only people on sanctions lists are barred <!-- source: https://darebay.com/en/legal/terms 2026-09-24 -->, so both countries are in, and it pays in USDT on the TON network. You can also receive the payout in Telegram Stars, but Stars are not cash: "You may not sell, withdraw, transfer or use Stars in your personal balance" beyond what Telegram's terms allow. <!-- source: https://telegram.org/tos/stars 2026-09-18 --> Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You need no followers and no application: a brand-new account can take a campaign. Nothing is taken from a task budget; the one charge a clipper meets is 10% of the amount withdrawn, withdrawals start at 10 USDT, and you see the amount to receive before you confirm. The interface is in English, Russian, Ukrainian, Polish and Spanish.
+DareBay keeps no country list: only people on sanctions lists are barred <!-- source: https://darebay.com/en/legal/terms 2026-09-24 -->, so both countries are in, and it pays in USDT on the TON network. You can also receive the payout in Telegram Stars, but Stars are not cash: "You may not sell, withdraw, transfer or use Stars in your personal balance" beyond what Telegram's terms allow. <!-- source: https://telegram.org/tos/stars 2026-09-18 --> Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You need no followers and no application: a brand-new account can take a campaign. Nothing is taken from a task budget; the one charge a clipper meets is 10% of the amount withdrawn, withdrawals start at 10 USDT, and you see the amount to receive before you confirm. The interface is in English, Russian, Ukrainian, Polish and Spanish.
 
 So a rupiah board is the better answer for an Indonesian resident who wants rupiah in DANA or GoPay with no crypto in the chain; Clippo even withholds the income tax, though it takes a conversion fee first, 13% for a new clipper. <!-- source: https://app.clippo.id/terms-and-conditions 2026-12-25 --> If you want pesos or rupiah in a bank account from a global board, choose Clipster, as long as your clips are for an English-speaking audience. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> If you want the money in GCash, MetaClip pays there, mostly for Roblox clips. <!-- source: https://metaclip.app/payouts 2026-12-25 --> With other boards you need a payout to PayPal or Payoneer first. DareBay fits you if you already hold a TON wallet, fall outside the rupiah boards' residency rules and have read the regulators above. The rails, platform by platform, are in [clipping platforms that pay without PayPal or Stripe](/en/earnings/clipping-platforms-that-pay-without-paypal-or-stripe).
 
@@ -150,7 +150,7 @@ So a rupiah board is the better answer for an Indonesian resident who wants rupi
 
 ### What does a million views pay in Indonesia or the Philippines?
 
-On 28 December 2026 DareBay's middle campaign could pay $450 for a million TikTok views, Clipster's $285, Try Shoot's $186, Vyro's $183 and Content Rewards' $135, after fees and caps. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> DareBay needs at least 35% of the views from the US, the UK or Canada, and it can cut the payout if your videos bring few app installs.
+On 28 December 2026 DareBay's middle campaign could pay $450 for a million TikTok views, Clipster's $285, Try Shoot's $186, Vyro's $183 and Content Rewards' $135, after fees and caps. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
 ### Which clipping platform pays into a Philippine or Indonesian bank account?
 

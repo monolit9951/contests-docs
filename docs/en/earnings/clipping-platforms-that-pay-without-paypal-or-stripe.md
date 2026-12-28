@@ -9,10 +9,10 @@ sources: visible
 hero:
   updated: "2026-12-28"
   kicker: "Payout rails"
-  lede: "These platforms pay clippers without PayPal or Stripe: DareBay (USDT on TON), Clipster (bank transfer in seven places or USDT on Ethereum), Try Shoot (Wise transfer or USDT on Ethereum), and Vyro and Content Rewards (a Whop balance, then your bank or a wallet). On 28 December 2026 their middle campaigns could pay $450, $285, $186, $183 and $135 for one TikTok clip with a million views, after fees and caps. DareBay wants at least 35% of the views from the US, the UK or Canada and can cut the payout if your videos bring few app installs."
+  lede: "These platforms pay clippers without PayPal or Stripe: DareBay (USDT on TON), Clipster (bank transfer in seven places or USDT on Ethereum), Try Shoot (Wise transfer or USDT on Ethereum), and Vyro and Content Rewards (a Whop balance, then your bank or a wallet). On 28 December 2026 their middle campaigns could pay $450, $285, $186, $183 and $135 for one TikTok clip with a million views, after fees and caps."
   secondary: "Rail matrix"
   takeaways:
-    - "<b>DareBay pays the most for a hit, in USDT on TON.</b> It has no country list. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs."
+    - "<b>DareBay pays the most for a hit, in USDT on TON.</b> It has no country list."
     - "<b>Clipster pays straight into a bank account in seven places.</b> Europe, the UK, India, Pakistan, Nepal, the Philippines and Indonesia, from a $50 balance and for a 5% fee. It says USDT (ERC20) works in every country."
     - "<b>Check two country lists.</b> Whop supports payouts to Nigeria. Vyro pays through Whop and excludes Nigeria."
     - "<b>Each platform sends crypto on its own network.</b> DareBay sends USDT on TON; Clipster and Try Shoot send it on Ethereum; Clipping.net sends USDT and USDC on Ethereum mainnet and nothing else; Prime Oracles names six token/network pairs on five chains."
@@ -30,7 +30,7 @@ method:
   - "DareBay's own figures come from its own public pages, its terms and help pages, not from marketing copy. Where a platform's marketing page and its terms disagree, the terms are quoted and the disagreement is named."
 cta:
   title: "One rail, printed before you start"
-  lede: "Three campaigns are open on DareBay with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. A credited balance goes out in USDT on the TON network or in Telegram Stars, from 10 USDT, and the form shows the fee and the amount to receive before you confirm."
+  lede: "Three campaigns are open on DareBay with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video. The full terms open after a free sign-up. A credited balance goes out in USDT on the TON network or in Telegram Stars, from 10 USDT, and the form shows the fee and the amount to receive before you confirm."
 ---
 
 ## Who pays without PayPal or Stripe, and how much
@@ -39,7 +39,7 @@ DareBay, Clipster, Try Shoot and Prime Oracles don't need PayPal or Stripe at al
 
 ### What one TikTok clip pays, on platforms that pay without PayPal or Stripe
 
-Each sum is what the platform's middle live TikTok campaign could pay for one clip on 28 December 2026, after the fee, the cap and the money left.
+Each sum is what the platform's middle live TikTok campaign could pay on 28 December 2026 for one clip that meets its terms, after the fee, the cap and the money left.
 
 | Platform | 1 million views | 100,000 views | 10,000 views | How the money reaches you |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ Each sum is what the platform's middle live TikTok campaign could pay for one cl
 
 <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> <!-- source: https://www.primeoracles.com/rewards 2026-12-28 -->
 
-**DareBay is first** because its three open campaigns have $25,000 to $50,000 each and pay up to $500 per video, so there's money left when a clip takes off. At least 35% of your views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You can live anywhere and be paid to a TON wallet, but the viewers have to be in those three countries. DareBay publishes this guide.
+**DareBay is first** because its three open campaigns have $25,000 to $50,000 each and pay up to $500 per video, so there's money left when a clip takes off. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> DareBay publishes this guide.
 
 **If your viewers are elsewhere,** start with Content Rewards: on 25 December 2026 only 20 of its 766 campaigns paid $0 for views from outside the countries they listed. <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> **For money in your own bank account,** take Clipster in its seven places and Content Rewards elsewhere.
 
@@ -147,7 +147,7 @@ PayPal lists among its Restricted Activities "Provide false, inaccurate or misle
 
 ## When another platform suits you better than DareBay
 
-DareBay pays a credited balance out in USDT on the TON network, or you receive the payout in Telegram Stars; it publishes no country list and asks for no followers, application or tax status. Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
+DareBay pays a credited balance out in USDT on the TON network, or you receive the payout in Telegram Stars; it publishes no country list and asks for no followers, application or tax status. Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
 
 Entering is free and nothing is taken from a task budget; withdrawing a credited balance carries 10% (default), deducted inside a request that starts at 10 USDT, and the team checks every request by hand with no promised settlement time. Detail: [withdrawals](/en/help/darebay-withdrawals), [fees](/en/help/what-commission), [the wallet page](/en/help/paying-with-crypto).
 

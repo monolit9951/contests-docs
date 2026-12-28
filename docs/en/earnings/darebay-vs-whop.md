@@ -8,7 +8,7 @@ landing: true
 hero:
   kicker: "Head to head · counted December 28, 2026"
   updated: "2026-12-28"
-  lede: "For a clip that takes off, DareBay pays more: $450 for a million TikTok views in its middle campaign on December 28, 2026, against $135 on Content Rewards. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. For small clips and for choice, Content Rewards wins, with 742 live campaigns against three. DareBay is our platform."
+  lede: "For a clip that takes off, DareBay pays more: $450 for a million TikTok views in its middle campaign on December 28, 2026, against $135 on Content Rewards. For small clips and for choice, Content Rewards wins, with 742 live campaigns against three. DareBay is our platform."
   secondary: "See the table"
   takeaways:
     - "<b>100,000 views pay the same on both:</b> $90 after the fee. Above about 150,000 DareBay pays more."
@@ -44,16 +44,16 @@ cta:
 
 <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
-The first three rows are what the middle live campaign could pay on December 28, 2026, after the platform's fee, the cap and the money left.
+The first three rows are what the middle live campaign could pay on December 28, 2026 for a clip that meets its terms, after the platform's fee, the cap and the money left.
 
-**Pick DareBay** if your clips can pass 150,000 views, or if Whop doesn't pay where you live. You make a short video in English built around a text chat for TikTok or Instagram. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
+**Pick DareBay** if your clips can pass 150,000 views, or if Whop doesn't pay where you live. You make a short video in English built around a text chat for TikTok or Instagram. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
 
 **Pick Content Rewards** if your clips usually stay under 100,000 views, if you want to choose the topic, or if you need the money in a local bank account.
 
 ## Where DareBay is stronger
 
 - **A hit is paid in full.** Each open campaign has $25,000 to $50,000, and one video can earn up to $500. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> On Content Rewards only 32 of 648 TikTok offers would pay more than $450 for a million views. <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
-- **No country list.** Only people on sanctions lists are barred, so clippers in Russia and Belarus are paid too. <!-- source: https://darebay.com/en/legal/terms 2026-09-29 --> Your viewers still have to meet the 35% rule.
+- **No country list.** Only people on sanctions lists are barred, so clippers in Russia and Belarus are paid too. <!-- source: https://darebay.com/en/legal/terms 2026-09-29 -->
 - **Counting starts from the first view.** Past 3,000 views a video is paid for its whole public counter, including the views from before you sent the link. The $500 cap and the check for fake views still apply. More: [how pay per view works](/en/earnings/how-pay-per-view-works).
 - **Your money doesn't wait for the end.** On the open campaigns you can take what a video earned once it's approved. That video then stops earning. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 -->
 - **You can start with an empty account.** There is no follower minimum and no application, and you can join from 13. You withdraw as an adult under your country's law. <!-- source: https://darebay.com/en/legal/terms 2026-09-29 --> Content Rewards is for people over 18. <!-- source: https://contentrewards.com/terms 2026-12-25 -->
@@ -84,7 +84,7 @@ Then compare the waiting time. Content Rewards pays in rounds of 7 earning days 
 
 ### Which pays more per 1,000 views, DareBay or Whop?
 
-Content Rewards prints higher rates: $1.50 in the middle and up to $21, against $0.75 to $1 on DareBay. For a whole clip DareBay pays more from about 150,000 views, because its cap is $500 per video and the middle Content Rewards campaign stops at $150. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
+Content Rewards prints higher rates: $1.50 in the middle and up to $21, against $0.75 to $1 on DareBay. For a whole clip DareBay pays more from about 150,000 views, because its cap is $500 per video and the middle Content Rewards campaign stops at $150. <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
 
 ### Does Whop pay clippers in Russia or Ukraine?
 

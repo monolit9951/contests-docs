@@ -107,7 +107,7 @@ Before you take a task, write down four things from its page:
 3. **The money left.** A great rate with $200 left won't last the day.
 4. **Whose views count.** Some campaigns pay only for viewers in the US, the UK or Canada.
 
-On DareBay the rate, the minimum, the cap and the budget are on the campaign page. You don't need followers or an application, and a new account is fine. The 10% fee is taken only when you withdraw. On December 28, 2026 [three campaigns](https://darebay.com/en/tasks) were open at $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
+On DareBay the rate, the minimum, the cap and the budget are on the campaign page. You don't need followers or an application, and a new account is fine. The 10% fee is taken only when you withdraw. On December 28, 2026 [three campaigns](https://darebay.com/en/tasks) were open at $0.75 to $1 per 1,000 views from 3,000 views, up to $500 per video. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
 
 ## Common questions
 
@@ -117,7 +117,7 @@ Campaigns usually offer $1 to $1.50. After minimums, caps and spent budgets, 1,0
 
 ### How much do clippers make per 1 million views?
 
-About $135 after the fee on the middle TikTok campaign, because most caps are $100 to $300 per clip. Campaigns with a $500 or $1,000 cap pay more, so look for them if your clips go viral. <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> On DareBay, for example, the middle campaign could pay $450 on December 28, 2026, if at least 35% of the views come from the US, the UK or Canada. The payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
+About $135 after the fee on the middle TikTok campaign, because most caps are $100 to $300 per clip. Campaigns with a $500 or $1,000 cap pay more, so look for them if your clips go viral. <!-- source: https://contentrewards.com/c/discover 2026-12-25 --> On DareBay, for example, the middle campaign could pay $450 on December 28, 2026, for a clip that meets the campaign's terms. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
 
 ### Can you make a living from clipping?
 

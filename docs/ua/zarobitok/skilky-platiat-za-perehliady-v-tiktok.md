@@ -55,7 +55,7 @@ cta:
 
 Content Rewards виводить гроші через Whop. В Україні Whop не працює лише в шести регіонах: Крим, Севастополь, Донецька, Луганська, Запорізька і Херсонська області. <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 -->
 
-Завдання Brolivo відкрите зараз: [ролики-листування для TikTok та Instagram](https://darebay.com/ua/tasks/brolivo-texting-videos-tiktok), $0.75 за 1000 переглядів від 3 000 переглядів. Ролик потрібен англійською, і від 35% переглядів мають прийти зі США, Великої Британії або Канади. Якщо ролики приводять мало завантажень, виплату можуть зменшити. При виведенні DareBay бере 10%. Цю сторінку веде DareBay, а Brolivo робить наша команда. <!-- source: https://darebay.com/ua/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
+Завдання Brolivo відкрите зараз: [ролики-листування для TikTok та Instagram](https://darebay.com/ua/tasks/brolivo-texting-videos-tiktok), $0.75 за 1000 переглядів від 3 000 переглядів. Ролик потрібен англійською. Повні умови відкриваються після безкоштовної реєстрації. При виведенні DareBay бере 10%. Цю сторінку веде DareBay, а Brolivo робить наша команда. <!-- source: https://darebay.com/ua/tasks/brolivo-texting-videos-tiktok 2026-12-26 -->
 
 ## Як почати без підписників
 

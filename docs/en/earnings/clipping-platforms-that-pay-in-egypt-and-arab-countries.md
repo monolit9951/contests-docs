@@ -9,11 +9,11 @@ sources: visible
 hero:
   updated: "2026-12-28"
   kicker: "Payouts by country · Arab countries"
-  lede: "In Egypt take Clipster, which pays to a prepaid Visa card, or Vyro and Content Rewards, which pay through Whop: the central bank there calls dealing in crypto criminalized. In Saudi Arabia and the UAE DareBay pays the most for a hit, in USDT on TON or Telegram Stars. On 28 December 2026 the middle campaigns could pay $450 for a million TikTok views on DareBay, $285 on Clipster, $186 on Try Shoot, $183 on Vyro and $135 on Content Rewards. DareBay wants at least 35% of the views from the US, the UK or Canada and can cut the payout if your videos bring few app installs."
+  lede: "In Egypt take Clipster, which pays to a prepaid Visa card, or Vyro and Content Rewards, which pay through Whop: the central bank there calls dealing in crypto criminalized. In Saudi Arabia and the UAE DareBay pays the most for a hit, in USDT on TON or Telegram Stars. On 28 December 2026 the middle campaigns could pay $450 for a million TikTok views on DareBay, $285 on Clipster, $186 on Try Shoot, $183 on Vyro and $135 on Content Rewards."
   secondary: "Find your country"
   secondaryHref: "#who-can-pay-you-in-your-country"
   takeaways:
-    - "<b>DareBay pays the most for a hit where your law lets you receive USDT.</b> At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. Check the law first: Algeria prohibits holding crypto, and Egypt's central bank calls dealing in it criminalized."
+    - "<b>DareBay pays the most for a hit where your law lets you receive USDT.</b> Check the law first: Algeria prohibits holding crypto, and Egypt's central bank calls dealing in it criminalized."
     - "<b>Egypt.</b> Content Rewards and Vyro pay through Whop, which offers no crypto payouts there. MetaClip sends Egyptian pounds to a bank account."
     - "<b>Saudi Arabia and the UAE.</b> Whop lists both. They're also on PayPal's payout list, so a board that pays by PayPal can reach you."
     - "<b>Lebanon and Iraq.</b> Whop lists Lebanon, but Vyro excludes it. Both of them exclude Iraq."
@@ -32,7 +32,7 @@ method:
   - "\"Not listed\" means the platform's public page doesn't name the country. Nothing here is legal or tax advice."
 cta:
   title: "If your country allows USDT, take a DareBay task"
-  lede: "Three campaigns are open with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video, with no application. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. DareBay pays in USDT on the TON network, so it fits wherever receiving USDT sits within your local law."
+  lede: "Three campaigns are open with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video, with no application. The full terms open after a free sign-up. DareBay pays in USDT on the TON network, so it fits wherever receiving USDT sits within your local law."
 ---
 
 ## What pays best in Egypt, Saudi Arabia and the UAE
@@ -54,7 +54,7 @@ The sums are what each platform's middle live TikTok campaign could pay on 28 De
 
 <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> <!-- source: https://www.ssemble.com/clip-rewards 2026-12-28 -->
 
-**DareBay has the highest sum** because its three open campaigns have $25,000 to $50,000 each and pay up to $500 per video. At least 35% of your views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You can live in Riyadh or Dubai, but the viewers have to be in those three countries. DareBay publishes this guide.
+**DareBay has the highest sum** because its three open campaigns have $25,000 to $50,000 each and pay up to $500 per video. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> DareBay publishes this guide.
 
 **In Egypt, and anywhere else you can't take crypto,** Clipster pays the most. Its captions must be in English. <!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-25 -->
 
@@ -160,7 +160,7 @@ On tax, Law 6 of 2025 charges 0.4% to 1.5% of turnover for small businesses with
 
 ## DareBay in Arab countries
 
-DareBay keeps no country list, and only people on sanctions lists are barred. <!-- source: https://darebay.com/en/legal/terms 2026-09-24 --> Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You need no followers and no application.
+DareBay keeps no country list, and only people on sanctions lists are barred. <!-- source: https://darebay.com/en/legal/terms 2026-09-24 --> Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video, for short videos in English built around a text chat on TikTok or Instagram Reels. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You need no followers and no application.
 
 You can take the money once a video is approved, without waiting for the campaign to end; that video then stops earning. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 --> Entering is free and the contest fee is 0%; the only charge is 10% (default) on a withdrawal, deducted inside a request of at least 10 USDT, and you see the amount to receive before you confirm. The steps are on [how DareBay withdrawals work](/en/help/darebay-withdrawals).
 
@@ -174,7 +174,7 @@ For rates, see [how much clipping pays](/en/earnings/how-much-clipping-pays). Fo
 
 ### Can I get paid for clipping in Egypt?
 
-Yes. Without crypto, Clipster pays to a prepaid Visa card and Vyro and Content Rewards through Whop: $285, $183 and $135 for a million TikTok views on 28 December 2026. <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> DareBay's sum is higher, $450, but it pays in USDT or Telegram Stars, and Egypt's central bank calls dealing in crypto criminalized. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.cbe.org.eg/en/news-publications/news/2023/03/08/warning-statement 2026-09-18 --> At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs.
+Yes. Without crypto, Clipster pays to a prepaid Visa card and Vyro and Content Rewards through Whop: $285, $183 and $135 for a million TikTok views on 28 December 2026. <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> DareBay's sum is higher, $450, but it pays in USDT or Telegram Stars, and Egypt's central bank calls dealing in crypto criminalized. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.cbe.org.eg/en/news-publications/news/2023/03/08/warning-statement 2026-09-18 -->
 
 Without crypto, Clipster could pay $285 by prepaid Visa card <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://www.tremendous.com/catalog/?name=visa 2026-12-25 -->, Try Shoot $186 to a bank account in USD, GBP or EUR <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/help/what-currencies-can-i-withdraw-in 2026-12-25 -->, and Vyro $183 and Content Rewards $135 through Whop, which lists Egypt. <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> <!-- source: https://docs.whop.com/manage-your-business/manage-payouts/set-up-payouts 2026-12-25 --> MetaClip sends Egyptian pounds to a bank account, mostly for Roblox clips. <!-- source: https://metaclip.app/payouts/egypt 2026-12-25 -->
 

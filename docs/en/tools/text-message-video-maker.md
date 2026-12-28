@@ -27,7 +27,7 @@ hero:
     - "<b>Start with 20 to 30 seconds.</b> That's 9 to 12 short messages, with the trouble in the first one."
 cta:
   title: "Get paid for the views"
-  lede: "Three live DareBay campaigns pay $0.75 to $1 per 1,000 counted views for English texting videos on TikTok or Instagram, up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. It's free to join, and you don't need followers."
+  lede: "Three live DareBay campaigns pay $0.75 to $1 per 1,000 counted views for English texting videos on TikTok or Instagram, up to $500 per video. The full terms open after you sign up. It's free, and you don't need followers."
 ---
 
 DareBay publishes this guide, and our team also makes Brolivo. No other tool here pays us, and there are no referral links.
@@ -143,7 +143,7 @@ Apps and brands pay per 1,000 views instead, and followers don't matter. Compare
 
 <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://contentrewards.com/articles/what-is-content-rewards 2026-12-25 --> <!-- source: https://darebay.com/en/help/what-commission 2026-09-24 -->
 
-Three campaigns run until January 31, 2027. [Texting Stories](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.75. [Shoot Your Shot](https://darebay.com/en/tasks/brolivo-shoot-your-shot), a chat cut with basketball highlights, and [The Mentalist](https://darebay.com/en/tasks/brolivo-the-mentalist), a chat with a mentalist's reaction, pay $1. The video has to be in English and on TikTok or Instagram Reels, and the Brolivo reply should show up in the first half. On TikTok the caption starts with @brolivo_app. On Instagram your personal link from the task goes in your bio. At least 35% of views must come from the US, the UK or Canada. You don't need a VPN or a proxy for that: videos in English usually get recommended in these countries anyway. Payment starts at 3,000 views and covers all of them. The payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
+Three campaigns run until January 31, 2027. [Texting Stories](https://darebay.com/en/tasks/brolivo-texting-videos-tiktok) pays $0.75. [Shoot Your Shot](https://darebay.com/en/tasks/brolivo-shoot-your-shot), a chat cut with basketball highlights, and [The Mentalist](https://darebay.com/en/tasks/brolivo-the-mentalist), a chat with a mentalist's reaction, pay $1. The video has to be in English and on TikTok or Instagram Reels, and the Brolivo reply should show up in the first half. On TikTok the caption starts with @brolivo_app. On Instagram your personal link from the task goes in your bio. Payment starts at 3,000 views and covers all of them. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
 
 More campaigns are in our [comparison of clipping platforms](/en/earnings/best-clipping-platforms).
 

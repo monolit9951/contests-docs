@@ -11,7 +11,7 @@ hero:
   lede: "Ask two things first: can the site pay you where you live, and what does one good clip bring after the fee, the cap and the money left? Here are nine questions in all. We answered each with the numbers of real platforms and named a winner. DareBay is ours, so check the reason next to every pick."
   secondary: Check the table
   takeaways:
-    - "<b>Clips that pass 320,000 views:</b> DareBay. A million TikTok views could bring $450 there, the most of the sites we could measure. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs."
+    - "<b>Clips that pass 320,000 views:</b> DareBay. A million TikTok views could bring $450 there, the most of the sites we could measure."
     - "<b>Clips of up to 100,000 views:</b> Try Shoot or Vyro."
     - "<b>The widest choice, or a payout to a local bank:</b> Content Rewards."
     - "<b>The lowest fee with plenty of campaigns:</b> Clipster, 5%. You need $50 to withdraw."
@@ -35,11 +35,11 @@ cta:
 
 **Winners: DareBay and Clipster.** DareBay has no country list: only people on sanctions lists are barred. <!-- source: https://darebay.com/en/legal/terms 2026-09-29 --> Clipster doesn't block countries either, and its USDT payouts work in every one. <!-- source: https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees 2026-12-25 --> Vyro doesn't pay in 28 countries, including Nigeria, Russia and Ukraine. <!-- source: https://vyro.com/help/earnings-and-payments/eligibility 2026-12-25 --> Whop, which pays for Content Rewards, excludes Russia and Belarus. <!-- source: https://docs.whop.com/trust-and-safety/trust-safety-overview/sanctioned-countries 2026-12-25 -->
 
-Then check where your viewers are. On DareBay's open campaigns you can live in Lagos or Karachi, but at least 35% of the views have to come from the US, the UK or Canada. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 -->
+Then check whose views each campaign pays for: on 25 December 2026, 20 of 766 Content Rewards campaigns paid $0 for views from outside the countries they listed. <!-- source: https://contentrewards.com/c/discover 2026-12-25 -->
 
 ### 2. Can you see the exact rate, and can it change?
 
-**Winner: DareBay.** The rate is public before you sign up, $0.75 to $1 per 1,000 views on the three open campaigns, and it can't go down after launch. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://darebay.com/en/about/payout-guarantee 2026-09-24 --> The 35% rule above applies, and the payout can be cut if your videos bring few app installs. Vyro and Promote.fun can change a rate during a campaign <!-- source: https://vyro.com/help/earnings-and-payments/why-arent-my-earnings-matching-the-cpm-on-the-campaign 2026-12-25 --> <!-- source: https://www.promote.fun/terms-of-service/ 2026-12-25 -->, and Vues shows rates only in its app. <!-- source: https://vues.app/campaigns 2026-12-25 -->
+**Winner: DareBay.** The rate is public before you sign up, $0.75 to $1 per 1,000 views on the three open campaigns, and it can't go down after launch. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://darebay.com/en/about/payout-guarantee 2026-09-24 --> The full terms open after a free sign-up. Vyro and Promote.fun can change a rate during a campaign <!-- source: https://vyro.com/help/earnings-and-payments/why-arent-my-earnings-matching-the-cpm-on-the-campaign 2026-12-25 --> <!-- source: https://www.promote.fun/terms-of-service/ 2026-12-25 -->, and Vues shows rates only in its app. <!-- source: https://vues.app/campaigns 2026-12-25 -->
 
 ### 3. How many views does a clip need before it earns?
 
@@ -49,7 +49,7 @@ Ask which views count, too. DareBay pays for the video's whole public view count
 
 ### 4. Where does the pay stop?
 
-**Winner: DareBay.** A video can earn up to $500, and each campaign has $25,000 to $50,000 behind it. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. The middle Content Rewards campaign stops at $150 per clip and has a $1,000 budget. <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> Vyro allows up to $1,000 per clip, but its typical budget is $1,225. <!-- source: https://vyro.com/help/earnings-and-payments/whats-the-most-i-can-earn-per-clip 2026-12-25 --> <!-- source: https://vyro.com/campaigns 2026-12-28 -->
+**Winner: DareBay.** A video can earn up to $500, and each campaign has $25,000 to $50,000 behind it. <!-- source: https://darebay.com/en/tasks 2026-12-28 --> The middle Content Rewards campaign stops at $150 per clip and has a $1,000 budget. <!-- source: https://contentrewards.com/c/discover 2026-12-28 --> Vyro allows up to $1,000 per clip, but its typical budget is $1,225. <!-- source: https://vyro.com/help/earnings-and-payments/whats-the-most-i-can-earn-per-clip 2026-12-25 --> <!-- source: https://vyro.com/campaigns 2026-12-28 -->
 
 ### 5. How much goes on fees?
 

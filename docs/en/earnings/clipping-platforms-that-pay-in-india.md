@@ -9,10 +9,10 @@ sources: visible
 hero:
   updated: "2026-12-28"
   kicker: "Payouts into India"
-  lede: "In India, DareBay pays clippers in USDT on TON, Clipster in rupees to your bank account, Try Shoot in USDT on Ethereum, and Vyro and Content Rewards through Whop. On 28 December 2026 their middle campaigns could pay $450, $285, $186, $183 and $135 for one TikTok clip with a million views, after fees and caps. TikTok is banned in India, but DareBay pays the same for Instagram Reels. It wants at least 35% of the views from the US, the UK or Canada and can cut the payout if your videos bring few app installs. For rupees by UPI, look at Musubi or INDclipping."
+  lede: "In India, DareBay pays clippers in USDT on TON, Clipster in rupees to your bank account, Try Shoot in USDT on Ethereum, and Vyro and Content Rewards through Whop. On 28 December 2026 their middle campaigns could pay $450, $285, $186, $183 and $135 for one TikTok clip with a million views, after fees and caps. TikTok is banned in India, but DareBay pays the same for Instagram Reels. For rupees by UPI, look at Musubi or INDclipping."
   secondary: "Platform table"
   takeaways:
-    - "<b>For a clip that takes off, DareBay pays the most.</b> $450 for a million views on TikTok or Instagram Reels, in USDT on TON. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs."
+    - "<b>For a clip that takes off, DareBay pays the most.</b> $450 for a million views on TikTok or Instagram Reels, in USDT on TON."
     - "<b>Rupees or dollars comes first.</b> Musubi, INDclipping, ClipConnect India and ClipGrow quote in ₹ and pay by UPI. Wondeed quotes in $ and pays by UPI too. Content Rewards and Vyro quote in $ and pay through Whop."
     - "<b>Most campaigns pay for Indian views.</b> By Content Rewards' own count, 513 of 523 campaigns paid the same rate for views from India on 30 November 2026. Check the country line in the brief."
     - "<b>UPI does not reach across the border for work.</b> The one live UPI corridor, with Singapore, is limited to person-to-person transfers for maintenance of relatives and gifts."
@@ -30,7 +30,7 @@ method:
   - "Everything about Indian law, tax and payment rails is quoted from the RBI, the Ministry of Finance, the Income Tax Department or the payment service's own India pages, with the reading date on each. Nothing here is tax advice: thresholds and forms change, and a chartered accountant is the right place to take your own numbers."
 cta:
   title: "No exclusion list means India is on it"
-  lede: "A clipper in Chennai is paid on the same terms as one in Almaty: in USDT on the TON network, with no application and no follower minimum. Three campaigns are open on DareBay with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video, and Instagram Reels count. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs."
+  lede: "A clipper in Chennai is paid on the same terms as one in Almaty: in USDT on the TON network, with no application and no follower minimum. Three campaigns are open on DareBay with $100,000 in budgets, at $0.75 to $1 per 1,000 views and up to $500 per video, and Instagram Reels count. The full terms open after a free sign-up."
 ---
 
 ## Who pays clippers in India, and how much
@@ -51,7 +51,7 @@ Each sum is what the middle live TikTok campaign could pay on 28 December 2026, 
 
 <!-- source: https://darebay.com/en/tasks 2026-12-28 --> <!-- source: https://www.clipster.com/discover 2026-12-28 --> <!-- source: https://tryshoot.com/discover 2026-12-28 --> <!-- source: https://vyro.com/campaigns 2026-12-28 --> <!-- source: https://contentrewards.com/c/discover 2026-12-28 -->
 
-**DareBay leads** because its three open campaigns have $25,000 to $50,000 each and a $500 cap per video, enough to pay a hit up to that cap. At least 35% of your views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> You can live in Mumbai or Chennai, but the viewers have to be in those three countries. DareBay publishes this guide.
+**DareBay leads** because its three open campaigns have $25,000 to $50,000 each and a $500 cap per video, enough to pay a hit up to that cap. The full terms open after a free sign-up. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> DareBay publishes this guide.
 
 **If your viewers are in India,** take Content Rewards or a rupee board. On Content Rewards 513 of 523 campaigns paid the same rate for Indian views on 30 November 2026. <!-- source: https://contentrewards.com/articles/clipping-campaigns-india 2026-12-25 --> Musubi, an Indian board, had four live campaigns on 28 December 2026, at ₹30 to ₹100 per 1,000 views. <!-- source: https://musubiclip.com/campaigns/ 2026-12-28 --> Clipster rejects clips aimed mainly at a South Asian audience <!-- source: https://www.clipster.com/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow 2026-12-25 -->, and one Try Shoot campaign wants less than 30% of the audience in India and the Philippines. <!-- source: https://tryshoot.com/discover 2026-12-28 -->
 
@@ -141,7 +141,7 @@ Tax changes your arithmetic. The Income Tax Department says "Gains from Virtual 
 
 ## Where DareBay fits in India, and where another board fits better
 
-DareBay sets rates in dollars and pays in USDT to a crypto wallet. Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video. You make short videos in English built around a text chat and post them on Instagram Reels or TikTok, so there's no stream to cut. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> There is no application, no follower minimum and no portfolio review.
+DareBay sets rates in dollars and pays in USDT to a crypto wallet. Its three open campaigns pay $0.75 to $1 per 1,000 views, from 3,000 views and up to $500 per video. You make short videos in English built around a text chat and post them on Instagram Reels or TikTok, so there's no stream to cut. <!-- source: https://darebay.com/en/tasks/brolivo-texting-videos-tiktok 2026-12-28 --> There is no application, no follower minimum and no portfolio review.
 
 Creating or topping up a task budget carries a 0% fee, so nothing is taken from what a clip earns. The single charge a clipper meets is 10% on a withdrawal request, deducted inside the request, with a minimum request of 10 USDT. On the open campaigns you can take the money once a video is approved; that video then stops earning. <!-- source: https://darebay.com/en/help/darebay-withdrawals 2026-09-24 --> Every request is checked by a person before it is sent, so no settlement time is promised.
 
@@ -167,7 +167,7 @@ Musubi, INDclipping, ClipConnect India, ClipGrow, Cluvi and Wondeed all list UPI
 
 ### Can I earn from clipping in India while TikTok is banned?
 
-Yes, on Instagram Reels and YouTube Shorts. <!-- source: https://contentrewards.com/articles/clipping-campaigns-india 2026-12-25 --> DareBay's three campaigns take Reels on the same terms as TikTok: $0.75 to $1 per 1,000 views and up to $500 per video. At least 35% of the views have to come from the US, the UK or Canada, and the payout can be cut if your videos bring few app installs. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
+Yes, on Instagram Reels and YouTube Shorts. <!-- source: https://contentrewards.com/articles/clipping-campaigns-india 2026-12-25 --> DareBay's three campaigns take Reels on the same terms as TikTok: $0.75 to $1 per 1,000 views and up to $500 per video. <!-- source: https://darebay.com/en/tasks 2026-12-28 -->
 
 ### Does Whop Content Rewards pay clippers in India?
 

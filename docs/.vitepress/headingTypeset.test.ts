@@ -36,6 +36,14 @@ describe('Russian heading typesetting', () => {
     )
   })
 
+  it('keeps a name with its number in every language, and the id as written', () => {
+    const ru = render('## Кто платит за GTA 6', 'zarabotok/a.md').html
+    expect(ru).toContain(`>Кто платит за${NBSP}GTA${NBSP}6 <a class="header-anchor"`)
+    const en = render('## What one GTA 6 clip pays', 'en/earnings/a.md').html
+    expect(en).toContain(`>What one GTA${NBSP}6 clip pays <a class="header-anchor"`)
+    expect(en).toMatch(/<h2 id="what-one-gta-6-clip-pays"/)
+  })
+
   it('leaves other languages and inline markup alone', () => {
     expect(render('## A content-farm for you', 'en/content-farm/a.md').html).toContain('>A content-farm for you <a class="header-anchor"')
     expect(render('### Сколько `стоит` в месяц?', 'instrumenty/a.md').html).toContain(`>Сколько <code>стоит</code> в${NBSP}месяц? <a class="header-anchor"`)

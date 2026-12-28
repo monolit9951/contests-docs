@@ -264,6 +264,12 @@ describe('Russian display lines', () => {
     expect(keepShortWords(keepShortWords('на DareBay', 'ru'), 'ru')).toBe('на\u00a0DareBay')
   })
 
+  it('keeps a name and the number after it on one line, in every language', () => {
+    expect(headingHtml('Нарезки по GTA 6 сейчас', 'ru')).toBe('Нарезки по\u00a0GTA\u00a06 сейчас')
+    expect(headingHtml('Real money with GTA 6: clipping and 5 more ways', 'en')).toBe('Real money with GTA\u00a06: clipping and 5 more ways')
+    expect(headingHtml('GTA 2026 and iPhone 17', 'en')).toBe('GTA 2026 and iPhone\u00a017')
+  })
+
   it('keeps a hyphenated compound on one line and escapes the rest', () => {
     expect(headingHtml('Контент-завод на DareBay: <всё> & сразу', 'ru')).toBe('<span class="lp-nw">Контент-завод</span> на\u00a0DareBay: &lt;всё&gt; &amp; сразу')
     expect(headingHtml('ИИ-контент-завод', 'ru')).toBe('<span class="lp-nw">ИИ-контент-завод</span>')

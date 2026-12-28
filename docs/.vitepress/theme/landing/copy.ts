@@ -664,15 +664,22 @@ const SHORT_WORD = /(?<=^|[\s(«"\u00a0])(в|во|на|и|с|со|к|ко|о|о�
  * a line opening on the colon (review 2026-09-30).
  */
 export const COMPOUND = /(?:[«(]?[\p{L}\d]+\u00a0)*[«(]?[\p{L}\d]+(?:-[\p{L}\d]+)+[»).,:;!?…]*/gu
+// A name and the number that belongs to it: «GTA | 6» read as two things at a line's end.
+const NAME_NUMBER = /(?<=\p{Lu}\p{L}+) (?=\d{1,2}(?![\d\p{L}-]))/gu
 const escapeHtml = (text: string): string => text.replace(/[&<>"]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[char]!)
 
 /** A Russian line with each short preposition or conjunction bound to the next word by a no-break space. */
 export const keepShortWords = (text: string, locale: Locale): string =>
   locale === 'ru' ? text.replace(SHORT_WORD, (_, word: string) => `${word}\u00a0`) : text
 
-/** A heading as HTML: escaped, and in Russian with its short words bound and each compound unbroken with what binds to it (`COMPOUND`, `.lp-nw`). */
-export const headingHtml = (text: string, locale: Locale): string =>
-  locale === 'ru' ? escapeHtml(keepShortWords(text, locale)).replace(COMPOUND, '<span class="lp-nw">$&</span>') : escapeHtml(text)
+/** A heading in any language with a name bound to the one- or two-digit number after it by a no-break space. */
+export const keepNameNumbers = (text: string): string => text.replace(NAME_NUMBER, '\u00a0')
+
+/** A heading as HTML: escaped, each name kept with its number, and in Russian with its short words bound and each compound unbroken with what binds to it (`COMPOUND`, `.lp-nw`). */
+export const headingHtml = (text: string, locale: Locale): string => {
+  const html = escapeHtml(keepNameNumbers(keepShortWords(text, locale)))
+  return locale === 'ru' ? html.replace(COMPOUND, '<span class="lp-nw">$&</span>') : html
+}
 
 /** The text of a link to our review of the platform called `name`, on a page in `locale`. */
 export const reviewLabel = (locale: Locale, name: string): string =>

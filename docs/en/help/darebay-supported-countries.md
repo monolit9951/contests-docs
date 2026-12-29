@@ -38,7 +38,7 @@ The payment rules are the same for all three:
 
 If these campaigns don't suit you, the country guides below show which other boards work where you live.
 
-Before you record anything, open the campaign page and check that it still accepts videos. On TikTok the caption has to start with @brolivo_app, on Instagram your personal link has to be in your bio. Then follow the [submission steps](/en/help/submit-your-work).
+Before you record anything, open the campaign page and check that it still accepts videos. On TikTok the caption has to start with @brolivo_app, on Instagram your personal link goes in your bio once a video takes off. Then follow the [submission steps](/en/help/submit-your-work).
 
 DareBay publishes this guide, and its team makes Brolivo, the app its open campaigns are for.
 
